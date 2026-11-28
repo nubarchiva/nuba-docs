@@ -64,7 +64,11 @@ regenerando miniaturas. Espera a que terminen o detenlas.» y no lanza otra.
 La instalación se puede configurar para que solo algunos usuarios regeneren varias miniaturas a la vez. Si no ves
 **Regenerar miniaturas**, pide a quien administra la instalación que la lance o que te dé ese permiso.
 
-## Lanzarla desde Administración
+## Lanzarla desde Administración, con instituciones
+
+En una instalación con instituciones, **Administración** tiene además la página **Regenerar miniaturas**, que regenera
+todo el repositorio y sirve para lanzarla en varias instituciones a la vez (más abajo). En una instalación sin
+instituciones, esa página no está y la regeneración se lanza desde el gestor.
 
 1. Abre **Administración** y, en el apartado **Descripciones de Archivo**, **Regenerar miniaturas**.
 
@@ -118,11 +122,11 @@ de cálculo no la tome por una fórmula. Si pasan de cien mil, el informe guarda
 De los ficheros que comparten miniatura sale uno solo, el que tiene preferencia para generarla. El resultado y el informe
 son los de la última regeneración, y se pierden al parar la aplicación. Para verlos otra vez, vuelve a lanzarla.
 
-## En una instalación con instituciones
+## Lanzarla en varias instituciones
 
-La regeneración se ejecuta en la institución en la que estás. Si tienes el rol de administrador en varias, puedes
-lanzarla en todas a la vez. Añade `?tenant=*` a la dirección de la página, comprueba la lista de instituciones que
-muestra y lánzala como arriba.
+La regeneración se ejecuta en la institución en la que estás, también la de la página de **Administración**. Si tienes
+el rol de administrador en varias, puedes lanzarla en todas a la vez desde esa página. Añade `?tenant=*` a su dirección,
+comprueba la lista de instituciones que muestra y lánzala como arriba.
 
 La página solo muestra las cifras y los ficheros de la institución en la que estás, aunque la hayas lanzado en todas. Para
 ver los de cada una, entra en ella y abre la misma página.
