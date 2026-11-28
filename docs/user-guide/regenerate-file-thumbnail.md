@@ -5,8 +5,8 @@ aplicación en ese momento, o generar la que le falta. La miniatura nueva aparec
 sin que tengas que recargar la página. Lo mismo pasa cuando cambia porque subes un fichero con el mismo nombre y
 otra extensión, o porque la asignas a mano.
 
-Si quieres hacerlo con todas las digitalizaciones a la vez, usa [Regenerar las miniaturas](regenerate-thumbnails.md).
-Allí se explica también qué ficheros tienen miniatura.
+Desde el mismo gestor puedes hacerlo a la vez con las de una carpeta, las de los ficheros que seleccionas o las de todo
+el repositorio: se explica en [Regenerar las miniaturas](regenerate-thumbnails.md), con qué ficheros tienen miniatura.
 
 ## Regenerar la miniatura
 
