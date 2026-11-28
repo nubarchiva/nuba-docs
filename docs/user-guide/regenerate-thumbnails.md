@@ -113,7 +113,7 @@ en la franja, y en la página, debajo del resultado. Cada uno sale con su carpet
 haberse asignado a mano o no haberlas generado la aplicación. Si por ejemplo un PDF está dañado, te pide que lo abras y lo sustituyas por una copia correcta, y si falta un
 programa en el servidor, te dice cuál hay que instalar.
 
-![Los ficheros sin miniatura, con su carpeta, el problema y qué hacer, y el botón Descargar el informe.](../assets/screenshots/es/regenerar-miniaturas/informe.png){ width="638" }
+![En el gestor, los ficheros sin miniatura nueva, con su carpeta, su nombre, el problema y qué hacer, y el botón Descargar el informe.](../assets/screenshots/es/regenerar-miniaturas/informe.png){ width="638" }
 
 La lista muestra los cien primeros. Con **Descargar el informe** los tienes todos en un fichero CSV, que se abre con una
 hoja de cálculo. En el fichero, una celda que empieza por «=», «+», «-» o «@» lleva un apóstrofo delante, para que la hoja
