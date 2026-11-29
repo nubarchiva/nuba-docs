@@ -40,7 +40,8 @@ Para añadir uno:
 
 1. Pulsa el grupo **Filtros**.
 2. Activa **Mostrar los tipos de contenido**. Una caja nueva la tiene desactivada.
-3. Debajo de **Tipos de contenido**, pulsa **Añadir elemento**. Aparece «Elemento 1» con sus campos vacíos.
+3. Debajo de **Tipos de contenido**, pulsa **Añadir tipo de contenido**. Aparece «Tipo de contenido sin título» con sus
+   campos vacíos.
 
 Sus campos son estos:
 
@@ -51,12 +52,13 @@ Sus campos son estos:
       tienen ninguna.
     - **Nivel de descripción**: en **Valor**, el número de ese nivel en tu archivo.
 
-![El «Elemento 1» de los filtros de una Caja de búsqueda ya relleno: el texto del botón, Buscar por Lugar y el valor.](../../assets/screenshots/es/diffusion-portal/search-box/filters.png){ width="395" }
+![El tipo de contenido nuevo de los filtros de una Caja de búsqueda ya relleno: el texto del botón, Buscar por Lugar y el valor.](../../assets/screenshots/es/diffusion-portal/search-box/filters.png){ width="395" }
 
-Mientras al elemento le falte un dato obligatorio, al escribir en él sale un aviso que nombra el campo, el número del
-elemento y la lista.
+Si a un tipo le falta un dato obligatorio, se guarda igual: el campo queda marcado y el panel lo resume en su cabecera,
+con el tipo por su texto o, sin él, como «Tipo de contenido sin título»
+([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
 
-Para quitar un tipo, pulsa **Eliminar elemento**. Sale al pasar el ratón por el tipo o al llegar a él con Tab, y siempre
+Para quitar un tipo, pulsa **Eliminar tipo de contenido**. Sale al pasar el ratón por el tipo o al llegar a él con Tab, y siempre
 en una pantalla táctil.
 
 Para saber el número de un nivel de descripción, pulsa **Búsqueda** en el menú superior y después **Búsqueda
@@ -74,7 +76,7 @@ En el mismo grupo **Filtros**, elige cómo se ofrecen:
 ## Las opciones de filtro
 
 Las **Opciones de filtro**, también en el grupo **Filtros**, forman una lista desplegable junto al campo de búsqueda.
-El visitante elige una antes de buscar. Cada opción se añade con **Añadir elemento**, como un tipo de contenido:
+El visitante elige una antes de buscar. Cada opción se añade con **Añadir opción de filtro**, como un tipo de contenido:
 
 - **Texto de la opción**: lo que lee el visitante en la lista, por ejemplo `Solo fichas con digitalizaciones`.
 - **Nombre corto de la opción**: una palabra que la distingue de las demás, por ejemplo `digitalizadas`. El visitante

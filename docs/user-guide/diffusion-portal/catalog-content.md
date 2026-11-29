@@ -68,18 +68,18 @@ Los bloques con elementos, como el **Carrusel de cabecera**, pueden tomarlos de 
 uno a uno.
 
 1. Selecciona el bloque y pasa a la pestaña **Elementos**.
-2. En **De dónde salen los elementos**, elige **De una búsqueda del catálogo**.
+2. En **De dónde sale el contenido**, elige **De una búsqueda del catálogo**.
 3. Pulsa **Elegir búsqueda…**. El diálogo **Elegir búsqueda** lista las búsquedas que has copiado, cada una con las
    fichas que vería un visitante.
 
-    ![El origen De una búsqueda del catálogo, con Elegir búsqueda…, el número de elementos y el orden.](../../assets/screenshots/es/diffusion-portal/catalog-content/items-source.png){ width="395" }
+    ![El origen De una búsqueda del catálogo, con Elegir búsqueda…, el número de fichas y el orden.](../../assets/screenshots/es/diffusion-portal/catalog-content/items-source.png){ width="395" }
 
 Con la búsqueda elegida, el bloque muestra su nombre, por ejemplo «Búsqueda: Cualquier término contiene archivo», con
 **Cambiar** y **Quitar**. Pulsar el nombre abre la búsqueda en el catálogo, en otra pestaña. Entonces la pestaña no lista los
-elementos ni ofrece **Añadir elemento**. **Quitar** devuelve el bloque a **Los que añado yo**, con los elementos que
-ya tenía.
+elementos ni ofrece **Añadir imagen**. **Quitar** devuelve el bloque a **Lo añado yo**, con los elementos que ya
+tenía.
 
-**Número de elementos** admite de 1 a 30. **Orden** ofrece **El de la búsqueda**, **Título**, **Fecha, de la más
+**Número de fichas** admite de 1 a 30. **Orden** ofrece **El de la búsqueda**, **Título**, **Fecha, de la más
 antigua a la más reciente**, **Fecha, de la más reciente a la más antigua** y **Signatura**. El bloque toma solo la
 primera página de resultados, de 30 fichas.
 

@@ -24,8 +24,9 @@ marcado como dato que falta ([Cuando falta un dato](save-changes.md#cuando-falta
 
 ![El elemento guardado, con su título y su miniatura.](../../assets/screenshots/es/diffusion-portal/carousel/items-list.png){ width="395" }
 
-Para añadir otra imagen, pulsa **Añadir elemento**. En la lista, un elemento sin título se llama «Elemento 1 (sin
-título)», con su posición. Con **Subir** y **Bajar** cambias el orden.
+Para añadir otra imagen, pulsa **Añadir imagen**. En la lista, una imagen sin título se llama «Imagen sin título» y,
+desde la segunda, lleva su número entre las que no tienen título: «Imagen sin título 2». Con **Subir** y **Bajar**
+cambias el orden.
 
 ![El formulario de un elemento nuevo en la pestaña Elementos.](../../assets/screenshots/es/diffusion-portal/carousel/items-tab.png){ width="394" }
 
