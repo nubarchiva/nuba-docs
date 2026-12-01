@@ -17,5 +17,5 @@ más de diez, nombra los diez primeros y dice cuántos más hay.
 Si lo que no se puede abrir es la carpeta entera, el gestor dice «No se ha podido cargar el contenido de la
 carpeta». Eso también lo resuelve quien administra el servidor.
 
-Al regenerar las miniaturas, lo que no se puede abrir sale en el resultado con su motivo ([Regenerar las
-miniaturas](regenerate-thumbnails.md)).
+Al regenerar las miniaturas, lo que no se puede abrir sale en el resultado con su motivo ([Ver los ficheros sin
+miniatura nueva](thumbnail-regeneration-report.md)).

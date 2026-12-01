@@ -83,7 +83,12 @@ markdown_extensions:
 nav:
   - Inicio: index.md
   - Publicar en el OPAC: user-guide/publish-in-opac.md
-  - Regenerar las miniaturas: user-guide/regenerate-thumbnails.md
+  - Regenerar las miniaturas:
+      - user-guide/regenerate-thumbnails.md
+      - Regenerar desde el gestor: user-guide/regenerate-thumbnails-from-manager.md
+      - Regenerar desde Administración: user-guide/regenerate-thumbnails-from-administration.md
+      - Detener y seguir después: user-guide/stop-thumbnail-regeneration.md
+      - Ver los ficheros sin miniatura nueva: user-guide/thumbnail-regeneration-report.md
   - Regenerar la miniatura de un fichero: user-guide/regenerate-file-thumbnail.md
   - Ver una carpeta con algo que no se puede abrir: user-guide/unreadable-folder-entries.md
   - Portal de difusión:
