@@ -17,8 +17,8 @@ Otros cambios, como añadir un bloque, se guardan igual aunque no muestren el av
 ## Guardar un elemento
 
 En los bloques con una lista de elementos, cada elemento se edita en la pestaña **Elementos**. **Añadir**, con el
-nombre de los elementos del bloque (**Añadir imagen**, **Añadir colección**), crea uno y lo abre; pulsa un elemento de la lista para cambiarlo. Cada dato se guarda al salir del campo, y quitar o
-mover un elemento, al pulsarlo. **← Volver** te lleva a la lista sin perder nada.
+nombre de los elementos del bloque (**Añadir imagen**, **Añadir colección**), crea uno y lo abre; pulsa un elemento de la lista para cambiarlo. Cada dato se guarda al salir del campo, quitar un
+elemento, al pulsarlo o, si tiene datos, al confirmar el diálogo que pregunta antes, y mover, al pulsarlo. **← Volver** te lleva a la lista sin perder nada.
 
 ## Cuando falta un dato
 

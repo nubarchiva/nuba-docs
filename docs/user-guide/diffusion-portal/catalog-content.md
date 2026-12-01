@@ -43,7 +43,7 @@ entradas por su nombre.
 
 Pulsar una entrada la elige. A su derecha hay dos acciones, que aparecen al pasar el ratón por la entrada o al llegar a
 ella con Tab, y siempre en una pantalla táctil. El icono del ojo, **Abrir en el catálogo**, abre en otra pestaña lo que nombra
-la entrada, para que lo veas antes de elegirla. **Quitar de la lista** quita la entrada sin pedir confirmación y no borra
+la entrada, para que lo veas antes de elegirla. **Quitar** quita la entrada sin pedir confirmación y no borra
 nada del catálogo.
 
 Si una ficha ya no se encuentra en el catálogo, su entrada sale como «Ficha E901: ya no está en el catálogo», con su

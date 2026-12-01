@@ -63,7 +63,7 @@ guarda sola.
 
 Para añadir una sola imagen, pulsa **Añadir imagen** y, en su **Fichero**, **Elegir imagen…**.
 
-Para quitar una imagen de la lista, pulsa **Eliminar imagen**. Sale al pasar el ratón por la imagen o al llegar a ella
+Para quitar una imagen de la lista, pulsa **Quitar imagen**. Sale al pasar el ratón por la imagen o al llegar a ella
 con Tab, y siempre en una pantalla táctil.
 
 ### Que la portada abra las imágenes

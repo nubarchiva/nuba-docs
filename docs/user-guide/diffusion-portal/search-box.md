@@ -58,7 +58,7 @@ Si a un tipo le falta un dato obligatorio, se guarda igual: el campo queda marca
 con el tipo por su texto o, sin él, como «Tipo de contenido sin título»
 ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
 
-Para quitar un tipo, pulsa **Eliminar tipo de contenido**. Sale al pasar el ratón por el tipo o al llegar a él con Tab, y siempre
+Para quitar un tipo, pulsa **Quitar tipo de contenido**. Sale al pasar el ratón por el tipo o al llegar a él con Tab, y siempre
 en una pantalla táctil.
 
 Para saber el número de un nivel de descripción, pulsa **Búsqueda** en el menú superior y después **Búsqueda
