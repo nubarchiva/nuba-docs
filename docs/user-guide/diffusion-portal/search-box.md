@@ -36,28 +36,38 @@ Pulsa el grupo **Búsqueda avanzada**:
 Los tipos de contenido limitan la búsqueda a una parte del catálogo, por ejemplo a las fichas con digitalizaciones o
 a las series. Solo aparecen si la caja tiene alguno.
 
+En el grupo **Filtros**, cada tipo de contenido es una tarjeta con su texto y lo que limita la búsqueda, como «Nivel de
+descripción», o «No limita la búsqueda». Pulsa la tarjeta para ver sus campos; ocupan el panel hasta que pulsas
+**← Volver a «Tipos de contenido»**.
+
 Para añadir uno:
 
 1. Pulsa el grupo **Filtros**.
 2. Activa **Mostrar los tipos de contenido**. Una caja nueva la tiene desactivada.
-3. Debajo de **Tipos de contenido**, pulsa **Añadir elemento**. Aparece «Elemento 1» con sus campos vacíos.
+3. Debajo de **Tipos de contenido**, pulsa **Añadir tipo de contenido**. Se abren sus campos, vacíos, con «Editando:
+   Tipo de contenido sin título». Cada campo se guarda al cambiarlo. Si vuelves a la lista sin escribir nada, el tipo
+   nuevo no se queda.
 
 Sus campos son estos:
 
 - **Texto del botón**: lo que verá el visitante, por ejemplo `Series`.
 - **Texto al pasar el ratón**: una explicación breve. Es opcional.
-- **Buscar por**: qué limita la búsqueda. La ayuda de **Valor** cambia para decirte qué escribir:
+- **Buscar por**: qué limita la búsqueda. Para un tipo como «Todo», déjalo en **No limita la búsqueda**. La ayuda de
+  **Valor** cambia para decirte qué escribir:
     - **Con o sin digitalizaciones**: en **Valor**, `1` busca solo las fichas con digitalizaciones y `0`, las que no
       tienen ninguna.
     - **Nivel de descripción**: en **Valor**, el número de ese nivel en tu archivo.
 
-![El «Elemento 1» de los filtros de una Caja de búsqueda ya relleno: el texto del botón, Buscar por Lugar y el valor.](../../assets/screenshots/es/diffusion-portal/search-box/filters.png){ width="395" }
+![El tipo de contenido nuevo de los filtros de una Caja de búsqueda ya relleno: el texto del botón, Buscar por Lugar y el valor.](../../assets/screenshots/es/diffusion-portal/search-box/filters.png){ width="395" }
 
-Mientras al elemento le falte un dato obligatorio, al escribir en él sale un aviso que nombra el campo, el número del
-elemento y la lista.
+Si a un tipo le falta un dato obligatorio, se guarda igual: su tarjeta dice lo que falta, como «Falta: Texto del
+botón», el campo queda marcado y el panel lo resume en su cabecera, con el tipo por su texto o, sin él, como «Tipo de
+contenido sin título» ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
 
-Para quitar un tipo, pulsa **Eliminar elemento**. Sale al pasar el ratón por el tipo o al llegar a él con Tab, y siempre
-en una pantalla táctil.
+Los tipos salen en la caja en el orden de sus tarjetas. Para cambiarlo, pulsa **Subir** o **Bajar** en la tarjeta. Para
+quitar un tipo, pulsa **Quitar** en su tarjeta; si tiene datos, el editor te pregunta antes y lo quitas con **Quitar
+tipo de contenido**. Estos
+botones salen al pasar el ratón por la tarjeta o al llegar a ella con Tab, y siempre en una pantalla táctil.
 
 Para saber el número de un nivel de descripción, pulsa **Búsqueda** en el menú superior y después **Búsqueda
 avanzada**. En **Nivel de descripción**, desmarca **Todos**, marca solo ese nivel, escribe un término y pulsa
@@ -74,7 +84,8 @@ En el mismo grupo **Filtros**, elige cómo se ofrecen:
 ## Las opciones de filtro
 
 Las **Opciones de filtro**, también en el grupo **Filtros**, forman una lista desplegable junto al campo de búsqueda.
-El visitante elige una antes de buscar. Cada opción se añade con **Añadir elemento**, como un tipo de contenido:
+El visitante elige una antes de buscar. Cada opción es una tarjeta, que se abre, se ordena y se quita como la de un tipo
+de contenido, y se añade con **Añadir opción de filtro**. Sus campos son estos:
 
 - **Texto de la opción**: lo que lee el visitante en la lista, por ejemplo `Solo fichas con digitalizaciones`.
 - **Nombre corto de la opción**: una palabra que la distingue de las demás, por ejemplo `digitalizadas`. El visitante
