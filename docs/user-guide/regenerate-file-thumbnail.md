@@ -6,7 +6,8 @@ sin que tengas que recargar la página. Lo mismo pasa cuando cambia porque subes
 otra extensión, o porque la asignas a mano.
 
 Desde el mismo gestor puedes hacerlo a la vez con las de una carpeta, las de los ficheros que seleccionas o las de todo
-el repositorio: se explica en [Regenerar las miniaturas](regenerate-thumbnails.md), con qué ficheros tienen miniatura.
+el almacén ([Regenerar las miniaturas desde el gestor](regenerate-thumbnails-from-manager.md)). Qué ficheros tienen
+miniatura se explica en [Regenerar las miniaturas](regenerate-thumbnails.md).
 
 ## Regenerar la miniatura
 
