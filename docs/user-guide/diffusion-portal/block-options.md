@@ -39,8 +39,8 @@ El nombre del bloque y las pestañas se quedan arriba mientras bajas por las opc
 | **Fondos y colecciones** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Al pulsar una colección**, **Imágenes ampliadas**, **Otros ajustes** | Sí |
 | **Galería ajustada** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Imágenes y enlaces**, **Otros ajustes** | Sí |
 | **Tira de imágenes de cabecera** | **Título** | **Aspecto**, **Controles**, **Paso de las imágenes**, **Otros ajustes** | Sí |
-| **Carrusel de elementos** | **Título** | **Disposición**, **Controles**, **Paso de los elementos**, **Transición**, **Otros ajustes** | Sí |
-| **Cuadrícula de elementos** | **Título** | **General**, **Elementos por fila**, **Qué se muestra**, **Otros ajustes** | Sí |
+| **Carrusel de varias imágenes** | **Título** | **Disposición**, **Controles**, **Paso de las imágenes**, **Transición**, **Otros ajustes** | Sí |
+| **Cuadrícula de imágenes** | **Título** | **General**, **Imágenes por fila**, **Qué se muestra**, **Otros ajustes** | Sí |
 | **Mosaico de fotos** | **Título** | **Columnas**, **Qué se muestra**, **Otros ajustes** | Sí |
 | **Vídeo** | Con YouTube: **Plataforma**, **Código del vídeo**, **Código de la lista de reproducción**, **Título**, **Pie del vídeo**. Con Vimeo: **Plataforma**, **Dirección del vídeo en Vimeo**, **Título**, **Pie del vídeo**. Con un vídeo de la institución: **Plataforma**, **Vídeo**, **Título**, **Pie del vídeo** | Con YouTube: **Vídeo**, **Textos**, **Aspecto**, **Reproducción**, **Otros ajustes**. Con Vimeo o un vídeo de la institución: **Aspecto**, **Reproducción**, **Otros ajustes** | No |
 

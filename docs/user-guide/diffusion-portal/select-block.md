@@ -15,7 +15,7 @@ y no tapa nada; en una ventana más estrecha se abre encima de la derecha de la 
    bloque.
 4. La ficha seleccionada queda resaltada, para que sepas qué bloque estás cambiando.
 
-    ![La ficha del bloque Imagen con pie seleccionado en el lienzo, resaltada, con los botones de subir, bajar, duplicar y eliminar.](../../assets/screenshots/es/diffusion-portal/select-block/block-selected.png){ width="740" }
+    ![La ficha del bloque Imagen con pie seleccionado en el lienzo, resaltada, con los botones de subir, bajar, duplicar y quitar.](../../assets/screenshots/es/diffusion-portal/select-block/block-selected.png){ width="740" }
 
 Con el teclado, lleva el foco a la ficha con la tecla Tab y pulsa Intro.
 
