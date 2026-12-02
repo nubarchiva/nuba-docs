@@ -29,6 +29,11 @@ Algunos PDF no tienen miniatura, o les falta parte de ella, salvo que la instala
 por ejemplo, los que llevan una imagen muy grande o imágenes JPEG 2000. Los PDF cifrados, por ejemplo los que piden contraseña
 o restringen la copia o la impresión, nunca la tienen.
 
+Con miniaturas grandes, un PDF escaneado puede quedarse sin miniatura si a la aplicación no le queda memoria para
+generarla y la instalación no tiene Poppler. El [informe de la regeneración](thumbnail-regeneration-report.md) lo dice.
+Para que la tenga, pide a quien administra el servidor que instale Poppler o que dé más memoria a la aplicación, y
+vuelve a regenerar las miniaturas.
+
 Quien administra la instalación puede elegir otra página de los PDF u otro momento de los vídeos, o que los de un tipo no
 tengan miniatura. El cambio vale para las miniaturas que se generen desde entonces.
 
