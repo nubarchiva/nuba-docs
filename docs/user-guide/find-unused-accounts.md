@@ -21,7 +21,8 @@ de la lista se explican en [Encontrar un usuario](find-user.md).
 ## Qué dice la columna Último acceso
 
 La columna **Último acceso** dice cuánto hace de la última entrada: «Hoy», «Ayer», «Hace 12 días», «Hace un mes»,
-«Hace 3 meses» o «Hace más de un año». Si pasas el ratón por encima, ves la fecha y la hora.
+«Hace 3 meses» o «Hace más de un año». Si pasas el ratón por encima, ves la fecha y la hora. La ficha del
+usuario las dice siempre, junto con su fecha de alta.
 
 Sin fecha, la columna dice una de estas dos cosas:
 
