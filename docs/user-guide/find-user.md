@@ -35,6 +35,8 @@ Si ninguno cumple los filtros, la tabla muestra «Ningún usuario cumple los fil
 - **Archivos y roles**, un resumen de sus permisos. Con un solo archivo y un solo rol, los dos, por ejemplo
   «Archivo Municipal de Oscaria · Archivero». Con más, cuántos tiene de cada uno, por ejemplo «2 archivos · 3 roles».
   Un usuario sin ningún rol muestra «Sin roles».
+- **Último acceso**, cuánto hace que entró por última vez, por ejemplo «Hace 12 días». Con esta columna y su
+  filtro encuentras las cuentas que no se usan ([Encontrar las cuentas que no se usan](find-unused-accounts.md)).
 
 Si eliges un archivo en el filtro, la columna pasa a **Roles en este archivo**. Muestra los roles de cada usuario en
 ese archivo.
