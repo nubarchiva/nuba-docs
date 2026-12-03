@@ -91,6 +91,8 @@ nav:
       - Ver los ficheros sin miniatura nueva: user-guide/thumbnail-regeneration-report.md
   - Regenerar la miniatura de un fichero: user-guide/regenerate-file-thumbnail.md
   - Ver una carpeta con algo que no se puede abrir: user-guide/unreadable-folder-entries.md
+  - Encontrar un usuario: user-guide/find-user.md
+  - Encontrar las cuentas que no se usan: user-guide/find-unused-accounts.md
   - Portal de difusión:
       - user-guide/diffusion-portal/index.md
       - Seleccionar un bloque: user-guide/diffusion-portal/select-block.md
