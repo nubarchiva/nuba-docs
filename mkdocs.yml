@@ -83,18 +83,31 @@ markdown_extensions:
 nav:
   - Inicio: index.md
   - Publicar en el OPAC: user-guide/publish-in-opac.md
+  - Regenerar las miniaturas:
+      - user-guide/regenerate-thumbnails.md
+      - Regenerar desde el gestor: user-guide/regenerate-thumbnails-from-manager.md
+      - Regenerar desde Administración: user-guide/regenerate-thumbnails-from-administration.md
+      - Detener y seguir después: user-guide/stop-thumbnail-regeneration.md
+      - Ver los ficheros sin miniatura nueva: user-guide/thumbnail-regeneration-report.md
+  - Regenerar la miniatura de un fichero: user-guide/regenerate-file-thumbnail.md
+  - Ver una carpeta con algo que no se puede abrir: user-guide/unreadable-folder-entries.md
+  - Encontrar un usuario: user-guide/find-user.md
+  - Encontrar las cuentas que no se usan: user-guide/find-unused-accounts.md
   - Portal de difusión:
       - user-guide/diffusion-portal/index.md
       - Seleccionar un bloque: user-guide/diffusion-portal/select-block.md
       - Ver las demás opciones: user-guide/diffusion-portal/block-options.md
       - Guardar los cambios: user-guide/diffusion-portal/save-changes.md
       - Publicar una página: user-guide/diffusion-portal/publish.md
+      - Importar una página: user-guide/diffusion-portal/import-page.md
+      - Descargar páginas: user-guide/diffusion-portal/download-pages.md
       - Montar un carrusel: user-guide/diffusion-portal/carousel.md
       - Configurar la caja de búsqueda: user-guide/diffusion-portal/search-box.md
       - Ampliar una imagen: user-guide/diffusion-portal/image-zoom.md
       - Elegir imágenes: user-guide/diffusion-portal/choose-images.md
       - Poner un vídeo: user-guide/diffusion-portal/video.md
       - Empezar desde una plantilla: user-guide/diffusion-portal/templates.md
+      - Mantener las plantillas: user-guide/diffusion-portal/maintain-templates.md
       - Elegir contenido del catálogo: user-guide/diffusion-portal/catalog-content.md
   - Métricas:
       - user-guide/metrics/index.md

@@ -51,7 +51,7 @@ pulsarla se eligen en el formulario del elemento, en **Imágenes ampliadas**.
 ### Elegir las imágenes ampliadas
 
 1. Selecciona el bloque **Fondos y colecciones** y pasa a la pestaña **Elementos**.
-2. Pulsa la colección en la lista, o pulsa **Añadir elemento** para crear una.
+2. Pulsa la colección en la lista, o pulsa **Añadir colección** para crear una.
 3. En **Imágenes ampliadas**, pulsa **Añadir varias imágenes** y marca en el diálogo las imágenes de la colección, en
    el orden en que quieres que se vean ([Elegir varias imágenes a la vez](choose-images.md#elegir-varias-imagenes-a-la-vez)).
    Se añaden al final de la lista, cada una con su formulario.
@@ -59,10 +59,12 @@ pulsarla se eligen en el formulario del elemento, en **Imágenes ampliadas**.
 En el formulario de cada imagen, su **Título** sale como pie de la imagen ampliada, y su **Enlace a la ficha** puede
 ser la referencia de su descripción en el archivo
 ([Elegir un enlace](choose-images.md#elegir-un-enlace)). La colección se
-guarda con **Guardar elemento**.
+guarda sola.
 
-Para añadir una sola imagen, pulsa **Añadir imagen** y, en su **Fichero**, **Elegir imagen…**. Con **Eliminar
-imagen** quitas una de la lista.
+Para añadir una sola imagen, pulsa **Añadir imagen** y, en su **Fichero**, **Elegir imagen…**.
+
+Para quitar una imagen de la lista, pulsa **Quitar imagen**. Sale al pasar el ratón por la imagen o al llegar a ella
+con Tab, y siempre en una pantalla táctil.
 
 ### Que la portada abra las imágenes
 
@@ -70,10 +72,9 @@ imagen** quitas una de la lista.
 2. En **Al pulsar una colección**, elige **Ver sus imágenes ampliadas**.
 
 Con esta opción, cada colección del bloque necesita al menos una imagen ampliada. Si a alguna le faltan, la opción se
-guarda igual y sale un mensaje que nombra la primera, por ejemplo «Se ha guardado. Falta «Imágenes ampliadas» en el
-elemento 2 de «Fondos y colecciones»: complétalo.». El editor abre esa colección con **Imágenes ampliadas** marcado.
-Elige sus imágenes y guarda el elemento. Si falta en otra colección, el mensaje la nombra y el editor la abre.
-Por eso conviene elegir antes las imágenes de todas las colecciones.
+guarda igual y el panel resume en su cabecera lo que falta, con cada colección por su título, por ejemplo «Planos y
+mapas»: **Imágenes ampliadas**, o, si no lo tiene, como «Colección sin título». Pulsa la línea para ir al campo y elige
+sus imágenes ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
 
 El grupo **Imágenes ampliadas** de **Opciones** ajusta cómo se ven: dónde va el pie, el número de imagen, la tira de
 miniaturas o el texto del enlace a la ficha ([Ver y cambiar las demás opciones de un bloque](block-options.md)).

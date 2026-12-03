@@ -14,19 +14,20 @@ Las imágenes se eligen, o se suben desde tu equipo, en el diálogo de cada elem
 3. Pasa a la pestaña **Elementos** y pulsa el primer elemento de la lista.
 4. En **Imagen**, pulsa **Cambiar** y elige tu imagen en el diálogo
    ([Cambiar o quitar la imagen](choose-images.md#cambiar-o-quitar-la-imagen)).
-5. Repite los pasos 3 y 4 con cada elemento del ejemplo. Para quitar uno que no necesitas, pulsa **Eliminar** en su
-   fila.
+5. Repite los pasos 3 y 4 con cada elemento del ejemplo. Para quitar uno que no necesitas, pulsa **Quitar** en su
+   tarjeta. Si el elemento tiene datos, antes pregunta qué vas a quitar y cómo se recupera: descartando los cambios sin
+   publicar o desde el historial.
 
-Cada elemento se guarda con **Guardar elemento** ([Guardar un elemento](save-changes.md#guardar-un-elemento)). Su
-**Título** se muestra como pie de la imagen: cambia el del ejemplo por el tuyo o déjalo vacío, y la imagen saldrá sin
-pie. Su **Enlace** es la dirección a la que lleva la imagen al pulsarla. La imagen es obligatoria: sin ella, el
-elemento no se guarda
-([La imagen de un elemento es obligatoria](save-changes.md#la-imagen-de-un-elemento-es-obligatoria)).
+Cada elemento se guarda solo ([Guardar un elemento](save-changes.md#guardar-un-elemento)). Su **Título** se muestra como
+pie de la imagen: cambia el del ejemplo por el tuyo o déjalo vacío, y la imagen saldrá sin pie. Su **Enlace** es la
+dirección a la que lleva la imagen al pulsarla. La imagen es obligatoria: sin ella, el elemento se guarda, pero queda
+marcado como dato que falta ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
 
 ![El elemento guardado, con su título y su miniatura.](../../assets/screenshots/es/diffusion-portal/carousel/items-list.png){ width="395" }
 
-Para añadir otra imagen, pulsa **Añadir elemento**. En la lista, un elemento sin título se llama «Elemento 1 (sin
-título)», con su posición. Con **Subir** y **Bajar** cambias el orden.
+Para añadir otra imagen, pulsa **Añadir imagen**. En la lista, una imagen sin título se llama «Imagen sin título» y,
+desde la segunda, lleva su número entre las que no tienen título: «Imagen sin título 2». Con **Subir** y **Bajar**
+cambias el orden.
 
 ![El formulario de un elemento nuevo en la pestaña Elementos.](../../assets/screenshots/es/diffusion-portal/carousel/items-tab.png){ width="394" }
 
@@ -73,8 +74,8 @@ Para cambiarlo:
 
 Cada ajuste va en su fila.
 
-Para quitar un ajuste, pulsa el botón a la derecha de su fila. Al dejar el ratón sobre él, dice **Quitar este
-ajuste**.
+Para quitar un ajuste, pulsa el botón a la derecha de su fila, **Quitar este ajuste**. Sale al pasar el ratón por la
+fila o al llegar a ella con Tab, y siempre en una pantalla táctil.
 
 ## Comprobar el resultado
 
