@@ -46,10 +46,11 @@ El nombre del bloque y las pestañas se quedan arriba mientras bajas por las opc
 
 ## Opciones que dependen de otra
 
-Algunas opciones solo valen si otra tiene un valor concreto, y su ayuda lo dice. Por ejemplo, en un **Vídeo** de YouTube,
-**Reproducir al abrir la página**, **Sin sonido** y **Privacidad reforzada**, del grupo **Reproducción**, solo valen
-con **Reproductor en la página** elegido en **Forma de mostrarlo**, del grupo **Aspecto**. **Privacidad reforzada** solo
-existe con YouTube; las otras dos valen también con Vimeo y con un vídeo de la institución.
+Algunas opciones solo valen si otra tiene un valor concreto, y su ayuda lo dice. Otras solo salen con ese valor. Por
+ejemplo, en un **Vídeo** de YouTube, **Reproducir al abrir la página**, **Sin sonido** y **Privacidad reforzada**, del
+grupo **Reproducción**, solo salen con **Reproductor en la página** elegido en **Forma de mostrarlo**, del grupo
+**Aspecto**. **Privacidad reforzada** solo existe con YouTube; las otras dos valen también con Vimeo y con un vídeo de
+la institución.
 
 El panel del bloque **Vídeo** muestra solo las opciones de la plataforma elegida en **Plataforma**: al pasar de YouTube
 a Vimeo, las opciones de YouTube desaparecen del panel ([Poner un vídeo](video.md)).

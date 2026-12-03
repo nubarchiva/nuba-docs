@@ -175,7 +175,7 @@ Una digitalización se puede copiar desde la administración y elegirla después
 
 Un campo de enlace, como **Enlace**, se elige en su propio diálogo, **Elegir enlace**, como una imagen. Mientras está
 vacío, el botón es **Elegir enlace…**. Con un enlace elegido, el campo dice a qué lleva, por ejemplo «Portada del
-portal» o «Ficha: Plano de la acequia de San Esteban de Litera», y ofrece **Cambiar** y **Quitar**. El diálogo se abre
+portal», y ofrece **Cambiar** y **Quitar**. El diálogo se abre
 en la pestaña del origen del enlace elegido. Sus pestañas son:
 
 - **Del catálogo**: las fichas, las búsquedas y los niveles del cuadro de clasificación que has copiado
