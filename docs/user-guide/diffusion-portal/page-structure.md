@@ -31,13 +31,14 @@ La cabecera de cada columna enseña su ancho, «4 de 12», y su botón **Más ac
 ![El menú de la primera de dos columnas abierto, con los segmentos del ancho, «Dividir en dos columnas», «Juntar con la columna de la izquierda», «Juntar con la columna de la derecha», «Ocultar en móvil» y «Quitar columna».](../../assets/screenshots/es/diffusion-portal/page-structure/column-menu.png)
 
 Arriba del menú está el ancho. Pulsa el segmento del ancho que quieres darle, o usa **−** y **+** para estrecharla o
-ensancharla de uno en uno. Una columna no se ensancha si la fila ya ocupa 12 de 12, así que antes tienes que estrechar
-otra.
+ensancharla de uno en uno. Una columna ocupa al menos 2 de 12, y una fila no pasa de 12. Por eso el menú solo ofrece
+los anchos que caben en la fila, y los demás salen atenuados con su motivo. En una fila de 6 y 4, la primera columna
+llega como mucho a 8, porque con 9 la fila pasaría de 12. Para ensancharla más, estrecha antes la otra.
 
 Debajo están sus acciones:
 
 - Con **Dividir en dos columnas** la partes en dos y repartes su ancho entre las dos. Sus bloques se quedan en la
-  primera.
+  primera. Una columna se divide si tiene al menos 4 de ancho, para que cada mitad llegue a 2.
 - Con **Juntar con la columna de la izquierda** o **Juntar con la columna de la derecha** la juntas con la de ese lado:
   queda una sola columna con el ancho de las dos y con sus bloques, primero los de la columna de la izquierda. En la
   primera columna de la fila no se puede juntar con la de la izquierda, y en la última, con la de la derecha.
@@ -45,6 +46,19 @@ Debajo están sus acciones:
   viendo. Si ya está oculta, la acción es **Mostrar en móvil**.
 - Con **Quitar columna** la quitas con sus bloques. Si tiene bloques, el editor te pregunta antes. Una fila conserva
   siempre al menos una columna.
+
+## Lo libre de una fila
+
+Si las columnas de una fila no llegan a 12, lo que falta se ve al final de la fila como una columna de borde
+discontinuo, por ejemplo «Libre: 4 de 12». Pulsa **Añadir columna** para poner ahí una columna vacía de ese ancho. Si
+lo libre es menos de 2, no cabe otra columna y el botón sale atenuado.
+
+## Una fila que pasa de 12
+
+Desde el lienzo no se puede dejar una fila de más de 12, pero sí escribirla a mano en **Editar YAML**. Esa fila se
+guarda y el lienzo la marca con un aviso, por ejemplo «Esta fila ocupa 13 de 12, y en la página la última columna baja
+a otra línea». Pulsa **Repartir el ancho por igual** para repartir los 12 entre sus columnas, como mucho 6. Si tiene más,
+los bloques de las que sobran pasan a la sexta. Mientras tanto puedes estrechar sus columnas, pero no ensancharlas.
 
 ## El menú de una fila
 
