@@ -27,8 +27,8 @@ repite, avisa a quien administra el servidor.».
 Para pararla antes de que termine, pulsa **Detener** en la franja ([Detener una regeneración y seguirla
 después](stop-thumbnail-regeneration.md)).
 
-Si ya hay una regeneración en marcha en ese almacén, también una lanzada desde **Administración**, el gestor avisa «Ya se están
-regenerando miniaturas. Espera a que terminen o detenlas.» y no lanza otra.
+Si ya hay una regeneración en marcha en ese almacén, el gestor avisa «Ya se están regenerando miniaturas. Espera a que
+terminen o detenlas.» y no lanza otra.
 
 La instalación se puede configurar para que solo algunos usuarios regeneren varias miniaturas a la vez. Si no ves
 **Regenerar miniaturas**, pide a quien administra la instalación que la lance o que te dé ese permiso.

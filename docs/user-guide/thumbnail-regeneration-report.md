@@ -3,9 +3,8 @@
 Al terminar una regeneración de miniaturas, puedes ver de qué ficheros no se ha podido generar, con su carpeta, el
 problema y qué hacer, y descargar la lista.
 
-1. Abre la lista:
-    - en el gestor de digitalizaciones, pulsa **Ver los ficheros sin miniatura nueva** en la franja;
-    - en la página **Regenerar miniaturas** de **Administración**, está debajo del resultado.
+1. Abre la lista: pulsa **Ver los ficheros sin miniatura nueva** en la franja del gestor, sea el de digitalizaciones, el
+   de «Imágenes y vídeos del portal» o el de «Imágenes y vídeos de las plantillas».
 2. Para tenerlos todos en un fichero CSV, que se abre con una hoja de cálculo, pulsa **Descargar el informe**.
 
 ![En el gestor, los ficheros sin miniatura nueva, con su carpeta, su nombre, el problema y qué hacer, y el botón Descargar el informe.](../assets/screenshots/es/regenerar-miniaturas/informe.png){ width="638" }
