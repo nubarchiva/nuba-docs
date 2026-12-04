@@ -15,7 +15,8 @@ ficha.
 - En **Archivos** eliges uno o varios. Si el desplegable tiene muchos, escribe una parte del nombre para encontrarlo.
 - En **Con los roles** marcas al menos uno. El usuario tendrá esos roles en cada archivo que elijas. Si no eliges
   ningún archivo, los roles no se ciñen a ninguno.
-- Escribe la misma contraseña en **Contraseña** y en **Confirma la contraseña**.
+- Escribe la misma contraseña en **Contraseña** y en **Confirma la contraseña**. Debajo está la regla que tiene que
+  cumplir, por ejemplo «Debe tener al menos 8 caracteres.». Vale lo mismo en **Cambiar contraseña** de su ficha.
 
 Si algo falta o no es válido, el aviso aparece junto a su campo. Si el usuario ya existe, el aviso dice, por ejemplo,
 «Ya hay un usuario «mgarcia». Elige otro nombre de usuario.».
