@@ -96,6 +96,7 @@ nav:
   - Portal de difusión:
       - user-guide/diffusion-portal/index.md
       - Seleccionar un bloque: user-guide/diffusion-portal/select-block.md
+      - Organizar secciones, filas y columnas: user-guide/diffusion-portal/page-structure.md
       - Ver las demás opciones: user-guide/diffusion-portal/block-options.md
       - Guardar los cambios: user-guide/diffusion-portal/save-changes.md
       - Publicar una página: user-guide/diffusion-portal/publish.md

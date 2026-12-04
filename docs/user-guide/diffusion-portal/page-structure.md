@@ -1,0 +1,61 @@
+# Organizar la página en secciones, filas y columnas
+
+Una página del portal se divide en secciones, que van una debajo de otra. Cada sección tiene una o varias filas, y cada
+fila reparte su ancho entre sus columnas, en una rejilla de 12 partes: dos columnas de 6 de 12 ocupan la mitad de la
+fila cada una. Los bloques van dentro de las columnas.
+
+En el lienzo, cada sección, cada fila y cada columna tiene su menú **Más acciones**, con lo que puedes hacer con ella. El
+menú se abre encima del lienzo con su propio ancho, así que se ve entero aunque la columna sea estrecha o el panel de
+propiedades esté abierto.
+
+## Abrir el menú de una pieza
+
+1. Pasa el ratón por la columna, por la fila o por la cabecera de la sección. Aparece su botón **Más acciones**, el de los
+   tres puntos, a la derecha.
+2. Pulsa el botón. El menú se abre con el nombre de la pieza arriba, por ejemplo «Columna 2 de la fila 1».
+3. Pulsa la acción que quieras. El cambio se guarda solo y el menú se cierra.
+
+Con el teclado, llega al botón con la tecla Tab y ábrelo con Intro o con la barra espaciadora. Las flechas recorren las
+acciones y Escape cierra el menú sin hacer nada. Tras una acción, el foco vuelve al botón del menú de la misma pieza, o
+al de la que ocupa su sitio si la has quitado.
+
+En una pantalla táctil, los botones **Más acciones** se ven siempre.
+
+Una acción que ahora no se puede hacer sale atenuada en el menú. Si pasas el ratón por ella, te dice por qué, por
+ejemplo «Ya es la primera fila», y un lector de pantalla lo lee al llegar a ella con el teclado.
+
+## El menú de una columna
+
+La cabecera de cada columna enseña su ancho, «4 de 12», y su botón **Más acciones**.
+
+![El menú de la primera de dos columnas abierto, con los segmentos del ancho, «Dividir en dos columnas», «Ocultar en móvil» y «Quitar columna».](../../assets/screenshots/es/diffusion-portal/page-structure/column-menu.png)
+
+Arriba del menú está el ancho. Pulsa el segmento del ancho que quieres darle, o usa **−** y **+** para estrecharla o
+ensancharla de uno en uno. Una columna no se ensancha si la fila ya ocupa 12 de 12, así que antes tienes que estrechar
+otra.
+
+Debajo están sus acciones:
+
+- Con **Dividir en dos columnas** la partes en dos y repartes su ancho entre las dos. Sus bloques se quedan en la
+  primera.
+- Con **Ocultar en móvil** la columna deja de verse en el móvil de los visitantes, y en el resto de pantallas se sigue
+  viendo. Si ya está oculta, la acción es **Mostrar en móvil**.
+- Con **Quitar columna** la quitas con sus bloques. Si tiene bloques, el editor te pregunta antes. Una fila conserva
+  siempre al menos una columna.
+
+## El menú de una fila
+
+![El menú de la fila abierto, con «Subir fila», «Bajar fila» y «Quitar fila».](../../assets/screenshots/es/diffusion-portal/page-structure/row-menu.png)
+
+Con **Subir fila** y **Bajar fila** la cambias de sitio dentro de su sección, y con **Quitar fila** la quitas con sus
+columnas y sus bloques. Si tiene bloques, el editor te pregunta antes.
+
+## El menú de una sección
+
+![El menú de la sección abierto, con «Subir sección», «Bajar sección», «Añadir fila» y «Quitar sección».](../../assets/screenshots/es/diffusion-portal/page-structure/section-menu.png)
+
+Con **Subir sección** y **Bajar sección** la cambias de sitio en la página. **Añadir fila** pone una fila nueva al
+final de la sección, con una sola columna. Con **Quitar sección** la quitas con sus filas y sus bloques; si tiene
+bloques, el editor te pregunta antes.
+
+Para añadir una sección nueva, pulsa **Añadir sección**, debajo de la última.
