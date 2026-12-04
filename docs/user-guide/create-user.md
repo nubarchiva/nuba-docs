@@ -28,5 +28,5 @@ La ficha del usuario reúne lo que puedes cambiar más tarde:
 - **Desactivar usuario** le impide entrar, pero conserva sus archivos y roles. **Activar usuario** se lo devuelve.
 - En **Archivos y roles** le das o le quitas archivos y roles, con un rol distinto en cada archivo si hace falta
   ([Dar acceso a un usuario a varios archivos](give-user-access.md)).
-- **Eliminar usuario** borra el usuario y todos sus archivos y roles, después de pedirte confirmación. No se puede
-  deshacer. Si solo quieres impedir que entre, desactívalo.
+- **Eliminar usuario** borra el usuario, que deja de acceder a sus archivos, después de pedirte confirmación. No se
+  puede deshacer. Si solo quieres impedir que entre, desactívalo.
