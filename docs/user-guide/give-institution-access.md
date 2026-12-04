@@ -6,8 +6,8 @@ tabla, y nada cambia hasta que pulsas **Guardar cambios**. Solo hay institucione
 Para abrir la ficha, en **Administración**, apartado **General**, pulsa **Instituciones**, pasa el ratón por la fila
 de la institución y pulsa su icono **Editar**. Debajo del nombre y el código, la tabla tiene una fila por cada usuario
 que accede a la institución y una columna por cada rol. Cada casilla marcada es un rol que el usuario tiene en ella.
-La última columna, **Último acceso**, dice cuándo entró por última vez; pulsa su cabecera para ver primero los que
-entraron hace menos.
+La columna **Último acceso**, junto al nombre, dice cuándo entró por última vez; pulsa su cabecera para ver primero los
+que entraron hace menos. Pulsa **Usuario** para volver a ordenar por nombre.
 
 ## Darle acceso a otro usuario
 
@@ -15,6 +15,14 @@ entraron hace menos.
    aunque no accedan a la institución.
 2. En la fila del usuario, marca los roles que quieres darle. Junto a su nombre aparece **Nuevo**.
 3. Repite los pasos con cada usuario que quieras añadir y pulsa **Guardar cambios**.
+
+## Dar acceso a alguien que aún no tiene usuario
+
+1. Pulsa **Añadir usuario**, junto a **Buscar usuario**. Si lo has buscado sin encontrarlo, lo que escribiste aparece
+   ya como su nombre.
+2. En **Nuevo usuario**, la institución ya está elegida. Escribe su usuario, marca sus roles, escribe su contraseña y
+   pulsa **Crear usuario**.
+3. Vuelves a la ficha de la institución, con el usuario nuevo en la tabla. **Cancelar** también te devuelve a ella.
 
 ## Quitarle el acceso a un usuario
 
