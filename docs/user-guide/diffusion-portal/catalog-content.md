@@ -36,10 +36,9 @@ muestra la lista directamente. Con la lista vacía, el texto depende del diálog
 
 ![El diálogo Elegir imagen con la pestaña Del catálogo, todavía vacía.](../../assets/screenshots/es/diffusion-portal/catalog-content/collected-tab.png){ width="739" }
 
-Arriba está lo último que has copiado o elegido. Cada entrada se nombra por su tipo y su título, por ejemplo «Ficha:
-Plano de la acequia de San Esteban de Litera»; una digitalización, por el nombre de su fichero. Una ficha con imagen
-muestra su miniatura, una búsqueda tiene una lupa y un nivel del cuadro, una carpeta. **Buscar en la lista** filtra las
-entradas por su nombre.
+Arriba está lo último que has copiado o elegido. Cada entrada se nombra por su tipo y su título; una digitalización, por
+el nombre de su fichero. Una ficha con imagen muestra su miniatura, una búsqueda tiene una lupa y un nivel del cuadro,
+una carpeta. **Buscar en la lista** filtra las entradas por su nombre.
 
 Pulsar una entrada la elige. A su derecha hay dos acciones, que aparecen al pasar el ratón por la entrada o al llegar a
 ella con Tab, y siempre en una pantalla táctil. El icono del ojo, **Abrir en el catálogo**, abre en otra pestaña lo que nombra
