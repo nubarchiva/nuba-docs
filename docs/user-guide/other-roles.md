@@ -28,5 +28,5 @@ La celda que has cambiado aparece resaltada y la frase de debajo de la tabla cue
 ## Al crear un usuario y al buscarlo
 
 En **Nuevo usuario**, esos roles están aparte, en el grupo **Otros roles**, debajo de **Con los roles**
-([Crear un usuario](create-user.md)). En la lista de usuarios, el filtro **Rol** los ofrece al final
+([Crear un usuario](create-user.md)). En la lista de usuarios, el filtro **Rol** los ofrece al final, bajo **Otros roles**
 ([Encontrar un usuario](find-user.md)).
