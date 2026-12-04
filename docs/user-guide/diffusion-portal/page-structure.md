@@ -28,7 +28,7 @@ ejemplo «Ya es la primera fila», y un lector de pantalla lo lee al llegar a el
 
 La cabecera de cada columna enseña su ancho, «4 de 12», y su botón **Más acciones**.
 
-![El menú de la primera de dos columnas abierto, con los segmentos del ancho, «Dividir en dos columnas», «Ocultar en móvil» y «Quitar columna».](../../assets/screenshots/es/diffusion-portal/page-structure/column-menu.png)
+![El menú de la primera de dos columnas abierto, con los segmentos del ancho, «Dividir en dos columnas», «Juntar con la columna de la izquierda», «Juntar con la columna de la derecha», «Ocultar en móvil» y «Quitar columna».](../../assets/screenshots/es/diffusion-portal/page-structure/column-menu.png)
 
 Arriba del menú está el ancho. Pulsa el segmento del ancho que quieres darle, o usa **−** y **+** para estrecharla o
 ensancharla de uno en uno. Una columna no se ensancha si la fila ya ocupa 12 de 12, así que antes tienes que estrechar
@@ -38,6 +38,9 @@ Debajo están sus acciones:
 
 - Con **Dividir en dos columnas** la partes en dos y repartes su ancho entre las dos. Sus bloques se quedan en la
   primera.
+- Con **Juntar con la columna de la izquierda** o **Juntar con la columna de la derecha** la juntas con la de ese lado:
+  queda una sola columna con el ancho de las dos y con sus bloques, primero los de la columna de la izquierda. En la
+  primera columna de la fila no se puede juntar con la de la izquierda, y en la última, con la de la derecha.
 - Con **Ocultar en móvil** la columna deja de verse en el móvil de los visitantes, y en el resto de pantallas se sigue
   viendo. Si ya está oculta, la acción es **Mostrar en móvil**.
 - Con **Quitar columna** la quitas con sus bloques. Si tiene bloques, el editor te pregunta antes. Una fila conserva
@@ -45,7 +48,13 @@ Debajo están sus acciones:
 
 ## El menú de una fila
 
-![El menú de la fila abierto, con «Subir fila», «Bajar fila» y «Quitar fila».](../../assets/screenshots/es/diffusion-portal/page-structure/row-menu.png)
+![El menú de la fila abierto, con el campo «Columnas», «Subir fila», «Bajar fila» y «Quitar fila».](../../assets/screenshots/es/diffusion-portal/page-structure/row-menu.png)
+
+Arriba del menú está el campo **Columnas**, con las que tiene la fila. Escribe cuántas quieres, de 1 a 6, y pulsa Intro
+o sal del campo: la fila reparte su ancho por igual entre ellas. Si el reparto no es exacto, las primeras columnas son
+un poco más anchas: con cinco columnas, quedan de 3, 3, 2, 2 y 2. Al subir el número, las columnas nuevas se añaden
+vacías al final. Al bajarlo, los bloques de las columnas que sobran pasan a la última que queda, detrás de los suyos.
+Si escribes un número fuera de ese rango, el campo te lo dice y la fila no cambia.
 
 Con **Subir fila** y **Bajar fila** la cambias de sitio dentro de su sección, y con **Quitar fila** la quitas con sus
 columnas y sus bloques. Si tiene bloques, el editor te pregunta antes.
