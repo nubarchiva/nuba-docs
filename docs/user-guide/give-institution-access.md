@@ -3,9 +3,10 @@
 En la ficha de una institución eliges qué usuarios acceden a ella y con qué roles. Marcas y desmarcas casillas en una
 tabla, y nada cambia hasta que pulsas **Guardar cambios**. Solo hay instituciones en las instalaciones que las tienen.
 
-Para abrir la ficha, en **Administración**, apartado **General**, pulsa **Instituciones**, pasa el ratón por la fila
-de la institución y pulsa su icono **Editar**. Debajo del nombre y el código, la tabla tiene una fila por cada usuario
-que accede a la institución y una columna por cada rol. Cada casilla marcada es un rol que el usuario tiene en ella.
+Para abrir la ficha, en **Administración**, apartado **General**, pulsa **Instituciones** y, en la lista, la fila de
+la institución ([Encontrar una institución](find-institution.md)). Debajo del nombre y el código, la tabla tiene una
+fila por cada usuario que accede a la institución y una columna por cada rol. Cada casilla marcada es un rol que el
+usuario tiene en ella.
 La columna **Último acceso**, junto al nombre, dice cuándo entró por última vez; pulsa su cabecera para ver primero los
 que entraron hace menos. Pulsa **Usuario** para volver a ordenar por nombre.
 
