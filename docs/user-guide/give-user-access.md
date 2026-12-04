@@ -44,4 +44,5 @@ navegador te pide que lo confirmes.
 Al guardar, la frase pasa a «No hay cambios sin guardar.» y encima de la tabla se indica a cuántos archivos accede,
 por ejemplo «Accede a 3 archivos.».
 
-Para crear un usuario que ya tenga sus archivos y roles, consulta [Crear un usuario](create-user.md).
+Para crear un usuario que ya tenga sus archivos y roles, consulta [Crear un usuario](create-user.md). Si la tabla
+termina en la columna **Otros roles**, consulta [Dar un rol de «Otros roles»](other-roles.md).

@@ -52,4 +52,5 @@ institución, la frase también lo dice.
 navegador te pide que lo confirmes.
 
 Para dar a un usuario acceso a varias instituciones desde su ficha, consulta
-[Dar acceso a varios archivos](give-user-access.md).
+[Dar acceso a varios archivos](give-user-access.md). Si la tabla termina en la columna **Otros roles**, consulta
+[Dar un rol de «Otros roles»](other-roles.md).
