@@ -11,8 +11,6 @@ Cada tarea tiene su página:
 
 - [Regenerar las miniaturas desde el gestor](regenerate-thumbnails-from-manager.md), de una carpeta, de la selección o
   de todo el almacén.
-- [Regenerar las miniaturas desde Administración](regenerate-thumbnails-from-administration.md), en una instalación con
-  instituciones.
 - [Detener una regeneración y seguirla después](stop-thumbnail-regeneration.md).
 - [Ver los ficheros sin miniatura nueva](thumbnail-regeneration-report.md), con el problema y qué hacer.
 

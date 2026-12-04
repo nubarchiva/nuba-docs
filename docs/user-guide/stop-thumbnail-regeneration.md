@@ -4,8 +4,8 @@ Una regeneración de miniaturas en marcha se puede parar y seguir más tarde sin
 
 1. Pulsa **Detener** en la franja del gestor de digitalizaciones o, si la lanzaste desde **Administración**, en su
    página.
-2. Cuando quieras seguirla, vuelve a lanzarla como la primera vez ([desde el
-   gestor](regenerate-thumbnails-from-manager.md) o [desde Administración](regenerate-thumbnails-from-administration.md)).
+2. Cuando quieras seguirla, vuelve a lanzarla como la primera vez [desde el
+   gestor](regenerate-thumbnails-from-manager.md).
    Con **También las que ya existen**, deja la fecha que propone **Rehacer solo las generadas antes de**.
 
 Al pulsar **Detener**, la regeneración se para antes de la siguiente digitalización; lo que ya ha hecho se conserva. El
