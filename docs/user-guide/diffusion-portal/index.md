@@ -50,17 +50,13 @@ Para crear una página, pulsa **Nueva página**. Su **Ruta** se propone a partir
   textos e imágenes que muestran cómo queda en la página. Sus opciones se abren en el panel de la derecha con los
   valores del ejemplo: arriba, las que definen su contenido; debajo, las demás, en grupos plegados
   ([Ver y cambiar las demás opciones de un bloque](block-options.md)).
-
-    ![El catálogo de bloques.](../../assets/screenshots/es/diffusion-portal/index/block-catalog.png){ width="421" }
-
 - **Cambiar el ejemplo por tu contenido**: cambia cada texto en su campo y cada imagen con **Cambiar**
   ([Cambiar o quitar la imagen](choose-images.md#cambiar-o-quitar-la-imagen)). En los bloques con elementos, como un
   carrusel, cada elemento del ejemplo se cambia o se quita en la pestaña **Elementos**.
 - **Cambiar un bloque**: pulsa en cualquier punto del bloque para volver a abrir sus opciones
   ([Seleccionar un bloque](select-block.md)).
-- **Guardar**: cada cambio de las opciones de un bloque se guarda solo, y cada elemento de una lista, con **Guardar
-  elemento**. El aviso «Guardado» lo confirma. Si algo no se guarda, un mensaje dice qué campo
-  revisar ([Guardar los cambios](save-changes.md)).
+- **Guardar**: cada cambio se guarda solo, también en los elementos de una lista. El aviso «Guardado» lo confirma. Si
+  algo no se guarda, un mensaje dice qué campo revisar ([Guardar los cambios](save-changes.md)).
 - **Ver cómo queda**: pulsa **Vista previa**. Se abre en otra pestaña la página con tus cambios, con la cabecera y el
   pie de la web pública, y puedes verla con el ancho de un móvil, una tableta o un escritorio
   ([Ver la página en cada dispositivo](publish.md#ver-la-pagina-en-cada-dispositivo)). Si haces más cambios, recarga
