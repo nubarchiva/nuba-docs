@@ -1,10 +1,11 @@
 # Regenerar las miniaturas desde el gestor
 
-Desde el gestor de digitalizaciones regeneras las miniaturas de una carpeta, de los ficheros y carpetas que seleccionas
-o de todo el almacén. Mientras se regeneran, puedes seguir trabajando. Qué ficheros tienen miniatura y cuáles cambian se
+Desde el gestor de digitalizaciones, «Imágenes y vídeos del portal» o «Imágenes y vídeos de las plantillas» regeneras
+las miniaturas de una carpeta, de los ficheros y carpetas que seleccionas o de todo el almacén. Mientras se regeneran, puedes seguir trabajando. Qué ficheros tienen miniatura y cuáles cambian se
 explica en [Regenerar las miniaturas](regenerate-thumbnails.md).
 
-1. En **Administración**, apartado **Descripciones de Archivo**, pulsa **Gestión de digitalizaciones**.
+1. Abre el gestor: en **Administración**, apartado **Descripciones de Archivo**, **Gestión de digitalizaciones**; o, en el
+   apartado **Portal de difusión**, **Imágenes y vídeos del portal** o **Imágenes y vídeos de las plantillas**.
 2. Elige qué regeneras:
     - una carpeta, con sus subcarpetas: pulsa **Más acciones** (⋮) en su fila y, en el menú, **Regenerar miniaturas**;
     - los ficheros y carpetas que has seleccionado: pulsa **Regenerar miniaturas** en la barra de la selección;
@@ -26,10 +27,10 @@ repite, avisa a quien administra el servidor.».
 Para pararla antes de que termine, pulsa **Detener** en la franja ([Detener una regeneración y seguirla
 después](stop-thumbnail-regeneration.md)).
 
-Si ya hay una regeneración en marcha, también una lanzada desde **Administración**, el gestor avisa «Ya se están
-regenerando miniaturas. Espera a que terminen o detenlas.» y no lanza otra.
+Si ya hay una regeneración en marcha en ese almacén, el gestor avisa «Ya se están regenerando miniaturas. Espera a que
+terminen o detenlas.» y no lanza otra.
 
 La instalación se puede configurar para que solo algunos usuarios regeneren varias miniaturas a la vez. Si no ves
 **Regenerar miniaturas**, pide a quien administra la instalación que la lance o que te dé ese permiso.
 
-Si el almacén de digitalizaciones de la instalación es de solo lectura, el gestor no ofrece **Regenerar miniaturas**.
+Si el almacén es de solo lectura, el gestor no ofrece **Regenerar miniaturas**.

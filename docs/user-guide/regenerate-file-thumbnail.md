@@ -1,6 +1,7 @@
 # Regenerar la miniatura de un fichero
 
-Desde el gestor de digitalizaciones puedes rehacer la miniatura de un fichero con la configuración que tiene la
+Desde el gestor de digitalizaciones, «Imágenes y vídeos del portal» o «Imágenes y vídeos de las plantillas» puedes
+rehacer la miniatura de un fichero con la configuración que tiene la
 aplicación en ese momento, o generar la que le falta. La miniatura nueva aparece en la lista y en el panel de detalles
 sin que tengas que recargar la página. Lo mismo pasa cuando cambia porque subes un fichero con el mismo nombre y
 otra extensión, o porque la asignas a mano.
@@ -11,8 +12,8 @@ miniatura se explica en [Regenerar las miniaturas](regenerate-thumbnails.md).
 
 ## Regenerar la miniatura
 
-1. En **Administración**, apartado **Descripciones de Archivo**, pulsa **Gestión de digitalizaciones** y ve a la carpeta
-   del fichero.
+1. Abre el gestor (en **Administración**, **Gestión de digitalizaciones**, **Imágenes y vídeos del portal** o **Imágenes y
+   vídeos de las plantillas**) y ve a la carpeta del fichero.
 2. Pulsa **Más acciones** (⋮) en la fila del fichero y, en el menú, **Regenerar miniatura**. El menú es el mismo en la
    vista de mosaico y en el panel de detalles, que se abre al pulsar el fichero.
 
@@ -25,7 +26,7 @@ fichero no tenía miniatura, dice que se ha generado.
 
 Si la miniatura tarda en hacerse, el aviso sale cuando está lista, si sigues en el gestor y no pasa más de media hora.
 
-Si el almacén de digitalizaciones de la instalación es de solo lectura, el menú no ofrece **Regenerar miniatura**.
+Si el almacén es de solo lectura, el menú no ofrece **Regenerar miniatura**.
 
 ## Las miniaturas que no cambian
 
