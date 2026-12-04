@@ -1,7 +1,7 @@
 # Crear un usuario
 
-Das de alta a una persona con su usuario, su contraseña y los archivos y roles con que accede. Al crearla se abre su
-ficha.
+Das de alta a una persona con su usuario y los archivos y roles con que accede. Al crearla se abre su ficha, con una
+contraseña temporal que ves una sola vez para comunicársela.
 
 1. En **Administración**, apartado **General**, pulsa **Usuarios**.
 2. Debajo de la tabla, pulsa **Añadir ...**.
@@ -15,17 +15,22 @@ ficha.
 - En **Archivos** eliges uno o varios. Si el desplegable tiene muchos, escribe una parte del nombre para encontrarlo.
 - En **Con los roles** marcas al menos uno. El usuario tendrá esos roles en cada archivo que elijas. Si no eliges
   ningún archivo, los roles no se ciñen a ninguno.
-- Escribe la misma contraseña en **Contraseña** y en **Confirma la contraseña**. Debajo está la regla que tiene que
-  cumplir, por ejemplo «Debe tener al menos 8 caracteres.». Vale lo mismo en **Cambiar contraseña** de su ficha.
 
 Si algo falta o no es válido, el aviso aparece junto a su campo. Si el usuario ya existe, el aviso dice, por ejemplo,
 «Ya hay un usuario «mgarcia». Elige otro nombre de usuario.».
+
+## La contraseña temporal
+
+No escribes la contraseña: la aplicación genera una temporal y la enseña en la ficha del usuario una sola vez. Pulsa
+**Copiar** y comunícasela. Al entrar con ella, tendrá que sustituirla por una suya. Si la pierdes antes de
+comunicarla, genera otra con **Asignar contraseña temporal**
+([Asignar una contraseña temporal](assign-temporary-password.md)).
 
 ## Después de crearlo
 
 La ficha del usuario reúne lo que puedes cambiar más tarde:
 
-- **Cambiar nombre** y **Cambiar contraseña**. Cada cambio se guarda en cuanto lo confirmas.
+- **Cambiar nombre**, que se guarda en cuanto lo confirmas, y **Asignar contraseña temporal**.
 - **Desactivar usuario** le impide entrar, pero conserva sus archivos y roles. **Activar usuario** se lo devuelve.
 - En **Archivos y roles** le das o le quitas archivos y roles, con un rol distinto en cada archivo si hace falta
   ([Dar acceso a un usuario a varios archivos](give-user-access.md)).

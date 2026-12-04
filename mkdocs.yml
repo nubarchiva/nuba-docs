@@ -99,6 +99,7 @@ nav:
   - Dar acceso a una institución: user-guide/give-institution-access.md
   - Dar un rol de «Otros roles»: user-guide/other-roles.md
   - Cambiar mi contraseña: user-guide/change-my-password.md
+  - Asignar una contraseña temporal: user-guide/assign-temporary-password.md
   - Portal de difusión:
       - user-guide/diffusion-portal/index.md
       - Seleccionar un bloque: user-guide/diffusion-portal/select-block.md

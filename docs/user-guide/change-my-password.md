@@ -37,5 +37,5 @@ El aviso sale debajo de su campo y lo que has escrito se conserva, para que lo c
 Si entras con el usuario de tu organización, sin una contraseña propia de la aplicación, el menú no ofrece
 **Cambiar mi contraseña**: tu contraseña se cambia donde la cambias para lo demás.
 
-Si has olvidado tu contraseña, pide a quien administra la aplicación que te ponga una nueva desde tu ficha de
-usuario.
+Si has olvidado tu contraseña, la pantalla de entrada dice a quién escribir para que te asignen una temporal
+([Asignar una contraseña temporal](assign-temporary-password.md)).
