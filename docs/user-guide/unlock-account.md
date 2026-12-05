@@ -27,8 +27,15 @@ La pantalla de entrada no dice que la cuenta está bloqueada. Da el mismo aviso 
 
 El usuario sigue entrando desde un navegador en el que ya entró antes con su cuenta. Por eso, quien prueba
 contraseñas desde otro sitio no le deja sin acceso. Los intentos fallidos desde ese navegador no bloquean la cuenta,
-pero, tras los mismos intentos, ese navegador deja de valer. Cuando el usuario cambia su contraseña, ningún navegador
-anterior vale.
+pero, tras los mismos intentos, ese navegador deja de valer. Cuando el usuario cambia su contraseña, solo vale el
+navegador desde el que la ha cambiado.
+
+Al entrar así, ve un aviso que se queda hasta cerrarlo: «Tu cuenta está bloqueada tras varios intentos de acceso
+fallidos. Desde este navegador puedes seguir accediendo, pero desde otros no podrás hasta que quien administra los
+usuarios la desbloquee. Pídeselo.». Sale cada vez que entra, mientras siga bloqueada.
+
+Si el usuario puede modificar usuarios, el aviso le dice que la desbloquee él y lleva **Desbloquear mi cuenta**. Al
+pulsarlo, el aviso dice «Cuenta desbloqueada. Ya puedes acceder desde cualquier navegador.».
 
 Mientras la cuenta no está bloqueada, cada vez que el usuario entra bien, la cuenta de intentos vuelve a empezar. Si
 ya está bloqueada, entrar desde su navegador no la desbloquea: lo hace quien administra.
