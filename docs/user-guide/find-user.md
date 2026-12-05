@@ -6,7 +6,7 @@ entrada muestra solo los usuarios activos.
 
 ## Buscar al usuario
 
-1. En **Administración**, apartado **General**, pulsa **Usuarios**.
+1. En **Administración**, apartado **Usuarios y auditoría**, pulsa **Usuarios**.
 2. Escribe en **Nombre o usuario** una parte del nombre o del usuario. No importa si va en mayúsculas o en
    minúsculas, pero las tildes sí cuentan.
 3. Si quieres acotar más, elige un **Archivo**, un **Rol** o un **Estado**. **Archivo** solo aparece si la
