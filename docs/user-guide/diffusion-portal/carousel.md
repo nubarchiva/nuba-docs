@@ -15,8 +15,8 @@ Las imágenes se eligen, o se suben desde tu equipo, en el diálogo de cada elem
 4. En **Imagen**, pulsa **Cambiar** y elige tu imagen en el diálogo
    ([Cambiar o quitar la imagen](choose-images.md#cambiar-o-quitar-la-imagen)).
 5. Repite los pasos 3 y 4 con cada elemento del ejemplo. Para quitar uno que no necesitas, pulsa **Quitar** en su
-   tarjeta. Si el elemento tiene datos, antes pregunta qué vas a quitar y cómo se recupera: descartando los cambios sin
-   publicar o desde el historial.
+   tarjeta. Si el elemento tiene datos, antes pregunta qué vas a quitar y cómo se recupera, y después puedes deshacerlo
+   ([Deshacer lo quitado](save-changes.md#deshacer-lo-quitado)).
 
 Cada elemento se guarda solo ([Guardar un elemento](save-changes.md#guardar-un-elemento)). Su **Título** se muestra como
 pie de la imagen: cambia el del ejemplo por el tuyo o déjalo vacío, y la imagen saldrá sin pie. Su **Enlace** es la

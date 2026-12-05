@@ -6,6 +6,7 @@ escribir código. Esta sección explica, tarea a tarea, cómo hacerlo.
 ## Tareas
 
 - [Seleccionar un bloque](select-block.md)
+- [Organizar la página en secciones, filas y columnas](page-structure.md)
 - [Ver y cambiar las demás opciones de un bloque](block-options.md)
 - [Guardar los cambios y entender sus avisos](save-changes.md)
 - [Publicar una página y ver cómo la ve un visitante](publish.md)
