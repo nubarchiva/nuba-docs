@@ -3,10 +3,9 @@
 Una cuenta bloqueada se desbloquea sola al cabo de un tiempo. Si la desbloqueas antes, el usuario puede volver a
 entrar en el momento desde cualquier navegador.
 
-La aplicación se puede configurar para bloquear una cuenta tras varios intentos de acceso con una contraseña
-incorrecta en poco tiempo. De serie no bloquea ninguna: cada instalación decide si lo hace, tras cuántos intentos y
-durante cuánto tiempo. Si no cambia el tiempo, es una hora: solo cuentan los intentos de la última hora, y la cuenta
-queda bloqueada una hora. Si la instalación no bloquea, nada de esta página aparece en la aplicación.
+La aplicación bloquea una cuenta tras 5 intentos de acceso con una contraseña incorrecta en una hora, y la cuenta
+queda bloqueada una hora. Cada instalación se puede configurar para bloquear tras otro número de intentos o durante
+otro tiempo, o para no bloquear. Si no bloquea, nada de esta página aparece en la aplicación.
 
 1. En **Administración**, apartado **General**, pulsa **Usuarios**. En **Estado**, elige **Bloqueados** y pulsa el
    usuario.
@@ -20,7 +19,7 @@ desactivado, dice que sigue inactivo y no puede acceder: actívalo con **Activar
 En la lista, la fila lleva junto al nombre la marca **Bloqueado** y hasta cuándo, por ejemplo «Bloqueado hasta
 las 17:40». Si acaba dentro de más de un día, dice el día, como «Bloqueado hasta el 06/12». En la ficha, la marca **Bloqueado**, **Estado**
 dice «Bloqueado» y un aviso explica hasta cuándo y por qué, por ejemplo: «La cuenta está bloqueada hasta las 17:40
-tras 10 intentos de acceso fallidos. Hasta entonces, solo podrá acceder desde un navegador en el que ya lo hubiera
+tras 5 intentos de acceso fallidos. Hasta entonces, solo podrá acceder desde un navegador en el que ya lo hubiera
 hecho. Si la desbloqueas, podrá acceder desde cualquiera.».
 
 Pasado ese tiempo, la cuenta ya no sale entre los **Bloqueados** ni lleva la marca.
