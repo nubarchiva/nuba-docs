@@ -92,6 +92,13 @@ nav:
   - Ver una carpeta con algo que no se puede abrir: user-guide/unreadable-folder-entries.md
   - Encontrar un usuario: user-guide/find-user.md
   - Encontrar las cuentas que no se usan: user-guide/find-unused-accounts.md
+  - Crear un usuario: user-guide/create-user.md
+  - Dar acceso a varios archivos: user-guide/give-user-access.md
+  - Encontrar una institución: user-guide/find-institution.md
+  - Dar acceso a una institución: user-guide/give-institution-access.md
+  - Dar un rol de «Otros roles»: user-guide/other-roles.md
+  - Cambiar mi contraseña: user-guide/change-my-password.md
+  - Asignar una contraseña temporal: user-guide/assign-temporary-password.md
   - Portal de difusión:
       - user-guide/diffusion-portal/index.md
       - Seleccionar un bloque: user-guide/diffusion-portal/select-block.md
