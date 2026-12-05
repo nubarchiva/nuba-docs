@@ -48,9 +48,10 @@ Con **Solo las que faltan**, la opción que viene marcada, la regeneración no c
 Con **También las que ya existen**, rehace las que generó la aplicación con la configuración que tiene en ese momento. Si
 no puede rehacer una, se queda la que había. Nunca cambia estas dos:
 
-- La que se asignó a mano. Si quieres que siga la configuración actual, asígnala otra vez a mano.
+- La que se asignó a mano. Si quieres que siga la configuración actual, [asígnala otra vez a
+  mano](change-file-thumbnail.md).
 - La que reconoce como hecha con otro programa, por ejemplo una copiada al almacén. No las reconoce todas: la que no
-  reconoce se rehace como las demás. Si quieres sustituirla, asígnala a mano.
+  reconoce se rehace como las demás. Si quieres sustituirla, [asígnala a mano](change-file-thumbnail.md).
 
 Si sigues viendo la miniatura anterior, el navegador guarda la que ya había descargado: recarga la página sin su caché,
 con **Ctrl+F5** o, en un Mac, **Cmd+Mayús+R**.

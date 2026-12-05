@@ -10,7 +10,7 @@ problema y qué hacer, y descargar la lista.
 ![En el gestor, los ficheros sin miniatura nueva, con su carpeta, su nombre, el problema y qué hacer, y el botón Descargar el informe.](../assets/screenshots/es/regenerar-miniaturas/informe.png){ width="638" }
 
 Con **También las que ya existen** salen además las que no se han podido rehacer y las que no se han tocado, por
-haberse asignado a mano o no haberlas generado la aplicación. Si por ejemplo un PDF está dañado, te pide que lo abras y
+haberse [asignado a mano](change-file-thumbnail.md) o no haberlas generado la aplicación. Si por ejemplo un PDF está dañado, te pide que lo abras y
 lo sustituyas por una copia correcta, y si falta un programa en el servidor, te dice cuál hay que instalar.
 
 La lista muestra los cien primeros. En el fichero, una celda que empieza por «=», «+», «-» o «@» lleva un apóstrofo
