@@ -12,15 +12,16 @@ otro tiempo, o para no bloquear. Si no bloquea, nada de esta página aparece en 
 2. En su ficha, pulsa **Desbloquear cuenta**.
 
 El aviso empieza por «Cuenta desbloqueada.» y dice, con su nombre, que ya puede acceder. Si el usuario está
-desactivado, dice que sigue inactivo y no puede acceder: actívalo con **Activar usuario**.
+desactivado, dice que sigue inactivo y te pide que lo actives para que pueda acceder: actívalo con **Activar
+usuario**.
 
 ## Cómo se ve una cuenta bloqueada
 
 En la lista, la fila lleva junto al nombre la marca **Bloqueado** y hasta cuándo, por ejemplo «Bloqueado hasta
 las 17:40». Si acaba dentro de más de un día, dice el día, como «Bloqueado hasta el 06/12». En la ficha, la marca **Bloqueado**, **Estado**
-dice «Bloqueado» y un aviso explica hasta cuándo y por qué, por ejemplo: «La cuenta está bloqueada hasta las 17:40
-tras 5 intentos de acceso fallidos. Hasta entonces, solo podrá acceder desde un navegador en el que ya lo hubiera
-hecho. Si la desbloqueas, podrá acceder desde cualquiera.».
+dice «Bloqueado» y un aviso explica por qué y hasta cuándo, por ejemplo: «Ha habido 5 intentos fallidos de acceder
+con esta cuenta. Por seguridad, hasta las 17:40 solo podrá entrar desde los navegadores que ya ha usado. Si la
+desbloqueas, podrá hacerlo desde cualquiera.».
 
 Pasado ese tiempo, la cuenta ya no sale entre los **Bloqueados** ni lleva la marca.
 
