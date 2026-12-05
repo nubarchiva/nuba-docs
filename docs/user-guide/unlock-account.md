@@ -34,13 +34,13 @@ contraseñas desde otro sitio no le deja sin acceso. Los intentos fallidos desde
 pero, tras los mismos intentos, ese navegador deja de valer durante el mismo tiempo que dura un bloqueo. Cuando el
 usuario cambia su contraseña, solo vale el navegador desde el que la ha cambiado.
 
-Al entrar así, ve un aviso que se queda hasta cerrarlo y dice hasta cuándo dura el bloqueo, por ejemplo: «Tu cuenta
-está bloqueada hasta las 10:30 tras varios intentos de acceso fallidos. Hasta entonces, desde otros navegadores no
-podrás acceder; desde este, sí. Si lo necesitas antes, pide a quien administra los usuarios que la desbloquee.». Sale
-cada vez que entra, mientras siga bloqueada.
+Al entrar así, ve un aviso que se queda hasta cerrarlo y dice hasta cuándo dura el bloqueo, por ejemplo: «Ha habido
+varios intentos fallidos de acceder con tu cuenta. Por seguridad, hasta las 10:30 solo podrás entrar desde los
+navegadores que ya has usado, como este. Si necesitas hacerlo desde otro navegador antes de esa hora, pide a quien
+administra los usuarios que desbloquee tu cuenta.». Sale cada vez que entra, mientras siga bloqueada.
 
-Si el usuario puede desbloquear cuentas en la pantalla de usuarios, el aviso le dice que la desbloquee él y lleva
-**Desbloquear mi cuenta**. Al pulsarlo, el aviso dice «Cuenta desbloqueada. Ya puedes acceder desde cualquier
+Si el usuario puede desbloquear cuentas en la pantalla de usuarios, el aviso le dice que pulse **Desbloquear mi
+cuenta**, que va debajo. Al pulsarlo, el aviso dice «Cuenta desbloqueada. Ya puedes entrar desde cualquier
 navegador.».
 
 Mientras la cuenta no está bloqueada, cada vez que el usuario entra bien, la cuenta de intentos vuelve a empezar. Si
