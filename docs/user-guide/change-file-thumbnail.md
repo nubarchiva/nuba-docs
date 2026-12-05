@@ -42,6 +42,13 @@ recuperar.
 En las digitalizaciones, los ficheros de una carpeta que se llaman igual salvo la extensión comparten miniatura. La
 ventana nombra los demás, porque su miniatura también cambia.
 
+## Subirla con su nombre
+
+También puedes subir la miniatura con el nombre que le da tu instalación, como `minfoto.jpg` para `foto.jpg`. Si el
+fichero ya está, se ajusta igual y, al terminar la subida, un aviso lo dice; si no se puede leer, se guarda tal cual y el
+aviso lo dice. Para sustituir la miniatura que ya tiene, elige **Sobrescribir**. En el portal y sus plantillas no se
+sobrescribe: usa **Cambiar miniatura…**.
+
 ## Después
 
 Ninguna regeneración de miniaturas cambia la que has puesto. El [informe de la
