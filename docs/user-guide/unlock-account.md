@@ -30,7 +30,8 @@ contraseñas desde otro sitio no le deja sin acceso. Los intentos fallidos desde
 pero, tras los mismos intentos, ese navegador deja de valer. Cuando el usuario cambia su contraseña, ningún navegador
 anterior vale.
 
-Cada vez que el usuario entra bien, la cuenta de intentos vuelve a empezar.
+Mientras la cuenta no está bloqueada, cada vez que el usuario entra bien, la cuenta de intentos vuelve a empezar. Si
+ya está bloqueada, entrar desde su navegador no la desbloquea: lo hace quien administra.
 
 ## Si ha olvidado su contraseña
 
