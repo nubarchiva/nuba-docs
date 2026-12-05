@@ -30,7 +30,8 @@ comunicarla, genera otra con **Asignar contraseña temporal**
 
 La ficha del usuario reúne lo que puedes cambiar más tarde:
 
-- **Cambiar nombre**, que se guarda en cuanto lo confirmas, y **Asignar contraseña temporal**.
+- **Cambiar nombre**, que se guarda en cuanto lo confirmas, **Asignar contraseña temporal** y **Exigir cambio de
+  contraseña** ([Exigir un cambio de contraseña](require-password-change.md)).
 - **Desactivar usuario** le impide entrar, pero conserva sus archivos y roles. **Activar usuario** se lo devuelve.
 - En **Archivos y roles** le das o le quitas archivos y roles, con un rol distinto en cada archivo si hace falta
   ([Dar acceso a un usuario a varios archivos](give-user-access.md)).

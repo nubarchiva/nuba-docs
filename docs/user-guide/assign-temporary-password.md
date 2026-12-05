@@ -10,6 +10,9 @@ contraseña o no ha entrado nunca.
 
 La contraseña no se vuelve a mostrar. Si la pierdes antes de comunicarla, genera otra: la anterior deja de valer.
 
+Si la cuenta estaba bloqueada, asignar la temporal también la desbloquea
+([Desbloquear una cuenta](unlock-account.md)).
+
 ## Qué ve el usuario al entrar
 
 Después de escribir su usuario y la contraseña temporal, la aplicación le lleva a **Cambia tu contraseña**, con el

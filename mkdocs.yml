@@ -100,6 +100,8 @@ nav:
   - Dar un rol de «Otros roles»: user-guide/other-roles.md
   - Cambiar mi contraseña: user-guide/change-my-password.md
   - Asignar una contraseña temporal: user-guide/assign-temporary-password.md
+  - Exigir un cambio de contraseña: user-guide/require-password-change.md
+  - Desbloquear una cuenta: user-guide/unlock-account.md
   - Portal de difusión:
       - user-guide/diffusion-portal/index.md
       - Seleccionar un bloque: user-guide/diffusion-portal/select-block.md
