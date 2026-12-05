@@ -37,6 +37,6 @@ El aviso sale debajo de su campo y lo que has escrito se conserva, para que lo c
 Si entras con el usuario de tu organización, sin una contraseña propia de la aplicación, el menú no ofrece
 **Cambiar mi contraseña**: tu contraseña se cambia donde la cambias para lo demás.
 
-Si has olvidado tu contraseña, la pantalla de entrada dice a quién escribir para que te asignen una temporal
-([Asignar una contraseña temporal](assign-temporary-password.md)). Si no dice nada, en tu instalación no se asignan
-contraseñas temporales desde la aplicación.
+Si has olvidado tu contraseña, la pantalla de entrada dice qué hacer. Donde las contraseñas se gestionan en la
+aplicación, a quién pedir una temporal ([Asignar una contraseña temporal](assign-temporary-password.md)). Donde las
+gestiona otro sistema, a quién escribir.
