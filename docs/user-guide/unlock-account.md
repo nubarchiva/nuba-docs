@@ -1,10 +1,12 @@
 # Desbloquear una cuenta
 
-Al desbloquear la cuenta de un usuario, puede volver a entrar desde cualquier navegador.
+Una cuenta bloqueada se desbloquea sola al cabo de un tiempo. Si la desbloqueas antes, el usuario puede volver a
+entrar en el momento desde cualquier navegador.
 
-La aplicación se puede configurar para bloquear una cuenta tras varios intentos seguidos de acceso con una contraseña
-incorrecta. De serie no bloquea ninguna: cada instalación decide si lo hace y tras cuántos intentos. Si no lo hace,
-nada de esta página aparece en la aplicación.
+La aplicación se puede configurar para bloquear una cuenta tras varios intentos de acceso con una contraseña
+incorrecta en poco tiempo. De serie no bloquea ninguna: cada instalación decide si lo hace, tras cuántos intentos y
+durante cuánto tiempo. Si no cambia el tiempo, es una hora: solo cuentan los intentos de la última hora, y la cuenta
+queda bloqueada una hora. Si la instalación no bloquea, nada de esta página aparece en la aplicación.
 
 1. En **Administración**, apartado **General**, pulsa **Usuarios**. En **Estado**, elige **Bloqueados** y pulsa el
    usuario.
@@ -15,10 +17,13 @@ desactivado, dice que sigue inactivo y no puede acceder: actívalo con **Activar
 
 ## Cómo se ve una cuenta bloqueada
 
-En la lista, la fila lleva la marca **Bloqueado** junto al nombre. En la ficha, la misma marca, **Estado** dice
-«Bloqueado» y un aviso explica desde cuándo y por qué, por ejemplo: «La cuenta está bloqueada desde el 03/03/2026 tras
-10 intentos de acceso fallidos. Hasta que la desbloquees, solo podrá acceder desde un navegador en el que ya lo hubiera
-hecho.».
+En la lista, la fila lleva junto al nombre la marca **Bloqueado** y hasta cuándo, por ejemplo «Bloqueado hasta las
+17:40». Si acaba otro día, dice también la fecha. En la ficha, la marca **Bloqueado**, **Estado** dice «Bloqueado» y
+un aviso explica hasta cuándo y por qué, por ejemplo: «La cuenta está bloqueada hasta las 17:40 tras 10 intentos de
+acceso fallidos. Hasta entonces, solo podrá acceder desde un navegador en el que ya lo hubiera hecho. Si la
+desbloqueas, podrá acceder desde cualquiera.».
+
+Pasado ese tiempo, la cuenta ya no sale entre los **Bloqueados** ni lleva la marca.
 
 ## Qué ve el usuario
 
@@ -27,11 +32,12 @@ La pantalla de entrada no dice que la cuenta está bloqueada. Da el mismo aviso 
 
 El usuario sigue entrando desde un navegador en el que ya entró antes con su cuenta. Por eso, quien prueba
 contraseñas desde otro sitio no le deja sin acceso. Los intentos fallidos desde ese navegador no bloquean la cuenta,
-pero, tras los mismos intentos, ese navegador deja de valer. Cuando el usuario cambia su contraseña, ningún navegador
-anterior vale.
+pero, tras los mismos intentos, ese navegador deja de valer durante el mismo tiempo que dura un bloqueo. Cuando el
+usuario cambia su contraseña, ningún navegador anterior vale.
 
 Mientras la cuenta no está bloqueada, cada vez que el usuario entra bien, la cuenta de intentos vuelve a empezar. Si
-ya está bloqueada, entrar desde su navegador no la desbloquea: lo hace quien administra.
+ya está bloqueada, entrar desde su navegador no la desbloquea: se desbloquea sola cuando pasa el tiempo, o antes si
+la desbloqueas tú.
 
 ## Si ha olvidado su contraseña
 
