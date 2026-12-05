@@ -4,7 +4,7 @@ Das de alta a una persona con su usuario y los archivos y roles con que accede. 
 contraseña temporal que ves una sola vez para comunicársela.
 
 1. En **Administración**, apartado **General**, pulsa **Usuarios**.
-2. Debajo de la tabla, pulsa **Añadir ...**.
+2. Debajo de la tabla, pulsa **Añadir usuario**.
 3. Rellena el formulario y pulsa **Crear usuario**.
 
 ## Qué pide el formulario
