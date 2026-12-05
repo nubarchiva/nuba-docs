@@ -40,8 +40,8 @@ está bloqueada hasta las 10:30 tras varios intentos de acceso fallidos. Hasta e
 podrás acceder; desde este, sí. Si lo necesitas antes, pide a quien administra los usuarios que la desbloquee.». Sale
 cada vez que entra, mientras siga bloqueada.
 
-Si el usuario puede modificar usuarios, el aviso le dice que la desbloquee él y lleva **Desbloquear mi cuenta**. Al
-pulsarlo, el aviso dice «Cuenta desbloqueada. Ya puedes acceder desde cualquier navegador.».
+Si el usuario puede desbloquear cuentas en la pantalla de usuarios, el aviso le dice que la desbloquee él y lleva
+**Desbloquear mi cuenta**. Al pulsarlo, el aviso dice «Cuenta desbloqueada. Ya puedes acceder desde cualquier navegador.».
 
 Mientras la cuenta no está bloqueada, cada vez que el usuario entra bien, la cuenta de intentos vuelve a empezar. Si
 ya está bloqueada, entrar desde su navegador no la desbloquea: se desbloquea sola cuando pasa el tiempo, o antes si
