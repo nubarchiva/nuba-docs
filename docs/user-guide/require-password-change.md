@@ -4,7 +4,7 @@ La próxima vez que el usuario entre, tendrá que sustituir su contraseña por u
 conserva la actual, y tú no ves ni escribes ninguna.
 
 1. En **Administración**, apartado **General**, pulsa **Usuarios** y, en la lista, el usuario.
-2. En su ficha, pulsa **Exigir cambio de contraseña** y, debajo, otra vez **Exigir cambio de contraseña**.
+2. En su ficha, pulsa **Exigir cambio de contraseña** y confírmalo en la ventana con el mismo botón.
 
 En la ficha, junto a sus datos, **Contraseña** dice «Vigente. Deberá sustituirla al acceder.». La acción queda
 desactivada hasta que el usuario cambie su contraseña.
