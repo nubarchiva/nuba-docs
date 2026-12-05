@@ -44,15 +44,35 @@ abras el bloque.
 
 Un valor que el campo no admite, como un número mayor que el máximo, no se guarda:
 
+- Un aviso dice qué bloque no se ha guardado y qué campo tienes que revisar, por ejemplo «El bloque «Explora el
+  archivo» no se ha guardado: revisa «Imágenes por fila en el ordenador». El valor debe ser menor o igual que 12.».
+
+  ![El aviso de un bloque que no se ha guardado, con el campo que hay que revisar.](../../assets/screenshots/es/diffusion-portal/save-changes/not-saved.png){ width="420" }
+
 - Junto al estado de la página aparece «No se ha guardado».
 - El campo conserva lo que escribiste y lleva la marca de error con el motivo debajo, por ejemplo «El valor debe ser
-  menor o igual que 6.».
+  menor o igual que 12.».
 - Si el campo está en un grupo plegado, el grupo no se abre solo: su cabecera nombra el campo.
 
 Corrige el valor. Al salir del campo aparece «Guardado» y la marca desaparece.
 
 Si pulsas otro bloque o pasas a otra pestaña antes de corregirlo, lo escrito no se pierde: al volver, el campo sigue
 con tu valor y marcado. Si recargas la página, vuelve al último valor que se guardó.
+
+## Deshacer lo quitado
+
+Quitar algo con contenido, como un bloque, una sección con sus bloques o una colección con datos, pregunta antes. El
+diálogo dice cómo se recupera: con **Deshacer** y, si la página está publicada, también descartando los cambios sin
+publicar.
+
+Al confirmar, un aviso dice qué has quitado, por ejemplo «Sección quitada con sus 2 bloques.», con el botón
+**Deshacer**. Púlsalo y la página vuelve a estar como antes de quitarlo, con todo lo que se llevó. El aviso se queda
+hasta que lo pulses o lo cierres.
+
+- Solo se deshace lo último que has quitado: si quitas otra cosa, el aviso nuevo sustituye al anterior.
+- Si después de quitar cambias la página, en el editor o en otra pestaña, **Deshacer** no cambia nada y lo dice: «No se
+  ha deshecho: la página ha cambiado desde que lo quitaste.». Pulsa **Recargar** para ver la página como está.
+- Quitar algo vacío no pregunta ni da aviso.
 
 ## Antes de publicar
 
