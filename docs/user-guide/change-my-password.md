@@ -38,4 +38,5 @@ Si entras con el usuario de tu organización, sin una contraseña propia de la a
 **Cambiar mi contraseña**: tu contraseña se cambia donde la cambias para lo demás.
 
 Si has olvidado tu contraseña, la pantalla de entrada dice a quién escribir para que te asignen una temporal
-([Asignar una contraseña temporal](assign-temporary-password.md)).
+([Asignar una contraseña temporal](assign-temporary-password.md)). Si no dice nada, en tu instalación no se asignan
+contraseñas temporales desde la aplicación.
