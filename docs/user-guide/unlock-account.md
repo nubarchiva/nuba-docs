@@ -17,11 +17,11 @@ desactivado, dice que sigue inactivo y no puede acceder: actívalo con **Activar
 
 ## Cómo se ve una cuenta bloqueada
 
-En la lista, la fila lleva junto al nombre la marca **Bloqueado** y hasta cuándo, por ejemplo «Bloqueado hasta las
-17:40». Si acaba otro día, dice también la fecha. En la ficha, la marca **Bloqueado**, **Estado** dice «Bloqueado» y
-un aviso explica hasta cuándo y por qué, por ejemplo: «La cuenta está bloqueada hasta las 17:40 tras 10 intentos de
-acceso fallidos. Hasta entonces, solo podrá acceder desde un navegador en el que ya lo hubiera hecho. Si la
-desbloqueas, podrá acceder desde cualquiera.».
+En la lista, la fila lleva junto al nombre la marca **Bloqueado** y hasta cuándo, por ejemplo «Bloqueado hasta
+las 17:40». Si acaba dentro de más de un día, dice el día, como «Bloqueado hasta el 06/12». En la ficha, la marca **Bloqueado**, **Estado**
+dice «Bloqueado» y un aviso explica hasta cuándo y por qué, por ejemplo: «La cuenta está bloqueada hasta las 17:40
+tras 10 intentos de acceso fallidos. Hasta entonces, solo podrá acceder desde un navegador en el que ya lo hubiera
+hecho. Si la desbloqueas, podrá acceder desde cualquiera.».
 
 Pasado ese tiempo, la cuenta ya no sale entre los **Bloqueados** ni lleva la marca.
 
