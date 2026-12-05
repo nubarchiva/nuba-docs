@@ -11,7 +11,7 @@ archivos y sus roles, y puedes devolverle el acceso con un botón.
 
 La ventana dice, con su nombre y su usuario, que se borrará el usuario y dejará de acceder a sus archivos. Termina con
 «Esta acción no se puede deshacer. Si solo quieres impedir que acceda, desactívalo.». **Cancelar** la cierra sin
-cambiar nada. Si la instalación tiene instituciones, la ventana habla de «instituciones» en lugar de «archivos».
+cambiar nada.
 
 Al confirmar, vuelves a la lista de usuarios, en la que ya no aparece.
 

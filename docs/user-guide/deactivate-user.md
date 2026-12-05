@@ -11,8 +11,7 @@ sea por un tiempo.
 2. En su ficha, pulsa **Desactivar usuario**.
 
 No se pide confirmación, porque se deshace con el mismo botón. El aviso empieza por su nombre y sigue con «ya no
-puede acceder. Conserva sus archivos y roles.». Si la instalación tiene instituciones, el aviso dice «instituciones»
-en lugar de «archivos».
+puede acceder. Conserva sus archivos y roles.».
 
 En la ficha, junto al nombre aparece la marca **Inactivo**, y **Estado** dice «Inactivo». El botón pasa a ser
 **Activar usuario**.
