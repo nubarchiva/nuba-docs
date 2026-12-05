@@ -13,9 +13,9 @@ Si el usuario está dentro cuando se lo exiges, sigue en su sesión. El cambio s
 
 ## Qué ve el usuario al entrar
 
-Después de escribir su usuario y su contraseña, la aplicación le lleva a **Cambia tu contraseña**, con el aviso «Se ha
-solicitado que cambies tu contraseña. Para continuar, sustitúyela por una nueva.». No pide la actual, que acaba de
-escribir: solo la nueva. Cumple la misma regla que cualquier otra
+Después de escribir su usuario y su contraseña, la aplicación le lleva a **Cambia tu contraseña**, con el aviso «Quien
+administra los usuarios te pide que cambies tu contraseña. Para continuar, sustitúyela por una nueva.». No pide la
+actual, que acaba de escribir: solo la nueva. Cumple la misma regla que cualquier otra
 ([Cambiar mi contraseña](change-my-password.md#que-contrasena-vale)) y no puede ser la que ya tenía. Si la repite, el
 aviso dice «La contraseña nueva es igual a la actual. Elige una distinta.».
 
