@@ -5,7 +5,7 @@ Cuando entre con ella, tendrá que sustituirla por una suya antes de seguir. Sir
 contraseña o no ha entrado nunca.
 
 1. En **Administración**, apartado **General**, pulsa **Usuarios** y, en la lista, el usuario.
-2. En su ficha, pulsa **Asignar contraseña temporal** y, debajo, **Generar contraseña temporal**.
+2. En su ficha, pulsa **Asignar contraseña temporal** y, en la ventana que se abre, **Generar contraseña temporal**.
 3. Pulsa **Copiar** y comunícasela al usuario.
 
 La contraseña no se vuelve a mostrar. Si la pierdes antes de comunicarla, genera otra: la anterior deja de valer.
