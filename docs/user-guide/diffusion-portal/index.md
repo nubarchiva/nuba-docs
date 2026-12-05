@@ -27,7 +27,7 @@ Para editar el portal necesitas una cuenta con permiso de administración del po
 
 1. En **Administración**, apartado **Difusión**, pulsa **Páginas del portal**. Se abre la lista de **Páginas**.
 
-    ![El apartado Difusión del menú de Administración, con las entradas del portal.](../../assets/screenshots/es/diffusion-portal/index/admin-menu.png){ width="490" }
+    ![El apartado Difusión del menú de Administración, con las opciones del portal.](../../assets/screenshots/es/diffusion-portal/index/admin-menu.png){ width="330" }
 
     ![Lista de Páginas del Portal de Difusión.](../../assets/screenshots/es/diffusion-portal/index/pages-list.png){ width="638" }
 
