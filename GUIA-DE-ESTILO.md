@@ -99,8 +99,8 @@ Lo que se ve escrito en pantalla se nombra con el texto exacto de la aplicación
 - Botones, menús, pestañas y campos, en negrita: **Publicar**, **Vista previa**, **Más acciones**.
 - Los avisos y mensajes, entre comillas angulares y completos: «¡Publicado! Los visitantes ya ven tus cambios.»
   (`publish.md`).
-- Para llegar a una pantalla, su ruta en un solo paso: «En **Administración**, apartado **General**, pulsa **Portal
-  de Difusión**.». Incorrecto: dos pasos, uno por menú.
+- Para llegar a una pantalla, su ruta en un solo paso: «En **Administración**, apartado **Difusión**, pulsa **Páginas
+  del portal**.». Incorrecto: dos pasos, uno por menú.
 
 El texto se comprueba en el código o en la pantalla, nunca de memoria. Si la aplicación cambia un rótulo, la página
 cambia con ella.

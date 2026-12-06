@@ -5,7 +5,7 @@ salen, se ocultan y se eliminan. Se usan al crear una página ([Empezar desde un
 
 ## Añadir una plantilla
 
-En **Administración**, apartado **Portal de difusión**, pulsa **Plantillas de página**.
+En **Administración**, apartado **Difusión**, pulsa **Plantillas de página**.
 
 ![Plantillas de página, con la plantilla guardada y su descripción.](../../assets/screenshots/es/diffusion-portal/templates/templates.png){ width="638" }
 

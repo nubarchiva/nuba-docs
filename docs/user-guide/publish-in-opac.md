@@ -12,7 +12,7 @@ Cada descripción tiene una de estas visibilidades:
 - **Archivo** y **Privado**: no salen en el OPAC. Las ve el personal del archivo, que entra con su cuenta.
 
 Lo decide la búsqueda fija «Mostrar a usuario PUBLIC solo visibilidad FREE». La encuentras en **Administración**,
-apartado **General**, **Búsquedas fijas**.
+apartado **Difusión**, **Búsquedas fijas**.
 
 ![La tabla de búsquedas fijas, con «Mostrar a usuario PUBLIC solo visibilidad FREE» entre ellas.](../assets/screenshots/es/publicar-en-el-opac/busquedas-fijas.png){ width="638" }
 

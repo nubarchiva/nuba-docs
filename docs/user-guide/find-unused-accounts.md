@@ -5,7 +5,7 @@ meses sin usarse o que no se han usado nunca.
 
 ## Buscar las cuentas
 
-1. En **Administración**, apartado **General**, pulsa **Usuarios**.
+1. En **Administración**, apartado **Usuarios y auditoría**, pulsa **Usuarios**.
 2. En **Último acceso**, elige **Hace más de 6 meses**, **Hace más de un año** o **Nunca o no consta**.
 3. Pulsa el nombre de un usuario para abrir su ficha.
 

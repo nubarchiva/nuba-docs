@@ -198,7 +198,7 @@ En la página publicada, el enlace a una ficha lleva a la ficha de esa descripci
 
 Las imágenes del portal también se suben y se organizan fuera del editor:
 
-1. Pulsa **Administración** en el menú superior y, en el apartado **Portal de difusión**, pulsa **Imágenes y vídeos del portal**.
+1. Pulsa **Administración** en el menú superior y, en el apartado **Difusión**, pulsa **Imágenes y vídeos del portal**.
 
     ![Las tres imágenes subidas a Imágenes y vídeos del portal.](../../assets/screenshots/es/diffusion-portal/choose-images/portal-images.png){ width="638" }
 
