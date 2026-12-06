@@ -8,7 +8,8 @@ instituciones en las instalaciones que las tienen.
 
 1. En **Administración**, apartado **General**, pulsa **Instituciones**.
 2. Escribe en **Nombre** o en **Código** una parte del nombre o del código. No importa si va en mayúsculas o en
-   minúsculas, ni si lleva tildes: «historico» encuentra «Archivo histórico».
+   minúsculas, ni si lleva tildes, ni si escribes «n» en lugar de «ñ»: «historico» encuentra «Archivo histórico» y
+   «penalba», «Peñalba».
 3. Pulsa la fila de la institución, en cualquier punto. Se abre su ficha, donde das y quitas el acceso a sus usuarios
    ([Dar acceso a una institución a varios usuarios](give-institution-access.md)).
 
