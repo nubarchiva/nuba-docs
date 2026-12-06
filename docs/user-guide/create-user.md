@@ -11,7 +11,8 @@ contraseña temporal que ves una sola vez para comunicársela.
 
 - **Usuario** es el nombre con el que accederá. Solo puede contener letras sin tilde y números. Después no se puede
   cambiar.
-- **Nombre** es el que aparece en la lista de usuarios y en su ficha.
+- **Nombre** es el que aparece en la lista de usuarios y en su ficha. Admite hasta 100 caracteres, también al
+  cambiarlo en la ficha o en **Mi perfil**.
 - En **Archivos** eliges uno o varios. Si el desplegable tiene muchos, escribe una parte del nombre para encontrarlo.
 - En **Con los roles** marcas al menos uno. El usuario tendrá esos roles en cada archivo que elijas. Si no eliges
   ningún archivo, los roles no se ciñen a ninguno.
