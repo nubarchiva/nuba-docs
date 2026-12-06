@@ -13,6 +13,10 @@ El campo solo aparece si ves más de ocho opciones. Con menos, las tienes todas 
    página.
 2. Pulsa el nombre de la opción para abrirla. Si solo queda una, también la abres con **Intro**.
 
+También puedes ir con el teclado: desde el campo, la **flecha abajo** te lleva a la primera opción que ves, y las
+flechas **arriba** y **abajo** te llevan de una a otra. Con **Intro** abres la que tienes marcada. Desde la primera, la
+**flecha arriba** te devuelve al campo.
+
 Para volver a ver todas las opciones, pulsa **Escape** o el botón de borrar, a la derecha del campo.
 
 ## Cómo coincide lo que escribes
