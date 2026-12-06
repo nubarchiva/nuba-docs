@@ -4,7 +4,7 @@ Desde el gestor de digitalizaciones, «Imágenes y vídeos del portal» o «Imá
 rehacer la miniatura de un fichero con la configuración que tiene la
 aplicación en ese momento, o generar la que le falta. La miniatura nueva aparece en la lista y en el panel de detalles
 sin que tengas que recargar la página. Lo mismo pasa cuando cambia porque subes un fichero con el mismo nombre y
-otra extensión, o porque la asignas a mano.
+otra extensión, o porque [pones una imagen propia](change-file-thumbnail.md).
 
 Desde el mismo gestor puedes hacerlo a la vez con las de una carpeta, las de los ficheros que seleccionas o las de todo
 el almacén ([Regenerar las miniaturas desde el gestor](regenerate-thumbnails-from-manager.md)). Qué ficheros tienen
@@ -14,27 +14,27 @@ miniatura se explica en [Regenerar las miniaturas](regenerate-thumbnails.md).
 
 1. Abre el gestor (en **Administración**, **Gestión de digitalizaciones**, **Imágenes y vídeos del portal** o **Imágenes y
    vídeos de las plantillas**) y ve a la carpeta del fichero.
-2. Pulsa **Más acciones** (⋮) en la fila del fichero y, en el menú, **Regenerar miniatura**. El menú es el mismo en la
+2. Pulsa **Más acciones** (⋮) en la fila del fichero y, en el menú, **Cambiar miniatura…**. El menú es el mismo en la
    vista de mosaico y en el panel de detalles, que se abre al pulsar el fichero.
 
-    ![La fila de libro-de-cuentas.png, con su miniatura y el menú Más acciones abierto, en el que está Regenerar miniatura.](../assets/screenshots/es/regenerar-una-miniatura/menu.png){ width="400" }
+    ![La fila de libro-de-cuentas.png, con su miniatura y el menú Más acciones abierto, en el que está Cambiar miniatura….](../assets/screenshots/es/regenerar-una-miniatura/menu.png){ width="400" }
 
-Un aviso te dice lo que ha pasado, por ejemplo «Se ha regenerado la miniatura de «libro-de-cuentas.png».». Si el
-fichero no tenía miniatura, dice que se ha generado.
+3. En la ventana, pulsa **Generarla de nuevo a partir de «…»**, con el nombre del fichero.
 
-![El aviso que dice que se ha regenerado la miniatura de libro-de-cuentas.png.](../assets/screenshots/es/regenerar-una-miniatura/aviso.png){ width="420" }
+La ventana se cierra y, cuando la miniatura está hecha, la fila del fichero se resalta un momento con ella. Mientras
+se hace, la fila sigue enseñando la anterior; si no la había o la habías asignado a mano, dice «Generando miniatura…».
+Si tarda, la ves cambiar si sigues en el gestor y no pasa más de media hora.
 
-Si la miniatura tarda en hacerse, el aviso sale cuando está lista, si sigues en el gestor y no pasa más de media hora.
+Si el almacén es de solo lectura, el menú no ofrece **Cambiar miniatura…**.
 
-Si el almacén es de solo lectura, el menú no ofrece **Regenerar miniatura**.
+## La miniatura asignada a mano o hecha con otro programa
 
-## Las miniaturas que no cambian
+Si la miniatura se asignó a mano, la ventana avisa de que al sustituirla no se podrá recuperar. Al generarla de nuevo,
+se sustituye por la que genera la aplicación.
 
-La aplicación no toca estas dos miniaturas, y el aviso dice por qué:
-
-- La que se asignó a mano. Si quieres que siga la configuración actual, asígnala otra vez a mano.
-- La que reconoce como hecha con otro programa, por ejemplo una copiada al almacén. No las reconoce todas, y la que no
-  reconoce se rehace como las demás. Si quieres sustituirla, asígnala a mano.
+La aplicación no toca la miniatura que reconoce como hecha con otro programa, por ejemplo una copiada al almacén, y un
+aviso dice por qué. No las reconoce todas, y la que no reconoce se rehace como las demás. Si quieres sustituirla,
+[asígnala a mano](change-file-thumbnail.md).
 
 ## Si no se puede generar
 
