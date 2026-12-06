@@ -8,7 +8,7 @@ entrada muestra solo los usuarios activos.
 
 1. En **Administración**, apartado **Usuarios y auditoría**, pulsa **Usuarios**.
 2. Escribe en **Nombre o usuario** una parte del nombre o del usuario. No importa si va en mayúsculas o en
-   minúsculas, pero las tildes sí cuentan.
+   minúsculas, ni si lleva tildes: «garcia» encuentra a «García».
 3. Si quieres acotar más, elige un **Archivo**, un **Rol** o un **Estado**. **Archivo** solo aparece si la
    aplicación tiene más de un archivo.
 4. Pulsa el nombre del usuario. Se abre su ficha.
