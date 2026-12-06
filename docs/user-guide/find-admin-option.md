@@ -22,7 +22,7 @@ Para volver a ver todas las opciones, pulsa **Escape** o el botón de borrar, a 
 - Basta con el comienzo de la palabra, aunque la escribas de otra forma: «importar» encuentra todas las
   importaciones, y «logs», **Ficheros de log**.
 - Si ningún nombre de opción coincide, busca en el nombre de los apartados y te enseña enteros los que coinciden.
-  «difusion» enseña el apartado **Difusión** con todas sus opciones.
+  «difusion» enseña el apartado **Difusión** con todas sus opciones, y la frase de debajo del campo lo indica.
 - No busca otras palabras con el mismo significado: «borrar» no encuentra **Eliminación definitiva de descripciones**.
 
 ## Cuántas opciones coinciden
@@ -31,5 +31,5 @@ Debajo del campo, una frase dice cuántas opciones coinciden, por ejemplo «5 op
 solo queda una, te recuerda que la abres con **Intro**. Si no coincide ninguna, dice «Ninguna opción coincide con
 «borrar». Revisa lo escrito o busca con otra palabra.».
 
-El campo solo busca entre las opciones que puedes abrir. Si buscas una opción que no te aparece, es que tu perfil no
-tiene acceso a ella.
+El campo solo busca entre las opciones que puedes abrir. Si una opción no aparece ni con las palabras de su nombre,
+puede que tu perfil no tenga acceso a ella.
