@@ -86,7 +86,6 @@ nav:
   - Regenerar las miniaturas:
       - user-guide/regenerate-thumbnails.md
       - Regenerar desde el gestor: user-guide/regenerate-thumbnails-from-manager.md
-      - Regenerar desde Administración: user-guide/regenerate-thumbnails-from-administration.md
       - Detener y seguir después: user-guide/stop-thumbnail-regeneration.md
       - Ver los ficheros sin miniatura nueva: user-guide/thumbnail-regeneration-report.md
   - Regenerar la miniatura de un fichero: user-guide/regenerate-file-thumbnail.md
@@ -108,6 +107,7 @@ nav:
   - Portal de difusión:
       - user-guide/diffusion-portal/index.md
       - Seleccionar un bloque: user-guide/diffusion-portal/select-block.md
+      - Organizar secciones, filas y columnas: user-guide/diffusion-portal/page-structure.md
       - Ver las demás opciones: user-guide/diffusion-portal/block-options.md
       - Guardar los cambios: user-guide/diffusion-portal/save-changes.md
       - Publicar una página: user-guide/diffusion-portal/publish.md
