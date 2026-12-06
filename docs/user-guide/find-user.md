@@ -8,9 +8,11 @@ entrada muestra solo los usuarios activos.
 
 1. En **Administración**, apartado **Usuarios y auditoría**, pulsa **Usuarios**.
 2. Escribe en **Nombre o usuario** una parte del nombre o del usuario. No importa si va en mayúsculas o en
-   minúsculas, ni si lleva tildes: «garcia» encuentra a «García».
+   minúsculas, ni si lleva tildes, ni si escribes «n» en lugar de «ñ»: «garcia» encuentra a «García» y «penalba» a
+   «Peñalba».
 3. Si quieres acotar más, elige un **Archivo**, un **Rol** o un **Estado**. **Archivo** solo aparece si la
-   aplicación tiene más de un archivo.
+   aplicación tiene más de un archivo. Cuando la lista de archivos o de roles es larga, tiene un buscador que
+   encuentra igual lo escrito sin tildes: «publico» encuentra «Público».
 4. Pulsa el nombre del usuario. Se abre su ficha.
 
 **Rol** muestra los usuarios que tienen ese rol en algún archivo. Si eliges también un archivo, muestra los que
