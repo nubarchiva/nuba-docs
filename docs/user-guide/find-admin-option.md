@@ -1,0 +1,35 @@
+# Encontrar una opción de Administración
+
+En **Administración** encuentras una opción escribiendo una parte de su nombre en **Buscar opción**, encima de los
+apartados. Mientras escribes, solo quedan a la vista las opciones que coinciden, con lo que coincide marcado, y los
+apartados que se quedan sin ninguna se ocultan.
+
+**Buscar opción** solo aparece si ves más de ocho opciones. Con menos, las tienes todas a la vista.
+
+## Buscar la opción
+
+1. En **Administración**, escribe en **Buscar opción** una o varias palabras del nombre de la opción.
+2. Pulsa el nombre de la opción para abrirla. Si solo queda una, también la abres con **Intro**.
+
+Para volver a ver todas las opciones, pulsa **Escape** o el botón de borrar, a la derecha del campo.
+
+## Cómo coincide lo que escribes
+
+- No importa si escribes con tildes o sin ellas, ni en mayúsculas o en minúsculas: «verificacion» encuentra **Verificación de imágenes**.
+  La ñ sí cuenta: «ano» no encuentra «año».
+- Cada palabra que escribes tiene que estar en el nombre, en cualquier orden. «calculo hoja» encuentra
+  **Importación desde hoja de cálculo**.
+- Basta con el comienzo de la palabra, aunque la escribas de otra forma: «importar» encuentra todas las
+  importaciones, y «logs», **Ficheros de log**.
+- Si ningún nombre de opción coincide, busca en el nombre de los apartados y te enseña enteros los que coinciden.
+  «difusion» enseña el apartado **Difusión** con todas sus opciones.
+- No busca otras palabras con el mismo significado: «borrar» no encuentra **Eliminación definitiva de descripciones**.
+
+## Cuántas opciones coinciden
+
+Debajo del campo, una frase dice cuántas opciones coinciden, por ejemplo «5 opciones coinciden con «importar».». Si
+solo queda una, te recuerda que la abres con **Intro**. Si no coincide ninguna, dice «Ninguna opción coincide con
+«borrar». Revisa lo escrito o busca con otra palabra.».
+
+El campo solo busca entre las opciones que puedes abrir. Si buscas una opción que no te aparece, es que tu perfil no
+tiene acceso a ella.
