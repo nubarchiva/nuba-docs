@@ -38,6 +38,10 @@ Para poner la plantilla al día, pulsa **Actualizar desde la página**. Toma el 
 el **Nombre** y la **Descripción**. Desde el editor de esa página se hace igual: en **Más acciones**, pulsa **Actualizar
 la plantilla «…»**.
 
+Antes de actualizar, la aplicación pide confirmación: el contenido que tenía la plantilla se sustituye por el de la
+página y no se puede deshacer. Las páginas creadas desde la plantilla no cambian. Pulsa **Actualizar plantilla** para
+confirmar o **Cancelar** para dejarla como estaba.
+
 En la lista de **Páginas**, la página de la que sale una plantilla lleva la marca **Origen de plantilla**. Al dejar el
 ratón sobre la marca se lee «Se guardó como plantilla «…»».
 
@@ -50,7 +54,9 @@ La plantilla no se edita en el editor de páginas, que trabaja con páginas: cor
 desde ella y corrígela. Después pulsa **Editar** en la plantilla, elige esa página en **Contenido** y pulsa **Guardar
 plantilla**.
 
-Con **Contenido** vacío se conserva el contenido actual y solo cambian el **Nombre** y la **Descripción**.
+Con **Contenido** vacío se conserva el contenido actual y solo cambian el **Nombre** y la **Descripción**. Si eliges una
+página, antes de guardar se pide la misma confirmación: **Actualizar plantilla** guarda y **Cancelar** vuelve al
+formulario con lo que habías escrito.
 
 ## Ocultar y eliminar una plantilla
 
