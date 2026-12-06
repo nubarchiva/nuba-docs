@@ -1,14 +1,16 @@
 # Encontrar una opción de Administración
 
-En **Administración** encuentras una opción escribiendo una parte de su nombre en **Buscar opción**, encima de los
-apartados. Mientras escribes, solo quedan a la vista las opciones que coinciden, con lo que coincide marcado, y los
+En **Administración** encuentras una opción escribiendo una parte de su nombre en el campo de búsqueda, encima de
+los apartados. Mientras está vacío, el campo dice **Buscar opción**. Mientras escribes, solo quedan a la vista las opciones que coinciden, con lo que coincide marcado, y los
 apartados que se quedan sin ninguna se ocultan.
 
-**Buscar opción** solo aparece si ves más de ocho opciones. Con menos, las tienes todas a la vista.
+El campo solo aparece si ves más de ocho opciones. Con menos, las tienes todas a la vista.
 
 ## Buscar la opción
 
-1. En **Administración**, escribe en **Buscar opción** una o varias palabras del nombre de la opción.
+1. En **Administración**, escribe en **Buscar opción** una o varias palabras del nombre de la opción. Para llegar
+   al campo con el teclado, pulsa **/** (en un teclado español, **Mayúsculas** y **7**) desde cualquier sitio de la
+   página.
 2. Pulsa el nombre de la opción para abrirla. Si solo queda una, también la abres con **Intro**.
 
 Para volver a ver todas las opciones, pulsa **Escape** o el botón de borrar, a la derecha del campo.
