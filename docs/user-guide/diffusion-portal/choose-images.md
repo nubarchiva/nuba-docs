@@ -102,7 +102,7 @@ El ancho a partir del cual avisa cada bloque es este:
 | **Cuadrícula de imágenes** | **Imagen** del elemento | 270 |
 | **Fondos y colecciones** | **Portada** | 380 |
 | **Fondos y colecciones** | **Imagen redonda** | 140 |
-| **Fondos y colecciones** | **Fichero** de cada imagen ampliada | 1080 |
+| **Fondos y colecciones** | **Fichero** de cada imagen de la galería | 1080 |
 
 ## Subir una imagen desde el diálogo
 

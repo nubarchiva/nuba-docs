@@ -3,8 +3,8 @@
 El bloque **Imagen con pie** muestra una imagen con un texto debajo. Puedes hacer que, al pulsarla, el visitante la
 vea ampliada sobre la página, con el mismo pie.
 
-En **Fondos y colecciones**, cada colección puede llevar su propia serie de imágenes ampliadas, que el visitante
-recorre al pulsar la portada ([Ampliar las imágenes de una colección](#ampliar-las-imagenes-de-una-coleccion)).
+En **Fondos y colecciones**, cada colección puede abrir su galería, una serie de imágenes que el visitante recorre al
+pulsar la portada ([Abrir la galería de una colección](collection-gallery.md)).
 
 ## Configurar la ampliación
 
@@ -42,48 +42,3 @@ Las otras opciones de **Al pulsar la imagen** son:
 
 3. Para cerrarla, pulsa **Cerrar**, pulsa la tecla Esc o haz clic fuera de la imagen.
 4. Cuando esté a tu gusto, vuelve al editor y pulsa **Publicar**.
-
-## Ampliar las imágenes de una colección
-
-En el bloque **Fondos y colecciones**, cada colección es un elemento con su **Portada**. Las imágenes que se ven al
-pulsarla se eligen en el formulario del elemento, en **Imágenes ampliadas**.
-
-### Elegir las imágenes ampliadas
-
-1. Selecciona el bloque **Fondos y colecciones** y pasa a la pestaña **Elementos**.
-2. Pulsa la colección en la lista, o pulsa **Añadir colección** para crear una.
-3. En **Imágenes ampliadas**, pulsa **Añadir varias imágenes** y marca en el diálogo las imágenes de la colección, en
-   el orden en que quieres que se vean ([Elegir varias imágenes a la vez](choose-images.md#elegir-varias-imagenes-a-la-vez)).
-   Se añaden al final de la lista, cada una con su formulario.
-
-En el formulario de cada imagen, su **Título** sale como pie de la imagen ampliada, y su **Enlace a la ficha** puede
-ser la referencia de su descripción en el archivo
-([Elegir un enlace](choose-images.md#elegir-un-enlace)). La colección se
-guarda sola.
-
-Para añadir una sola imagen, pulsa **Añadir imagen** y, en su **Fichero**, **Elegir imagen…**.
-
-Para quitar una imagen de la lista, pulsa **Quitar imagen**. Sale al pasar el ratón por la imagen o al llegar a ella
-con Tab, y siempre en una pantalla táctil.
-
-### Que la portada abra las imágenes
-
-1. Pasa a la pestaña **Opciones** y pulsa el grupo **Al pulsar una colección**.
-2. En **Al pulsar una colección**, elige **Ver sus imágenes ampliadas**.
-
-Con esta opción, cada colección del bloque necesita al menos una imagen ampliada. Si a alguna le faltan, la opción se
-guarda igual y el panel resume en su cabecera lo que falta, con cada colección por su título, por ejemplo «Planos y
-mapas»: **Imágenes ampliadas**, o, si no lo tiene, como «Colección sin título». Pulsa la línea para ir al campo y elige
-sus imágenes ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
-
-El grupo **Imágenes ampliadas** de **Opciones** ajusta cómo se ven: dónde va el pie, el número de imagen, la tira de
-miniaturas o el texto del enlace a la ficha ([Ver y cambiar las demás opciones de un bloque](block-options.md)).
-
-### Comprobar las imágenes de una colección
-
-1. Pulsa **Vista previa** y, en la pestaña que se abre, pulsa la portada de una colección.
-2. Se abre su primera imagen ampliada sobre la página, con el nombre de la colección y el título de la imagen, el
-   número de imagen, por ejemplo «Imagen 1 de 2», y una tira con las miniaturas de todas.
-3. Pasa de una a otra con las flechas o pulsando una miniatura. Si la imagen tiene **Enlace a la ficha**, sale
-   **Ver ficha**, que lleva a esa ficha.
-4. Para cerrarla, pulsa el aspa de arriba a la derecha o la tecla Esc.

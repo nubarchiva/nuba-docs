@@ -36,7 +36,7 @@ El nombre del bloque y las pestañas se quedan arriba mientras bajas por las opc
 | **Imagen con pie** | **Imagen**, **Título**, **Pie de foto**, **Enlace** | **Imagen**, **Textos**, **Enlace**, **Otros ajustes** | No |
 | **Texto enriquecido** | **Texto**, **Título** | **Otros ajustes** | No |
 | **Carrusel de cabecera** | **Título** | **Paso de las imágenes**, **Controles**, **Otros ajustes** | Sí |
-| **Fondos y colecciones** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Al pulsar una colección**, **Imágenes ampliadas**, **Otros ajustes** | Sí |
+| **Fondos y colecciones** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Cómo se ve la galería**, **Otros ajustes** | Sí |
 | **Galería ajustada** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Imágenes y enlaces**, **Otros ajustes** | Sí |
 | **Tira de imágenes de cabecera** | **Título** | **Aspecto**, **Controles**, **Paso de las imágenes**, **Otros ajustes** | Sí |
 | **Carrusel de varias imágenes** | **Título** | **Disposición**, **Controles**, **Paso de las imágenes**, **Transición**, **Otros ajustes** | Sí |
