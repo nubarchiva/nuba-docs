@@ -13,7 +13,8 @@ abrir una página y otra su galería.
 
 Las otras opciones son **Abrir una página**, que abre la página de **Enlace**, y **Nada**. El formulario enseña solo lo
 que usa la opción elegida: **Enlace** con **Abrir una página** y **Galería** con **Abrir su galería**. Si cambias de
-opción, lo que deja de verse se quita de la colección; lo recuperas desde el historial de la página.
+opción, lo que deja de verse se conserva: si vuelves a la opción anterior, la colección tiene el enlace o la galería
+que tenía.
 
 Una colección que no ha elegido hace lo que el bloque tenía antes para todas, y lo enseña ya marcado.
 
