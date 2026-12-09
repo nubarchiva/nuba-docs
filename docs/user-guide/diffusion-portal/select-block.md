@@ -3,7 +3,7 @@
 Para cambiar un bloque, primero lo seleccionas. Sus opciones se abren en el panel de la derecha. Puedes seleccionarlo
 en las dos vistas del editor: **Lienzo**, la vista con que se abre, y **Visual**.
 
-El editor ocupa todo el ancho de la ventana. Con 1366 píxeles de ancho o más, el panel queda a la derecha de la página
+El editor ocupa todo el ancho de la ventana. Con 1200 píxeles de ancho o más, el panel queda a la derecha de la página
 y no tapa nada; en una ventana más estrecha se abre encima de la derecha de la página.
 
 ## En el lienzo
@@ -23,11 +23,12 @@ Un bloque que acabas de añadir con **Añadir bloque** queda ya seleccionado.
 
 ## En la vista Visual
 
-1. Pulsa **Visual**. El editor muestra la página con su aspecto final.
+1. Pulsa **Visual**. El editor muestra la página con su aspecto final, como se ve en un escritorio. Si no cabe en el
+   hueco que deja el panel, se ve más pequeña.
 2. Pulsa sobre el bloque, en cualquier punto. Un bloque sin contenido se ve como una franja con borde de
    puntos, y también responde.
 
-    ![Vista Visual: un bloque de Texto enriquecido seleccionado, resaltado y con su barra de acciones.](../../assets/screenshots/es/diffusion-portal/select-block/visual-view.png){ width="728" }
+    ![Vista Visual: un bloque de Texto enriquecido seleccionado, resaltado y con su barra de acciones.](../../assets/screenshots/es/diffusion-portal/select-block/visual-view.png){ width="850" }
 
 3. Como en el lienzo, el panel muestra «Cargando propiedades…» y después las opciones. El bloque queda resaltado.
 
