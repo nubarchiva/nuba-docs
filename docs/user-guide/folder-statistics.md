@@ -30,7 +30,8 @@ entras en otra carpeta, cambias de vista o cambias el orden de la lista.
 
 ## Si no se pueden calcular
 
-Si la aplicación no puede recorrer la carpeta, el recuadro dice «No se han podido calcular las estadísticas de esta
-carpeta. Inténtalo de nuevo con Ver estadísticas.». Vuelve a pulsar **Ver estadísticas** en el menú de la carpeta.
+Si la aplicación no puede recorrer la carpeta, el recuadro lo dice, sin cifras. Pasa, por ejemplo, si alguien la ha
+movido o eliminado mientras la tenías en pantalla: recarga la página y, si la carpeta sigue ahí, vuelve a pulsar
+**Ver estadísticas**.
 
 **Ver estadísticas** no aparece cuando eliges un fichero desde otra pantalla, por ejemplo para un bloque del portal.
