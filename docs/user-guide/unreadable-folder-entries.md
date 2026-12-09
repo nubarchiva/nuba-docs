@@ -30,5 +30,8 @@ son los cambios sin publicar de una página, la página sale en la lista y el av
 En Administración, **Descargar ficheros de Log** hace lo mismo con la carpeta de logs que elijas. La lista solo tiene
 los ficheros que se pueden abrir, y el aviso nombra los demás debajo.
 
+En **Administración**, **Ficheros de log** hace lo mismo con la carpeta de registros: la lista de **Descargar ficheros
+de Log** enseña solo los ficheros que se pueden descargar y, debajo, el mismo aviso nombra los demás.
+
 Al regenerar las miniaturas, lo que no se puede abrir sale en el resultado con su motivo ([Ver los ficheros sin
 miniatura nueva](thumbnail-regeneration-report.md)).
