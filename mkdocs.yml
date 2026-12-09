@@ -92,6 +92,7 @@ nav:
   - Cambiar la miniatura de un fichero: user-guide/change-file-thumbnail.md
   - Ver una carpeta con algo que no se puede abrir: user-guide/unreadable-folder-entries.md
   - Encontrar una opción de Administración: user-guide/find-admin-option.md
+  - Comprobar el índice de búsqueda: user-guide/check-search-index.md
   - Usuarios:
       - Encontrar un usuario: user-guide/find-user.md
       - Encontrar las cuentas que no se usan: user-guide/find-unused-accounts.md
