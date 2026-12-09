@@ -8,8 +8,9 @@ fichero anterior o al siguiente de la lista sin cerrarla. Se hace desde el gesto
 
 1. Abre el gestor (en **Administración**, **Gestión de digitalizaciones**, **Imágenes y vídeos del portal** o **Imágenes y
    vídeos de las plantillas**) y ve a la carpeta del fichero.
-2. Haz doble clic en la fila del fichero, o en su tarjeta en la vista de mosaico. También puedes pulsar **Más
-   acciones** (⋮) en su fila y, en el menú, **Previsualizar**. Con el teclado, lleva el foco al fichero y pulsa Intro.
+2. Pulsa el nombre del fichero o, en la vista de mosaico, su miniatura. También puedes pulsar **Más acciones** (⋮) en
+   su fila y, en el menú, **Previsualizar**. Con el teclado, lleva el foco al fichero y pulsa Intro o la barra
+   espaciadora. Si pulsas en otro punto de la fila o de la tarjeta, el fichero solo queda marcado.
 
     ![La ventana de nombramiento-con-sello.png, con la imagen a la izquierda y, a la derecha, Ubicación, Tipo, Tamaño, Modificado, Descargar y Más acciones; en la cabecera, los botones para pasar al fichero anterior y al siguiente.](../assets/screenshots/es/previsualizar-un-fichero/ventana.png){ width="736" }
 
