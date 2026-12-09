@@ -23,14 +23,14 @@ Un bloque que acabas de añadir con **Añadir bloque** queda ya seleccionado.
 
 ## En la vista Visual
 
-1. Pulsa **Visual**. El editor muestra la página con su aspecto final, como se ve en un escritorio. Si no cabe en el
-   hueco que deja el panel, se ve más pequeña.
+1. Pulsa **Visual**. El editor muestra la página con su aspecto final, como se ve en un escritorio.
 2. Pulsa sobre el bloque, en cualquier punto. Un bloque sin contenido se ve como una franja con borde de
    puntos, y también responde.
 
-    ![Vista Visual: un bloque de Texto enriquecido seleccionado, resaltado y con su barra de acciones.](../../assets/screenshots/es/diffusion-portal/select-block/visual-view.png){ width="850" }
+    ![Vista Visual: un bloque de Texto enriquecido seleccionado, resaltado y con su barra de acciones.](../../assets/screenshots/es/diffusion-portal/select-block/visual-view.png){ width="689" }
 
 3. Como en el lienzo, el panel muestra «Cargando propiedades…» y después las opciones. El bloque queda resaltado.
+   Si la página no cabe a lo ancho, junto al panel o en una ventana estrecha, se ve más pequeña.
 
 En las dos vistas, un clic selecciona el bloque. Lo que hace un clic del visitante, como seguir un enlace o ampliar una
 imagen, se prueba en **Vista previa**.
