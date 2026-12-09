@@ -88,6 +88,7 @@ nav:
       - Regenerar desde el gestor: user-guide/regenerate-thumbnails-from-manager.md
       - Detener y seguir después: user-guide/stop-thumbnail-regeneration.md
       - Ver los ficheros sin miniatura nueva: user-guide/thumbnail-regeneration-report.md
+  - Previsualizar un fichero: user-guide/preview-file.md
   - Regenerar la miniatura de un fichero: user-guide/regenerate-file-thumbnail.md
   - Cambiar la miniatura de un fichero: user-guide/change-file-thumbnail.md
   - Ver una carpeta con algo que no se puede abrir: user-guide/unreadable-folder-entries.md
