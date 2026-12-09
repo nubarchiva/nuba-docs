@@ -11,7 +11,7 @@ fichero anterior o al siguiente de la lista sin cerrarla. Se hace desde el gesto
 2. Haz doble clic en la fila del fichero, o en su tarjeta en la vista de mosaico. También puedes pulsar **Más
    acciones** (⋮) en su fila y, en el menú, **Previsualizar**. Con el teclado, lleva el foco al fichero y pulsa Intro.
 
-    ![La ventana de nombramiento-con-sello.png, con la imagen a la izquierda y, a la derecha, Descargar, Más acciones y, debajo, Ubicación, Tipo, Tamaño y Modificado; en la cabecera, los botones para pasar al fichero anterior y al siguiente.](../assets/screenshots/es/previsualizar-un-fichero/ventana.png){ width="736" }
+    ![La ventana de nombramiento-con-sello.png, con la imagen a la izquierda y, a la derecha, Ubicación, Tipo, Tamaño, Modificado, Descargar y Más acciones; en la cabecera, los botones para pasar al fichero anterior y al siguiente.](../assets/screenshots/es/previsualizar-un-fichero/ventana.png){ width="736" }
 
 A la izquierda está el fichero. Una imagen o un vídeo se ajustan a la ventana sin recortarse, y un PDF se abre con el
 visor del navegador. A la derecha están sus datos: **Ubicación**, **Tipo**, **Tamaño**, **Modificado** y, si el
@@ -32,7 +32,7 @@ aunque todavía no esté cargado. **‹** se desactiva en el primer fichero y **
 
 ## Las acciones del fichero
 
-Encima de los datos están **Descargar** y **Más acciones**. **Más acciones** ofrece lo mismo que el menú ⋮ de la fila,
+Debajo de los datos están **Descargar** y **Más acciones**. **Más acciones** ofrece lo mismo que el menú ⋮ de la fila,
 salvo **Previsualizar**: por ejemplo **Cambiar miniatura…**, **Renombrar**, **Mover a…** o **Eliminar**. Solo aparecen
 las que permiten tu perfil y el almacén. La aplicación se puede configurar para añadir otras acciones, que también
 aparecen en ese menú.
