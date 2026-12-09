@@ -1,8 +1,7 @@
 # Abrir la galería de una colección
 
 Puedes hacer que, al pulsar la portada de una colección del bloque **Fondos y colecciones**, el visitante recorra su
-galería: una serie de imágenes a pantalla completa. Cada colección del bloque elige
-lo suyo.
+galería: una serie de imágenes a pantalla completa. Cada colección del bloque elige lo suyo.
 
 ## Elegir qué hace la portada
 
@@ -30,12 +29,12 @@ primeras en miniatura.
 2. Pulsa **Añadir varias imágenes** y marca en el diálogo las imágenes, en el orden en que quieres que se vean
    ([Elegir varias imágenes a la vez](choose-images.md#elegir-varias-imagenes-a-la-vez)). Se añaden al final, cada una
    en su tarjeta. Para añadir una sola, pulsa **Añadir imagen** y, en su **Fichero**, **Elegir imagen…**.
-3. Pulsa **Volver a la página** para ver la página.
+3. Pulsa **Volver a la página**.
 
 En cada tarjeta, el **Título** sale como pie de la imagen, y el **Enlace a la ficha** puede ser la
-referencia de su descripción en el archivo ([Elegir un enlace](choose-images.md#elegir-un-enlace)). **Mover antes**,
-**Mover después** y **Quitar imagen** salen arriba de la tarjeta al pasar el ratón o al llegar con Tab, y siempre en
-una pantalla táctil. Cada cambio se guarda solo.
+referencia de su descripción en el archivo ([Elegir un enlace](choose-images.md#elegir-un-enlace)). Las flechas y la
+papelera de arriba de la tarjeta la mueven o la quitan. Salen al pasar el ratón o al llegar con Tab, y siempre en una
+pantalla táctil. Cada cambio se guarda solo.
 
 Una colección que abre su galería necesita al menos una imagen. Si no tiene ninguna, se guarda igual y el panel lo
 resume en su cabecera; pulsa la línea para ir al campo ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
@@ -50,8 +49,7 @@ equipo técnico que no está en la lista sale como **Personalizada** y se conser
 
 ## Comprobar la galería de una colección
 
-Mientras editas la galería, pulsa **Ver cómo se abren**: la galería se abre encima del editor, como la verá el
-visitante, con lo que aún no has publicado. Ciérrala con **Cerrar**.
+Mientras editas la galería, pulsa **Ver cómo se abren**: se abre encima del editor, como la verá el visitante, con lo que aún no has publicado. Ciérrala con **Cerrar**.
 
 Para verla desde la página:
 
