@@ -26,8 +26,7 @@ Si las hay, dice cuántas y, debajo, muestra una línea por cada tipo que ha enc
 «Hay 5 diferencias entre la base de datos y el índice:»
 
 - «2 descripciones no están en el índice, así que la búsqueda no las encuentra.»
-- «2 descripciones están en el índice con una versión anterior a la guardada, así que la búsqueda encuentra lo que
-  tenían antes.»
+- «2 descripciones están anticuadas en el índice, así que la búsqueda encuentra lo que tenían antes de guardarlas.»
 - «1 descripción eliminada sigue en el índice, así que la búsqueda todavía la encuentra.»
 
 Un tipo que no ha encontrado no tiene línea.
@@ -36,13 +35,14 @@ Un tipo que no ha encontrado no tiene línea.
 
 Solo si hay diferencias, debajo del resultado tienes dos botones:
 
-- **Descargar el informe** descarga un fichero de texto con las descripciones afectadas, su número y el tipo de
-  diferencia.
 - **Reparar las diferencias** vuelve a indexar desde la base de datos las descripciones que faltan o están
   anticuadas, y retira del índice las eliminadas. No modifica la base de datos.
+- **Descargar el informe** descarga un fichero de texto con las descripciones afectadas, su número y el tipo de
+  diferencia.
 
-La reparación también se hace en segundo plano. La pantalla avisa «La reparación se ha puesto en marcha. Cuando
-termine, vuelve a comprobar para confirmar que la base de datos y el índice coinciden.».
+La reparación también se hace en segundo plano. La pantalla avisa «La reparación se ha puesto en marcha. Su avance
+aparece en las tareas en segundo plano; cuando termine, vuelve a comprobar para confirmar que la base de datos y el
+índice coinciden.».
 
 ## Escrituras pendientes de indexar
 
