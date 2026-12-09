@@ -43,6 +43,4 @@ institución.»
 
 En los demás visores el aviso es el mismo, con «este audio», «esta imagen» o «este documento».
 
-Si un visitante te comunica que un adjunto no carga, comprueba que el archivo sigue en el almacén. Si es un MP4, el
-navegador puede mostrar el mismo aviso cuando no reconoce su códec. En ese
-caso, conviértelo a H.264 y AAC.
+Si un visitante te comunica que un adjunto no carga, comprueba que el archivo sigue en el almacén.
