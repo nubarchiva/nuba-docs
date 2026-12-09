@@ -33,9 +33,10 @@ Un bloque que acabas de añadir con **Añadir bloque** queda ya seleccionado.
    Si la página no cabe a lo ancho, junto al panel o en una ventana estrecha, se ve más pequeña.
 
 Algunas partes de un bloque llevan directamente a lo que las cambia. En **Fondos y colecciones**, pulsar una colección
-abre su formulario, y pulsar su **Ver más** abre esa opción: el panel abre su grupo, pliega los demás y la señala con
-una barra a la izquierda, lista para escribir. Un texto que se escribe en la propia página, como el del enlace del pie,
-se sigue escribiendo al pulsarlo. Pulsar cualquier otra parte del bloque lo selecciona sin más.
+abre su formulario, y pulsar su **Ver más** o el enlace del pie abre esa opción: el panel abre su grupo, pliega los
+demás y la señala con una barra a la izquierda, lista para escribir. Con el bloque ya seleccionado, un texto que se
+escribe en la propia página, como el del enlace del pie, se escribe al pulsarlo. Pulsar cualquier otra parte del bloque
+lo selecciona sin más.
 
 En las dos vistas, un clic selecciona el bloque. Lo que hace un clic del visitante, como seguir un enlace o ampliar una
 imagen, se prueba en **Vista previa**.
