@@ -24,8 +24,9 @@ Si el almacén es de solo lectura, el menú no ofrece **Cambiar miniatura…**.
 ## Si la imagen no encaja
 
 Cuando la miniatura no va a quedar como las demás, la ventana te enseña cómo se verá en la vista de mosaico y te dice
-por qué. Puede ser más pequeña que las demás, porque la aplicación no amplía las imágenes, o muy alargada. Las zonas
-transparentes se verán en blanco, y de una imagen con animación solo se verá el primer fotograma.
+por qué. Puede ser más pequeña que las demás, porque la aplicación no amplía las imágenes al guardarlas, y verse con
+menos nitidez donde se muestra más grande, o ser muy alargada. Las zonas transparentes se verán en blanco, y de una
+imagen con animación solo se verá el primer fotograma.
 
 ![La vista previa de una imagen más pequeña que las demás miniaturas, con su aviso y los botones Elegir otra imagen y Usar esta imagen.](../assets/screenshots/es/cambiar-una-miniatura/vista-previa.png){ width="480" }
 
