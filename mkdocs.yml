@@ -83,6 +83,7 @@ markdown_extensions:
 nav:
   - Inicio: index.md
   - Publicar en el OPAC: user-guide/publish-in-opac.md
+  - Preparar vídeos y audios: user-guide/prepare-video-and-audio-for-opac.md
   - Regenerar las miniaturas:
       - user-guide/regenerate-thumbnails.md
       - Regenerar desde el gestor: user-guide/regenerate-thumbnails-from-manager.md
