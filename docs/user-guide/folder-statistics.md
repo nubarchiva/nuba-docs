@@ -24,14 +24,15 @@ vuelve a pulsarlo para ver las nuevas. La carpeta queda marcada en la lista, com
 
 ## Cerrar las estadísticas
 
-Pulsa **Cerrar las estadísticas** (×), la tecla Esc o en cualquier punto fuera del recuadro. Con el aspa o con Esc, el
-foco vuelve a **Más acciones** de la carpeta, así que puedes seguir con el teclado. El recuadro también se cierra si
+Pulsa **Cerrar las estadísticas** (×), la tecla Esc o en cualquier punto fuera del recuadro. Con el aspa, con Esc o
+al salir del recuadro con el tabulador, el foco vuelve a **Más acciones** de la carpeta, así que puedes seguir con el
+teclado. El recuadro también se cierra si
 entras en otra carpeta, cambias de vista o cambias el orden de la lista.
 
 ## Si no se pueden calcular
 
-Si la aplicación no puede recorrer la carpeta, el recuadro lo dice, sin cifras. Pasa, por ejemplo, si alguien la ha
-movido o eliminado mientras la tenías en pantalla: recarga la página y, si la carpeta sigue ahí, vuelve a pulsar
-**Ver estadísticas**.
+Si la aplicación no puede recorrer la carpeta, el recuadro lo dice, sin cifras, y ofrece **Recargar**. Pasa, por
+ejemplo, si alguien la ha movido o eliminado mientras la tenías en pantalla: recarga la página y, si la carpeta sigue
+ahí, vuelve a pulsar **Ver estadísticas**.
 
 **Ver estadísticas** no aparece cuando eliges un fichero desde otra pantalla, por ejemplo para un bloque del portal.
