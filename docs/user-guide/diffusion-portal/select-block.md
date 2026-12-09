@@ -32,6 +32,11 @@ Un bloque que acabas de añadir con **Añadir bloque** queda ya seleccionado.
 3. Como en el lienzo, el panel muestra «Cargando propiedades…» y después las opciones. El bloque queda resaltado.
    Si la página no cabe a lo ancho, junto al panel o en una ventana estrecha, se ve más pequeña.
 
+Algunas partes de un bloque llevan directamente a lo que las cambia. En **Fondos y colecciones**, pulsar una colección
+abre su formulario, y pulsar su **Ver más** o el enlace del pie abre esa opción: el panel abre su grupo, pliega los
+demás y la señala con una barra a la izquierda, lista para escribir. Pulsar cualquier otra parte del bloque lo
+selecciona sin más.
+
 En las dos vistas, un clic selecciona el bloque. Lo que hace un clic del visitante, como seguir un enlace o ampliar una
 imagen, se prueba en **Vista previa**.
 
