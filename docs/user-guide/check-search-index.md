@@ -40,9 +40,9 @@ Solo si hay diferencias, debajo del resultado tienes dos botones:
 - **Descargar el informe** descarga un fichero de texto con las descripciones afectadas, su número y el tipo de
   diferencia.
 
-La reparación también se hace en segundo plano. La pantalla avisa «La reparación se ha puesto en marcha. Su avance
-aparece en las tareas en segundo plano; cuando termine, vuelve a comprobar para confirmar que la base de datos y el
-índice coinciden.».
+La reparación también se hace en segundo plano. La pantalla avisa «La reparación se ha puesto en marcha. Cuando
+«Tareas de larga duración» la dé por completada, vuelve a comprobar para confirmar que la base de datos y el índice
+coinciden.».
 
 ## Escrituras pendientes de indexar
 
