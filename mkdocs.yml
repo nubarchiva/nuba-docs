@@ -91,6 +91,7 @@ nav:
   - Previsualizar un fichero: user-guide/preview-file.md
   - Regenerar la miniatura de un fichero: user-guide/regenerate-file-thumbnail.md
   - Cambiar la miniatura de un fichero: user-guide/change-file-thumbnail.md
+  - Ver las estadísticas de una carpeta: user-guide/folder-statistics.md
   - Ver una carpeta con algo que no se puede abrir: user-guide/unreadable-folder-entries.md
   - Encontrar una opción de Administración: user-guide/find-admin-option.md
   - Usuarios:
