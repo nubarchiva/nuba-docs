@@ -1,8 +1,8 @@
 # Abrir la galería de una colección
 
 Puedes hacer que, al pulsar la portada de una colección del bloque **Fondos y colecciones**, el visitante recorra su
-galería: una serie de imágenes a pantalla completa. Cada colección elige lo suyo, así que en un mismo bloque una puede
-abrir una página y otra su galería.
+galería: una serie de imágenes a pantalla completa. Cada colección del bloque elige
+lo suyo.
 
 ## Elegir qué hace la portada
 
@@ -15,7 +15,7 @@ Las otras opciones son **Abrir una página**, que abre la página de **Enlace**,
 que usa la opción elegida: **Enlace** o **Galería**. Si cambias de opción, lo que deja de verse se conserva y vuelve
 al elegirla otra vez.
 
-Una colección que no ha elegido hace lo que el bloque tenía antes para todas, y lo enseña ya marcado.
+Una colección que no ha elegido hace lo que el bloque tenía antes para todas.
 
 ## Elegir las imágenes de la galería
 
@@ -23,18 +23,19 @@ En el formulario de la colección, **Galería** dice cuántas imágenes tiene, p
 primeras en miniatura.
 
 1. Pulsa **Editar la galería**. La galería ocupa la parte grande del editor, en lugar de la página, con el título de
-   la colección, por ejemplo «Galería de «Planos y mapas»». En el panel, **Galería** dice «Se edita a la izquierda.».
+   la colección, por ejemplo «Galería de «Pósito de Oscaria»». En el panel, **Galería** dice «Se edita a la izquierda.».
 
     ![La galería de una colección en la parte grande del editor, con una tarjeta por imagen.](../../assets/screenshots/es/diffusion-portal/collection-gallery/work-area.png){ width="760" }
 
 2. Pulsa **Añadir varias imágenes** y marca en el diálogo las imágenes, en el orden en que quieres que se vean
    ([Elegir varias imágenes a la vez](choose-images.md#elegir-varias-imagenes-a-la-vez)). Se añaden al final, cada una
    en su tarjeta. Para añadir una sola, pulsa **Añadir imagen** y, en su **Fichero**, **Elegir imagen…**.
-3. Pulsa **Volver a la página** para ver de nuevo la página.
+3. Pulsa **Volver a la página** para ver la página.
 
 En cada tarjeta, el **Título** sale como pie de la imagen, y el **Enlace a la ficha** puede ser la
-referencia de su descripción en el archivo ([Elegir un enlace](choose-images.md#elegir-un-enlace)). Los botones de la
-tarjeta la mueven antes o después en la galería o la quitan. Cada cambio se guarda solo.
+referencia de su descripción en el archivo ([Elegir un enlace](choose-images.md#elegir-un-enlace)). **Mover antes**,
+**Mover después** y **Quitar imagen** salen arriba de la tarjeta al pasar el ratón o al llegar con Tab, y siempre en
+una pantalla táctil. Cada cambio se guarda solo.
 
 Una colección que abre su galería necesita al menos una imagen. Si no tiene ninguna, se guarda igual y el panel lo
 resume en su cabecera; pulsa la línea para ir al campo ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
@@ -42,8 +43,9 @@ resume en su cabecera; pulsa la línea para ir al campo ([Cuando falta un dato](
 ## Ajustar cómo se ve la galería
 
 Si alguna colección abre su galería, la pestaña **Opciones** tiene el grupo **Cómo se ve la galería**, que vale para
-todas las colecciones del bloque: dónde va el **Pie de foto**, las **Miniaturas**, **Pasar solas** o
-**El enlace a la ficha** ([Ver y cambiar las demás opciones de un bloque](block-options.md)). Un valor preparado por el
+todas las colecciones del bloque: **Pie de foto**, **Mostrar «Imagen 1 de 3»**, **Miniaturas**, **Pasar solas**,
+**Al llegar a la última, volver a la primera** y **El enlace a la ficha** ([Ver y cambiar las demás opciones de un
+bloque](block-options.md)). Un valor preparado por el
 equipo técnico que no está en la lista sale como **Personalizada** y se conserva.
 
 ## Comprobar la galería de una colección
