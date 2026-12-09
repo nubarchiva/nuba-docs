@@ -21,5 +21,8 @@ En el portal de difusión pasa lo mismo con las carpetas de sus páginas, de sus
 de páginas, el catálogo de plantillas y el historial de versiones enseñan todo lo demás y, encima, el mismo aviso. Una
 página o una plantilla que no se puede abrir no sale en la lista hasta que quien administra el servidor la arregla.
 
+En **Administración**, **Ficheros de log** hace lo mismo con la carpeta de registros: la lista de **Descargar ficheros
+de Log** enseña solo los ficheros que se pueden descargar y, debajo, el mismo aviso nombra los demás.
+
 Al regenerar las miniaturas, lo que no se puede abrir sale en el resultado con su motivo ([Ver los ficheros sin
 miniatura nueva](thumbnail-regeneration-report.md)).
