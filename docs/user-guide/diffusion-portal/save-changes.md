@@ -26,15 +26,17 @@ Un dato que el bloque necesita y está vacío no impide guardar: el cambio se gu
 falta, sin mensajes que se cierren solos. Por ejemplo, si dejas sin **Portada** una colección de **Fondos y
 colecciones**:
 
-- El campo lleva la marca de aviso y, debajo, lo que pasa si no lo completas: «Es un dato obligatorio. Sin ella, la
+- El campo lleva la marca de aviso y, debajo, lo que pasa si no lo completas: «Es un dato obligatorio: sin él, la
   colección no se ve en la página.».
-- En la lista de **Elementos**, la colección dice «Falta: Portada. Sin ella, la colección no se ve en la página.».
+- En la lista de **Elementos**, la colección dice «Falta: Portada. Sin este dato, la colección no se ve en la página.».
+  Si le faltan varios, los nombra y dice qué pasa sin cada uno que lo tenga: «Falta: Título, Portada. Sin «Portada»,
+  la colección no se ve en la página.».
 - La pestaña y el grupo plegado que contienen el campo llevan el icono de aviso con el número de datos que faltan.
 - En la página, la tarjeta del bloque lleva ese mismo número. Al pulsarlo, se abre el bloque en el primer dato que
   falta.
 - En **Visual**, el sitio de la colección en la página lleva una marca con lo que le falta. Si no tiene portada, se ve
-  un hueco con borde discontinuo donde iría. Al pulsar la marca, el editor abre la colección con el cursor en el
-  campo. Los visitantes no ven esta marca.
+  un hueco con borde discontinuo donde iría. Al pulsar la marca, el editor abre la colección y te lleva al campo.
+  Los visitantes no ven esta marca.
 
 Encima de las pestañas, un resumen dice cuántos datos faltan, por ejemplo «Faltan 2 datos en este bloque:», y los
 nombra en el orden del formulario, con su elemento delante: «Planos y mapas»: **Portada**. Si faltan más de tres,
