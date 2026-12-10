@@ -3,35 +3,35 @@
 El bloque **Imagen con pie** muestra una imagen con un texto debajo. Puedes hacer que, al pulsarla, el visitante la
 vea ampliada sobre la página, con el mismo pie.
 
-En **Fondos y colecciones**, cada colección puede llevar su propia serie de imágenes ampliadas, que el visitante
-recorre al pulsar la portada ([Ampliar las imágenes de una colección](#ampliar-las-imagenes-de-una-coleccion)).
+En **Fondos y colecciones**, cada colección puede abrir su galería, una serie de imágenes que el visitante recorre al
+pulsar la portada ([Abrir la galería de una colección](collection-gallery.md)).
 
 ## Configurar la ampliación
 
 1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)).
 2. Pulsa **Añadir bloque** y elige **Imagen con pie**, o pulsa un bloque **Imagen con pie** que ya tengas. Un bloque
-   nuevo llega con un ejemplo: una imagen, el título «Pieza destacada», un pie de foto y un enlace a la portada del
-   portal.
+   nuevo llega con un ejemplo: una imagen, el título «Pieza destacada» y un pie de foto. Al pulsar la imagen, no hace
+   nada.
 3. En **Imagen**, pulsa **Cambiar** y elige tu imagen en el diálogo
    ([Cambiar o quitar la imagen](choose-images.md#cambiar-o-quitar-la-imagen)).
 4. Pulsa el grupo **Enlace** para abrirlo ([Ver y cambiar las demás opciones de un bloque](block-options.md)).
-5. En **Al pulsar la imagen**, elige **Ampliarla en la misma página**. Con esta opción no se usa el **Enlace**.
+5. En **Al pulsar la imagen**, elige **Ampliarla en la misma página**.
 
 El **Pie de foto** es el texto que va debajo de la imagen, de 1 a 180 caracteres. Cambia el del ejemplo por el tuyo, y
-también el **Título**. El ejemplo trae además una **Descripción de la imagen**, en el grupo **Imagen**, y un **Texto
-secundario**, en el grupo **Textos**. Por eso la cabecera de **Imagen** dice «Con cambios: Descripción de la imagen»
+también el **Título**. El ejemplo trae además una **Descripción para quien no ve la imagen**, en el grupo **Imagen**, y un **Texto
+secundario**, en el grupo **Textos**. Por eso la cabecera de **Imagen** dice «Con cambios: Descripción para quien no ve la imagen»
 y la de **Textos**, «Con cambios: Texto secundario». Cámbialos por los tuyos o déjalos vacíos: si conservan el texto
 del ejemplo, el editor avisa al publicar
 ([Si la página conserva contenido del ejemplo](publish.md#si-la-pagina-conserva-contenido-del-ejemplo)).
 
-La imagen y el pie de foto son obligatorios: si dejas vacío uno de los dos, el bloque no se
-guarda ([Guardar los cambios](save-changes.md)).
+Si dejas vacía la imagen o el pie de foto, el bloque se guarda, pero el campo se marca y dice qué pasa sin él
+([Guardar los cambios](save-changes.md)).
 
 Las otras opciones de **Al pulsar la imagen** son:
 
-- **Ir al enlace**, la que tiene un bloque nuevo: la imagen lleva a la dirección de **Enlace**, arriba en el panel. La
-  del ejemplo lleva a la portada del portal y el campo **Enlace** muestra «Portada del portal».
-- **Nada**: la imagen no responde al clic.
+- **Nada**, la que tiene un bloque nuevo: la imagen no responde al clic.
+- **Ir a una página**: la imagen lleva a la página que elijas en **Página**, que sale debajo junto con **Abrirla en
+  otra pestaña** y **Pedir a los buscadores que no sigan el enlace**.
 
 ## Comprobar el resultado
 
@@ -42,48 +42,3 @@ Las otras opciones de **Al pulsar la imagen** son:
 
 3. Para cerrarla, pulsa **Cerrar**, pulsa la tecla Esc o haz clic fuera de la imagen.
 4. Cuando esté a tu gusto, vuelve al editor y pulsa **Publicar**.
-
-## Ampliar las imágenes de una colección
-
-En el bloque **Fondos y colecciones**, cada colección es un elemento con su **Portada**. Las imágenes que se ven al
-pulsarla se eligen en el formulario del elemento, en **Imágenes ampliadas**.
-
-### Elegir las imágenes ampliadas
-
-1. Selecciona el bloque **Fondos y colecciones** y pasa a la pestaña **Elementos**.
-2. Pulsa la colección en la lista, o pulsa **Añadir colección** para crear una.
-3. En **Imágenes ampliadas**, pulsa **Añadir varias imágenes** y marca en el diálogo las imágenes de la colección, en
-   el orden en que quieres que se vean ([Elegir varias imágenes a la vez](choose-images.md#elegir-varias-imagenes-a-la-vez)).
-   Se añaden al final de la lista, cada una con su formulario.
-
-En el formulario de cada imagen, su **Título** sale como pie de la imagen ampliada, y su **Enlace a la ficha** puede
-ser la referencia de su descripción en el archivo
-([Elegir un enlace](choose-images.md#elegir-un-enlace)). La colección se
-guarda sola.
-
-Para añadir una sola imagen, pulsa **Añadir imagen** y, en su **Fichero**, **Elegir imagen…**.
-
-Para quitar una imagen de la lista, pulsa **Quitar imagen**. Sale al pasar el ratón por la imagen o al llegar a ella
-con Tab, y siempre en una pantalla táctil.
-
-### Que la portada abra las imágenes
-
-1. Pasa a la pestaña **Opciones** y pulsa el grupo **Al pulsar una colección**.
-2. En **Al pulsar una colección**, elige **Ver sus imágenes ampliadas**.
-
-Con esta opción, cada colección del bloque necesita al menos una imagen ampliada. Si a alguna le faltan, la opción se
-guarda igual y el panel resume en su cabecera lo que falta, con cada colección por su título, por ejemplo «Planos y
-mapas»: **Imágenes ampliadas**, o, si no lo tiene, como «Colección sin título». Pulsa la línea para ir al campo y elige
-sus imágenes ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
-
-El grupo **Imágenes ampliadas** de **Opciones** ajusta cómo se ven: dónde va el pie, el número de imagen, la tira de
-miniaturas o el texto del enlace a la ficha ([Ver y cambiar las demás opciones de un bloque](block-options.md)).
-
-### Comprobar las imágenes de una colección
-
-1. Pulsa **Vista previa** y, en la pestaña que se abre, pulsa la portada de una colección.
-2. Se abre su primera imagen ampliada sobre la página, con el nombre de la colección y el título de la imagen, el
-   número de imagen, por ejemplo «Imagen 1 de 2», y una tira con las miniaturas de todas.
-3. Pasa de una a otra con las flechas o pulsando una miniatura. Si la imagen tiene **Enlace a la ficha**, sale
-   **Ver ficha**, que lleva a esa ficha.
-4. Para cerrarla, pulsa el aspa de arriba a la derecha o la tecla Esc.
