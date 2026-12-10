@@ -22,8 +22,8 @@ Para añadir un filtro:
 4. En el campo de debajo, da lo que tiene que cumplir la ficha. Su nombre y su forma dependen de **Buscar por**:
     - **Con o sin digitalizaciones** y **Mapas o fotos**: elige una de las dos.
     - **Archivo** y **Nivel de descripción**: marca uno o varios.
-    - **Lugar**, **Materia**, **Persona**, **Institución**, **Congreso** y **Soporte**: escribe y elige entre los que
-      tiene el catálogo.
+    - **Lugar**, **Materia**, **Persona**, **Institución** y **Congreso**: escribe y elige entre los que tiene el
+      catálogo.
     - **Cuadro de clasificación**: escribe parte del título de un nivel y elígelo. Debajo, elige **Lo que depende de
       este nivel** o **Este nivel y lo que depende de él**.
     - **Fecha desde**, **Fecha hasta** y **Fecha exacta**: un año o un día. Una fecha que no existe se marca y no se
