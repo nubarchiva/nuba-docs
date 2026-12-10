@@ -65,6 +65,13 @@ Corrige el valor. Al salir del campo aparece «Guardado» y la marca desaparece.
 Si pulsas otro bloque o pasas a otra pestaña antes de corregirlo, lo escrito no se pierde: al volver, el campo sigue
 con tu valor y marcado. Si recargas la página, vuelve al último valor que se guardó.
 
+En **Elementos** pasa lo mismo con el formulario de un elemento. Si pulsas **← Volver** antes de corregirlo, la
+tarjeta del elemento lo dice, por ejemplo «Valor no válido: Ancho original (píxeles)», y al pulsarla vuelves al
+formulario con lo que escribiste, marcado.
+
+Si al guardar otra cosa el aviso dice que un elemento tiene un valor que no es válido, el elemento no se abre solo: su
+tarjeta lo dice. Púlsala para ver el campo marcado con su motivo y corregirlo.
+
 ## Deshacer lo quitado
 
 Quitar algo con contenido, como un bloque, una sección con sus bloques o una colección con datos, pregunta antes. El
