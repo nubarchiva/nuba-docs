@@ -42,7 +42,7 @@ sitio en <http://127.0.0.1:8000>, en modo estricto. Para comprobar la construcci
 source venv/bin/activate
 python -m unittest discover -s tools
 tools/build_site.sh site                # el sitio, con sus saltos de redirección
-tools/build_site.sh --preview preview   # la vista previa
+tools/build_site.sh --preview site/preview   # la vista previa
 ```
 
 ## Estructura

@@ -36,5 +36,3 @@ resultado de la búsqueda.
 Las páginas describen nubarchiva tal como se distribuye. Tu instalación puede tener personalizaciones, como opciones
 ocultas o funciones propias. Si algo de lo que ves no coincide con la página, consulta con quien administra tu
 instalación.
-
-Una página aparece aquí cuando ya existe la versión de nubarchiva que contiene lo que describe.
