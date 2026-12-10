@@ -164,7 +164,7 @@ Lo que cambia en cada versión de nubarchiva para quien la usa, de la más recie
   columna.
 - Al elegir, comprobar o importar una hoja de cálculo, un aviso indica el valor de «Configuración» que no es uno de los
   previstos.
-- Sin Poppler en el servidor, un PDF con imágenes JPEG 2000 ya no deja un error en el registro de la aplicación. En su
+- Sin Poppler en el servidor, un PDF con imágenes JPEG 2000 ya no deja un error en el log de la aplicación. En su
   lugar, un aviso dice que su miniatura está incompleta y que con Poppler saldría entera.
 - En Administración, «Variables de configuración» ya no deja dar de alta, cambiar ni borrar la ruta de `ffmpeg`,
   `pdftoppm` ni `prlimit`, los programas que el servidor ejecuta para generar las miniaturas de los vídeos y los PDF. Se
