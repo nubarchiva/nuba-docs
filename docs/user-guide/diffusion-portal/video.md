@@ -13,8 +13,7 @@ opciones de abajo cambian según lo elegido.
 Con **YouTube**, pega en **Dirección en YouTube** la dirección del vídeo o de la lista de reproducción tal como la ves
 en el navegador, por ejemplo `https://www.youtube.com/watch?v=XrlM27h8yqA`. Si es un vídeo dentro de una lista, la
 dirección lleva los dos, y el enlace a YouTube bajo el reproductor lo abre en su posición de la lista. Una dirección que
-no es de YouTube no se guarda, y el campo dice «Pega la dirección de un vídeo o de una lista de reproducción de
-YouTube.».
+no es de YouTube no se guarda, y el campo dice «Esta dirección no es de YouTube.».
 
 Con **Cómo se ve**, el vídeo se reproduce en la página (**El reproductor en la página**) o se muestra como una imagen
 que lo abre en YouTube al pulsarla (**Una imagen que abre YouTube**). La imagen es la del vídeo: si la dirección es
