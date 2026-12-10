@@ -128,6 +128,14 @@ class CheckPagesTest(unittest.TestCase):
         self.write("news.md", "---\ntype: news\n---\n\n# Novedades\n")
         self.assertEqual([], self.errors())
 
+    def test_news_in_the_index_of_its_folder_passes(self):
+        self.write("news/index.md", "---\ntype: news\nhide: [navigation, toc]\n---\n\n# Novedades\n")
+        self.assertEqual([], self.errors())
+
+    def test_news_in_the_index_of_another_folder_fails(self):
+        self.write("archivist/index.md", "---\ntype: news\n---\n\n# Novedades\n")
+        self.assert_one_error("archivist/index.md", "portada")
+
     def test_news_with_an_audience_fails(self):
         self.write("news.md", "---\naudience: archivist\ntype: news\n---\n\n# Novedades\n")
         self.assert_one_error("news.md", "audience")

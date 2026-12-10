@@ -28,6 +28,8 @@ hacer.
 
 Si mantienes el servidor donde funciona nubarchiva, consulta [Mantener la instalación](operate/index.md).
 
+Para saber qué cambia en cada versión de nubarchiva, consulta [Novedades](news/index.md).
+
 ## Cómo es esta documentación
 
 Cada página explica una tarea, paso a paso, y es de un solo lector: lo indica la etiqueta de su título y de cada

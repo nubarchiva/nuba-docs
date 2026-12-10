@@ -188,7 +188,8 @@ def _check_page(path, text):
     is_index = path == "index.md" or path.endswith("/index.md")
     if kind in HOME_TYPES and not is_index:
         problems.append("una portada se llama index.md, en su carpeta")
-    if is_index and kind in TYPES and kind not in HOME_TYPES:
+    # «Novedades» is news/index.md, the only page of its folder, so that its address is /news/.
+    if is_index and kind in TYPES and kind not in HOME_TYPES and not (kind == "news" and path == "news/index.md"):
         problems.append(f"un index.md es una portada: su tipo es «area» o «audience», no «{kind}»")
     if kind == "task":
         title = TITLE.search(FENCE.sub("", text[match.end():]))
