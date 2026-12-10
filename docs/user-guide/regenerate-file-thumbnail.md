@@ -21,9 +21,10 @@ miniatura se explica en [Regenerar las miniaturas](regenerate-thumbnails.md).
 
 3. En la ventana, pulsa **Generarla de nuevo a partir de «…»**, con el nombre del fichero.
 
-La ventana se cierra y, cuando la miniatura está hecha, la fila del fichero se resalta un momento con ella. Mientras
-se hace, la fila sigue enseñando la anterior; si no la había o la habías asignado a mano, dice «Generando miniatura…».
-Si tarda, la ves cambiar si sigues en el gestor y no pasa más de media hora.
+La ventana se cierra y el gestor lleva la fila o la tarjeta del fichero a la vista. Mientras se hace la miniatura,
+queda resaltada y dice «Generando miniatura…», junto a la anterior o, si no la había o la habías asignado a mano, junto
+al icono de su tipo. Cuando está hecha, se resalta un momento con ella. Si tarda, la ves cambiar si sigues en el gestor
+y no pasa más de media hora.
 
 Si el almacén es de solo lectura, el menú no ofrece **Cambiar miniatura…**.
 
