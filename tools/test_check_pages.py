@@ -146,6 +146,19 @@ class CheckPagesTest(unittest.TestCase):
         self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n## 2.26.18 · 3 de diciembre de 2026\n")
         self.assert_one_error("news/index.md", "2.26.18", "{ #2.26.18 }")
 
+    def test_news_entry_with_its_address_without_spaces_passes(self):
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n## 2.26.18 · 3 de diciembre de 2026 "
+                   "{#2.26.18}\n")
+        self.assertEqual([], self.errors())
+
+    def test_news_entry_titled_another_way_without_its_address_fails(self):
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n## 2.26.19\n\n## 2.26.18 - 3 de "
+                   "diciembre\n")
+        errors = self.errors()
+        self.assertEqual(2, len(errors), errors)
+        self.assertIn("2.26.19", errors[0])
+        self.assertIn("2.26.18", errors[1])
+
     def test_news_entry_with_the_address_of_another_version_fails(self):
         self.write("news/diffusion-portal.md", "---\ntype: news\n---\n\n# Novedades\n\n## 1.1.6 · 3 de diciembre de "
                    "2026 { #1.1.5 }\n")

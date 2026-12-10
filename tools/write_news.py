@@ -40,10 +40,12 @@ ITEM = re.compile(r"^- .*?(?=^\S|\Z)", re.MULTILINE | re.DOTALL)
 # Items left out because they are about working with several institutions, which the guide does not cover
 # (GUIA-DE-ESTILO.md, «Dónde va cada página»).
 # An installation «sin instituciones» is one institution, and an entry about it stays.
-SEVERAL_INSTITUTIONS = re.compile(r"varias instituciones|todas las instituciones|cada institución|con instituciones|"
-                                  r"multi-?tenan|tenant", re.IGNORECASE)
+# The words may fall on two lines of the changelog, so any run of spaces and line breaks separates them.
+SEVERAL_INSTITUTIONS = re.compile(r"(varias|todas\s+las|con)\s+instituciones|multi-?tenan|tenant", re.IGNORECASE)
 # Blank lines between the end of an item and the next one.
 BLANK_BEFORE_ITEM = re.compile(r"\n\n+(?=- )")
+# The title of a changelog or of a news page.
+TITLE = re.compile(r"^# (.+)$", re.MULTILINE)
 ENTRY = re.compile(r"^## (\d+\.\d+\.\d+) · ", re.MULTILINE)
 KEY = r"\b[A-Z][A-Z0-9]+-\d+\b"
 LOOKS_LIKE_KEY = re.compile(KEY)
@@ -111,6 +113,9 @@ def news_entry(changelog, version):
     kept = [_tight(_without_institutions(m.group(0))) for m in subsections
             if m.group(0).splitlines()[0][len("### "):].strip() not in LEFT_OUT]
     kept = [text for text in kept if ITEM.search(text)]
+    if not kept:
+        raise NewsError(f"La versión {version} no tiene nada que publicar: todo es «Seguridad», «Defectos conocidos» "
+                        "o trata de varias instituciones. Si hace falta, escribe a mano su entrada en la página.")
     intro = section[:subsections[0].start()] if subsections else section
     body = strip_keys(intro + "".join(kept)).strip("\n")
     for line in body.splitlines():
@@ -129,6 +134,24 @@ def _number(version):
     return tuple(int(part) for part in version.split("."))
 
 
+def _title(text):
+    title = TITLE.search(text)
+    return title.group(1).strip() if title else None
+
+
+def _check_page_of(changelog, page, version):
+    """Fails if the changelog is of another product than the page: «Novedades de nubarchiva» goes into «Novedades», and
+    «Novedades del portal de difusión de nubarchiva» into «Novedades del portal de difusión». A changelog or a page
+    without a title is not checked."""
+    changelog_title, page_title = _title(changelog), _title(page)
+    if not changelog_title or not page_title:
+        return
+    expected = changelog_title.removesuffix(" de nubarchiva")
+    if expected != page_title:
+        raise NewsError(f"La versión {version} es de «{changelog_title}», que va en la página «{expected}», y esta es "
+                        f"«{page_title}». Pasa la página con --page.")
+
+
 def write_news(changelog_path, version, page_path):
     """Writes the entry of version into the news page in its turn. Returns False if the page already has it.
 
@@ -140,7 +163,9 @@ def write_news(changelog_path, version, page_path):
     if any(m.group(1) == version for m in entries):
         return False
     with open(changelog_path, encoding="utf-8") as f:
-        entry = news_entry(f.read(), version)
+        changelog = f.read()
+    _check_page_of(changelog, page, version)
+    entry = news_entry(changelog, version)
     older = next((m for m in entries if _number(m.group(1)) < _number(version)), None)
     if older:
         page = page[:older.start()] + entry + "\n" + page[older.start():]
@@ -189,6 +214,10 @@ def main(argv):
                 print(f"  - {line}")
     else:
         print(f"{page} ya tiene la entrada de la versión {version}; no se toca.")
+        with open(page, encoding="utf-8") as f:
+            if not re.search(rf"^## {re.escape(version)} .*\{{\s*#{re.escape(version)}\s*\}}[ \t]*$", f.read(),
+                             re.MULTILINE):
+                print(f"Le falta su dirección fija: añade «{{ #{version} }}» al final de su título.")
     return 0
 
 

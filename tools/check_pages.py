@@ -48,7 +48,8 @@ TITLE = re.compile(r"^# (.+)$|^(\S.*)\n=+[ \t]*$", re.MULTILINE)
 FENCE = re.compile(r"^(`{3,}|~{3,}).*?^\1[ \t]*$", re.MULTILINE | re.DOTALL)
 FIRST_WORD = re.compile(r"[^\W\d_]+")
 # The title of an entry of a news page: «## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }».
-NEWS_ENTRY = re.compile(r"^## (\d+\.\d+\.\d+) · (.*)$", re.MULTILINE)
+# Also an entry written by hand with another title, such as «## 2.26.18», so that it does not go without its address.
+NEWS_ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)\b(.*)$", re.MULTILINE)
 MAX_WORDS = 600
 MAX_TASKS = 8
 # A word is what `wc -w` counts: a run of characters between ASCII spaces, tabs and line breaks.
@@ -214,7 +215,7 @@ def _check_news_entries(body):
     problems = []
     for entry in NEWS_ENTRY.finditer(body):
         version, address = entry.group(1), f"{{ #{entry.group(1)} }}"
-        if not entry.group(2).rstrip().endswith(address):
+        if not re.search(rf"\{{\s*#{re.escape(version)}\s*\}}$", entry.group(2).rstrip()):
             problems.append(f"el título de la entrada de la versión {version} no acaba en su dirección fija, "
                             f"«{address}», a la que lleva el changelog de cada instalación")
     return problems

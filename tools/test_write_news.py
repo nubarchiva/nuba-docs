@@ -121,14 +121,35 @@ class NewsEntryTest(unittest.TestCase):
         self.assertEqual(news_entry(CHANGELOG.replace("2026-12-03", "2026-12-04"), "2.26.18").splitlines()[0],
                          "## 2.26.18 · 4 de diciembre de 2026 { #2.26.18 }")
 
-    def test_items_for_all_the_institutions_or_each_one_are_left_out(self):
+    def test_items_for_all_the_institutions_are_left_out(self):
         changelog = CHANGELOG.replace("### Corregido\n\n", "### Corregido\n\n- Quien mantiene las plantillas para "
-                                      "todas las instituciones las abre. ABC-5\n- El espacio que ocupa cada "
-                                      "institución se cuenta. ABC-6\n")
+                                      "todas las instituciones las abre. ABC-5\n")
         entry = news_entry(changelog, "2.26.18")
         self.assertNotIn("todas las instituciones", entry)
-        self.assertNotIn("cada institución", entry)
         self.assertIn("### Corregido\n\n- Un vídeo MP4 en UTF-8 ya no falla.\n", entry)
+
+    def test_item_about_each_institution_stays(self):
+        # «única en cada institución» holds as well with one institution.
+        changelog = CHANGELOG.replace("### Corregido\n\n", "### Corregido\n\n- La abreviatura es única en cada "
+                                      "institución. ABC-6\n")
+        self.assertIn("- La abreviatura es única en cada institución.\n", news_entry(changelog, "2.26.18"))
+
+    def test_institutions_split_between_two_lines_are_left_out(self):
+        # The changelogs are cut at 120 columns, so the words may fall on two lines.
+        changelog = CHANGELOG.replace("### Corregido\n\n", "### Corregido\n\n- Con varias\n  instituciones, algo. "
+                                      "ABC-8\n- En una instalación con\n  instituciones, otra. ABC-9\n- Para todas "
+                                      "las\n  instituciones. ABC-10\n")
+        entry = news_entry(changelog, "2.26.18")
+        self.assertNotIn("instituciones", entry)
+        self.assertEqual(3, len(institution_items(changelog, "2.26.18")))
+
+    def test_version_with_nothing_to_publish_fails(self):
+        changelog = "## 1.2.0 - 2026-12-20\n\n### Seguridad\n\n- Algo. ABC-1\n\n### Añadido\n\n- Con varias " \
+                    "instituciones, algo. ABC-2\n"
+        with self.assertRaises(NewsError) as raised:
+            news_entry(changelog, "1.2.0")
+        self.assertIn("1.2.0", str(raised.exception))
+        self.assertIn("a mano", str(raised.exception))
 
     def test_last_item_left_out_keeps_the_blank_line_before_the_next_subsection(self):
         changelog = CHANGELOG.replace("  ABC-10657\n", "  ABC-10657\n- Con varias instituciones, algo. ABC-7\n")
@@ -227,6 +248,16 @@ class PortalNewsTest(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
+    def test_portal_entry_does_not_go_into_the_page_of_the_product(self):
+        product_page = os.path.join(self.tmp.name, "index.md")
+        with open(product_page, "w", encoding="utf-8") as f:
+            f.write(PAGE)
+        with self.assertRaises(NewsError) as raised:
+            write_news(self.changelog, "1.1.6", product_page)
+        self.assertIn("Novedades del portal de difusión", str(raised.exception))
+        with open(product_page, encoding="utf-8") as f:
+            self.assertEqual(PAGE, f.read())
+
     def test_portal_entry_comes_from_its_changelog_into_its_page(self):
         self.assertTrue(write_news(self.changelog, "1.1.6", self.page))
         with open(self.page, encoding="utf-8") as f:
@@ -318,6 +349,12 @@ class MainTest(WriteNewsTest):
         code, said = self.run_main("--changelog", self.changelog, "--version", "2.26.18", "--page", self.page)
         self.assertEqual(0, code, said)
         self.assertIn("2.26.18", said)
+
+    def test_entry_already_there_without_its_address_says_it_is_missing(self):
+        self.write(self.page, PAGE + "\n## 2.26.18 · 3 de diciembre de 2026\n\nEscrita a mano.\n")
+        code, said = self.run_main("--changelog", self.changelog, "--version", "2.26.18", "--page", self.page)
+        self.assertEqual(0, code, said)
+        self.assertIn("{ #2.26.18 }", said)
 
     def test_entry_already_there_exits_with_0_and_says_so(self):
         self.run_main("--changelog", self.changelog, "--version", "2.26.18", "--page", self.page)

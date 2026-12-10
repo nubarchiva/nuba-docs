@@ -41,8 +41,7 @@ reciente a la más antigua. Lo que cambia en el resto de nubarchiva está en [No
   con tarjetas, como las colecciones: nombre, dato corto y lo que falta, con subir, bajar y quitar. El formulario de una
   tarjeta ocupa el panel hasta «← Volver».
 - Las entradas del portal salen juntas en el apartado «Portal de difusión» de la administración, y no en «General»:
-  «Páginas del portal», antes «Portal de Difusión», «Plantillas de página», «Imágenes y vídeos del portal» e «Imágenes
-  y vídeos de las plantillas».
+  «Páginas del portal», antes «Portal de Difusión», «Plantillas de página» e «Imágenes y vídeos del portal».
 - En el editor, el panel de propiedades deja siempre a la vista el nombre del bloque y el botón de cerrar, mide el alto
   de la ventana y no lleva pestañas si el bloque no tiene elementos. Los grupos de opciones van sin caja.
 - En el editor, cada casilla lleva su nombre al lado, y un lector de pantalla dice el nombre de cada campo del panel,
