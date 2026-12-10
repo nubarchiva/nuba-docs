@@ -14,6 +14,7 @@ escribir código. Esta sección explica, tarea a tarea, cómo hacerlo.
 - [Descargar páginas](download-pages.md)
 - [Montar un carrusel de imágenes](carousel.md)
 - [Configurar la caja de búsqueda](search-box.md)
+- [Añadir filtros a la caja de búsqueda](search-box-filters.md)
 - [Ampliar una imagen al hacer clic](image-zoom.md)
 - [Elegir las imágenes de un bloque](choose-images.md)
 - [Poner un vídeo](video.md)

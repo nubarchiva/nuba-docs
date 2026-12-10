@@ -29,35 +29,7 @@ enlace**. Para quitarlo, elige **No hay enlace**.
 
 ## Los filtros
 
-Los filtros limitan la búsqueda a una parte del catálogo. Una caja nueva no tiene ninguno. Pulsa el grupo **Filtros**
-y, en **Cómo elige el visitante**, elige cómo los ofrece:
+Los filtros limitan la búsqueda a una parte del catálogo, como las series. Una caja nueva no tiene ninguno
+([Añadir filtros a la caja de búsqueda](search-box-filters.md)).
 
-| Opción | Qué ve el visitante |
-|---|---|
-| **Una lista junto al campo de búsqueda** | Una lista desplegable junto al campo, que empieza por el primer filtro. |
-| **Botones debajo de la caja** | Un botón por filtro. **Alineación de los filtros** los coloca. |
-| **Una lista debajo de la caja** | Una lista desplegable debajo de la caja. **Alineación de los filtros** la coloca. |
-| **Sin filtros** | Nada: busca en todo el catálogo. |
-
-Para añadir un filtro:
-
-1. Pulsa **Añadir filtro**. Se abren sus campos, vacíos, con «Editando: Filtro sin título». Si vuelves a la lista sin
-   escribir nada, el filtro no se queda.
-2. En **Texto que ve el visitante**, escribe su nombre, por ejemplo `Series`.
-3. En **Buscar por**, elige qué limita la búsqueda. Para encontrarlo, abre el desplegable y escribe parte del nombre. Para un filtro como «Todo», déjalo en **No limita la búsqueda**.
-4. En **Valor**, escribe lo que tiene que cumplir la ficha. Su ayuda te dice qué escribir para lo elegido en
-   **Buscar por**.
-5. Pulsa **← Volver a «Filtros»**.
-
-![El formulario de un filtro nuevo de una Caja de búsqueda ya relleno: el texto que ve el visitante, Buscar por Lugar y el valor.](../../assets/screenshots/es/diffusion-portal/search-box/filters.png){ width="394" }
-
-Cada filtro es una tarjeta con su texto y lo que limita, como «Lugar». Salen en la caja en el orden de sus tarjetas,
-que cambias con **Subir** y **Bajar**. Estos botones y **Quitar** salen al pasar el ratón por la tarjeta.
-
-Un filtro sin **Texto que ve el visitante** se guarda, pero no se muestra en la caja. Uno que busca por algo y no
-tiene **Valor** no limita la búsqueda. Su tarjeta dice qué le falta y qué pasa sin ello, por ejemplo «Falta: Valor.
-Sin este dato, el filtro no limita la búsqueda.», y **Publicar** te lo recuerda
-([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)). Con **Sin filtros**, los filtros se conservan y
-vuelven si eliges otra forma.
-
-Para comprobarlo, pulsa **Vista previa**, elige un filtro y busca. Después, vuelve al editor y pulsa **Publicar**.
+Para comprobarlo, pulsa **Vista previa** y busca. Después, vuelve al editor y pulsa **Publicar**.
