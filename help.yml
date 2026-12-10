@@ -13,3 +13,13 @@ users: admin/users/index.md
 users.list: admin/users/find-user.md
 users.create: admin/users/create-user.md
 users.edit: admin/users/give-user-access.md
+
+# Consultar el catálogo: el catálogo público
+catalog: visitor/index.md
+catalog.simple: visitor/search-catalog.md
+catalog.advanced: visitor/advanced-search.md
+catalog.expert: visitor/index.md
+catalog.classification: visitor/browse-fonds.md
+catalog.results: visitor/refine-results.md
+catalog.item: visitor/view-description.md
+catalog.history: visitor/recent-searches.md
