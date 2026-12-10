@@ -32,7 +32,7 @@ El nombre del bloque y las pestañas se quedan arriba mientras bajas por las opc
 
 | Bloque | Arriba | Grupos plegados | Pestaña **Elementos** |
 |---|---|---|---|
-| **Caja de búsqueda** | **Título**, **Subtítulo**, **Imagen de fondo** | **Textos**, **Búsqueda avanzada**, **Comportamiento**, **Filtros**, **Aspecto**, **Colocación**, **Resultados**, **Otros ajustes** | No |
+| **Caja de búsqueda** | **Título**, **Subtítulo**, **Imagen de fondo** | **Textos**, **Fondo**, **Filtros**, **Búsqueda avanzada**, **Colocación**, **Al buscar**, **Otros ajustes** | No |
 | **Imagen con pie** | **Imagen**, **Título**, **Pie de foto**, **Enlace** | **Imagen**, **Textos**, **Enlace**, **Otros ajustes** | No |
 | **Texto enriquecido** | **Texto**, **Título** | **Otros ajustes** | No |
 | **Carrusel de cabecera** | **Título** | **Paso de las imágenes**, **Controles**, **Otros ajustes** | Sí |
