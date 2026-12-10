@@ -58,7 +58,7 @@ Sus campos son estos:
       tienen ninguna.
     - **Nivel de descripción**: en **Valor**, el número de ese nivel en tu archivo.
 
-![El tipo de contenido nuevo de los filtros de una Caja de búsqueda ya relleno: el texto del botón, Buscar por Lugar y el valor.](../../assets/screenshots/es/diffusion-portal/search-box/filters.png){ width="395" }
+![El tipo de contenido nuevo de los filtros de una Caja de búsqueda ya relleno: el texto del botón, Buscar por Lugar y el valor.](../../assets/screenshots/es/diffusion-portal/search-box/filters.png){ width="394" }
 
 Si a un tipo le falta un dato obligatorio, se guarda igual: su tarjeta dice lo que falta, como «Falta: Texto del
 botón», el campo queda marcado y el panel lo resume en su cabecera, con el tipo por su texto o, sin él, como «Tipo de

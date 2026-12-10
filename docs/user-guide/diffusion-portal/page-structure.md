@@ -28,7 +28,7 @@ ejemplo «Ya es la primera fila», y un lector de pantalla lo lee al llegar a el
 
 La cabecera de cada columna enseña su ancho, «4 de 12», y su botón **Más acciones**.
 
-![El menú de la primera de dos columnas abierto, con los segmentos del ancho, «Dividir en dos columnas», «Juntar con la columna de la izquierda», «Juntar con la columna de la derecha», «Ocultar en móvil» y «Quitar columna».](../../assets/screenshots/es/diffusion-portal/page-structure/column-menu.png)
+![El menú de la primera de dos columnas abierto, con los segmentos del ancho, «Dividir en dos columnas», «Juntar con la columna de la izquierda», «Juntar con la columna de la derecha», «Ocultar en móvil» y «Quitar columna».](../../assets/screenshots/es/diffusion-portal/page-structure/column-menu.png){ width="684" }
 
 Arriba del menú está el ancho. Pulsa el segmento del ancho que quieres darle, o usa **−** y **+** para estrecharla o
 ensancharla de uno en uno. Una columna ocupa al menos 2 de 12, y una fila no pasa de 12. Por eso el menú solo ofrece
@@ -62,7 +62,7 @@ los bloques de las que sobran pasan a la sexta. Mientras tanto puedes estrechar 
 
 ## El menú de una fila
 
-![El menú de la fila abierto, con el campo «Columnas», «Subir fila», «Bajar fila» y «Quitar fila».](../../assets/screenshots/es/diffusion-portal/page-structure/row-menu.png)
+![El menú de la fila abierto, con el campo «Columnas», «Subir fila», «Bajar fila» y «Quitar fila».](../../assets/screenshots/es/diffusion-portal/page-structure/row-menu.png){ width="672" }
 
 Arriba del menú está el campo **Columnas**, con las que tiene la fila. Escribe cuántas quieres, de 1 a 6, y pulsa Intro
 o sal del campo: la fila reparte su ancho por igual entre ellas. Si el reparto no es exacto, las primeras columnas son
@@ -75,7 +75,7 @@ columnas y sus bloques. Si tiene bloques, el editor te pregunta antes.
 
 ## El menú de una sección
 
-![El menú de la sección abierto, con «Subir sección», «Bajar sección», «Añadir fila» y «Quitar sección».](../../assets/screenshots/es/diffusion-portal/page-structure/section-menu.png)
+![El menú de la sección abierto, con «Subir sección», «Bajar sección», «Añadir fila» y «Quitar sección».](../../assets/screenshots/es/diffusion-portal/page-structure/section-menu.png){ width="672" }
 
 Con **Subir sección** y **Bajar sección** la cambias de sitio en la página. **Añadir fila** pone una fila nueva al
 final de la sección, con una sola columna. Con **Quitar sección** la quitas con sus filas y sus bloques; si tiene

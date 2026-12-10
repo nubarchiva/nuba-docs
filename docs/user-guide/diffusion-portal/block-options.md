@@ -16,7 +16,7 @@ cuentan como contenido de ejemplo al publicar
 
 3. Pulsa el nombre del grupo. Se despliega con sus opciones y la ayuda de cada una.
 
-    ![El grupo Enlace desplegado, con sus opciones.](../../assets/screenshots/es/diffusion-portal/block-options/group-open.png){ width="395" }
+    ![El grupo Enlace desplegado, con sus opciones.](../../assets/screenshots/es/diffusion-portal/block-options/group-open.png){ width="394" }
 
 4. Para plegarlo, vuelve a pulsar su nombre.
 
@@ -62,7 +62,7 @@ La cabecera de cada grupo dice qué opciones suyas tienen un valor distinto del 
 - Con hasta tres opciones cambiadas, las nombra. Por ejemplo: «Con cambios: Tiempo entre imágenes (milisegundos),
   Detener al pasar el ratón».
 
-    ![Cabecera de un grupo con una opción cambiada: «Con cambios:» y su nombre.](../../assets/screenshots/es/diffusion-portal/block-options/changes-header.png){ width="395" }
+    ![Cabecera de un grupo con una opción cambiada: «Con cambios:» y su nombre.](../../assets/screenshots/es/diffusion-portal/block-options/changes-header.png){ width="394" }
 
 - Con más de tres, dice cuántas son, por ejemplo «Con 4 cambios». Para ver sus nombres, deja el ratón sobre ese
   texto.
