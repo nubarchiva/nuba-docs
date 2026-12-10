@@ -50,7 +50,7 @@ Lo que no entra tiene otro sitio:
 ## Tipos de página
 
 La tarea es el tipo corriente: explica una sola tarea, de principio a fin. Si necesita dos, son dos páginas
-enlazadas. Ejemplo: `user-guide/regenerate-file-thumbnail.md`.
+enlazadas. Ejemplo: `archivist/digitizations/regenerate-file-thumbnail.md`.
 
 El concepto explica algo que hay que entender antes de hacer varias tareas, como qué ve cada rol. Va aparte para no
 repetirlo en cada tarea. Se titula con lo que explica: «Qué ve cada rol».
@@ -62,11 +62,26 @@ Un área tiene pocos conceptos y consultas. La mayoría de sus páginas son tare
 
 La portada de un área se titula con el nombre del área, dice para qué sirve, lista sus tareas y explica lo que
 necesitan todas antes de empezar. Es el `index.md` de la carpeta del área. Ejemplo de cómo se escribe:
-`user-guide/metrics/index.md`, aunque sus nueve tareas pasan del tope. Una portada lista ocho tareas como mucho.
+`operate/metrics/index.md`, aunque sus nueve tareas pasan del tope. Una portada lista ocho tareas como mucho.
 Para añadir otra, se funde con una que ya está o se explica en el pull request por qué hace falta.
 
 La portada de un lector lista sus áreas, o sus tareas si no tiene áreas, y es el `index.md` de su carpeta. «Novedades»
 tiene una entrada por versión, con lo que cambia para quien usa nubarchiva.
+
+## Dónde va cada página
+
+Cada lector tiene su carpeta en `docs/` y su pestaña en el sitio: `visitor/` («Consultar el catálogo»), `archivist/`
+(«Trabajar en el archivo»), `admin/` («Administrar») y `operate/` («Mantener la instalación»). Dentro, cada área
+tiene su carpeta, con el nombre que lleva en la aplicación, en el menú o en los apartados de **Administración**.
+
+- Correcto: `admin/users/create-user.md`, en el área «Usuarios y auditoría» de «Administrar».
+- Incorrecto: una carpeta por cambio del producto, o una página suelta en la raíz de un lector.
+
+Un lector o un área entran en el sitio con su primera página, nunca vacíos.
+
+Una dirección publicada no se rompe nunca. La página que se mueve, se funde o se retira deja su línea en
+`redirects.yml`: la página antigua y la que la sustituye, o la portada que la recoge. La construcción escribe un salto
+por cada línea y comprueba que cada dirección de `tools/published.txt` responde.
 
 ## Extensión máxima: 600 palabras
 
@@ -162,7 +177,7 @@ La página de producto describe la tarea tal como la ofrece nubarchiva:
 
 - No nombra clientes, instituciones reales ni su configuración.
 - Nombra como posibilidades las capacidades de personalización de la tarea: «se puede configurar para…».
-- Habla de una sola institución: «la web pública de tu archivo» (`user-guide/diffusion-portal/index.md`). No menciona el
+- Habla de una sola institución: «la web pública de tu archivo» (`admin/diffusion-portal/index.md`). No menciona el
   trabajo con varias instituciones, ni como capacidad: va en la documentación del cliente que lo usa. Incorrecto:
   «nubarchiva se puede configurar en modo multi-institución».
 
@@ -208,6 +223,8 @@ la lleva.
 ---
 audience: archivist
 type: task
+tags:
+  - Trabajar en el archivo
 since: 2.26.18
 ---
 ```
@@ -216,6 +233,7 @@ since: 2.26.18
 |---|---|
 | `type` | `task`, `concept`, `reference`, `area`, `audience` o `news`, en el orden de «Tipos de página» |
 | `audience` | Uno solo: `visitor`, `archivist`, `administrator` u `operator`. «Novedades» no lo lleva |
+| `tags` | El nombre de la pestaña de ese lector, el único de la lista. «Novedades» no lo lleva |
 | `since` | Opcional. La versión de nubarchiva desde la que vale lo que dice la página, como `2.26.18` |
 | `hide` | Opcional. Lo que el sitio no enseña junto a la página: `navigation`, `toc` o los dos |
 
@@ -226,9 +244,13 @@ solo en `develop`, no lo lleva. Tampoco se pone de memoria en una página que ya
 Tampoco `status`: lo que está publicado lo decide la rama, porque `main` contiene lo que ya está en una versión
 etiquetada ([README](README.md#cuándo-se-publica-una-página)).
 
+`tags` es la etiqueta que el sitio enseña junto al título de la página y en cada resultado de la búsqueda, para que
+el lector sepa de quién es. Repite `audience` con el nombre que ve el lector.
+
 `python3 tools/check_pages.py` comprueba la cabecera de todas las páginas. Comprueba también que una portada se
-llame `index.md` y que el título de una tarea empiece por una palabra terminada como un infinitivo. La construcción
-del sitio falla si encuentra algo.
+llame `index.md`, que el título de una tarea empiece por una palabra terminada como un infinitivo y los dos topes: 600
+palabras por página y ocho tareas por portada. Las páginas que hoy pasan de un tope están en `tools/limits.yml`, a la
+espera de fundirse; la lista solo mengua. La construcción del sitio falla si encuentra algo.
 
 ## Lista de comprobación
 
@@ -245,5 +267,6 @@ del sitio falla si encuentra algo.
     capacidades.
 11. Cada captura sale de la orden sin retoques, se lee en el sitio y ayuda a localizar algo o a ver el resultado.
 12. Ejemplos con los datos de Oscaria, sin relato, e imágenes de dominio público o CC0 con su procedencia registrada.
-13. La cabecera dice el público y el tipo, `python3 tools/check_pages.py` no encuentra nada y la página está en `nav`
-    de `mkdocs.yml`.
+13. La cabecera dice el público, su etiqueta y el tipo, `python3 tools/check_pages.py` no encuentra nada y la página
+    está en la carpeta de su área y en `nav` de `mkdocs.yml`.
+14. Si la página se mueve, se funde o se retira, deja su línea en `redirects.yml`.

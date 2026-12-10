@@ -9,16 +9,19 @@ existe.
 
 | Rama | Contiene | Se publica |
 |------|----------|------------|
-| `develop` | Las páginas de los cambios ya integrados en el producto, aunque aún no estén en una versión | No |
-| `main` | Las páginas de lo que ya contiene una versión etiquetada | Sí, en cada push |
+| `develop` | Las páginas de los cambios ya integrados en el producto, aunque aún no estén en una versión | Solo como vista previa, en <https://docs.nubarchiva.es/preview/> |
+| `main` | Las páginas de lo que ya contiene una versión etiquetada | Sí |
 
 1. La página nueva o modificada entra en `develop`.
 2. Cuando existe la versión etiquetada que contiene ese cambio, la página pasa de `develop` a `main`.
-3. Cada push a `main` construye el sitio y lo despliega en GitHub Pages.
+3. Cada push a `main` o a `develop` construye los dos sitios y los despliega juntos en GitHub Pages: `main` en la
+   raíz y `develop` en `preview/`. La vista previa dice «versión en preparación» en la cabecera y queda fuera de los
+   buscadores.
 
 Las dos ramas se construyen en modo estricto en cada push y en cada pull request. Hacen fallar la construcción un
-enlace roto, una página que falta en la navegación o una cabecera que no sigue la
-[guía de estilo](GUIA-DE-ESTILO.md#la-cabecera-de-la-página).
+enlace roto, una página que falta en la navegación, una cabecera o un tope que no siguen la
+[guía de estilo](GUIA-DE-ESTILO.md#la-cabecera-de-la-página) y una dirección publicada que ya no responde
+([Dónde va cada página](GUIA-DE-ESTILO.md#dónde-va-cada-página)).
 
 ## Cómo se escribe una página
 
@@ -38,8 +41,8 @@ sitio en <http://127.0.0.1:8000>, en modo estricto. Para comprobar la construcci
 ```bash
 source venv/bin/activate
 python -m unittest discover -s tools
-python tools/check_pages.py
-mkdocs build --strict
+tools/build_site.sh site                # el sitio, con sus saltos de redirección
+tools/build_site.sh --preview preview   # la vista previa
 ```
 
 ## Estructura
@@ -48,22 +51,26 @@ mkdocs build --strict
 nuba-docs/
 ├── docs/                      Páginas en Markdown
 │   ├── index.md               Portada
-│   ├── user-guide/            Guías de uso, una carpeta por área de la aplicación
+│   ├── archivist/             Trabajar en el archivo: una carpeta por área de la aplicación
+│   ├── admin/                 Administrar
+│   ├── operate/               Mantener la instalación
 │   ├── assets/                Logos y hoja de estilos
 │   └── CNAME                  Dominio del sitio
 ├── GUIA-DE-ESTILO.md          Cómo se escribe una página
 ├── mkdocs.yml                 Configuración del sitio y navegación
+├── mkdocs-preview.yml         Lo que cambia en la vista previa de develop
+├── redirects.yml              Adónde lleva cada dirección que ya no tiene página
 ├── requirements.txt           Versiones exactas de las dependencias
 ├── serve.sh                   Previsualización local
-├── tools/                     Comprobación de las cabeceras de página, con sus pruebas
+├── tools/                     Construcción del sitio y comprobación de páginas y direcciones, con sus pruebas
 └── .github/workflows/         Construcción y despliegue
 ```
 
-Una página nueva se añade también a `nav` en `mkdocs.yml`.
+Una página nueva va en la carpeta de su lector y su área, y se añade también a `nav` en `mkdocs.yml`.
 
 ## Dependencias
 
-El sitio se construye con MkDocs y el tema Material, con los complementos `search` y `minify`. La comprobación de
+El sitio se construye con MkDocs y el tema Material, con los complementos `search`, `tags` y `minify`. La comprobación de
 las cabeceras usa PyYAML. `requirements.txt`
 fija la versión exacta de cada paquete. Para actualizarlas:
 

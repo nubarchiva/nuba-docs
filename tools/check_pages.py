@@ -1,25 +1,39 @@
 #!/usr/bin/env python3
-"""Checks the header of every page of the guide, as GUIA-DE-ESTILO.md describes it.
+"""Checks every page of the guide against the rules of GUIA-DE-ESTILO.md that a machine can check.
 
-    python3 tools/check_pages.py [docs]
+    python3 tools/check_pages.py [docs] [--limits tools/limits.yml]
 
 Each page under docs/ starts with a YAML header that says what kind of page it is (type), who it is for (audience,
-except the news page) and may say since which version it holds (since). The site home, docs/index.md, and docs/assets/ are left
-out. Prints one line per problem and exits with 1 if there is any.
+except the news page), the site tab of that reader (tags) and may say since which version it holds (since). The site
+home, docs/index.md, and docs/assets/ are left out.
 
+Besides the header, a page other than the news page has at most 600 words after the header, counted like `wc -w`, and
+a home page links at most eight distinct tasks of its folder. tools/limits.yml lists the pages that may pass either
+limit for now, each with its reason; a listed page that no longer passes it, or that does not exist, is a problem too,
+so that the list only shrinks.
+
+Prints one line per problem and exits with 1 if there is any, or with 2 if docs or the limits file cannot be read.
 It runs before the site is built and does not depend on the site generator: it reads the Markdown files only.
 """
 import os
+import posixpath
 import re
 import sys
 
 import yaml
 
 AUDIENCES = ("visitor", "archivist", "administrator", "operator")
+# The site tab of each reader: a page names it in «tags» so that the site files it under that tab.
+TABS = {
+    "visitor": "Consultar el catálogo",
+    "archivist": "Trabajar en el archivo",
+    "administrator": "Administrar",
+    "operator": "Mantener la instalación",
+}
 TYPES = ("task", "concept", "reference", "area", "audience", "news")
 # Home pages of an area or of a reader: each one is the index.md of its folder.
 HOME_TYPES = ("area", "audience")
-FIELDS = ("audience", "type", "since", "hide")
+FIELDS = ("audience", "type", "tags", "since", "hide")
 HIDDEN = ("navigation", "toc")
 VERSION = re.compile(r"\d+\.\d+\.\d+")
 # Ends like a Spanish infinitive, alone or with up to two attached pronouns: «Publicar», «Darme», «Enviárselo».
@@ -30,6 +44,14 @@ HEADER = re.compile(r"\A---[ \t]*\n(.*?\n)(?:---|\.\.\.)[ \t]*\n", re.DOTALL)
 TITLE = re.compile(r"^# (.+)$|^(\S.*)\n=+[ \t]*$", re.MULTILINE)
 FENCE = re.compile(r"^(`{3,}|~{3,}).*?^\1[ \t]*$", re.MULTILINE | re.DOTALL)
 FIRST_WORD = re.compile(r"[^\W\d_]+")
+MAX_WORDS = 600
+MAX_TASKS = 8
+# A word is what `wc -w` counts: a run of characters between ASCII spaces, tabs and line breaks.
+WORD = re.compile(r"[^ \t\n\r\f\v]+")
+# The target of an inline link, [text](target "title") or [text](<target>), and of a reference definition, [n]: target.
+LINK = re.compile(r"\]\(\s*(?:<([^>\n]*)>|([^)\s]+))|^ {0,3}\[[^\]\n]+\]:[ \t]*<?([^\s>]+)", re.MULTILINE)
+LIMITS_FILE = "tools/limits.yml"
+LIMITS = {"words": "palabras", "tasks": "tareas"}
 
 
 class _UniqueKeyLoader(yaml.SafeLoader):
@@ -49,23 +71,55 @@ class _UniqueKeyLoader(yaml.SafeLoader):
         return super().construct_mapping(node, deep=deep)
 
 
-def check(docs):
+def check(docs, limits=None):
     """Returns the problems found in the pages under docs, one per line, prefixed by the page path.
 
-    Raises FileNotFoundError if docs is not a folder, so that a wrong path never passes as a clean guide.
+    limits is the path of the file with the pages that may pass a limit (tools/limits.yml), or None for none.
+    Raises FileNotFoundError if docs or limits do not exist, so that a wrong path never passes as a clean guide, and
+    ValueError if the limits file is not a list of pages with their reason.
     """
     if not os.path.isdir(docs):
         raise FileNotFoundError(f"no existe la carpeta de páginas {docs}")
-    errors = []
+    allowed = _load_limits(limits) if limits else {name: {} for name in LIMITS}
+    problems = {}
+    pages = {}
     for path in sorted(_pages(docs)):
         try:
             with open(os.path.join(docs, path), encoding="utf-8-sig") as f:
                 text = f.read()
         except UnicodeDecodeError:
-            errors.append(f"{path}: no está guardada en UTF-8")
+            problems[path] = ["no está guardada en UTF-8"]
             continue
-        errors.extend(f"{path}: {problem}" for problem in _check_page(path, text))
-    return errors
+        problems[path], pages[path] = _check_page(path, text)
+    kinds = {path: page[0] for path, page in pages.items() if page}
+    for path, page in pages.items():
+        if page:
+            problems[path].extend(_check_limits(path, page, kinds, allowed))
+    for name, listed in allowed.items():
+        for path in listed:
+            if path not in kinds:
+                problems.setdefault(path, []).append(f"no existe esa página: quítala de «{name}» en {LIMITS_FILE}")
+    return [f"{path}: {problem}" for path in sorted(problems) for problem in problems[path]]
+
+
+def _load_limits(path):
+    if not os.path.isfile(path):
+        raise FileNotFoundError(f"no existe el fichero de excepciones a los topes {path}")
+    with open(path, encoding="utf-8") as f:
+        try:
+            limits = yaml.load(f, Loader=_UniqueKeyLoader) or {}
+        except yaml.YAMLError as e:
+            raise ValueError(f"{path} no se puede leer: {getattr(e, 'problem', None) or e}") from e
+    if not isinstance(limits, dict) or any(name not in LIMITS for name in limits):
+        raise ValueError(f"{path} tiene solo las listas {' y '.join(LIMITS)}")
+    allowed = {}
+    for name in LIMITS:
+        listed = limits.get(name) or {}
+        if not isinstance(listed, dict) or not all(isinstance(page, str) and isinstance(reason, str) and reason.strip()
+                                                   for page, reason in listed.items()):
+            raise ValueError(f"{path}: cada línea de «{name}» es «página: motivo», con la ruta dentro de docs/")
+        allowed[name] = listed
+    return allowed
 
 
 def _pages(docs):
@@ -84,15 +138,17 @@ def _shown(value):
 
 
 def _check_page(path, text):
+    """Returns the problems of the page on its own, and its type and body for the limits, or None if it has no
+    readable header."""
     match = HEADER.match(text)
     if not match:
-        return ["no empieza por la cabecera entre dos líneas «---» (GUIA-DE-ESTILO.md, «La cabecera de la página»)"]
+        return ["no empieza por la cabecera entre dos líneas «---» (GUIA-DE-ESTILO.md, «La cabecera de la página»)"], None
     try:
         header = yaml.load(match.group(1), Loader=_UniqueKeyLoader)
     except yaml.YAMLError as e:
-        return [f"la cabecera no se puede leer: {getattr(e, 'problem', None) or e}"]
+        return [f"la cabecera no se puede leer: {getattr(e, 'problem', None) or e}"], None
     if not isinstance(header, dict):
-        return ["la cabecera tiene que ser una lista de campos «nombre: valor»"]
+        return ["la cabecera tiene que ser una lista de campos «nombre: valor»"], None
 
     problems = []
     kind = header.get("type")
@@ -112,6 +168,17 @@ def _check_page(path, text):
         problems.append("falta el campo «audience» en la cabecera")
     elif audience not in AUDIENCES:
         problems.append(f"«audience: {_shown(audience)}» no vale; un solo público de estos: {', '.join(AUDIENCES)}")
+    tags = header.get("tags")
+    if kind == "news":
+        if "tags" in header:
+            problems.append("«Novedades» es para todos los lectores: su cabecera no lleva «tags»")
+    elif audience in AUDIENCES and tags != [TABS[audience]]:
+        expected = f"«tags: [{TABS[audience]}]», la pestaña de su lector"
+        if "tags" not in header:
+            problems.append(f"falta el campo «tags» en la cabecera: {expected}")
+        else:
+            shown = f"[{', '.join(map(str, tags))}]" if isinstance(tags, list) else _shown(tags)
+            problems.append(f"«tags: {shown}» no vale; para «audience: {audience}» es {expected}")
     hidden = header.get("hide", [])
     if "hide" in header and not (isinstance(hidden, list) and hidden and all(h in HIDDEN for h in hidden)):
         problems.append(f"«hide» es una lista con {' o '.join(HIDDEN)}, o los dos")
@@ -132,20 +199,60 @@ def _check_page(path, text):
             first = word.group(0) if word else title.group(1) or title.group(2)
             if not INFINITIVE.fullmatch(first):
                 problems.append(f"el título de una tarea empieza por un infinitivo, y «{first}» no lo es")
+    return problems, (kind, text[match.end():])
+
+
+def _check_limits(path, page, kinds, allowed):
+    kind, body = page
+    problems = []
+    words = None if kind == "news" else len(WORD.findall(body))
+    if words is not None and words > MAX_WORDS and path not in allowed["words"]:
+        problems.append(f"tiene {words} palabras sin la cabecera; el tope es {MAX_WORDS} (GUIA-DE-ESTILO.md, "
+                        "«Extensión máxima»)")
+    if path in allowed["words"] and (words is None or words <= MAX_WORDS):
+        problems.append(f"ya cumple el tope de {MAX_WORDS} palabras: quítala de «words» en {LIMITS_FILE}")
+    tasks = len(_linked_tasks(path, body, kinds)) if kind in HOME_TYPES else None
+    if tasks is not None and tasks > MAX_TASKS and path not in allowed["tasks"]:
+        problems.append(f"la portada lista {tasks} tareas; lista ocho como mucho (GUIA-DE-ESTILO.md, «Tipos de página»)")
+    if path in allowed["tasks"] and (tasks is None or tasks <= MAX_TASKS):
+        problems.append(f"ya cumple el tope de {MAX_TASKS} tareas por portada: quítala de «tasks» en {LIMITS_FILE}")
     return problems
 
 
+def _linked_tasks(home, body, kinds):
+    """The distinct task pages of the folder of home, or of its subfolders, that its body links to."""
+    folder = posixpath.dirname(home)
+    tasks = set()
+    for match in LINK.finditer(FENCE.sub("", body)):
+        target = re.split(r"[#?]", next(group for group in match.groups() if group is not None), maxsplit=1)[0]
+        if not target.endswith(".md") or target.startswith("/") or "://" in target:
+            continue
+        linked = posixpath.normpath(posixpath.join(folder, target))
+        if (not folder or linked.startswith(folder + "/")) and kinds.get(linked) == "task":
+            tasks.add(linked)
+    return tasks
+
+
 def main(argv):
-    docs = argv[1] if len(argv) > 1 else "docs"
+    args = argv[1:]
+    limits = os.path.join(os.path.dirname(os.path.abspath(__file__)), "limits.yml")
+    if "--limits" in args:
+        at = args.index("--limits")
+        if at + 1 >= len(args):
+            print("falta la ruta tras --limits", file=sys.stderr)
+            return 2
+        limits = args[at + 1]
+        del args[at:at + 2]
+    docs = args[0] if args else "docs"
     try:
-        errors = check(docs)
-    except FileNotFoundError as e:
+        errors = check(docs, limits)
+    except (FileNotFoundError, ValueError) as e:
         print(e, file=sys.stderr)
         return 2
     for error in errors:
         print(f"{docs}/{error}")
     if errors:
-        print(f"{len(errors)} problema(s) en la cabecera de las páginas.", file=sys.stderr)
+        print(f"{len(errors)} problema(s) en las páginas.", file=sys.stderr)
         return 1
     return 0
 

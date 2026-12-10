@@ -1,0 +1,24 @@
+# Páginas que pasan hoy un tope de GUIA-DE-ESTILO.md, cada una con su motivo. tools/check_pages.py no las señala.
+# La lista solo encoge: una página que ya cumple su tope, o que ya no existe, es un error hasta que se quita de aquí.
+# Cada línea es «página: motivo», con la ruta del fichero dentro de docs/.
+
+# Más de 600 palabras sin la cabecera
+words:
+  admin/diffusion-portal/block-options.md: Pendiente de fundir o recortar
+  admin/diffusion-portal/carousel.md: Pendiente de fundir o recortar
+  admin/diffusion-portal/catalog-content.md: Pendiente de fundir o recortar
+  admin/diffusion-portal/choose-images.md: Pendiente de fundir o recortar
+  admin/diffusion-portal/image-zoom.md: Pendiente de fundir o recortar
+  admin/diffusion-portal/maintain-templates.md: Pendiente de fundir o recortar
+  admin/diffusion-portal/page-structure.md: Pendiente de fundir o recortar
+  admin/diffusion-portal/publish.md: Pendiente de fundir o recortar
+  admin/diffusion-portal/save-changes.md: Pendiente de fundir o recortar
+  admin/diffusion-portal/search-box.md: Pendiente de fundir o recortar
+  archivist/digitizations/regenerate-thumbnails.md: Pendiente de fundir o recortar
+  archivist/opac/publish-in-opac.md: Pendiente de fundir o recortar
+
+# Portadas que listan más de ocho tareas
+tasks:
+  admin/diffusion-portal/index.md: Pendiente de fundir sus tareas
+  admin/users/index.md: Pendiente de fundir sus tareas
+  operate/metrics/index.md: Pendiente de fundir sus tareas
