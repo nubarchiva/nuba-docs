@@ -132,6 +132,25 @@ class CheckPagesTest(unittest.TestCase):
         self.write("news/index.md", "---\ntype: news\nhide: [navigation, toc]\n---\n\n# Novedades\n")
         self.assertEqual([], self.errors())
 
+    def test_news_of_a_module_in_its_folder_passes(self):
+        self.write("news/diffusion-portal.md", "---\ntype: news\nhide: [navigation, toc]\n---\n\n# Novedades del portal\n")
+        self.assertEqual([], self.errors())
+
+    def test_news_entries_with_their_fixed_address_pass(self):
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n## 2.26.18 · 3 de diciembre de 2026 "
+                   "{ #2.26.18 }\n\n### Añadido\n\n- Algo.\n")
+        self.assertEqual([], self.errors())
+
+    def test_news_entry_without_its_fixed_address_fails(self):
+        # The changelog of each installation links to news/#2.26.18: an entry without it leaves that link dead.
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n## 2.26.18 · 3 de diciembre de 2026\n")
+        self.assert_one_error("news/index.md", "2.26.18", "{ #2.26.18 }")
+
+    def test_news_entry_with_the_address_of_another_version_fails(self):
+        self.write("news/diffusion-portal.md", "---\ntype: news\n---\n\n# Novedades\n\n## 1.1.6 · 3 de diciembre de "
+                   "2026 { #1.1.5 }\n")
+        self.assert_one_error("news/diffusion-portal.md", "1.1.6", "{ #1.1.6 }")
+
     def test_news_in_the_index_of_another_folder_fails(self):
         self.write("archivist/index.md", "---\ntype: news\n---\n\n# Novedades\n")
         self.assert_one_error("archivist/index.md", "portada")
