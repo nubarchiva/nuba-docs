@@ -120,7 +120,9 @@ nav:
       - Descargar páginas: user-guide/diffusion-portal/download-pages.md
       - Montar un carrusel: user-guide/diffusion-portal/carousel.md
       - Configurar la caja de búsqueda: user-guide/diffusion-portal/search-box.md
+      - Añadir filtros a la caja de búsqueda: user-guide/diffusion-portal/search-box-filters.md
       - Ampliar una imagen: user-guide/diffusion-portal/image-zoom.md
+      - Abrir la galería de una colección: user-guide/diffusion-portal/collection-gallery.md
       - Elegir imágenes: user-guide/diffusion-portal/choose-images.md
       - Poner un vídeo: user-guide/diffusion-portal/video.md
       - Empezar desde una plantilla: user-guide/diffusion-portal/templates.md

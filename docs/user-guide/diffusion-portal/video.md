@@ -1,21 +1,23 @@
 # Poner un vídeo
 
-El bloque **Vídeo** reproduce un vídeo dentro de la página. El vídeo puede estar en YouTube, en Vimeo o en los
-almacenes de tu institución.
+El bloque **Vídeo** pone en la página un vídeo de YouTube, de Vimeo o de los almacenes de tu institución.
 
 Pulsa **Añadir bloque** y elige **Vídeo** ([Antes de empezar](index.md#antes-de-empezar)). Llega con un vídeo de
-ejemplo de YouTube, con su título y su pie. Para poner el tuyo, elige en **Plataforma** dónde está publicado. Las
-opciones de abajo cambian según la plataforma.
+ejemplo de YouTube, con su título y su pie. Para poner el tuyo, elige en **De dónde sale** dónde está publicado. Las
+opciones de abajo cambian según lo elegido.
 
-![Los campos Plataforma, con los orígenes del vídeo, y Vídeo, que avisa «Es un dato obligatorio.» mientras está vacío.](../../assets/screenshots/es/diffusion-portal/video/platform.png){ width="394" }
+![Los campos De dónde sale, con los tres orígenes del vídeo, y Vídeo, que avisa «Es un dato obligatorio: sin él, el bloque no se ve en la página.» mientras está vacío.](../../assets/screenshots/es/diffusion-portal/video/platform.png){ width="394" }
 
 ## Un vídeo de YouTube
 
-Con **YouTube**, copia en **Código del vídeo** lo que sigue a «v=» en la dirección del vídeo. Para una lista de
-reproducción, copia en **Código de la lista de reproducción** lo que sigue a «list=». Hace falta uno de los dos códigos.
+Con **YouTube**, pega en **Dirección en YouTube** la dirección del vídeo o de la lista de reproducción tal como la ves
+en el navegador, por ejemplo `https://www.youtube.com/watch?v=XrlM27h8yqA`. Si es un vídeo dentro de una lista, la
+dirección lleva los dos, y el enlace a YouTube bajo el reproductor lo abre en su posición de la lista. Una dirección que
+no es de YouTube no se guarda, y el campo dice «Esta dirección no es de YouTube.».
 
-Con **Forma de mostrarlo**, en el grupo **Aspecto**, el vídeo se reproduce en la página o se muestra como una imagen
-que lo abre en YouTube al pulsarla. La imagen necesita el código del vídeo.
+Con **Cómo se ve**, el vídeo se reproduce en la página (**El reproductor en la página**) o se muestra como una imagen
+que lo abre en YouTube al pulsarla (**Una imagen que abre YouTube**). La imagen es la del vídeo: si la dirección es
+de una lista sin vídeo, la página muestra el reproductor de la lista.
 
 ## Un vídeo de Vimeo
 
@@ -26,7 +28,7 @@ Con **Vimeo**, copia la dirección del vídeo en **Dirección del vídeo en Vime
 
 Con **Un vídeo de la institución**, el campo **Vídeo** muestra el botón **Elegir vídeo…**. El diálogo **Elegir
 vídeo** tiene las pestañas **Digitalizaciones** e **Imágenes y vídeos del portal**. El vídeo ha de ser un MP4. Mientras
-el campo está vacío, avisa «Es un dato obligatorio.».
+el campo está vacío, avisa «Es un dato obligatorio: sin él, el bloque no se ve en la página.».
 
 ![El diálogo Elegir vídeo, con la pestaña Imágenes y vídeos del portal activa.](../../assets/screenshots/es/diffusion-portal/video/choose-video.png){ width="739" }
 
@@ -45,11 +47,12 @@ administra el portal que lo permita.», la instalación no admite vídeos MP4 en
 Si el vídeo no se reproduce, expórtalo de nuevo como MP4 (H.264) desde tu programa de vídeo. Si es largo, es preferible
 publicarlo en YouTube o Vimeo.
 
-## Reproducir al abrir la página y sin sonido
+## Al abrir la página
 
-En el grupo **Reproducción**, **Reproducir al abrir la página** hace que el vídeo empiece solo. La mayoría de los
-navegadores solo lo permiten con **Sin sonido** activada. Con YouTube, ambas opciones solo se aplican con
-**Reproductor en la página**.
+En el grupo **Al abrir la página**, **El vídeo** elige si **Espera a que el visitante lo reproduzca** o **Empieza
+solo**. Un vídeo que empieza solo va siempre sin sonido, porque los navegadores no dejan que un vídeo suene solo; el
+visitante puede activar el sonido. Cuando el vídeo espera al visitante, sale además **Sin sonido**, que hace que
+empiece sin sonido al reproducirlo. Con YouTube, estas opciones solo salen con **El reproductor en la página**.
 
 ## Comprobar el resultado
 
