@@ -16,7 +16,7 @@ cuentan como contenido de ejemplo al publicar
 
 3. Pulsa el nombre del grupo. Se despliega con sus opciones y la ayuda de cada una.
 
-    ![El grupo Enlace desplegado, con sus opciones.](../../assets/screenshots/es/diffusion-portal/block-options/group-open.png){ width="394" }
+    ![El grupo Enlace desplegado, con Al pulsar la imagen en Nada.](../../assets/screenshots/es/diffusion-portal/block-options/group-open.png){ width="394" }
 
 4. Para plegarlo, vuelve a pulsar su nombre.
 
@@ -49,7 +49,8 @@ El nombre del bloque y las pestañas se quedan arriba mientras bajas por las opc
 Algunas opciones solo valen si otra tiene un valor concreto, y su ayuda lo dice. Otras solo salen con ese valor. Por
 ejemplo, en un **Vídeo** de YouTube, el grupo **Al abrir la página** solo sale con **El reproductor en la página**
 elegido en **Cómo se ve**, del grupo **Aspecto**. **Sin cookies de YouTube hasta que se reproduzca** solo existe con
-YouTube; **El vídeo** y **Sin sonido** valen también con Vimeo y con un vídeo de la institución. En una **Imagen con
+YouTube; **El vídeo** vale también con Vimeo y con un vídeo de la institución, y **Sin sonido** sale solo con
+**Espera a que el visitante lo reproduzca** elegido en **El vídeo**. En una **Imagen con
 pie**, **Página** y sus dos casillas solo salen con **Ir a una página** elegido en **Al pulsar la imagen**.
 
 El panel del bloque **Vídeo** muestra solo las opciones de lo elegido en **De dónde sale**: al pasar de YouTube a
