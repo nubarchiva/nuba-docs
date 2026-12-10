@@ -12,13 +12,13 @@ existe.
 | `develop` | Las páginas de los cambios ya integrados en el producto, aunque aún no estén en una versión | No |
 | `main` | Las páginas de lo que ya contiene una versión etiquetada | Sí, en cada push |
 
-1. La página nueva o modificada entra en `develop` junto con el cambio de la aplicación que describe.
+1. La página nueva o modificada entra en `develop`.
 2. Cuando existe la versión etiquetada que contiene ese cambio, la página pasa de `develop` a `main`.
 3. Cada push a `main` construye el sitio y lo despliega en GitHub Pages.
 
-Las dos ramas se construyen en modo estricto en cada push y en cada pull request: un enlace roto, una página que
-falta en la navegación o una cabecera de página que no sigue la [guía de estilo](GUIA-DE-ESTILO.md#la-cabecera-de-la-página)
-hacen fallar la construcción.
+Las dos ramas se construyen en modo estricto en cada push y en cada pull request. Hacen fallar la construcción un
+enlace roto, una página que falta en la navegación o una cabecera que no sigue la
+[guía de estilo](GUIA-DE-ESTILO.md#la-cabecera-de-la-página).
 
 ## Cómo se escribe una página
 

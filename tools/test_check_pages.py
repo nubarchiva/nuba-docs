@@ -80,7 +80,7 @@ class CheckPagesTest(unittest.TestCase):
 
     def test_unknown_type_fails(self):
         self.write("user-guide/publish.md", TASK.replace("type: task", "type: howto"))
-        self.assert_one_error("user-guide/publish.md", "howto", "task, concept, reference, area")
+        self.assert_one_error("user-guide/publish.md", "howto", "task, concept, reference, area, audience, news")
 
     def test_malformed_since_fails(self):
         self.write("user-guide/publish.md", TASK.replace("type: task", "type: task\nsince: v2.26"))
@@ -121,6 +121,48 @@ class CheckPagesTest(unittest.TestCase):
         self.assertEqual(2, len(errors), errors)
         self.assertTrue(errors[0].startswith("user-guide/a.md:"))
         self.assertTrue(errors[1].startswith("user-guide/b.md:"))
+
+    def test_audience_home_and_news_pass(self):
+        self.write("archivist/index.md", "---\naudience: archivist\ntype: audience\n---\n\n# Trabajar en el archivo\n")
+        self.write("news.md", "---\ntype: news\n---\n\n# Novedades\n")
+        self.assertEqual([], self.errors())
+
+    def test_news_with_an_audience_fails(self):
+        self.write("news.md", "---\naudience: archivist\ntype: news\n---\n\n# Novedades\n")
+        self.assert_one_error("news.md", "audience")
+
+    def test_audience_home_outside_index_fails(self):
+        self.write("archivist.md", "---\naudience: archivist\ntype: audience\n---\n\n# Trabajar en el archivo\n")
+        self.assert_one_error("archivist.md", "index.md")
+
+    def test_repeated_field_fails(self):
+        self.write("user-guide/publish.md", TASK.replace("type: task", "type: task\naudience: visitor"))
+        self.assert_one_error("user-guide/publish.md", "audience", "dos veces")
+
+    def test_empty_field_reports_it_empty(self):
+        self.write("user-guide/publish.md", TASK.replace("type: task", "type:"))
+        errors = self.errors()
+        self.assertEqual(1, len(errors), errors)
+        self.assertNotIn("None", errors[0])
+
+    def test_header_with_trailing_spaces_bom_and_dots_passes(self):
+        self.write("user-guide/publish.md", "\ufeff---  \naudience: archivist\ntype: task\n...\n\n# Publicar\n")
+        self.assertEqual([], self.errors())
+
+    def test_task_titles_with_pronouns_accents_and_punctuation_pass(self):
+        for title in ("Darme de alta", "Ponerte al día", "Enviárselo al OPAC", "Publicar: lo básico", "Ir al catálogo"):
+            with self.subTest(title=title):
+                self.write("user-guide/publish.md", TASK.replace("Publicar una descripción", title))
+                self.assertEqual([], self.errors())
+
+    def test_heading_inside_a_code_block_is_not_the_title(self):
+        self.write("user-guide/publish.md", "---\naudience: archivist\ntype: task\n---\n\n"
+                   "Publicación\n===\n\n```\n# Instalar\n```\n")
+        self.assert_one_error("user-guide/publish.md", "título")
+
+    def test_missing_docs_folder_fails(self):
+        with self.assertRaises(FileNotFoundError):
+            check(os.path.join(self.docs, "missing"))
 
 
 if __name__ == "__main__":
