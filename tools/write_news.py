@@ -31,6 +31,12 @@ SUBSECTION = re.compile(r"^### .*?(?=^### |\Z)", re.MULTILINE | re.DOTALL)
 # Left out of a public page that comes out with the version, before the installations have it: the faults not yet
 # corrected and the security corrections.
 LEFT_OUT = ("Defectos conocidos", "Seguridad")
+# An item of a subsection: a line that starts with «- » and the indented lines that follow it.
+ITEM = re.compile(r"^- .*?(?=^\S|\Z)", re.MULTILINE | re.DOTALL)
+# Items left out because they are about working with several institutions, which the guide does not cover
+# (GUIA-DE-ESTILO.md, «Dónde va cada página»).
+# An installation «sin instituciones» is one institution, and an entry about it stays.
+SEVERAL_INSTITUTIONS = re.compile(r"varias instituciones|con instituciones|multi-?tenan|tenant", re.IGNORECASE)
 ENTRY = re.compile(r"^## (\d+\.\d+\.\d+) · ", re.MULTILINE)
 KEY = r"\b[A-Z][A-Z0-9]+-\d+\b"
 LOOKS_LIKE_KEY = re.compile(KEY)
@@ -58,18 +64,36 @@ def strip_keys(text):
     return TRAILING_KEYS.sub(strip, text)
 
 
+def _section(changelog, version):
+    release = next((m for m in RELEASE.finditer(changelog) if m.group(1) == version), None)
+    if not release:
+        raise NewsError(f"La versión {version} no está en el changelog: falta su apartado «## {version} - AAAA-MM-DD».")
+    end = SECTION_END.search(changelog, release.end())
+    return release, changelog[release.end():end.start() if end else len(changelog)]
+
+
+def institution_items(changelog, version):
+    """The first line of each item of the version left out because it is about several institutions, so that whoever
+    publishes it can write by hand, without that part, one that serves every installation."""
+    return [item.group(0).splitlines()[0][2:].strip() for item in ITEM.finditer(_section(changelog, version)[1])
+            if SEVERAL_INSTITUTIONS.search(item.group(0))]
+
+
+def _without_institutions(subsection):
+    """The subsection without the items about working with several institutions."""
+    return ITEM.sub(lambda item: "" if SEVERAL_INSTITUTIONS.search(item.group(0)) else item.group(0), subsection)
+
+
 def news_entry(changelog, version):
     """Returns the entry of version for the news page, from the text of the changelog.
 
     Raises NewsError if the version is not in the changelog or if something that looks like an issue key is left.
     """
-    release = next((m for m in RELEASE.finditer(changelog) if m.group(1) == version), None)
-    if not release:
-        raise NewsError(f"La versión {version} no está en el changelog: falta su apartado «## {version} - AAAA-MM-DD».")
-    end = SECTION_END.search(changelog, release.end())
-    section = changelog[release.end():end.start() if end else len(changelog)]
+    release, section = _section(changelog, version)
     subsections = list(SUBSECTION.finditer(section))
-    kept = [m.group(0) for m in subsections if m.group(0).splitlines()[0][len("### "):].strip() not in LEFT_OUT]
+    kept = [_without_institutions(m.group(0)) for m in subsections
+            if m.group(0).splitlines()[0][len("### "):].strip() not in LEFT_OUT]
+    kept = [text for text in kept if ITEM.search(text)]
     intro = section[:subsections[0].start()] if subsections else section
     body = strip_keys(intro + "".join(kept)).strip("\n")
     for line in body.splitlines():
@@ -139,6 +163,13 @@ def main(argv):
         return 2
     if written:
         print(f"Escrita en {page} la entrada de la versión {version}.")
+        with open(options["--changelog"], encoding="utf-8") as f:
+            left_out = institution_items(f.read(), version)
+        if left_out:
+            print(f"Fuera, por hablar de varias instituciones ({len(left_out)}). Si alguna sirve a todas las "
+                  "instalaciones, se escribe a mano sin esa parte:")
+            for line in left_out:
+                print(f"  - {line}")
     else:
         print(f"{page} ya tiene la entrada de la versión {version}; no se toca.")
     return 0

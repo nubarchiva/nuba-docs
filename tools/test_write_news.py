@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 
-from write_news import NewsError, main, news_entry, strip_keys, write_news
+from write_news import NewsError, institution_items, main, news_entry, strip_keys, write_news
 
 CHANGELOG = """# Novedades de nubarchiva
 
@@ -95,6 +95,24 @@ class NewsEntryTest(unittest.TestCase):
     def test_last_version_of_the_changelog_ends_at_the_end(self):
         self.assertEqual("## 2.26.17 · 22 de noviembre de 2026\n\n### Añadido\n\n- Lo de la anterior.\n",
                          news_entry(CHANGELOG, "2.26.17"))
+
+    def test_items_about_several_institutions_are_left_out(self):
+        changelog = CHANGELOG.replace("### Corregido\n\n", "### Corregido\n\n- Con varias instituciones, cada una\n"
+                                      "  ve las suyas. ABC-1\n- En una instalación con `multi-tenancy.web`, algo. "
+                                      "ABC-2\n")
+        changelog = changelog.replace("## 2.26.17 - 2026-11-22\n", "### Cambiado\n\n- Con instituciones, lo ve. ABC-3"
+                                      "\n\n### Eliminado\n\n- En una instalación sin instituciones, se va. ABC-4\n\n"
+                                      "## 2.26.17 - 2026-11-22\n")
+        entry = news_entry(changelog, "2.26.18")
+        self.assertNotIn("varias instituciones", entry)
+        self.assertNotIn("Con instituciones", entry)
+        self.assertIn("- En una instalación sin instituciones, se va.\n", entry)   # one institution: it stays
+        self.assertEqual(institution_items(changelog, "2.26.18"),
+                         ["Con varias instituciones, cada una", "En una instalación con `multi-tenancy.web`, algo. ABC-2",
+                          "Con instituciones, lo ve. ABC-3"])
+        self.assertNotIn("multi-tenancy", entry)
+        self.assertNotIn("### Cambiado", entry)   # a subsection left empty goes too
+        self.assertIn("### Corregido\n\n- Un vídeo MP4 en UTF-8 ya no falla.\n", entry)
 
     def test_known_defects_and_security_are_left_out(self):
         # The page is public and comes out with the version, before the installations have it.

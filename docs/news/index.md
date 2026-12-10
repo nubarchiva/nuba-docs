@@ -14,12 +14,10 @@ Lo que cambia en cada versión de nubarchiva para quien la usa, de la más recie
 ### Añadido
 
 - En la ficha de una descripción, quien puede editarla ve si la encuentra quien visita el catálogo público sin
-  identificarse y, donde la instalación tiene abierto su repositorio OAI-PMH, si la ofrece en él. Se nota en las
-  instalaciones con catálogo público; lo de OAI, en las de varias instituciones con OAI activado.
+  identificarse. Se nota en las instalaciones con catálogo público.
 - «Regenerar miniaturas» genera las miniaturas que faltan de las digitalizaciones, también las de los PDF subidos antes
   de que tuvieran miniatura, sin cambiar las que existen ni las puestas a mano. Se lanza desde el gestor de
-  digitalizaciones y, con instituciones, también desde Administración, para varias a la vez. Hace falta que el almacén
-  admita escritura.
+  digitalizaciones. Hace falta que el almacén admita escritura.
 - Al terminar, «Regenerar miniaturas» muestra los ficheros de los que no ha podido generar la miniatura, con su carpeta,
   el problema y qué hacer, y deja descargar la lista en un CSV. En él, una celda que empieza por «=», «+», «-» o «@»
   lleva un apóstrofo delante para que no se tome por una fórmula.
@@ -105,9 +103,6 @@ Lo que cambia en cada versión de nubarchiva para quien la usa, de la más recie
 - La subida de un PDF o un vídeo MP4 espera su miniatura tres segundos como mucho, salvo que haya cien pendientes. Si
   tarda más, el fichero se ve con el icono de su tipo, y el gestor de digitalizaciones avisa y muestra la miniatura en
   cuanto está. Pasados diez minutos, hay que volver a abrir la carpeta.
-- En una instalación con `multi-tenancy.web`, el canal público del catálogo solo se abre si la variable de configuración
-  `opac.namespace.enabled` vale `true`; tener el módulo ya no lo abre. Se nota en las instalaciones que lo tenían
-  abierto: hay que activarla antes de actualizar, o el catálogo público queda cerrado.
 - «Crear descripciones» en una remisión importa la hoja como Importación desde hoja de cálculo: aplica los valores
   comunes de «Configuración» y, al repetirla, las descripciones que ya existen conservan su formulario, nivel, archivo,
   superior, estado y visibilidad.
