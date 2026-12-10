@@ -23,7 +23,7 @@ pie de la imagen: cambia el del ejemplo por el tuyo o déjalo vacío, y la image
 dirección a la que lleva la imagen al pulsarla. La imagen es obligatoria: sin ella, el elemento se guarda, pero queda
 marcado como dato que falta ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
 
-![El elemento guardado, con su título y su miniatura.](../../assets/screenshots/es/diffusion-portal/carousel/items-list.png){ width="395" }
+![El elemento guardado, con su título y su miniatura.](../../assets/screenshots/es/diffusion-portal/carousel/items-list.png){ width="394" }
 
 Para añadir otra imagen, pulsa **Añadir imagen**. En la lista, una imagen sin título se llama «Imagen sin título» y,
 desde la segunda, lleva su número entre las que no tienen título: «Imagen sin título 2». Con **Subir** y **Bajar**

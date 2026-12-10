@@ -16,7 +16,7 @@ cuentan como contenido de ejemplo al publicar
 
 3. Pulsa el nombre del grupo. Se despliega con sus opciones y la ayuda de cada una.
 
-    ![El grupo Enlace desplegado, con sus opciones.](../../assets/screenshots/es/diffusion-portal/block-options/group-open.png){ width="395" }
+    ![El grupo Enlace desplegado, con Al pulsar la imagen en Nada.](../../assets/screenshots/es/diffusion-portal/block-options/group-open.png){ width="394" }
 
 4. Para plegarlo, vuelve a pulsar su nombre.
 
@@ -32,28 +32,29 @@ El nombre del bloque y las pestañas se quedan arriba mientras bajas por las opc
 
 | Bloque | Arriba | Grupos plegados | Pestaña **Elementos** |
 |---|---|---|---|
-| **Caja de búsqueda** | **Título**, **Subtítulo**, **Imagen de fondo** | **Textos**, **Búsqueda avanzada**, **Comportamiento**, **Filtros**, **Aspecto**, **Colocación**, **Resultados**, **Otros ajustes** | No |
-| **Imagen con pie** | **Imagen**, **Título**, **Pie de foto**, **Enlace** | **Imagen**, **Textos**, **Enlace**, **Otros ajustes** | No |
+| **Caja de búsqueda** | **Título**, **Subtítulo**, **Imagen de fondo** | **Textos**, **Fondo**, **Filtros**, **Búsqueda avanzada**, **Colocación**, **Al buscar**, **Otros ajustes** | No |
+| **Imagen con pie** | **Imagen**, **Título**, **Pie de foto** | **Imagen**, **Textos**, **Enlace**, **Otros ajustes** | No |
 | **Texto enriquecido** | **Texto**, **Título** | **Otros ajustes** | No |
 | **Carrusel de cabecera** | **Título** | **Paso de las imágenes**, **Controles**, **Otros ajustes** | Sí |
-| **Fondos y colecciones** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Al pulsar una colección**, **Imágenes ampliadas**, **Otros ajustes** | Sí |
+| **Fondos y colecciones** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Cómo se ve la galería**, **Otros ajustes** | Sí |
 | **Galería ajustada** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Imágenes y enlaces**, **Otros ajustes** | Sí |
 | **Tira de imágenes de cabecera** | **Título** | **Aspecto**, **Controles**, **Paso de las imágenes**, **Otros ajustes** | Sí |
 | **Carrusel de varias imágenes** | **Título** | **Disposición**, **Controles**, **Paso de las imágenes**, **Transición**, **Otros ajustes** | Sí |
 | **Cuadrícula de imágenes** | **Título** | **General**, **Imágenes por fila**, **Qué se muestra**, **Otros ajustes** | Sí |
 | **Mosaico de fotos** | **Título** | **Columnas**, **Qué se muestra**, **Otros ajustes** | Sí |
-| **Vídeo** | Con YouTube: **Plataforma**, **Código del vídeo**, **Código de la lista de reproducción**, **Título**, **Pie del vídeo**. Con Vimeo: **Plataforma**, **Dirección del vídeo en Vimeo**, **Título**, **Pie del vídeo**. Con un vídeo de la institución: **Plataforma**, **Vídeo**, **Título**, **Pie del vídeo** | Con YouTube: **Vídeo**, **Textos**, **Aspecto**, **Reproducción**, **Otros ajustes**. Con Vimeo o un vídeo de la institución: **Aspecto**, **Reproducción**, **Otros ajustes** | No |
+| **Vídeo** | **De dónde sale**, **Título**, **Pie del vídeo** y, según lo elegido, **Dirección en YouTube**, **Dirección del vídeo en Vimeo** o **Vídeo** | Con YouTube: **Textos**, **Aspecto**, **Al abrir la página**, **Otros ajustes**. Con Vimeo o un vídeo de la institución: **Aspecto**, **Al abrir la página**, **Otros ajustes** | No |
 
 ## Opciones que dependen de otra
 
 Algunas opciones solo valen si otra tiene un valor concreto, y su ayuda lo dice. Otras solo salen con ese valor. Por
-ejemplo, en un **Vídeo** de YouTube, **Reproducir al abrir la página**, **Sin sonido** y **Privacidad reforzada**, del
-grupo **Reproducción**, solo salen con **Reproductor en la página** elegido en **Forma de mostrarlo**, del grupo
-**Aspecto**. **Privacidad reforzada** solo existe con YouTube; las otras dos valen también con Vimeo y con un vídeo de
-la institución.
+ejemplo, en un **Vídeo** de YouTube, el grupo **Al abrir la página** solo sale con **El reproductor en la página**
+elegido en **Cómo se ve**, del grupo **Aspecto**. **Sin cookies de YouTube hasta que se reproduzca** solo existe con
+YouTube; **El vídeo** vale también con Vimeo y con un vídeo de la institución, y **Sin sonido** sale solo con
+**Espera a que el visitante lo reproduzca** elegido en **El vídeo**. En una **Imagen con
+pie**, **Página** y sus dos casillas solo salen con **Ir a una página** elegido en **Al pulsar la imagen**.
 
-El panel del bloque **Vídeo** muestra solo las opciones de la plataforma elegida en **Plataforma**: al pasar de YouTube
-a Vimeo, las opciones de YouTube desaparecen del panel ([Poner un vídeo](video.md)).
+El panel del bloque **Vídeo** muestra solo las opciones de lo elegido en **De dónde sale**: al pasar de YouTube a
+Vimeo, las opciones de YouTube desaparecen del panel ([Poner un vídeo](video.md)).
 
 ## Saber qué opciones has cambiado
 
@@ -62,7 +63,7 @@ La cabecera de cada grupo dice qué opciones suyas tienen un valor distinto del 
 - Con hasta tres opciones cambiadas, las nombra. Por ejemplo: «Con cambios: Tiempo entre imágenes (milisegundos),
   Detener al pasar el ratón».
 
-    ![Cabecera de un grupo con una opción cambiada: «Con cambios:» y su nombre.](../../assets/screenshots/es/diffusion-portal/block-options/changes-header.png){ width="395" }
+    ![Cabecera de un grupo con una opción cambiada: «Con cambios:» y su nombre.](../../assets/screenshots/es/diffusion-portal/block-options/changes-header.png){ width="394" }
 
 - Con más de tres, dice cuántas son, por ejemplo «Con 4 cambios». Para ver sus nombres, deja el ratón sobre ese
   texto.
