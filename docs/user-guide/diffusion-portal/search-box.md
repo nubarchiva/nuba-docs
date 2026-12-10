@@ -54,7 +54,10 @@ Para añadir un filtro:
 Cada filtro es una tarjeta con su texto y lo que limita, como «Lugar». Salen en la caja en el orden de sus tarjetas,
 que cambias con **Subir** y **Bajar**. Estos botones y **Quitar** salen al pasar el ratón por la tarjeta.
 
-Un filtro sin **Texto que ve el visitante** se guarda, pero no se muestra en la caja. Su tarjeta dice «Falta: Texto que
-ve el visitante» y **Publicar** te lo recuerda ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
+Un filtro sin **Texto que ve el visitante** se guarda, pero no se muestra en la caja. Uno que busca por algo y no
+tiene **Valor** no limita la búsqueda. Su tarjeta dice qué le falta y qué pasa sin ello, por ejemplo «Falta: Valor.
+Sin este dato, el filtro no limita la búsqueda.», y **Publicar** te lo recuerda
+([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)). Con **Sin filtros**, los filtros se conservan y
+vuelven si eliges otra forma.
 
 Para comprobarlo, pulsa **Vista previa**, elige un filtro y busca. Después, vuelve al editor y pulsa **Publicar**.
