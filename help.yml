@@ -1,0 +1,15 @@
+# Qué página atiende cada identificador de ayuda. La aplicación pide la ayuda de una pantalla en
+# help/<identificador>/, y la construcción escribe allí un salto a su página (tools/write_help.py).
+#
+# El identificador es el de la pantalla, no el de la página: un área (users) o un área y una pantalla separadas por
+# un punto (users.create), en minúsculas y con guiones. Cada área tiene su línea, y a ella lleva un identificador del
+# área que este mapa no conoce. Las rutas son las de los ficheros dentro de docs/.
+#
+# Un identificador no se quita: las versiones instaladas de la aplicación lo siguen pidiendo. Si su pantalla
+# desaparece, su línea lleva a la página que mejor la sustituye.
+
+# Administración: Usuarios y auditoría
+users: admin/users/index.md
+users.list: admin/users/find-user.md
+users.create: admin/users/create-user.md
+users.edit: admin/users/give-user-access.md

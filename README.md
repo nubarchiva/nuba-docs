@@ -41,7 +41,7 @@ sitio en <http://127.0.0.1:8000>, en modo estricto. Para comprobar la construcci
 ```bash
 source venv/bin/activate
 python -m unittest discover -s tools
-tools/build_site.sh site                # el sitio, con sus saltos de redirección
+tools/build_site.sh site                # el sitio, con sus saltos de redirección y de ayuda
 tools/build_site.sh --preview site/preview   # la vista previa
 ```
 
@@ -60,6 +60,7 @@ nuba-docs/
 ├── mkdocs.yml                 Configuración del sitio y navegación
 ├── mkdocs-preview.yml         Lo que cambia en la vista previa de develop
 ├── redirects.yml              Adónde lleva cada dirección que ya no tiene página
+├── help.yml                   Qué página atiende cada identificador de ayuda que pide la aplicación
 ├── requirements.txt           Versiones exactas de las dependencias
 ├── serve.sh                   Previsualización local
 ├── tools/                     Construcción del sitio y comprobación de páginas y direcciones, con sus pruebas

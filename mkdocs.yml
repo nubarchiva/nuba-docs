@@ -156,3 +156,7 @@ extra:
 # Extra CSS
 extra_css:
   - assets/stylesheets/extra.css
+
+# La página de «no encontrada» lleva un identificador de ayuda que help.yml no conoce a la página de su área
+extra_javascript:
+  - assets/javascripts/help-fallback.js

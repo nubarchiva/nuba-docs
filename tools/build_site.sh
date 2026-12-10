@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Construye el sitio en <out>: comprueba las páginas, construye con MkDocs en modo estricto, escribe los saltos de
-# redirects.yml y comprueba que el sitio responde a todas las direcciones publicadas.
+# redirects.yml, la página de cada identificador de ayuda de help.yml y comprueba que el sitio responde a todas
+# las direcciones publicadas.
 #
 #     tools/build_site.sh [--preview] <out>
 #
@@ -25,4 +26,5 @@ cd "$(dirname "$0")/.."
 python3 tools/check_pages.py
 mkdocs build --strict --config-file "$config" --site-dir "$out"
 python3 tools/write_redirects.py "$out"
+python3 tools/write_help.py "$out"
 python3 tools/check_site.py "$out"

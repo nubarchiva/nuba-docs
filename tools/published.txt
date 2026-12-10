@@ -1,5 +1,5 @@
 # Direcciones que alguien puede tener guardadas o enlazadas: las del sitio publicado y las que enlaza la aplicación.
-# Cada una tiene que responder en el sitio construido, con su página o con un salto de redirects.yml.
+# Cada una tiene que responder en el sitio construido, con su página o con un salto de redirects.yml o de help.yml.
 # Al publicar una versión se añaden las direcciones nuevas de main. Ninguna se quita.
 
 # Sitio publicado (sitemap.xml de main, 10-12-2026)
@@ -43,3 +43,9 @@ user-guide/metrics/stop-measurement/
 # Enlaces de «Ayuda» de la aplicación (UserGuide.page de ks-nuba en develop, 10-12-2026)
 user-guide/create-user/
 user-guide/give-user-access/
+
+# Ayuda de la aplicación por identificador (help.yml)
+help/users/
+help/users.list/
+help/users.create/
+help/users.edit/

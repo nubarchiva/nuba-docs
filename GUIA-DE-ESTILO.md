@@ -83,6 +83,10 @@ Una dirección publicada no se rompe nunca. La página que se mueve, se funde o 
 `redirects.yml`: la página antigua y la que la sustituye, o la portada que la recoge. La construcción escribe un salto
 por cada línea y comprueba que cada dirección de `tools/published.txt` responde.
 
+El botón «Ayuda» de la aplicación pide la ayuda de su pantalla por un identificador, y `help.yml` dice qué página
+la atiende. Si esa página se mueve, se funde o se retira, su línea de `help.yml` pasa a la que la sustituye; el
+identificador no se quita nunca.
+
 ## Extensión máxima: 600 palabras
 
 Una página tiene como mucho 600 palabras, sin contar la cabecera. Si no cabe, es que explica más de una tarea o lo que
@@ -269,4 +273,5 @@ espera de fundirse; la lista solo mengua. La construcción del sitio falla si en
 12. Ejemplos con los datos de Oscaria, sin relato, e imágenes de dominio público o CC0 con su procedencia registrada.
 13. La cabecera dice el público, su etiqueta y el tipo, `python3 tools/check_pages.py` no encuentra nada y la página
     está en la carpeta de su área y en `nav` de `mkdocs.yml`.
-14. Si la página se mueve, se funde o se retira, deja su línea en `redirects.yml`.
+14. Si la página se mueve, se funde o se retira, deja su línea en `redirects.yml` y pone al día las suyas de
+    `help.yml`.
