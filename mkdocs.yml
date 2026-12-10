@@ -18,13 +18,13 @@ copyright: >-
 theme:
   name: material
   language: es
+  # Navegación por lector: una pestaña por lector y, en la barra lateral, solo las áreas de la pestaña abierta
   features:
     - navigation.tabs
     - navigation.tabs.sticky
-    - navigation.sections
-    - navigation.expand
+    - navigation.indexes
+    - navigation.path
     - navigation.top
-    - navigation.footer
     - search.suggest
     - search.highlight
     - search.share
@@ -42,6 +42,8 @@ theme:
 plugins:
   - search:
       lang: es
+  # La etiqueta de cada página dice de qué lector es, arriba de la página y en los resultados de la búsqueda
+  - tags
   - minify:
       minify_html: true
 
@@ -82,59 +84,67 @@ markdown_extensions:
 # Navigation
 nav:
   - Inicio: index.md
-  - Publicar en el OPAC: user-guide/publish-in-opac.md
-  - Preparar vídeos y audios: user-guide/prepare-video-and-audio-for-opac.md
-  - Regenerar las miniaturas:
-      - user-guide/regenerate-thumbnails.md
-      - Regenerar desde el gestor: user-guide/regenerate-thumbnails-from-manager.md
-      - Detener y seguir después: user-guide/stop-thumbnail-regeneration.md
-      - Ver los ficheros sin miniatura nueva: user-guide/thumbnail-regeneration-report.md
-  - Regenerar la miniatura de un fichero: user-guide/regenerate-file-thumbnail.md
-  - Cambiar la miniatura de un fichero: user-guide/change-file-thumbnail.md
-  - Ver una carpeta con algo que no se puede abrir: user-guide/unreadable-folder-entries.md
-  - Encontrar una opción de Administración: user-guide/find-admin-option.md
-  - Usuarios:
-      - Encontrar un usuario: user-guide/find-user.md
-      - Encontrar las cuentas que no se usan: user-guide/find-unused-accounts.md
-      - Crear un usuario: user-guide/create-user.md
-      - Dar acceso a varios archivos: user-guide/give-user-access.md
-      - Desactivar un usuario: user-guide/deactivate-user.md
-      - Eliminar un usuario: user-guide/delete-user.md
-      - Encontrar una institución: user-guide/find-institution.md
-      - Dar acceso a una institución: user-guide/give-institution-access.md
-      - Dar un rol de «Otros roles»: user-guide/other-roles.md
-      - Cambiar mi contraseña: user-guide/change-my-password.md
-      - Asignar una contraseña temporal: user-guide/assign-temporary-password.md
-      - Exigir un cambio de contraseña: user-guide/require-password-change.md
-      - Desbloquear una cuenta: user-guide/unlock-account.md
-  - Portal de difusión:
-      - user-guide/diffusion-portal/index.md
-      - Seleccionar un bloque: user-guide/diffusion-portal/select-block.md
-      - Organizar secciones, filas y columnas: user-guide/diffusion-portal/page-structure.md
-      - Ver las demás opciones: user-guide/diffusion-portal/block-options.md
-      - Guardar los cambios: user-guide/diffusion-portal/save-changes.md
-      - Publicar una página: user-guide/diffusion-portal/publish.md
-      - Importar una página: user-guide/diffusion-portal/import-page.md
-      - Descargar páginas: user-guide/diffusion-portal/download-pages.md
-      - Montar un carrusel: user-guide/diffusion-portal/carousel.md
-      - Configurar la caja de búsqueda: user-guide/diffusion-portal/search-box.md
-      - Ampliar una imagen: user-guide/diffusion-portal/image-zoom.md
-      - Elegir imágenes: user-guide/diffusion-portal/choose-images.md
-      - Poner un vídeo: user-guide/diffusion-portal/video.md
-      - Empezar desde una plantilla: user-guide/diffusion-portal/templates.md
-      - Mantener las plantillas: user-guide/diffusion-portal/maintain-templates.md
-      - Elegir contenido del catálogo: user-guide/diffusion-portal/catalog-content.md
-  - Métricas:
-      - user-guide/metrics/index.md
-      - Comprobar si cada nodo mide: user-guide/metrics/node-status.md
-      - Detener y reanudar la medición: user-guide/metrics/stop-measurement.md
-      - Ver qué política rige: user-guide/metrics/read-policy.md
-      - Cambiar la política: user-guide/metrics/change-policy.md
-      - Encontrar una medida: user-guide/metrics/find-measure.md
-      - Ver la historia: user-guide/metrics/read-history.md
-      - Saber por qué falta un periodo: user-guide/metrics/read-gap.md
-      - Leer la gráfica: user-guide/metrics/read-chart.md
-      - Descargar los datos: user-guide/metrics/download-csv.md
+  - Trabajar en el archivo:
+      - archivist/index.md
+      - Digitalizaciones:
+          - archivist/digitizations/index.md
+          - Regenerar la miniatura de un fichero: archivist/digitizations/regenerate-file-thumbnail.md
+          - Cambiar la miniatura de un fichero: archivist/digitizations/change-file-thumbnail.md
+          - Regenerar las miniaturas: archivist/digitizations/regenerate-thumbnails.md
+          - Regenerar desde el gestor: archivist/digitizations/regenerate-thumbnails-from-manager.md
+          - Detener y seguir después: archivist/digitizations/stop-thumbnail-regeneration.md
+          - Ver los ficheros sin miniatura nueva: archivist/digitizations/thumbnail-regeneration-report.md
+      - Publicación en el OPAC:
+          - archivist/opac/index.md
+          - Publicar una descripción: archivist/opac/publish-in-opac.md
+          - Preparar vídeos y audios: archivist/opac/prepare-video-and-audio-for-opac.md
+      - Mi perfil:
+          - archivist/profile/index.md
+          - Cambiar mi contraseña: archivist/profile/change-my-password.md
+  - Administrar:
+      - admin/index.md
+      - Usuarios y auditoría:
+          - admin/users/index.md
+          - Encontrar un usuario: admin/users/find-user.md
+          - Encontrar las cuentas que no se usan: admin/users/find-unused-accounts.md
+          - Crear un usuario: admin/users/create-user.md
+          - Dar acceso a varios archivos: admin/users/give-user-access.md
+          - Dar un rol de «Otros roles»: admin/users/other-roles.md
+          - Desactivar un usuario: admin/users/deactivate-user.md
+          - Eliminar un usuario: admin/users/delete-user.md
+          - Asignar una contraseña temporal: admin/users/assign-temporary-password.md
+          - Exigir un cambio de contraseña: admin/users/require-password-change.md
+          - Desbloquear una cuenta: admin/users/unlock-account.md
+      - Portal de difusión:
+          - admin/diffusion-portal/index.md
+          - Seleccionar un bloque: admin/diffusion-portal/select-block.md
+          - Organizar secciones, filas y columnas: admin/diffusion-portal/page-structure.md
+          - Ver las demás opciones: admin/diffusion-portal/block-options.md
+          - Guardar los cambios: admin/diffusion-portal/save-changes.md
+          - Publicar una página: admin/diffusion-portal/publish.md
+          - Importar una página: admin/diffusion-portal/import-page.md
+          - Descargar páginas: admin/diffusion-portal/download-pages.md
+          - Montar un carrusel: admin/diffusion-portal/carousel.md
+          - Configurar la caja de búsqueda: admin/diffusion-portal/search-box.md
+          - Ampliar una imagen: admin/diffusion-portal/image-zoom.md
+          - Elegir imágenes: admin/diffusion-portal/choose-images.md
+          - Poner un vídeo: admin/diffusion-portal/video.md
+          - Empezar desde una plantilla: admin/diffusion-portal/templates.md
+          - Mantener las plantillas: admin/diffusion-portal/maintain-templates.md
+          - Elegir contenido del catálogo: admin/diffusion-portal/catalog-content.md
+  - Mantener la instalación:
+      - operate/index.md
+      - Métricas:
+          - operate/metrics/index.md
+          - Comprobar si cada nodo mide: operate/metrics/node-status.md
+          - Detener y reanudar la medición: operate/metrics/stop-measurement.md
+          - Ver qué política rige: operate/metrics/read-policy.md
+          - Cambiar la política: operate/metrics/change-policy.md
+          - Encontrar una medida: operate/metrics/find-measure.md
+          - Ver la historia: operate/metrics/read-history.md
+          - Saber por qué falta un periodo: operate/metrics/read-gap.md
+          - Leer la gráfica: operate/metrics/read-chart.md
+          - Descargar los datos: operate/metrics/download-csv.md
 
 # Extra
 extra:
