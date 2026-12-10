@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Encontrar una institución
 
 En la lista de instituciones encuentras una institución por su nombre o su código, ves cuántos usuarios acceden a ella

@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Desactivar un usuario
 
 Al desactivar un usuario, deja de poder entrar en la aplicación, pero conserva sus archivos y sus roles. Cuando lo

@@ -1,3 +1,8 @@
+---
+audience: archivist
+type: task
+---
+
 # Regenerar la miniatura de un fichero
 
 Desde el gestor de digitalizaciones, «Imágenes y vídeos del portal» o «Imágenes y vídeos de las plantillas» puedes

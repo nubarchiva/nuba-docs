@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Dar acceso a un usuario a varios archivos
 
 En la ficha de un usuario eliges a qué archivos accede y con qué roles. Marcas y desmarcas casillas en una tabla, y

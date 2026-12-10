@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Importar una página
 
 Una página guardada en un fichero YAML se añade al portal sin volver a montarla. Antes de importarla, la aplicación

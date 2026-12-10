@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Descargar páginas
 
 Puedes bajar a tu ordenador una página del portal, o todas a la vez, para guardar una copia o revisarla fuera de

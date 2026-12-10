@@ -1,3 +1,8 @@
+---
+audience: operator
+type: task
+---
+
 # Leer la gráfica de una medida
 
 La gráfica de la historia dibuja lo que se guardó de una medida en el intervalo elegido. Puedes leer el valor de cada

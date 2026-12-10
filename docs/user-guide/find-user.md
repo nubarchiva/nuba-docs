@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Encontrar un usuario
 
 En la lista de usuarios encuentras a una persona por su nombre, su usuario, su archivo, su rol o su estado, y la

@@ -1,3 +1,8 @@
+---
+audience: archivist
+type: task
+---
+
 # Regenerar las miniaturas desde el gestor
 
 Desde el gestor de digitalizaciones, «Imágenes y vídeos del portal» o «Imágenes y vídeos de las plantillas» regeneras

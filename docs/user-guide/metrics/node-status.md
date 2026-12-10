@@ -1,3 +1,8 @@
+---
+audience: operator
+type: task
+---
+
 # Comprobar si cada nodo mide y guarda
 
 El **Estado** dice, nodo a nodo, si la aplicación está midiendo y si guarda lo que mide en la base de datos. Abarca las

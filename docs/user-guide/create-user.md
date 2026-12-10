@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Crear un usuario
 
 Das de alta a una persona con su usuario y los archivos y roles con que accede. Al crearla se abre su ficha, con una

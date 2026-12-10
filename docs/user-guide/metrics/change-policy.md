@@ -1,3 +1,8 @@
+---
+audience: operator
+type: task
+---
+
 # Cambiar la política de almacenamiento
 
 Un cambio fija qué se guarda y con qué detalle de toda la instalación, de un grupo de medidas, de una medida o de una

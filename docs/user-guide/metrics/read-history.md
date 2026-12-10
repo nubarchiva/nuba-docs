@@ -1,3 +1,8 @@
+---
+audience: operator
+type: task
+---
+
 # Ver la historia de una medida
 
 La **Historia** de la ficha muestra lo que se guardó de una medida en el intervalo que eliges, con los nodos sumados o

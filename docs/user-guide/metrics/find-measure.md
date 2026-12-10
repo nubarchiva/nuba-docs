@@ -1,3 +1,8 @@
+---
+audience: operator
+type: task
+---
+
 # Encontrar una medida
 
 En **Medidas** buscas una medida por lo que mide o por su nombre técnico y abres su ficha, donde están su valor de

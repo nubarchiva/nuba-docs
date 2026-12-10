@@ -1,3 +1,8 @@
+---
+audience: archivist
+type: task
+---
+
 # Ver los ficheros sin miniatura nueva
 
 Al terminar una regeneración de miniaturas, puedes ver de qué ficheros no se ha podido generar, con su carpeta, el

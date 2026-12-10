@@ -1,3 +1,8 @@
+---
+audience: archivist
+type: task
+---
+
 # Detener una regeneración y seguirla después
 
 Una regeneración de miniaturas en marcha se puede parar y seguir más tarde sin repetir lo que ya hizo.

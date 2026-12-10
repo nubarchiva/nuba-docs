@@ -1,3 +1,8 @@
+---
+audience: archivist
+type: task
+---
+
 # Cambiar la miniatura de un fichero
 
 Puedes poner como miniatura de un fichero una imagen de tu equipo. La aplicación la ajusta al tamaño y al formato de

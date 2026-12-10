@@ -1,3 +1,8 @@
+---
+audience: operator
+type: task
+---
+
 # Detener y reanudar la medición
 
 Puedes detener la medición en el nodo que te sirve la página hasta su próximo reinicio, o en toda la instalación hasta

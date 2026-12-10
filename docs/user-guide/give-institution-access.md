@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Dar acceso a una institución a varios usuarios
 
 En la ficha de una institución eliges qué usuarios acceden a ella y con qué roles. Marcas y desmarcas casillas en una

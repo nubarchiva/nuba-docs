@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Poner un vídeo
 
 El bloque **Vídeo** reproduce un vídeo dentro de la página. El vídeo puede estar en YouTube, en Vimeo o en los

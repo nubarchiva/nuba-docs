@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Encontrar las cuentas que no se usan
 
 La lista de usuarios muestra cuándo entró cada uno por última vez. Con su filtro te quedas con las cuentas que llevan

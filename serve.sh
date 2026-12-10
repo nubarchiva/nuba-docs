@@ -9,4 +9,6 @@ fi
 source venv/bin/activate
 pip install --quiet -r requirements.txt
 
+python3 tools/check_pages.py
+
 mkdocs serve --strict

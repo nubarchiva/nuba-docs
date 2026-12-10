@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Guardar los cambios y entender sus avisos
 
 El editor guarda solo cada cambio, también en los elementos de una lista, como las imágenes de un carrusel: no hay

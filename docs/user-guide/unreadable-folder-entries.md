@@ -1,3 +1,8 @@
+---
+audience: archivist
+type: task
+---
+
 # Ver una carpeta con algo que no se puede abrir
 
 A veces una carpeta del gestor de digitalizaciones tiene dentro algo que la aplicación no puede abrir. Suele ser un enlace

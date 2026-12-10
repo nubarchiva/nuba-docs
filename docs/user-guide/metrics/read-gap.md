@@ -1,3 +1,8 @@
+---
+audience: operator
+type: task
+---
+
 # Saber por qué falta un periodo
 
 Cuando un periodo de la historia no tiene datos, la tabla dice por qué. Los periodos seguidos sin datos por el mismo

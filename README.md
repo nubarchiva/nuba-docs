@@ -16,8 +16,9 @@ existe.
 2. Cuando existe la versión etiquetada que contiene ese cambio, la página pasa de `develop` a `main`.
 3. Cada push a `main` construye el sitio y lo despliega en GitHub Pages.
 
-Las dos ramas se construyen en modo estricto en cada push y en cada pull request: un enlace roto o una página que
-falta en la navegación hacen fallar la construcción.
+Las dos ramas se construyen en modo estricto en cada push y en cada pull request: un enlace roto, una página que
+falta en la navegación o una cabecera de página que no sigue la [guía de estilo](GUIA-DE-ESTILO.md#la-cabecera-de-la-página)
+hacen fallar la construcción.
 
 ## Cómo se escribe una página
 
@@ -31,11 +32,13 @@ Requiere Python 3.11 o posterior.
 ./serve.sh
 ```
 
-Crea un entorno virtual en `venv/`, instala `requirements.txt` y sirve el sitio en <http://127.0.0.1:8000>, en modo
-estricto. Para comprobar la construcción completa, como en GitHub Actions:
+Crea un entorno virtual en `venv/`, instala `requirements.txt`, comprueba las cabeceras de las páginas y sirve el
+sitio en <http://127.0.0.1:8000>, en modo estricto. Para comprobar la construcción completa, como en GitHub Actions:
 
 ```bash
 source venv/bin/activate
+python -m unittest discover -s tools
+python tools/check_pages.py
 mkdocs build --strict
 ```
 
@@ -52,6 +55,7 @@ nuba-docs/
 ├── mkdocs.yml                 Configuración del sitio y navegación
 ├── requirements.txt           Versiones exactas de las dependencias
 ├── serve.sh                   Previsualización local
+├── tools/                     Comprobación de las cabeceras de página, con sus pruebas
 └── .github/workflows/         Construcción y despliegue
 ```
 
@@ -59,11 +63,12 @@ Una página nueva se añade también a `nav` en `mkdocs.yml`.
 
 ## Dependencias
 
-El sitio se construye con MkDocs y el tema Material, con los complementos `search` y `minify`. `requirements.txt`
+El sitio se construye con MkDocs y el tema Material, con los complementos `search` y `minify`. La comprobación de
+las cabeceras usa PyYAML. `requirements.txt`
 fija la versión exacta de cada paquete. Para actualizarlas:
 
 ```bash
-printf 'mkdocs\nmkdocs-material\nmkdocs-minify-plugin\npymdown-extensions\n' \
+printf 'mkdocs\nmkdocs-material\nmkdocs-minify-plugin\npymdown-extensions\npyyaml\n' \
   | uv pip compile - --python-version 3.11 --no-header --no-annotate -o requirements.txt
 ```
 

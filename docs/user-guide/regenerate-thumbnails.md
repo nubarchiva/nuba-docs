@@ -1,3 +1,8 @@
+---
+audience: archivist
+type: task
+---
+
 # Regenerar las miniaturas
 
 Con **Regenerar miniaturas** generas de una vez las miniaturas que faltan de una carpeta, de lo que seleccionas o de

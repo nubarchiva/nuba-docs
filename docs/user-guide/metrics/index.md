@@ -1,3 +1,8 @@
+---
+audience: operator
+type: area
+---
+
 # Métricas
 
 Las métricas cuentan cómo trabaja tu instalación de nubarchiva. Cada nodo mide lo que hace la aplicación y guarda un

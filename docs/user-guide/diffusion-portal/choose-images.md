@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Elegir las imágenes de un bloque
 
 Cada campo de imagen de un bloque, como **Imagen** o **Imagen de fondo**, se rellena desde el diálogo **Elegir

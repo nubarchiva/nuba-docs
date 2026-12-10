@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Mantener las plantillas de página
 
 Las plantillas se mantienen en **Plantillas de página**: se añaden, se ponen al día cuando cambia la página de la que

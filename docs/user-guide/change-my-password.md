@@ -1,3 +1,8 @@
+---
+audience: archivist
+type: task
+---
+
 # Cambiar mi contraseña
 
 Pones una contraseña nueva a tu usuario y la siguiente vez entras con ella. Te pide la que tienes ahora, para que

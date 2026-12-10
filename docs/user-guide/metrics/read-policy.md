@@ -1,3 +1,8 @@
+---
+audience: operator
+type: task
+---
+
 # Ver qué política de almacenamiento rige
 
 La **Política** dice qué se guarda de cada medida en la base de datos, con qué detalle y durante cuánto tiempo. También

@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Configurar la caja de búsqueda
 
 El bloque **Caja de búsqueda** pone en la página un buscador del catálogo del archivo. Puede llevar un enlace a la

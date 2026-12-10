@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Asignar una contraseña temporal
 
 La aplicación genera una contraseña temporal para un usuario y te la enseña una sola vez, para que se la comuniques.

@@ -35,6 +35,11 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Check page headers
+        run: |
+          python -m unittest discover -s tools
+          python tools/check_pages.py
+
       - name: Build
         run: mkdocs build --strict
 

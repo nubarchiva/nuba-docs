@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Eliminar un usuario
 
 Al eliminar un usuario, se borra de la aplicación y deja de acceder a sus archivos. Esta acción no se puede deshacer.

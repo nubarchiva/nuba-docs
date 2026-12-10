@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Empezar desde una plantilla
 
 Una página nueva puede empezar con el contenido de una plantilla, una página guardada para ese fin. La página que

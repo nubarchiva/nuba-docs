@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Exigir un cambio de contraseña
 
 La próxima vez que el usuario entre, tendrá que sustituir su contraseña por una nueva antes de seguir. Hasta entonces

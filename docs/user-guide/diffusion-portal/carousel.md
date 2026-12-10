@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Montar un carrusel de imágenes
 
 El bloque **Carrusel de cabecera** muestra varias imágenes a todo el ancho de la página, una tras otra. Suele ir en la

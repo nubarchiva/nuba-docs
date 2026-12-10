@@ -1,3 +1,8 @@
+---
+audience: archivist
+type: task
+---
+
 # Publicar una descripción en el OPAC
 
 Quien consulta el OPAC sin entrar con una cuenta solo ve las descripciones con visibilidad **Acceso Libre**. Las

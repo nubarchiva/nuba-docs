@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Elegir contenido del catálogo
 
 Una ficha, una búsqueda o un nivel del cuadro de clasificación se pueden poner en una página del portal sin escribir

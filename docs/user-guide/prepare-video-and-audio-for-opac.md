@@ -1,3 +1,8 @@
+---
+audience: archivist
+type: task
+---
+
 # Preparar vídeos y audios para el catálogo público
 
 El catálogo público reproduce en el navegador del visitante los vídeos MP4 y los audios MP3, OGG y WAV que adjuntas a

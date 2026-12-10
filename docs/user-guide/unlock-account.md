@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Desbloquear una cuenta
 
 Una cuenta bloqueada se desbloquea sola al cabo de un tiempo. Si la desbloqueas antes, el usuario puede volver a

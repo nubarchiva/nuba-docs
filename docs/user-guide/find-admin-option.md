@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Encontrar una opción de Administración
 
 En **Administración** encuentras una opción escribiendo una parte de su nombre, o una palabra de lo que hace, en el

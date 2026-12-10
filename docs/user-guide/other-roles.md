@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Dar un rol de «Otros roles»
 
 Algunos roles solo los usan unas pocas personas. Se puede configurar la instalación para que esos roles se vean

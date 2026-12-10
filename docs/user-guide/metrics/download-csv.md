@@ -1,3 +1,8 @@
+---
+audience: operator
+type: task
+---
+
 # Descargar los datos de una medida
 
 **Descargar CSV** baja en un fichero lo que muestra la historia de una medida, para abrirlo en una hoja de cálculo o

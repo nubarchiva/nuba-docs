@@ -1,3 +1,8 @@
+---
+audience: administrator
+type: task
+---
+
 # Organizar la página en secciones, filas y columnas
 
 Una página del portal se divide en secciones, que van una debajo de otra. Cada sección tiene una o varias filas, y cada
