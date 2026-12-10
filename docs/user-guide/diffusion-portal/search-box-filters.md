@@ -31,7 +31,7 @@ Para añadir un filtro:
     - Lo demás se escribe, con la ayuda que sale debajo.
 5. Pulsa **← Volver a «Filtros»**.
 
-![El formulario de un filtro nuevo de una Caja de búsqueda ya relleno: el texto que ve el visitante, Buscar por Lugar y el valor.](../../assets/screenshots/es/diffusion-portal/search-box/filters.png){ width="394" }
+![Buscar por en Nivel de descripción y, debajo, los niveles de descripción del catálogo con Serie marcada.](../../assets/screenshots/es/diffusion-portal/search-box/filters.png){ width="394" }
 
 Cada filtro es una tarjeta con su texto y lo que limita, como «Lugar». Salen en la caja en el orden de sus tarjetas,
 que cambias con **Subir** y **Bajar**. Estos botones y **Quitar** salen al pasar el ratón por la tarjeta.
