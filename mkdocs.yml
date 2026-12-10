@@ -84,6 +84,15 @@ markdown_extensions:
 # Navigation
 nav:
   - Inicio: index.md
+  - Consultar el catálogo:
+      - visitor/index.md
+      - Buscar en el catálogo: visitor/search-catalog.md
+      - Hacer una búsqueda avanzada: visitor/advanced-search.md
+      - Afinar y ordenar los resultados: visitor/refine-results.md
+      - Ver una descripción: visitor/view-description.md
+      - Recorrer el cuadro de fondos: visitor/browse-fonds.md
+      - Repetir una búsqueda reciente: visitor/recent-searches.md
+      - Cómo se escribe una búsqueda: visitor/search-syntax.md
   - Trabajar en el archivo:
       - archivist/index.md
       - Digitalizaciones:

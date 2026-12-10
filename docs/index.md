@@ -12,6 +12,13 @@ hacer.
 
 <div class="grid cards" markdown>
 
+-   :material-magnify:{ .lg .middle } [**Consultar el catálogo**](visitor/index.md)
+
+    ---
+
+    Buscar documentos en el catálogo público de un archivo, afinar lo que encuentras y ver cada descripción con sus
+    imágenes.
+
 -   :material-archive-outline:{ .lg .middle } [**Trabajar en el archivo**](archivist/index.md)
 
     ---
