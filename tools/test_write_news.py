@@ -84,24 +84,25 @@ class NewsEntryTest(unittest.TestCase):
         entry = news_entry(CHANGELOG, "2.26.18")
         self.assertTrue(entry.startswith("## 2.26.18 · 3 de diciembre de 2026\n\n### Añadido\n\n"), entry)
         self.assertLess(entry.index("### Añadido"), entry.index("### Corregido"))
-        self.assertLess(entry.index("### Corregido"), entry.index("### Seguridad"))
         self.assertIn("- Una cosa nueva que ocupa\n  dos líneas.\n", entry)
         self.assertIn("- Una con la clave sola en su línea, que sigue en la de\n  abajo.\n- Claves", entry)
         self.assertIn("- Un vídeo MP4 en UTF-8 ya no falla.\n", entry)
         self.assertNotIn("ABC-", entry)
         self.assertNotIn("Lo de la anterior", entry)
         self.assertNotIn("presentación", entry)
-        self.assertTrue(entry.endswith("- Una contraseña ya no sale en el log.\n"), entry)
+        self.assertTrue(entry.endswith("- Un vídeo MP4 en UTF-8 ya no falla.\n"), entry)
 
     def test_last_version_of_the_changelog_ends_at_the_end(self):
         self.assertEqual("## 2.26.17 · 22 de noviembre de 2026\n\n### Añadido\n\n- Lo de la anterior.\n",
                          news_entry(CHANGELOG, "2.26.17"))
 
-    def test_known_defects_are_left_out(self):
+    def test_known_defects_and_security_are_left_out(self):
+        # The page is public and comes out with the version, before the installations have it.
         entry = news_entry(CHANGELOG, "2.26.18")
         self.assertNotIn("Defectos conocidos", entry)
         self.assertNotIn("Un fallo que se conoce", entry)
-        self.assertIn("ya no falla.\n\n### Seguridad\n", entry)
+        self.assertNotIn("Seguridad", entry)
+        self.assertNotIn("contraseña", entry)
 
     def test_missing_version_fails(self):
         with self.assertRaises(NewsError) as raised:
@@ -109,7 +110,7 @@ class NewsEntryTest(unittest.TestCase):
         self.assertIn("2.26.19", str(raised.exception))
 
     def test_key_that_cannot_be_removed_fails(self):
-        changelog = CHANGELOG.replace("- Una contraseña", "- Como en ABC-10701, una contraseña")
+        changelog = CHANGELOG.replace("- Un vídeo MP4", "- Como en ABC-10701, un vídeo MP4")
         with self.assertRaises(NewsError) as raised:
             news_entry(changelog, "2.26.18")
         self.assertIn("ABC-10701", str(raised.exception))
@@ -117,7 +118,7 @@ class NewsEntryTest(unittest.TestCase):
         self.assertNotIn("Quítala", str(raised.exception))
 
     def test_key_of_another_project_also_fails(self):
-        changelog = CHANGELOG.replace("- Una contraseña", "- Como en OPS-12, una contraseña")
+        changelog = CHANGELOG.replace("- Un vídeo MP4", "- Como en OPS-12, un vídeo MP4")
         with self.assertRaises(NewsError) as raised:
             news_entry(changelog, "2.26.18")
         self.assertIn("OPS-12", str(raised.exception))
@@ -150,7 +151,7 @@ class WriteNewsTest(unittest.TestCase):
         self.assertTrue(write_news(self.changelog, "2.26.18", self.page))
         page = self.read_page()
         self.assertTrue(page.startswith(PAGE + "\n## 2.26.18 · 3 de diciembre de 2026\n"), page)
-        self.assertTrue(page.endswith("- Una contraseña ya no sale en el log.\n"), page)
+        self.assertTrue(page.endswith("- Un vídeo MP4 en UTF-8 ya no falla.\n"), page)
 
     def test_entries_go_from_the_newest_to_the_oldest(self):
         self.write(self.changelog, CHANGELOG.replace("## 2.26.18", "## 2.26.20 - 2026-12-20\n\n### Añadido\n\n"

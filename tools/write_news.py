@@ -28,7 +28,9 @@ SECTION_END = re.compile(r"^(## |\[[^\]\n]+\]:[ \t])", re.MULTILINE)
 # The heading of an entry of the news page.
 # A subsection of a version: from its «### » heading to the next one.
 SUBSECTION = re.compile(r"^### .*?(?=^### |\Z)", re.MULTILINE | re.DOTALL)
-LEFT_OUT = ("Defectos conocidos",)
+# Left out of a public page that comes out with the version, before the installations have it: the faults not yet
+# corrected and the security corrections.
+LEFT_OUT = ("Defectos conocidos", "Seguridad")
 ENTRY = re.compile(r"^## (\d+\.\d+\.\d+) · ", re.MULTILINE)
 KEY = r"\b[A-Z][A-Z0-9]+-\d+\b"
 LOOKS_LIKE_KEY = re.compile(KEY)
