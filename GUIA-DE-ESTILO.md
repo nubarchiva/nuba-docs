@@ -16,7 +16,7 @@ respuesta antes y con menos texto.
 
 La guía tiene cuatro lectores, y cada página es de uno solo. Solo «Novedades» es para todos.
 
-- El visitante del catálogo público. Suele llegar desde el catálogo de su archivo, sin haber visto la aplicación de
+- El visitante del catálogo público. Suele llegar desde el catálogo de un archivo, sin haber visto la aplicación de
   gestión. Su página se entiende sola y no usa el vocabulario de la gestión del archivo.
 - El archivero, que viene por su trabajo diario: buscar, describir, las digitalizaciones, publicar en el catálogo,
   las solicitudes, los ingresos y las valoraciones.
@@ -65,13 +65,13 @@ necesitan todas antes de empezar. Es el `index.md` de la carpeta del área. Ejem
 `user-guide/metrics/index.md`, aunque sus nueve tareas pasan del tope. Una portada lista ocho tareas como mucho.
 Para añadir otra, se funde con una que ya está o se explica en el pull request por qué hace falta.
 
-La portada de un lector lista las áreas de ese lector y es el `index.md` de su carpeta. «Novedades» tiene una entrada
-por versión, con lo que cambia para quien usa nubarchiva.
+La portada de un lector lista sus áreas, o sus tareas si no tiene áreas, y es el `index.md` de su carpeta. «Novedades»
+tiene una entrada por versión, con lo que cambia para quien usa nubarchiva.
 
 ## Extensión máxima: 600 palabras
 
-Una página tiene como mucho 600 palabras sin contar la cabecera: `sed '1,/^---$/d' página.md | wc -w`. Si no cabe, es
-que explica más de una tarea o lo que la aplicación ya dice en pantalla. «Novedades» no tiene tope.
+Una página tiene como mucho 600 palabras, sin contar la cabecera. Si no cabe, es que explica más de una tarea o lo que
+la aplicación ya dice en pantalla. «Novedades» no tiene tope.
 
 ## El título es la tarea
 
@@ -217,12 +217,14 @@ since: 2.26.18
 | `type` | `task`, `concept`, `reference`, `area`, `audience` o `news`, en el orden de «Tipos de página» |
 | `audience` | Uno solo: `visitor`, `archivist`, `administrator` u `operator`. «Novedades» no lo lleva |
 | `since` | Opcional. La versión de nubarchiva desde la que vale lo que dice la página, como `2.26.18` |
+| `hide` | Opcional. Lo que el sitio no enseña junto a la página: `navigation`, `toc` o los dos |
 
 `since` se escribe cuando ya existe la versión etiquetada que trae lo que la página explica. Mientras la página está
 solo en `develop`, no lo lleva. Tampoco se pone de memoria en una página que ya estaba publicada.
 
-Ningún otro campo vale. Tampoco `status`: lo que está publicado lo decide la rama, porque `main` contiene lo que ya
-está en una versión etiquetada ([README](README.md#cuándo-se-publica-una-página)).
+`hide` es para las páginas que no necesitan la barra lateral o el índice, como «Novedades». Ningún otro campo vale.
+Tampoco `status`: lo que está publicado lo decide la rama, porque `main` contiene lo que ya está en una versión
+etiquetada ([README](README.md#cuándo-se-publica-una-página)).
 
 `python3 tools/check_pages.py` comprueba la cabecera de todas las páginas. Comprueba también que una portada se
 llame `index.md` y que el título de una tarea empiece por una palabra terminada como un infinitivo. La construcción

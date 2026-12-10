@@ -150,15 +150,37 @@ class CheckPagesTest(unittest.TestCase):
         self.assertEqual([], self.errors())
 
     def test_task_titles_with_pronouns_accents_and_punctuation_pass(self):
-        for title in ("Darme de alta", "Ponerte al día", "Enviárselo al OPAC", "Publicar: lo básico", "Ir al catálogo"):
+        for title in ("Darme de alta", "Ponerte al día", "Enviárselo al OPAC", "Publicar: lo básico", "Ir al catálogo",
+                      "Publicar/despublicar una página", "**Publicar** una página"):
             with self.subTest(title=title):
                 self.write("user-guide/publish.md", TASK.replace("Publicar una descripción", title))
                 self.assertEqual([], self.errors())
 
     def test_heading_inside_a_code_block_is_not_the_title(self):
         self.write("user-guide/publish.md", "---\naudience: archivist\ntype: task\n---\n\n"
-                   "Publicación\n===\n\n```\n# Instalar\n```\n")
+                   "````\n```\n# nada\n```\n# Instalar\n````\n")
         self.assert_one_error("user-guide/publish.md", "título")
+
+    def test_underlined_title_is_checked(self):
+        self.write("user-guide/publish.md", "---\naudience: archivist\ntype: task\n---\n\nPublicación\n===\n")
+        self.assert_one_error("user-guide/publish.md", "Publicación", "infinitivo")
+        self.write("user-guide/publish.md", "---\naudience: archivist\ntype: task\n---\n\nPublicar una página\n===\n")
+        self.assertEqual([], self.errors())
+
+    def test_hide_passes_with_known_values_only(self):
+        self.write("news.md", "---\ntype: news\nhide: [navigation, toc]\n---\n\n# Novedades\n")
+        self.assertEqual([], self.errors())
+        self.write("news.md", "---\ntype: news\nhide: [footer]\n---\n\n# Novedades\n")
+        self.assert_one_error("news.md", "hide")
+
+    def test_page_not_in_utf8_is_reported(self):
+        with open(os.path.join(self.docs, "publish.md"), "wb") as f:
+            f.write(TASK.replace("ó", "o").encode("utf-8") + b"\xe1\n")
+        self.assert_one_error("publish.md", "UTF-8")
+
+    def test_field_named_with_a_list_is_reported(self):
+        self.write("user-guide/publish.md", TASK.replace("type: task", "type: task\n? [a, b]\n: x"))
+        self.assert_one_error("user-guide/publish.md", "cabecera")
 
     def test_missing_docs_folder_fails(self):
         with self.assertRaises(FileNotFoundError):

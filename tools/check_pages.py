@@ -19,15 +19,17 @@ AUDIENCES = ("visitor", "archivist", "administrator", "operator")
 TYPES = ("task", "concept", "reference", "area", "audience", "news")
 # Home pages of an area or of a reader: each one is the index.md of its folder.
 HOME_TYPES = ("area", "audience")
-FIELDS = ("audience", "type", "since")
+FIELDS = ("audience", "type", "since", "hide")
+HIDDEN = ("navigation", "toc")
 VERSION = re.compile(r"\d+\.\d+\.\d+")
 # Ends like a Spanish infinitive, alone or with up to two attached pronouns: «Publicar», «Darme», «Enviárselo».
 # It also takes nouns with that ending, such as «Lugar»: the style guide asks for the rest.
 INFINITIVE = re.compile(r"[a-záéíóúüñ]*(ar|er|ir|ár|ér|ír)((me|te|se|nos|os|lo|la|los|las|le|les){1,2})?",
                         re.IGNORECASE)
 HEADER = re.compile(r"\A---[ \t]*\n(.*?\n)(?:---|\.\.\.)[ \t]*\n", re.DOTALL)
-TITLE = re.compile(r"^# (.+)$", re.MULTILINE)
-FENCE = re.compile(r"^(```|~~~).*?^\1", re.MULTILINE | re.DOTALL)
+TITLE = re.compile(r"^# (.+)$|^(\S.*)\n=+[ \t]*$", re.MULTILINE)
+FENCE = re.compile(r"^(`{3,}|~{3,}).*?^\1[ \t]*$", re.MULTILINE | re.DOTALL)
+FIRST_WORD = re.compile(r"[^\W\d_]+")
 
 
 class _UniqueKeyLoader(yaml.SafeLoader):
@@ -37,6 +39,9 @@ class _UniqueKeyLoader(yaml.SafeLoader):
         seen = set()
         for key_node, _ in node.value:
             key = self.construct_object(key_node, deep=deep)
+            if not isinstance(key, str):
+                raise yaml.constructor.ConstructorError(None, None, "cada campo se nombra con una palabra",
+                                                        key_node.start_mark)
             if key in seen:
                 raise yaml.constructor.ConstructorError(None, None, f"el campo «{key}» está dos veces",
                                                         key_node.start_mark)
@@ -53,8 +58,12 @@ def check(docs):
         raise FileNotFoundError(f"no existe la carpeta de páginas {docs}")
     errors = []
     for path in sorted(_pages(docs)):
-        with open(os.path.join(docs, path), encoding="utf-8-sig") as f:
-            text = f.read()
+        try:
+            with open(os.path.join(docs, path), encoding="utf-8-sig") as f:
+                text = f.read()
+        except UnicodeDecodeError:
+            errors.append(f"{path}: no está guardada en UTF-8")
+            continue
         errors.extend(f"{path}: {problem}" for problem in _check_page(path, text))
     return errors
 
@@ -103,6 +112,9 @@ def _check_page(path, text):
         problems.append("falta el campo «audience» en la cabecera")
     elif audience not in AUDIENCES:
         problems.append(f"«audience: {_shown(audience)}» no vale; un solo público de estos: {', '.join(AUDIENCES)}")
+    hidden = header.get("hide", [])
+    if "hide" in header and not (isinstance(hidden, list) and hidden and all(h in HIDDEN for h in hidden)):
+        problems.append(f"«hide» es una lista con {' o '.join(HIDDEN)}, o los dos")
     if "since" in header and not VERSION.fullmatch(str(_shown(header["since"]))):
         problems.append(f"«since: {_shown(header['since'])}» no es una versión como 2.26.18")
 
@@ -116,7 +128,8 @@ def _check_page(path, text):
         if not title:
             problems.append("una tarea necesita un título «# …»")
         else:
-            first = title.group(1).split()[0].rstrip(":,.;")
+            word = FIRST_WORD.search(title.group(1) or title.group(2))
+            first = word.group(0) if word else title.group(1) or title.group(2)
             if not INFINITIVE.fullmatch(first):
                 problems.append(f"el título de una tarea empieza por un infinitivo, y «{first}» no lo es")
     return problems
