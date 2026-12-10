@@ -33,11 +33,17 @@ Un dato que el bloque necesita y está vacío no impide guardar: el cambio se gu
 falta, sin mensajes que se cierren solos. Por ejemplo, si dejas sin **Portada** una colección de **Fondos y
 colecciones**:
 
-- El campo lleva la marca de aviso y, debajo, «Es un dato obligatorio.».
-- En la lista de **Elementos**, la colección dice «Falta: Portada».
+- El campo lleva la marca de aviso y, debajo, lo que pasa si no lo completas: «Es un dato obligatorio: sin él, la
+  colección no se ve en la página.».
+- En la lista de **Elementos**, la colección dice «Falta: Portada. Sin este dato, la colección no se ve en la página.».
+  Si le faltan varios, los nombra y dice qué pasa sin cada uno que lo tenga: «Falta: Título, Portada. Sin «Portada»,
+  la colección no se ve en la página.».
 - La pestaña y el grupo plegado que contienen el campo llevan el icono de aviso con el número de datos que faltan.
 - En la página, la tarjeta del bloque lleva ese mismo número. Al pulsarlo, se abre el bloque en el primer dato que
   falta.
+- En **Visual**, el sitio de la colección en la página lleva una marca con lo que le falta. Si no tiene portada, se ve
+  un hueco con borde discontinuo donde iría. Al pulsar la marca, el editor abre la colección y te lleva al campo.
+  Los visitantes no ven esta marca.
 
 Encima de las pestañas, un resumen dice cuántos datos faltan, por ejemplo «Faltan 2 datos en este bloque:», y los
 nombra en el orden del formulario, con su elemento delante: «Planos y mapas»: **Portada**. Si faltan más de tres,
@@ -66,6 +72,13 @@ Corrige el valor. Al salir del campo aparece «Guardado» y la marca desaparece.
 Si pulsas otro bloque o pasas a otra pestaña antes de corregirlo, lo escrito no se pierde: al volver, el campo sigue
 con tu valor y marcado. Si recargas la página, vuelve al último valor que se guardó.
 
+En **Elementos** pasa lo mismo con el formulario de un elemento. Si pulsas **← Volver** antes de corregirlo, la
+tarjeta del elemento lo dice, por ejemplo «Valor no válido: Ancho original (píxeles)», y al pulsarla vuelves al
+formulario con lo que escribiste, marcado.
+
+Si al guardar otra cosa el aviso dice que un elemento tiene un valor que no es válido, el elemento no se abre solo: su
+tarjeta lo dice. Púlsala para ver el campo marcado con su motivo y corregirlo.
+
 ## Deshacer lo quitado
 
 Quitar algo con contenido, como un bloque, una sección con sus bloques o una colección con datos, pregunta antes. El
@@ -83,6 +96,7 @@ hasta que lo pulses o lo cierres.
 
 ## Antes de publicar
 
-Si a la página le falta algún dato o un contenido que ya no está, como una imagen borrada, **Publicar** lo lista
-antes de publicar, una línea por cada uno. Pulsa una línea para ir a su campo, o publica igualmente
-([Publicar](publish.md#publicar)). Lo que no se ha podido guardar por un valor que no vale no llega a los visitantes.
+Si a la página le falta algún dato o un contenido que ya no está, como una imagen borrada, **Publicar** lo lista antes
+de publicar, una línea por cada uno, con lo que pasa si no lo completas cuando el bloque lo dice. Pulsa una línea para
+ir a su campo, o publica igualmente ([Publicar](publish.md#publicar)). Lo que no se ha podido guardar por un valor que
+no vale no llega a los visitantes.

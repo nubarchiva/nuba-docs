@@ -71,7 +71,7 @@ ejemplo en el mismo campo. No cuentan el enlace a la portada que trae el ejemplo
 
 1. Pulsa **Más acciones**, el último botón de la barra del editor, a la derecha de **Vista previa**.
 
-    ![El menú Más acciones desplegado.](../../assets/screenshots/es/diffusion-portal/publish/more-actions.png){ width="367" }
+    ![El menú Más acciones desplegado.](../../assets/screenshots/es/diffusion-portal/publish/more-actions.png){ width="349" }
 
 2. Pulsa **Copiar dirección pública**. Sale el aviso «Dirección pública copiada.». Ya puedes pegarla donde quieras
    compartirla o enlazarla.

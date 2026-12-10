@@ -78,7 +78,7 @@ uno a uno.
 3. Pulsa **Elegir búsqueda…**. El diálogo **Elegir búsqueda** lista las búsquedas que has copiado, cada una con las
    fichas que vería un visitante.
 
-    ![El origen De una búsqueda del catálogo, con Elegir búsqueda…, el número de fichas y el orden.](../../assets/screenshots/es/diffusion-portal/catalog-content/items-source.png){ width="395" }
+    ![El origen De una búsqueda del catálogo, con Elegir búsqueda…, el número de fichas y el orden.](../../assets/screenshots/es/diffusion-portal/catalog-content/items-source.png){ width="394" }
 
 Con la búsqueda elegida, el bloque muestra su nombre, por ejemplo «Búsqueda: Cualquier término contiene archivo», con
 **Cambiar** y **Quitar**. Pulsar el nombre abre la búsqueda en el catálogo, en otra pestaña. Entonces la pestaña no lista los

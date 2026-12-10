@@ -109,7 +109,7 @@ El ancho a partir del cual avisa cada bloque es este:
 | **Cuadrícula de imágenes** | **Imagen** del elemento | 270 |
 | **Fondos y colecciones** | **Portada** | 380 |
 | **Fondos y colecciones** | **Imagen redonda** | 140 |
-| **Fondos y colecciones** | **Fichero** de cada imagen ampliada | 1080 |
+| **Fondos y colecciones** | **Fichero** de cada imagen de la galería | 1080 |
 
 ## Subir una imagen desde el diálogo
 
@@ -193,8 +193,7 @@ en la pestaña del origen del enlace elegido. Sus pestañas son:
 
 ![La pestaña Páginas del portal de Elegir enlace, con una página que lleva la etiqueta Sin publicar.](../../assets/screenshots/es/diffusion-portal/choose-images/link-pages.png){ width="739" }
 
-Para elegir una de las dos primeras, pulsa **Elegir** en su fila. Con una **Dirección web**, pulsa **Usar esta
-dirección**.
+Para elegir una de las dos primeras, pulsa su fila. Con una **Dirección web**, pulsa **Usar esta dirección**.
 
 **Sin publicar** quiere decir que la página es un borrador: los visitantes no la ven hasta que la publicas
 ([Publicar una página](publish.md)).

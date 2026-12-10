@@ -126,7 +126,9 @@ nav:
           - Descargar páginas: admin/diffusion-portal/download-pages.md
           - Montar un carrusel: admin/diffusion-portal/carousel.md
           - Configurar la caja de búsqueda: admin/diffusion-portal/search-box.md
+          - Añadir filtros a la caja de búsqueda: admin/diffusion-portal/search-box-filters.md
           - Ampliar una imagen: admin/diffusion-portal/image-zoom.md
+          - Abrir la galería de una colección: admin/diffusion-portal/collection-gallery.md
           - Elegir imágenes: admin/diffusion-portal/choose-images.md
           - Poner un vídeo: admin/diffusion-portal/video.md
           - Empezar desde una plantilla: admin/diffusion-portal/templates.md

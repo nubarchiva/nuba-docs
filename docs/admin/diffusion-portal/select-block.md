@@ -10,7 +10,7 @@ tags:
 Para cambiar un bloque, primero lo seleccionas. Sus opciones se abren en el panel de la derecha. Puedes seleccionarlo
 en las dos vistas del editor: **Lienzo**, la vista con que se abre, y **Visual**.
 
-El editor ocupa todo el ancho de la ventana. Con 1366 píxeles de ancho o más, el panel queda a la derecha de la página
+El editor ocupa todo el ancho de la ventana. Con 1200 píxeles de ancho o más, el panel queda a la derecha de la página
 y no tapa nada; en una ventana más estrecha se abre encima de la derecha de la página.
 
 ## En el lienzo
@@ -30,13 +30,20 @@ Un bloque que acabas de añadir con **Añadir bloque** queda ya seleccionado.
 
 ## En la vista Visual
 
-1. Pulsa **Visual**. El editor muestra la página con su aspecto final.
+1. Pulsa **Visual**. El editor muestra la página con su aspecto final, como se ve en un escritorio.
 2. Pulsa sobre el bloque, en cualquier punto. Un bloque sin contenido se ve como una franja con borde de
    puntos, y también responde.
 
-    ![Vista Visual: un bloque de Texto enriquecido seleccionado, resaltado y con su barra de acciones.](../../assets/screenshots/es/diffusion-portal/select-block/visual-view.png){ width="728" }
+    ![Vista Visual: un bloque de Texto enriquecido seleccionado, resaltado y con su barra de acciones.](../../assets/screenshots/es/diffusion-portal/select-block/visual-view.png){ width="689" }
 
 3. Como en el lienzo, el panel muestra «Cargando propiedades…» y después las opciones. El bloque queda resaltado.
+   Si la página no cabe a lo ancho, junto al panel o en una ventana estrecha, se ve más pequeña.
+
+Algunas partes de un bloque llevan directamente a lo que las cambia. En **Fondos y colecciones**, pulsar una colección
+abre su formulario, y pulsar su **Ver más** o el enlace del pie abre esa opción: el panel abre su grupo, pliega los
+demás y la señala con una barra a la izquierda, lista para escribir. Con el bloque ya seleccionado, un texto que se
+escribe en la propia página, como el del enlace del pie, se escribe al pulsarlo. Pulsar cualquier otra parte del bloque
+lo selecciona sin más.
 
 En las dos vistas, un clic selecciona el bloque. Lo que hace un clic del visitante, como seguir un enlace o ampliar una
 imagen, se prueba en **Vista previa**.
