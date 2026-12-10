@@ -10,28 +10,28 @@ pulsar la portada ([Abrir la galería de una colección](collection-gallery.md))
 
 1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)).
 2. Pulsa **Añadir bloque** y elige **Imagen con pie**, o pulsa un bloque **Imagen con pie** que ya tengas. Un bloque
-   nuevo llega con un ejemplo: una imagen, el título «Pieza destacada», un pie de foto y un enlace a la portada del
-   portal.
+   nuevo llega con un ejemplo: una imagen, el título «Pieza destacada» y un pie de foto. Al pulsar la imagen, no hace
+   nada.
 3. En **Imagen**, pulsa **Cambiar** y elige tu imagen en el diálogo
    ([Cambiar o quitar la imagen](choose-images.md#cambiar-o-quitar-la-imagen)).
 4. Pulsa el grupo **Enlace** para abrirlo ([Ver y cambiar las demás opciones de un bloque](block-options.md)).
-5. En **Al pulsar la imagen**, elige **Ampliarla en la misma página**. Con esta opción no se usa el **Enlace**.
+5. En **Al pulsar la imagen**, elige **Ampliarla en la misma página**.
 
 El **Pie de foto** es el texto que va debajo de la imagen, de 1 a 180 caracteres. Cambia el del ejemplo por el tuyo, y
-también el **Título**. El ejemplo trae además una **Descripción de la imagen**, en el grupo **Imagen**, y un **Texto
-secundario**, en el grupo **Textos**. Por eso la cabecera de **Imagen** dice «Con cambios: Descripción de la imagen»
+también el **Título**. El ejemplo trae además una **Descripción para quien no ve la imagen**, en el grupo **Imagen**, y un **Texto
+secundario**, en el grupo **Textos**. Por eso la cabecera de **Imagen** dice «Con cambios: Descripción para quien no ve la imagen»
 y la de **Textos**, «Con cambios: Texto secundario». Cámbialos por los tuyos o déjalos vacíos: si conservan el texto
 del ejemplo, el editor avisa al publicar
 ([Si la página conserva contenido del ejemplo](publish.md#si-la-pagina-conserva-contenido-del-ejemplo)).
 
-La imagen y el pie de foto son obligatorios: si dejas vacío uno de los dos, el bloque no se
-guarda ([Guardar los cambios](save-changes.md)).
+Si dejas vacía la imagen o el pie de foto, el bloque se guarda, pero el campo se marca y dice qué pasa sin él
+([Guardar los cambios](save-changes.md)).
 
 Las otras opciones de **Al pulsar la imagen** son:
 
-- **Ir al enlace**, la que tiene un bloque nuevo: la imagen lleva a la dirección de **Enlace**, arriba en el panel. La
-  del ejemplo lleva a la portada del portal y el campo **Enlace** muestra «Portada del portal».
-- **Nada**: la imagen no responde al clic.
+- **Nada**, la que tiene un bloque nuevo: la imagen no responde al clic.
+- **Ir a una página**: la imagen lleva a la página que elijas en **Página**, que sale debajo junto con **Abrirla en
+  otra pestaña** y **Pedir a los buscadores que no sigan el enlace**.
 
 ## Comprobar el resultado
 
