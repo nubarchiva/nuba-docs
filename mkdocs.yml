@@ -137,6 +137,7 @@ nav:
           - Desactivar o eliminar: admin/users/deactivate-user.md
           - Pedir una contraseña nueva: admin/users/assign-temporary-password.md
           - Desbloquear una cuenta: admin/users/unlock-account.md
+      - El índice de búsqueda: admin/check-search-index.md
       - Portal de difusión:
           - admin/diffusion-portal/index.md
           - Seleccionar un bloque: admin/diffusion-portal/select-block.md

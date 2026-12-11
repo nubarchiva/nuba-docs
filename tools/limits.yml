@@ -4,6 +4,7 @@
 
 # Más de 600 palabras sin la cabecera
 words:
+  admin/check-search-index.md: Pendiente de recortar; llegó de la migración a Solr 9 al traer la base, ya escrita
   admin/diffusion-portal/block-options.md: Pendiente de fundir o recortar
   admin/diffusion-portal/carousel.md: Pendiente de fundir o recortar
   admin/diffusion-portal/catalog-content.md: Pendiente de fundir o recortar
