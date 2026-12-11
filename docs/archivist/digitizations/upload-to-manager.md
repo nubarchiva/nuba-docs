@@ -11,6 +11,9 @@ En el gestor de digitalizaciones subes de una vez muchos ficheros o carpetas ent
 descripciones con **Seleccionar del archivo**, en el formulario de cada una
 ([Añadir digitalizaciones a una descripción](add-to-description.md#elegir-ficheros-que-ya-estan-subidos)).
 
+De serie, el gestor solo lo tiene el rol **Administrador**. Si no lo ves en **Administración**, pide a quien administra
+nubarchiva que suba los ficheros o que te dé acceso.
+
 1. En **Administración**, apartado **Imágenes y digitalizaciones**, pulsa **Gestión de digitalizaciones**.
 2. Entra en la carpeta donde quieres los ficheros. **Nueva carpeta** crea una dentro de la que tienes abierta.
 3. Pulsa **Subir**. Se abre la ventana **Subir ficheros**.
@@ -44,7 +47,8 @@ los demás se suben. Si el almacén se queda sin espacio, el aviso lo dice y te 
 ## Borrar un fichero que usa una descripción
 
 En el gestor, **Eliminar** en el menú **Más acciones** (⋮) de la fila borra el fichero. Si alguna descripción lo
-tiene entre sus digitalizaciones, sale después la ventana **Recurso vinculado**. **Continuar** lo borra igualmente, y
-la descripción sigue apuntando a un fichero que ya no está. **Omitir** lo deja donde estaba.
+tiene entre sus digitalizaciones, sale después la ventana **Recurso vinculado**, que cuenta cuántos hay, como «1 de 1». **Continuar** lo borra
+igualmente, y la descripción sigue apuntando a un fichero que ya no está. **Omitir** lo deja donde estaba y sigue con
+el siguiente, y **Cancelar** deja de borrar.
 
 Cambiar el nombre de un fichero o moverlo a otra carpeta no lo separa de sus descripciones.

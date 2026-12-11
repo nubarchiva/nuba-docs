@@ -24,8 +24,9 @@ guardas. Su ficha las enseña en el orden de la lista.
 Con **Subir ficheros**, elige uno o varios ficheros de tu equipo y pulsa **Añadir**. Debajo se ve el espacio que queda
 en el almacén.
 
-El fichero se guarda en el gestor de digitalizaciones en cuanto pulsas **Añadir**, en una carpeta con un nombre de
-letras y números que pone la aplicación. Si lo quitas de la lista antes de guardar, se borra. Si sales del formulario
+El fichero se guarda en el gestor de digitalizaciones en cuanto pulsas **Añadir**, en dos carpetas, una dentro de
+otra, con nombres de letras y números que pone la aplicación. Si lo quitas de la lista antes de guardar, se borra,
+pero sus carpetas se quedan vacías en el gestor. Si sales del formulario
 sin guardar, el fichero se queda en el gestor sin asociar a ninguna descripción.
 
 Si un fichero pasa del tamaño máximo o su formato no está admitido, un aviso lo dice y ese fichero no se sube.
