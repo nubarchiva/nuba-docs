@@ -15,7 +15,8 @@ fila su descripción y qué hace con ella.
 
 La fila tiene que identificar la descripción de una de estas dos formas:
 
-- Con el **Identificador de la descripción** en nubarchiva, en la columna `idItem`. Es la forma segura.
+- Con el **Identificador de la descripción** en nubarchiva, en la columna `idItem`. Es la forma segura, pero revisa
+  los números: con uno que no existe, la importación crea una descripción nueva con él, y la comprobación no lo avisa.
 - Con el **Origen de los datos** y el **Identificador en el origen de los datos** con que se importó, en las columnas
   `origin` e `idOriginal`. El origen puede ir también en la pestaña «Configuración».
 

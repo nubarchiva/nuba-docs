@@ -47,8 +47,11 @@ los demás se suben. Si el almacén se queda sin espacio, el aviso lo dice y te 
 ## Borrar un fichero que usa una descripción
 
 En el gestor, **Eliminar** en el menú **Más acciones** (⋮) de la fila borra el fichero. Si alguna descripción lo
-tiene entre sus digitalizaciones, sale después la ventana **Recurso vinculado**, que cuenta cuántos hay, como «1 de 1». **Continuar** lo borra
-igualmente, y la descripción sigue apuntando a un fichero que ya no está. **Omitir** lo deja donde estaba y sigue con
-el siguiente, y **Cancelar** deja de borrar.
+tiene entre sus digitalizaciones, sale después la ventana **Recurso vinculado**, una por fichero, con su número entre
+los que borras, como «1 de 3». **Continuar** lo borra igualmente, y la descripción sigue apuntando a un fichero que ya
+no está. **Omitir** lo deja donde estaba y sigue con el siguiente, y **Cancelar** deja de borrar.
+
+La ventana sale también con un fichero subido desde un formulario que se dejó sin guardar, aunque ninguna descripción
+lo use. Ese fichero puedes borrarlo con **Continuar**.
 
 Cambiar el nombre de un fichero o moverlo a otra carpeta no lo separa de sus descripciones.

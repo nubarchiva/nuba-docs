@@ -39,7 +39,7 @@ Con **Generarlo desde un formulario**, elige el **Formulario**. La ventana propo
 descripción que dice desde qué formulario y en qué fecha se genera. Puedes cambiar los dos.
 
 La hoja tiene una columna por cada dato que se puede modificar en el formulario, con su nombre como cabecera. Su
-pestaña «Configuración» lleva ya escritos casi todos los valores que asigna el formulario, y cada descripción nueva
+pestaña «Configuración» lleva ya escritos los valores que asigna el formulario, y cada descripción nueva
 los recibe si deja vacía su columna.
 
 Si el formulario tiene un campo que la hoja de cálculo no admite, la ventana lo nombra con su motivo y no guarda la

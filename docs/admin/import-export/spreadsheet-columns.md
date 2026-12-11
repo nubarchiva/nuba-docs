@@ -7,8 +7,8 @@ tags:
 
 # Columnas de la hoja de importación
 
-En la primera fila de la hoja, cada celda lleva el título de la columna y una nota con su definición. El título es
-libre. La definición dice en qué campo se guarda la columna.
+En la primera fila, cada celda lleva el título libre de la columna y una nota con su definición, que dice dónde se
+guarda.
 
 ## Campos de la descripción
 
@@ -57,9 +57,8 @@ Separa con `#` los valores de un campo que se repite: `Nota A#Nota B` crea dos n
 
 Separa con `|` los valores repetidos de un subcampo. Si un valor lleva uno de estos signos, escribe antes `\`.
 
-Las rutas de la columna `attachment` se separan, en cambio, con punto y coma: `exp/hoja-1.png;exp/hoja-2.png`.
-
-La pestaña «Configuración» puede cambiar los dos signos.
+La pestaña «Configuración» puede declarar los dos signos, y las hojas generadas ya lo hacen. Las rutas de `attachment`
+se separan con `#` si los declara, y con punto y coma si no.
 
 ## Fichero CSV
 
