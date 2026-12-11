@@ -53,4 +53,4 @@ queda la que había. Nunca cambia estas dos:
   reconoce se rehace como las demás. Si quieres sustituirla, [asígnala a mano](change-file-thumbnail.md).
 
 Si sigues viendo la miniatura anterior, el navegador guarda la que ya había descargado: recarga la página sin su caché,
-con **Ctrl+F5** o, en un Mac, **Cmd+Mayús+R**.
+con Ctrl+F5 o, en un Mac, Cmd+Mayús+R.

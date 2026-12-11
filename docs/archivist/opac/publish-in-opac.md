@@ -51,7 +51,7 @@ Para volver a ocultar el campo, elimina la variable.
 ## Publicar una descripción
 
 1. Abre la descripción: **Nueva descripción** para una nueva, o el icono **Editar la descripción** de su fila en los
-   resultados de una búsqueda.
+   resultados de una búsqueda. El icono aparece al pasar el puntero por la fila.
 2. En **Visibilidad**, elige **Acceso Libre** y pulsa **Guardar**.
 
 La descripción sale en el OPAC en cuanto la guardas. Para retirarla, cambia su visibilidad a **Archivo** o

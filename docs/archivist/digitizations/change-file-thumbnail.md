@@ -12,9 +12,10 @@ las demás miniaturas y guarda solo la miniatura, no la imagen que eliges.
 
 ## Poner una imagen propia
 
-1. Abre el gestor (en **Administración**, **Gestión de digitalizaciones**, **Imágenes y vídeos del portal** o **Imágenes y
-   vídeos de las plantillas**) y ve a la carpeta del fichero.
-2. Pulsa **Más acciones** (⋮) en la fila del fichero y, en el menú, **Cambiar miniatura…**.
+1. En **Administración**, apartado **Imágenes y digitalizaciones**, pulsa **Gestión de digitalizaciones** y ve a la
+   carpeta del fichero. Las imágenes del portal están en el apartado **Difusión**.
+2. Pulsa **Más acciones** (⋮) en la fila del fichero y, en el menú, **Cambiar miniatura…**. El botón aparece al pasar el
+   puntero por la fila. En la vista de mosaico y en el panel de detalles, el menú es el mismo.
 3. Pulsa **Usar una imagen propia** y elige la imagen en tu equipo. Puede ser JPEG, PNG, GIF, BMP o TIFF, y su nombre da
    igual.
 
