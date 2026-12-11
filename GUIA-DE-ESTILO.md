@@ -12,22 +12,92 @@ respuesta antes y con menos texto.
 - Correcto: «**Continuar a la vista pública** muestra la página, pero cierra tu sesión de gestión.» (`publish.md`).
 - Incorrecto: una tabla de lo que abre cada entrada del menú.
 
-## Una tarea por página
+## Para quién es cada página
 
-Cada página explica una sola tarea, de principio a fin. Si necesita dos, son dos páginas enlazadas.
+La guía tiene cuatro lectores, y cada página es de uno solo. Solo «Novedades» es para todos.
 
-La portada de un área es la excepción: se titula con el nombre del área, dice para qué sirve, lista
-sus tareas y explica lo que necesitan todas antes de empezar. Ejemplo: `user-guide/diffusion-portal/index.md`.
+- El visitante del catálogo público. Suele llegar desde el catálogo de un archivo, sin haber visto la aplicación de
+  gestión. Su página se entiende sola y no usa el vocabulario de la gestión del archivo.
+- El archivero, que viene por su trabajo diario: buscar, describir, las digitalizaciones, publicar en el catálogo,
+  las solicitudes, los ingresos y las valoraciones.
+- Quien administra la aplicación en su archivo: usuarios, formularios, listas de valores, importación y el portal de
+  difusión.
+- Quien mantiene el servidor donde funciona nubarchiva: la medición de la actividad de cada nodo.
+
+Si una tarea sirve a dos lectores, la página es del que la hace más a menudo. Las páginas de los otros la enlazan.
+
+## Qué entra en la guía
+
+Una página entra si contesta que sí a tres preguntas:
+
+1. ¿Lo necesita uno de los cuatro lectores para su trabajo normal, y se puede decir con sus palabras?
+2. ¿La pantalla no la resuelve ya? Si la pantalla puede contestar la duda, se cambia la pantalla y no se escribe la
+   página.
+3. ¿Hay algo propio de nubarchiva que entender, o una consecuencia que no se ve?
+
+La guía cuenta qué hace cada herramienta y qué consecuencias tiene. No impone una forma de trabajar.
+
+Lo que no entra tiene otro sitio:
+
+| Qué | Dónde va |
+|---|---|
+| Lo que cambia en una versión | Las notas de la versión, de las que sale la página «Novedades» |
+| Un caso límite o un error poco frecuente | El aviso de la pantalla, que dice qué hacer |
+| Los pasos para actualizar una instalación | La nota de actualización de la versión |
+| Cómo funciona la aplicación por dentro | La documentación técnica del producto |
+| Lo que configura o desarrolla un cliente, y el trabajo con varias instituciones | La documentación de ese cliente |
+
+## Tipos de página
+
+La tarea es el tipo corriente: explica una sola tarea, de principio a fin. Si necesita dos, son dos páginas
+enlazadas. Ejemplo: `archivist/digitizations/regenerate-file-thumbnail.md`.
+
+El concepto explica algo que hay que entender antes de hacer varias tareas, como qué ve cada rol. Va aparte para no
+repetirlo en cada tarea. Se titula con lo que explica: «Qué ve cada rol».
+
+La consulta reúne datos que se miran mientras se trabaja, en una tabla o una lista: las columnas de una hoja de
+importación o cómo se escribe una búsqueda. Se titula con lo que reúne: «Columnas de la hoja de importación».
+
+Un área tiene pocos conceptos y consultas. La mayoría de sus páginas son tareas.
+
+La portada de un área se titula con el nombre del área, dice para qué sirve, lista sus tareas y explica lo que
+necesitan todas antes de empezar. Es el `index.md` de la carpeta del área. Ejemplo de cómo se escribe:
+`operate/metrics/index.md`, aunque sus nueve tareas pasan del tope. Una portada lista ocho tareas como mucho.
+Para añadir otra, se funde con una que ya está o se explica en el pull request por qué hace falta.
+
+La portada de un lector lista sus áreas, o sus tareas si no tiene áreas, y es el `index.md` de su carpeta. «Novedades»
+tiene una entrada por versión, con lo que cambia para quien usa nubarchiva, y el portal de difusión tiene la suya en
+`news/diffusion-portal.md`. El título de cada entrada acaba en su dirección fija, la versión: `{ #2.26.18 }`. El
+changelog de cada instalación remite a ella, así que no se cambia.
+
+## Dónde va cada página
+
+Cada lector tiene su carpeta en `docs/` y su pestaña en el sitio: `visitor/` («Consultar el catálogo»), `archivist/`
+(«Trabajar en el archivo»), `admin/` («Administrar») y `operate/` («Mantener la instalación»). Dentro, cada área
+tiene su carpeta, con el nombre que lleva en la aplicación, en el menú o en los apartados de **Administración**.
+
+- Correcto: `admin/users/create-user.md`, en el área «Usuarios y auditoría» de «Administrar».
+- Incorrecto: una carpeta por cambio del producto, o una página suelta en la raíz de un lector.
+
+Un lector o un área entran en el sitio con su primera página, nunca vacíos.
+
+Una dirección publicada no se rompe nunca. La página que se mueve, se funde o se retira deja su línea en
+`redirects.yml`: la página antigua y la que la sustituye, o la portada que la recoge. La construcción escribe un salto
+por cada línea y comprueba que cada dirección de `tools/published.txt` responde.
+
+El botón «Ayuda» de la aplicación pide la ayuda de su pantalla por un identificador, y `help.yml` dice qué página
+la atiende. Si esa página se mueve, se funde o se retira, su línea de `help.yml` pasa a la que la sustituye; el
+identificador no se quita nunca.
 
 ## Extensión máxima: 600 palabras
 
-Una página tiene como mucho 600 palabras, contadas con `wc -w`. Si no cabe, es que explica más de una tarea o lo que
-la aplicación ya dice en pantalla.
+Una página tiene como mucho 600 palabras, sin contar la cabecera. Si no cabe, es que explica más de una tarea o lo que
+la aplicación ya dice en pantalla. «Novedades» no tiene tope.
 
 ## El título es la tarea
 
-El título dice lo que el lector quiere hacer, en infinitivo y con sus palabras, no con las del código ni con el nombre
-técnico de la pantalla.
+El título de una tarea dice lo que el lector quiere hacer, en infinitivo y con sus palabras, no con las del código ni
+con el nombre técnico de la pantalla.
 
 - Correcto: «Seleccionar un bloque», «Montar un carrusel de imágenes» (`select-block.md`, `carousel.md`).
 - Incorrecto: «Panel de propiedades», «Gestión de la publicación».
@@ -113,7 +183,7 @@ La página de producto describe la tarea tal como la ofrece nubarchiva:
 
 - No nombra clientes, instituciones reales ni su configuración.
 - Nombra como posibilidades las capacidades de personalización de la tarea: «se puede configurar para…».
-- Habla de una sola institución: «la web pública de tu archivo» (`user-guide/diffusion-portal/index.md`). No menciona el
+- Habla de una sola institución: «la web pública de tu archivo» (`admin/diffusion-portal/index.md`). No menciona el
   trabajo con varias instituciones, ni como capacidad: va en la documentación del cliente que lo usa. Incorrecto:
   «nubarchiva se puede configurar en modo multi-institución».
 
@@ -152,21 +222,58 @@ Las imágenes de los documentos de ejemplo:
 
 ## La cabecera de la página
 
-Una página no lleva el campo `status` en su cabecera. Lo que está publicado lo decide la rama: `main` contiene lo que
-ya está en una versión etiquetada ([README](README.md#cuándo-se-publica-una-página)).
+Cada página empieza por una cabecera que dice para quién es y de qué tipo. La portada del sitio, `docs/index.md`, no
+la lleva.
+
+```yaml
+---
+audience: archivist
+type: task
+tags:
+  - Trabajar en el archivo
+since: 2.26.18
+---
+```
+
+| Campo | Valores |
+|---|---|
+| `type` | `task`, `concept`, `reference`, `area`, `audience` o `news`, en el orden de «Tipos de página» |
+| `audience` | Uno solo: `visitor`, `archivist`, `administrator` u `operator`. «Novedades» no lo lleva |
+| `tags` | El nombre de la pestaña de ese lector, el único de la lista. «Novedades» no lo lleva |
+| `since` | Opcional. La versión de nubarchiva desde la que vale lo que dice la página, como `2.26.18` |
+| `hide` | Opcional. Lo que el sitio no enseña junto a la página: `navigation`, `toc` o los dos |
+
+`since` se escribe cuando ya existe la versión etiquetada que trae lo que la página explica. Mientras la página está
+solo en `develop`, no lo lleva. Tampoco se pone de memoria en una página que ya estaba publicada.
+
+`hide` es para las páginas que no necesitan la barra lateral o el índice, como «Novedades». Ningún otro campo vale.
+Tampoco `status`: lo que está publicado lo decide la rama, porque `main` contiene lo que ya está en una versión
+etiquetada ([README](README.md#cuándo-se-publica-una-página)).
+
+`tags` es la etiqueta que el sitio enseña junto al título de la página y en cada resultado de la búsqueda, para que
+el lector sepa de quién es. Repite `audience` con el nombre que ve el lector.
+
+`python3 tools/check_pages.py` comprueba la cabecera de todas las páginas. Comprueba también que una portada se
+llame `index.md`, que el título de una tarea empiece por una palabra terminada como un infinitivo y los dos topes: 600
+palabras por página y ocho tareas por portada. Las páginas que hoy pasan de un tope están en `tools/limits.yml`, a la
+espera de fundirse; la lista solo mengua. La construcción del sitio falla si encuentra algo.
 
 ## Lista de comprobación
 
-1. Una sola tarea.
-2. 600 palabras o menos con `wc -w`.
-3. El título dice la tarea, en infinitivo y con las palabras del lector.
-4. La primera frase dice el resultado.
-5. Ningún paso enseña a rellenar un formulario, aceptar una ventana ni moverse por un menú.
-6. Tuteo, con la voz de la aplicación, en castellano de España.
-7. Una idea por frase, sin incisos entre rayas ni modismos.
-8. Cada rótulo y aviso coincide letra a letra con la aplicación.
-9. No nombra clientes, instituciones reales ni el trabajo con varias instituciones; las personalizaciones, como
-   capacidades.
-10. Cada captura sale de la orden sin retoques, se lee en el sitio y ayuda a localizar algo o a ver el resultado.
-11. Ejemplos con los datos de Oscaria, sin relato, e imágenes de dominio público o CC0 con su procedencia registrada.
-12. La cabecera no lleva `status` y la página está en `nav` de `mkdocs.yml`.
+1. La página es de un solo lector y contesta que sí a las tres preguntas de «Qué entra en la guía».
+2. Una tarea, un concepto o una consulta por página; una portada lista ocho tareas como mucho.
+3. 600 palabras o menos, sin la cabecera.
+4. El título de una tarea dice la tarea, en infinitivo y con las palabras del lector.
+5. La primera frase dice el resultado.
+6. Ningún paso enseña a rellenar un formulario, aceptar una ventana ni moverse por un menú.
+7. Tuteo, con la voz de la aplicación, en castellano de España.
+8. Una idea por frase, sin incisos entre rayas ni modismos.
+9. Cada rótulo y aviso coincide letra a letra con la aplicación.
+10. No nombra clientes, instituciones reales ni el trabajo con varias instituciones; las personalizaciones, como
+    capacidades.
+11. Cada captura sale de la orden sin retoques, se lee en el sitio y ayuda a localizar algo o a ver el resultado.
+12. Ejemplos con los datos de Oscaria, sin relato, e imágenes de dominio público o CC0 con su procedencia registrada.
+13. La cabecera dice el público, su etiqueta y el tipo, `python3 tools/check_pages.py` no encuentra nada y la página
+    está en la carpeta de su área y en `nav` de `mkdocs.yml`.
+14. Si la página se mueve, se funde o se retira, deja su línea en `redirects.yml` y pone al día las suyas de
+    `help.yml`.

@@ -1,16 +1,49 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Documentación de nubarchiva
 
-nubarchiva es una aplicación web para gestionar archivos. Con ella, un archivo describe sus fondos en varios niveles,
-desde el fondo hasta el documento, y los da a conocer a la ciudadanía en un catálogo público (OPAC) y en un portal de
-difusión.
+nubarchiva es una aplicación web para gestionar archivos. Con ella, un archivo describe sus fondos, guarda sus
+digitalizaciones y los da a conocer en un catálogo público, el OPAC, y en un portal de difusión. Elige lo que vienes a
+hacer.
+
+<div class="grid cards" markdown>
+
+-   :material-magnify:{ .lg .middle } [**Consultar el catálogo**](visitor/index.md)
+
+    ---
+
+    Buscar documentos en el catálogo público de un archivo, afinar lo que encuentras y ver cada descripción con sus
+    imágenes.
+
+-   :material-archive-outline:{ .lg .middle } [**Trabajar en el archivo**](archivist/index.md)
+
+    ---
+
+    Buscar y describir los documentos del archivo, subir sus digitalizaciones y publicarlos en el OPAC, y cambiar tu
+    contraseña.
+
+-   :material-cog-outline:{ .lg .middle } [**Administrar**](admin/index.md)
+
+    ---
+
+    Gestionar los usuarios y sus permisos, importar descripciones con una hoja de cálculo y montar las páginas del
+    portal de difusión de tu archivo.
+
+</div>
+
+Si mantienes el servidor donde funciona nubarchiva, consulta [Mantener la instalación](operate/index.md).
+
+Para saber qué cambia en cada versión de nubarchiva, consulta [Novedades](news/index.md).
 
 ## Cómo es esta documentación
 
-Se compone de guías de uso escritas por tareas: cada página explica, paso a paso, cómo hacer una tarea concreta en la
-aplicación.
+Cada página explica una tarea, paso a paso, y es de un solo lector: lo indica la etiqueta de su título y de cada
+resultado de la búsqueda.
 
 Las páginas describen nubarchiva tal como se distribuye. Tu instalación puede tener personalizaciones, como opciones
-ocultas o funciones propias; si algo de lo que ves no coincide con la página, consulta con quien administra tu
+ocultas o funciones propias. Si algo de lo que ves no coincide con la página, consulta con quien administra tu
 instalación.
-
-Una página aparece aquí cuando ya existe la versión de nubarchiva que contiene lo que describe.
