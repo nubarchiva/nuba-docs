@@ -7,10 +7,9 @@ tags:
 
 # Hacer una búsqueda experta
 
-La búsqueda experta encuentra las descripciones que cumplen todos los criterios que eliges, en el orden que
-quieras.
+La búsqueda experta encuentra las descripciones que cumplen todos los criterios que eliges.
 
-1. En **Búsqueda**, pulsa **Búsqueda experta**.
+1. En **Búsqueda**, pulsa **Búsqueda experta** en el menú de arriba, junto a **Búsqueda avanzada**.
 2. Para añadir un criterio, elige su campo en **Buscar por...**. Aparece al momento, debajo de los demás.
 3. Escribe en cada criterio lo que buscas y pulsa **Buscar**.
 
@@ -37,14 +36,17 @@ un solo **Título** encuentra los títulos que tienen una de las dos palabras.
 ## Los campos
 
 **Buscar por...** ofrece casi los mismos campos que la búsqueda avanzada ([Hacer una búsqueda
-avanzada](../../visitor/advanced-search.md)), y además **Digitalizaciones**. **Cuadro de Clasificación** no se escribe: su lupa abre el cuadro
-del archivo para elegir un fondo o una serie, y la búsqueda se limita a lo que contiene.
+avanzada](../../visitor/advanced-search.md)), y además **Tipo contenido**, que separa los mapas, planos y dibujos de
+las fotografías.
+
+**Cuadro de Clasificación** no se escribe: su lupa abre el cuadro del archivo para elegir un fondo o una serie, y la
+búsqueda se limita a lo que contiene.
 
 **Archivo** solo aparece si la aplicación tiene más de un archivo.
 
 ## Si no ves la búsqueda experta
 
-Por defecto, solo la tiene quien tiene el rol **Archivero**. Si no la ves en el menú de **Búsqueda**, pide ese rol a
+Por defecto, solo la tiene quien tiene el rol **Archivero**. Si no la ves junto a **Búsqueda avanzada**, pide ese rol a
 quien administra la aplicación.
 
 ## Lo que se puede personalizar

@@ -34,7 +34,8 @@ se escribe.
 
 ![La ventana «Cuadro de clasificación» dentro de un fondo, con la ruta «Raíz > …», el cuadro para filtrar y sus series, cada una con su círculo, «Cancelar» y «Seleccionar».](../../assets/screenshots/es/archivist/describe/superior-level.png){ width="640" }
 
-Si un nivel tiene muchas descripciones, escribe parte del nombre en el cuadro de arriba y pulsa **filtrar**.
+Para no recorrer los niveles, escribe parte del nombre en el cuadro de arriba y pulsa **filtrar**. Salen las
+descripciones que coinciden en todos los niveles de debajo, cada una con su ruta.
 
 ## Si la signatura ya existe
 

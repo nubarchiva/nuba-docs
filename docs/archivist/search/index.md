@@ -33,7 +33,7 @@ Encuentras también las descripciones con visibilidad **Archivo** y **Privado**,
 que ve cada usuario lo deciden las búsquedas fijas, como explica
 [Publicar una descripción en el OPAC](../opac/publish-in-opac.md).
 
-Un resultado marca el estado de la descripción delante de su título cuando no es el corriente, como «Expurgo» o «En
+Un resultado marca el estado de la descripción al principio de su primera línea cuando no es el corriente, como «Expurgo» o «En
 préstamo». Las descripciones en estado **Eliminada** no salen en tus búsquedas. Quien administra la aplicación sí las
 ve, marcadas «Borrada».
 
@@ -46,6 +46,6 @@ En la ficha de una descripción, **Editar descripción** abre su formulario. Si 
 catálogo a quien no tiene cuenta, la ficha dice además si la descripción sale en él ([Publicar una descripción en el
 OPAC](../opac/publish-in-opac.md)).
 
-Con el rol **Archivero** tienes además **Búsqueda experta**, en el menú de **Búsqueda**.
+Con el rol **Archivero** tienes además **Búsqueda experta**, junto a **Búsqueda avanzada**.
 
 Para crear, editar o borrar descripciones, consulta [Descripción](../describe/index.md).

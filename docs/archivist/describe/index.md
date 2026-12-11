@@ -43,3 +43,8 @@ El formulario puede mostrar además dos campos, si un administrador los activa:
   ([Publicar una descripción en el OPAC](../opac/publish-in-opac.md)).
 - **Estado de la descripción:** dice en qué situación está: **Descrita**, **Prestada**, **Expurgada**, **Eliminada** y
   otras. Con **Eliminada** la retiras sin borrarla ([Eliminar una descripción](delete-description.md)).
+
+## Lo que se puede personalizar
+
+nubarchiva se puede configurar para cambiar a la vez un mismo campo en todas las descripciones de una búsqueda.
+Viene apagado.

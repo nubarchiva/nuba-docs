@@ -14,7 +14,8 @@ asociadas** encuentra las demás descripciones que lo tienen.
 1. Abre la descripción: nueva o para editarla.
 2. En **Autoridades:**, escribe el nombre en su campo: **Tema**, **Lugares**, **Personas**, **Institución** o
    **Congresos**.
-3. Pulsa **Añadir**, a su derecha. El nombre aparece debajo del campo.
+3. Pulsa **Añadir**, a su derecha. El nombre aparece debajo del campo. Si guardas sin pulsarlo, el nombre se
+   pierde sin aviso.
 4. Pulsa **Guardar**.
 
 Para añadir otro del mismo tipo, repite los pasos 2 y 3. Para quitar uno, pulsa la cruz roja que tiene delante.
