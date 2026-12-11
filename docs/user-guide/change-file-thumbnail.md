@@ -8,8 +8,8 @@ desde «Imágenes y vídeos del portal» y desde «Imágenes y vídeos de las pl
 
 1. Abre el gestor (en **Administración**, **Gestión de digitalizaciones**, **Imágenes y vídeos del portal** o **Imágenes y
    vídeos de las plantillas**) y ve a la carpeta del fichero.
-2. Pulsa **Más acciones** (⋮) en la fila del fichero y, en el menú, **Cambiar miniatura…**. El menú es el mismo en la
-   vista de mosaico y en el panel de detalles.
+2. Pulsa **Más acciones** (⋮) en la fila del fichero y, en el menú, **Cambiar miniatura…**. El mismo menú está en la
+   vista de mosaico y en **Más acciones** de la [previsualización](preview-file.md).
 3. Pulsa **Usar una imagen propia** y elige la imagen en tu equipo. Puede ser JPEG, PNG, GIF, BMP o TIFF, y su nombre da
    igual.
 

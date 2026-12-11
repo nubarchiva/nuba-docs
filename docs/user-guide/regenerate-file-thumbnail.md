@@ -2,7 +2,7 @@
 
 Desde el gestor de digitalizaciones, «Imágenes y vídeos del portal» o «Imágenes y vídeos de las plantillas» puedes
 rehacer la miniatura de un fichero con la configuración que tiene la
-aplicación en ese momento, o generar la que le falta. La miniatura nueva aparece en la lista y en el panel de detalles
+aplicación en ese momento, o generar la que le falta. La miniatura nueva aparece en la lista y en la vista de mosaico
 sin que tengas que recargar la página. Lo mismo pasa cuando cambia porque subes un fichero con el mismo nombre y
 otra extensión, o porque [pones una imagen propia](change-file-thumbnail.md).
 
@@ -14,8 +14,8 @@ miniatura se explica en [Regenerar las miniaturas](regenerate-thumbnails.md).
 
 1. Abre el gestor (en **Administración**, **Gestión de digitalizaciones**, **Imágenes y vídeos del portal** o **Imágenes y
    vídeos de las plantillas**) y ve a la carpeta del fichero.
-2. Pulsa **Más acciones** (⋮) en la fila del fichero y, en el menú, **Cambiar miniatura…**. El menú es el mismo en la
-   vista de mosaico y en el panel de detalles, que se abre al pulsar el fichero.
+2. Pulsa **Más acciones** (⋮) en la fila del fichero y, en el menú, **Cambiar miniatura…**. El mismo menú está en la
+   vista de mosaico y en **Más acciones** de la [previsualización](preview-file.md).
 
     ![La fila de libro-de-cuentas.png, con su miniatura y el menú Más acciones abierto, en el que está Cambiar miniatura….](../assets/screenshots/es/regenerar-una-miniatura/menu.png){ width="400" }
 
