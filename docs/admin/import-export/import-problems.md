@@ -27,7 +27,8 @@ Para trabajar la lista fuera de la aplicación, pulsa **Descargar el informe**.
 - **Error**: la fila no se puede importar, por ejemplo porque cita un formulario de edición que no existe. Un error
   detiene la importación.
 - **Aviso**: la fila se importa, pero no como dice la hoja. Por ejemplo, una descripción superior que no existe hace
-  que la descripción se cree en la raíz del cuadro, y una columna sin definición válida no se importa.
+  que la descripción se cree bajo el **Cuadro de clasificación** elegido en pantalla, o en la raíz si no se eligió.
+  También da un aviso una columna con la definición mal escrita, que no se importa.
 - **Información**: la fila se importa como dice, y el mensaje cuenta algo que conviene saber. Por ejemplo, que se crea
   una autoridad nueva porque el valor no coincide con ninguna. Si debía coincidir con una que ya existe, escríbelo
   igual que en ella.

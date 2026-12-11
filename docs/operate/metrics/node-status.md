@@ -47,8 +47,9 @@ En **Horas sin medir** aparecen los tramos sin medición, como «Sin medir: 03:0
 admite.
 
 La última columna, **Política**, dice qué revisión de la política aplica el nodo, como «Aplica la revisión 2». Justo
-después de un cambio sale «No ha aplicado todavía la revisión 3 de la política» hasta que el nodo la lee, en menos de
-30 segundos ([Cambiar la política](change-policy.md)).
+después de un cambio sale «No ha aplicado todavía la revisión 3 de la política». El nodo lee el cambio en menos de
+30 segundos, pero esta columna no lo recoge hasta el minuto siguiente: el aviso puede durar hasta un minuto
+([Cambiar la política](change-policy.md)).
 
 ## La historia guardada
 

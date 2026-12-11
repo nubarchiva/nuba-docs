@@ -23,8 +23,9 @@ entrada muestra solo los usuarios activos.
 4. Pulsa el nombre del usuario. Se abre su ficha.
 
 **Rol** muestra los usuarios que tienen ese rol en algún archivo. Si eliges también un archivo, muestra los que
-tienen ese rol en ese archivo. **Estado** ofrece **Activos**, **Inactivos** o **Todos**. Si buscas a alguien que ya
-no trabaja con la aplicación, elige **Inactivos** o **Todos**.
+tienen ese rol en ese archivo. **Estado** ofrece **Activos**, **Inactivos**, **Bloqueados** o **Todos**. **Bloqueados**
+no aparece si la instalación no bloquea cuentas ([Desbloquear una cuenta](unlock-account.md)). Si buscas a alguien que
+ya no trabaja con la aplicación, elige **Inactivos** o **Todos**.
 
 ## Cuántos usuarios cumplen los filtros
 

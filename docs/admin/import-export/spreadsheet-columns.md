@@ -18,7 +18,8 @@ las personas.
 Un campo con varios subcampos puede ocupar columnas seguidas. La nota de la primera los enumera, como `592$a,$b` para
 las fechas desde y hasta, y las siguientes van sin nota.
 
-Una columna cuya definición no corresponde a ningún campo no se importa, y la comprobación lo avisa.
+Una definición mal escrita no se importa, y la comprobación lo avisa. Una etiqueta que no existe, como `999$z`, no
+se avisa.
 
 ## Datos que no son campos
 
@@ -48,8 +49,7 @@ con el origen de los datos.
 En las descripciones nuevas, estos valores mandan sobre los **Valores por defecto** de la pantalla, y la columna de la
 fila manda sobre los dos.
 
-Si la hoja no da un origen, la importación usa uno distinto cada vez, y esas descripciones no se reconocen en otra
-importación.
+Sin origen en la hoja, las descripciones no se reconocen en otra importación.
 
 ## Varios valores en una celda
 
@@ -65,7 +65,7 @@ se separan con `#` si los declara, y con punto y coma si no.
 El fichero CSV sigue las mismas definiciones, con estas diferencias:
 
 - La primera fila lleva las definiciones, no títulos ni notas. Una definición de varias columnas, como `592$a,$b`,
-  ocupa una sola celda de la cabecera.
+  ocupa una sola celda: la cabecera tiene una celda menos que las filas.
 - Las columnas se separan con punto y coma, y un valor con punto y coma va entre comillas dobles.
 - El fichero se guarda con la codificación de Windows para Europa occidental (Windows-1252), no en UTF-8.
 - No hay pestaña «Configuración». Los valores comunes se eligen en **Valores por defecto**.

@@ -29,7 +29,11 @@ otra, con nombres de letras y números que pone la aplicación. Si lo quitas de 
 pero sus carpetas se quedan vacías en el gestor. Si sales del formulario
 sin guardar, el fichero se queda en el gestor sin asociar a ninguna descripción.
 
-Si un fichero pasa del tamaño máximo o su formato no está admitido, un aviso lo dice y ese fichero no se sube.
+Si uno de los ficheros elegidos pasa del tamaño máximo, no se añade ninguno. El aviso nombra cada fichero que
+pasa, con su tamaño y el máximo. Quítalo y pulsa otra vez **Añadir**.
+
+Si el formato de un fichero no está admitido, o pasa del tamaño que se admite para su tipo, un aviso lo dice y solo
+ese fichero no se sube.
 
 ## Elegir ficheros que ya están subidos
 
