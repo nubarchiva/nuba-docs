@@ -113,6 +113,7 @@ nav:
           - Cambiar el nombre: archivist/authorities/rename-authority.md
           - Unir dos formas de un nombre: archivist/authorities/merge-name-forms.md
           - Ver sus descripciones: archivist/authorities/view-authority-descriptions.md
+          - Eliminar una autoridad: archivist/authorities/delete-authority.md
       - Digitalizaciones:
           - archivist/digitizations/index.md
           - Añadir digitalizaciones a una descripción: archivist/digitizations/add-to-description.md
