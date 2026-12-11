@@ -11,9 +11,8 @@ tags:
 
 1. En los resultados, pasa el puntero por la descripción y pulsa **Borrar la descripción**, el icono de la papelera.
 2. Se abre el formulario con sus datos. Comprueba que es la que quieres y pulsa **Eliminar**.
-3. En «Por favor, confirme la eliminación», pulsa **Eliminar**.
 
-Vuelves a los resultados, ya sin ella. **Volver**, en el formulario, sale sin eliminar nada.
+La ventana «Por favor, confirme la eliminación» pide que lo confirmes con **Eliminar**. Vuelves a los resultados, ya sin ella. **Volver**, en el formulario, sale sin eliminar nada.
 
 ## Lo que impide eliminarla
 

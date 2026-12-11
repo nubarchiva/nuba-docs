@@ -7,8 +7,9 @@ tags:
 
 # Añadir personas, lugares y materias
 
-Las personas, los lugares y las materias de una descripción son sus puntos de acceso. En la ficha son enlaces que
-buscan las demás descripciones que los tienen. Se añaden al final del formulario, en **Autoridades:**.
+En el apartado **Autoridades:**, al final del formulario, añades a una descripción las personas, los lugares y las
+materias que trata. En su ficha, cada nombre lleva a la ficha de la autoridad, y desde ahí **Ver descripciones
+asociadas** encuentra las demás descripciones que lo tienen.
 
 1. Abre la descripción: nueva o para editarla.
 2. En **Autoridades:**, escribe el nombre en su campo: **Tema**, **Lugares**, **Personas**, **Institución** o

@@ -39,7 +39,7 @@ descripción**, **Formularios de descripción**.
 
 El formulario puede mostrar además dos campos, si un administrador los activa:
 
-- **Visibilidad** decide quién ve la descripción. Solo las de **Acceso Libre** salen en el catálogo público
+- **Visibilidad:** decide quién ve la descripción. Solo las de **Acceso Libre** salen en el catálogo público
   ([Publicar una descripción en el OPAC](../opac/publish-in-opac.md)).
-- **Estado de la descripción** dice en qué situación está: **Descrita**, **Prestada**, **Expurgada**, **Eliminada** y
+- **Estado de la descripción:** dice en qué situación está: **Descrita**, **Prestada**, **Expurgada**, **Eliminada** y
   otras. Con **Eliminada** la retiras sin borrarla ([Eliminar una descripción](delete-description.md)).

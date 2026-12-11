@@ -42,9 +42,10 @@ descripción** y **Borrar la descripción**.
 
 ![Un resultado con sus tres iconos: ver los detalles, editar y borrar la descripción.](../../assets/screenshots/es/archivist/search/result-row.png){ width="485" }
 
-En la ficha de una descripción, **Editar descripción** abre su formulario. Debajo, la ficha dice si la descripción
-está en el catálogo público.
+En la ficha de una descripción, **Editar descripción** abre su formulario. Si la aplicación tiene abierto el
+catálogo a quien no tiene cuenta, la ficha dice además si la descripción sale en él ([Publicar una descripción en el
+OPAC](../opac/publish-in-opac.md)).
 
-Con el rol **Archivero** tienes además la pestaña **Búsqueda experta**.
+Con el rol **Archivero** tienes además **Búsqueda experta**, en el menú de **Búsqueda**.
 
 Para crear, editar o borrar descripciones, consulta [Descripción](../describe/index.md).
