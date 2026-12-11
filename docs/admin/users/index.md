@@ -17,10 +17,8 @@ explica cómo encontrar y crear usuarios, darles acceso y ayudarles cuando no pu
 - [Crear un usuario](create-user.md)
 - [Dar acceso a un usuario a varios archivos](give-user-access.md)
 - [Dar un rol de «Otros roles»](other-roles.md)
-- [Desactivar un usuario](deactivate-user.md)
-- [Eliminar un usuario](delete-user.md)
-- [Asignar una contraseña temporal](assign-temporary-password.md)
-- [Exigir un cambio de contraseña](require-password-change.md)
+- [Desactivar o eliminar un usuario](deactivate-user.md)
+- [Pedir a un usuario una contraseña nueva](assign-temporary-password.md)
 - [Desbloquear una cuenta](unlock-account.md)
 
 ## Antes de empezar

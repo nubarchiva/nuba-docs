@@ -45,5 +45,5 @@ Si entras con el usuario de tu organización, sin una contraseña propia de la a
 **Cambiar mi contraseña**: tu contraseña se cambia donde la cambias para lo demás.
 
 Si has olvidado tu contraseña, la pantalla de entrada dice qué hacer. Donde las contraseñas se gestionan en la
-aplicación, a quién pedir una temporal ([Asignar una contraseña temporal](../../admin/users/assign-temporary-password.md)). Donde las
+aplicación, a quién pedir una temporal ([Pedir a un usuario una contraseña nueva](../../admin/users/assign-temporary-password.md#asignar-una-contrasena-temporal)). Donde las
 gestiona otro sistema, a quién escribir.

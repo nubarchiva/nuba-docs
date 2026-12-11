@@ -10,6 +10,8 @@ tags:
 Las digitalizaciones son los ficheros de tus documentos: imágenes, PDF, vídeos o audios. Se guardan en el gestor de
 digitalizaciones y se asocian a su descripción, que las enseña en su ficha. Esta área explica cómo subirlas y
 asociarlas, y cómo rehacer o cambiar sus miniaturas, que las representan en las listas y en el catálogo público.
+Qué ficheros tienen miniatura y cuáles cambian al regenerarlas se explica en
+[Qué miniaturas genera la aplicación](regenerate-thumbnails.md).
 
 ## Tareas
 
@@ -17,7 +19,6 @@ asociarlas, y cómo rehacer o cambiar sus miniaturas, que las representan en las
 - [Subir digitalizaciones al gestor](upload-to-manager.md)
 - [Regenerar la miniatura de un fichero](regenerate-file-thumbnail.md)
 - [Cambiar la miniatura de un fichero](change-file-thumbnail.md)
-- [Regenerar las miniaturas](regenerate-thumbnails.md)
 - [Regenerar las miniaturas desde el gestor](regenerate-thumbnails-from-manager.md)
 - [Detener una regeneración y seguirla después](stop-thumbnail-regeneration.md)
 - [Ver los ficheros sin miniatura nueva](thumbnail-regeneration-report.md)

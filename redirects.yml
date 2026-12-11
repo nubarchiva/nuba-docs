@@ -8,7 +8,7 @@ user-guide/change-file-thumbnail.md: archivist/digitizations/change-file-thumbna
 user-guide/change-my-password.md: archivist/profile/change-my-password.md
 user-guide/create-user.md: admin/users/create-user.md
 user-guide/deactivate-user.md: admin/users/deactivate-user.md
-user-guide/delete-user.md: admin/users/delete-user.md
+user-guide/delete-user.md: admin/users/deactivate-user.md
 user-guide/diffusion-portal/block-options.md: admin/diffusion-portal/block-options.md
 user-guide/diffusion-portal/carousel.md: admin/diffusion-portal/carousel.md
 user-guide/diffusion-portal/catalog-content.md: admin/diffusion-portal/catalog-content.md
@@ -33,7 +33,7 @@ user-guide/metrics/download-csv.md: operate/metrics/download-csv.md
 user-guide/metrics/find-measure.md: operate/metrics/find-measure.md
 user-guide/metrics/index.md: operate/metrics/index.md
 user-guide/metrics/node-status.md: operate/metrics/node-status.md
-user-guide/metrics/read-chart.md: operate/metrics/read-chart.md
+user-guide/metrics/read-chart.md: operate/metrics/read-history.md
 user-guide/metrics/read-gap.md: operate/metrics/read-gap.md
 user-guide/metrics/read-history.md: operate/metrics/read-history.md
 user-guide/metrics/read-policy.md: operate/metrics/read-policy.md
@@ -44,7 +44,7 @@ user-guide/publish-in-opac.md: archivist/opac/publish-in-opac.md
 user-guide/regenerate-file-thumbnail.md: archivist/digitizations/regenerate-file-thumbnail.md
 user-guide/regenerate-thumbnails-from-manager.md: archivist/digitizations/regenerate-thumbnails-from-manager.md
 user-guide/regenerate-thumbnails.md: archivist/digitizations/regenerate-thumbnails.md
-user-guide/require-password-change.md: admin/users/require-password-change.md
+user-guide/require-password-change.md: admin/users/assign-temporary-password.md
 user-guide/stop-thumbnail-regeneration.md: archivist/digitizations/stop-thumbnail-regeneration.md
 user-guide/thumbnail-regeneration-report.md: archivist/digitizations/thumbnail-regeneration-report.md
 user-guide/unlock-account.md: admin/users/unlock-account.md
@@ -55,3 +55,8 @@ user-guide/unreadable-folder-entries.md: archivist/digitizations/index.md
 user-guide/find-admin-option.md: admin/index.md
 user-guide/find-institution.md: admin/users/index.md
 user-guide/give-institution-access.md: admin/users/index.md
+
+# Fundidas con otra página para que ninguna pase de los topes de la guía de estilo
+admin/users/delete-user.md: admin/users/deactivate-user.md
+admin/users/require-password-change.md: admin/users/assign-temporary-password.md
+operate/metrics/read-chart.md: operate/metrics/read-history.md

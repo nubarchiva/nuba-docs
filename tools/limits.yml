@@ -14,12 +14,7 @@ words:
   admin/diffusion-portal/publish.md: Pendiente de fundir o recortar
   admin/diffusion-portal/save-changes.md: Pendiente de fundir o recortar
   admin/diffusion-portal/video.md: Pendiente de fundir o recortar
-  archivist/digitizations/change-file-thumbnail.md: Pendiente de fundir o recortar
-  archivist/digitizations/regenerate-thumbnails.md: Pendiente de fundir o recortar
-  archivist/opac/publish-in-opac.md: Pendiente de fundir o recortar
 
 # Portadas que listan más de ocho tareas
 tasks:
   admin/diffusion-portal/index.md: Pendiente de fundir sus tareas
-  admin/users/index.md: Pendiente de fundir sus tareas
-  operate/metrics/index.md: Pendiente de fundir sus tareas

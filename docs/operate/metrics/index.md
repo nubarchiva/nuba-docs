@@ -21,7 +21,6 @@ medida y leer lo que se guardó de ella.
 - [Encontrar una medida](find-measure.md)
 - [Ver la historia de una medida](read-history.md)
 - [Saber por qué falta un periodo](read-gap.md)
-- [Leer la gráfica de una medida](read-chart.md)
 - [Descargar los datos de una medida](download-csv.md)
 
 ## Antes de empezar

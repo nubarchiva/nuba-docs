@@ -10,7 +10,7 @@ tags:
 Das de alta a una persona con su usuario y los archivos y roles con que accede. Al crearla se abre su ficha, con una
 contraseña temporal que ves una sola vez para comunicársela.
 
-1. En **Administración**, apartado **General**, pulsa **Usuarios**.
+1. En **Administración**, apartado **Usuarios y auditoría**, pulsa **Usuarios**.
 2. Debajo de la tabla, pulsa **Añadir usuario**.
 3. Rellena el formulario y pulsa **Crear usuario**.
 
@@ -32,14 +32,14 @@ Si algo falta o no es válido, el aviso aparece junto a su campo. Si el usuario 
 No escribes la contraseña: la aplicación genera una temporal y la enseña en la ficha del usuario una sola vez. Pulsa
 **Copiar** y comunícasela. Al entrar con ella, tendrá que sustituirla por una suya. Si la pierdes antes de
 comunicarla, genera otra con **Asignar contraseña temporal**
-([Asignar una contraseña temporal](assign-temporary-password.md)).
+([Pedir a un usuario una contraseña nueva](assign-temporary-password.md)).
 
 ## Después de crearlo
 
 La ficha del usuario reúne lo que puedes cambiar más tarde:
 
 - **Cambiar nombre**, que se guarda en cuanto lo confirmas, **Asignar contraseña temporal** y **Exigir cambio de
-  contraseña** ([Exigir un cambio de contraseña](require-password-change.md)).
+  contraseña** ([Pedir a un usuario una contraseña nueva](assign-temporary-password.md)).
 - **Desactivar usuario** le impide entrar, pero conserva sus archivos y roles. **Activar usuario** se lo devuelve.
 - En **Archivos y roles** le das o le quitas archivos y roles, con un rol distinto en cada archivo si hace falta
   ([Dar acceso a un usuario a varios archivos](give-user-access.md)).

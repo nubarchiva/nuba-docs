@@ -112,7 +112,7 @@ nav:
           - Subir digitalizaciones al gestor: archivist/digitizations/upload-to-manager.md
           - Regenerar la miniatura de un fichero: archivist/digitizations/regenerate-file-thumbnail.md
           - Cambiar la miniatura de un fichero: archivist/digitizations/change-file-thumbnail.md
-          - Regenerar las miniaturas: archivist/digitizations/regenerate-thumbnails.md
+          - Qué miniaturas se generan: archivist/digitizations/regenerate-thumbnails.md
           - Regenerar desde el gestor: archivist/digitizations/regenerate-thumbnails-from-manager.md
           - Detener y seguir después: archivist/digitizations/stop-thumbnail-regeneration.md
           - Ver los ficheros sin miniatura nueva: archivist/digitizations/thumbnail-regeneration-report.md
@@ -132,10 +132,8 @@ nav:
           - Crear un usuario: admin/users/create-user.md
           - Dar acceso a varios archivos: admin/users/give-user-access.md
           - Dar un rol de «Otros roles»: admin/users/other-roles.md
-          - Desactivar un usuario: admin/users/deactivate-user.md
-          - Eliminar un usuario: admin/users/delete-user.md
-          - Asignar una contraseña temporal: admin/users/assign-temporary-password.md
-          - Exigir un cambio de contraseña: admin/users/require-password-change.md
+          - Desactivar o eliminar: admin/users/deactivate-user.md
+          - Pedir una contraseña nueva: admin/users/assign-temporary-password.md
           - Desbloquear una cuenta: admin/users/unlock-account.md
       - Portal de difusión:
           - admin/diffusion-portal/index.md
@@ -174,7 +172,6 @@ nav:
           - Encontrar una medida: operate/metrics/find-measure.md
           - Ver la historia: operate/metrics/read-history.md
           - Saber por qué falta un periodo: operate/metrics/read-gap.md
-          - Leer la gráfica: operate/metrics/read-chart.md
           - Descargar los datos: operate/metrics/download-csv.md
   - Novedades:
       - news/index.md

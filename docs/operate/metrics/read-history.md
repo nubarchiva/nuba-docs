@@ -15,8 +15,7 @@ ella**.
 
 ## Elegir el intervalo y los nodos
 
-1. En **Cuándo**, elige **Última hora**, **24 h**, **7 días**, **30 días**, **Un día** o **Personalizado**. Al lado,
-   una frase dice el intervalo, por ejemplo «00:30 a 01:30 del 20/11/2026».
+1. En **Cuándo**, elige **Última hora**, **24 h**, **7 días**, **30 días**, **Un día** o **Personalizado**.
 2. En **Nodo**, deja **Todos** o marca los nodos que quieras ver.
 3. En **Nodos**, elige **Sumados** para ver los nodos juntos o **Por separado** para ver cada nodo en su línea.
 4. En **Resolución**, deja **Automática** o elige **Por minuto** o **Por horas**.
@@ -26,25 +25,40 @@ ella**.
 La historia se vuelve a leer con cada elección. Con **Un día**, eliges el día en **Día** o pasas de uno a otro con
 **Día anterior** y **Día siguiente**. Con **Personalizado**, escribes **Desde** y **Hasta** y pulsas **Aplicar**.
 
-Debajo de los controles, una línea dice la resolución y la fecha de lo más antiguo que se conserva, por ejemplo «Por
-minuto: el detalle se conserva 7 días. Lo más antiguo que se conserva es del 20/11/2026.».
+## Leer la gráfica
 
-## Leer lo guardado
+Con una sola línea, el dibujo depende del tipo de la medida, que la ficha dice junto a su nombre técnico:
 
-Lo primero es la gráfica ([Leer la gráfica de una medida](read-chart.md)). Si en el intervalo no hay nada guardado,
-en su lugar sale un aviso con el motivo, como «No hay nada guardado de esta medida en este intervalo: no estaba
-midiendo o no pudo escribir en la base de datos.».
+- Un indicador, como «Hilos vivos de la JVM», se dibuja como su media, con una banda del mínimo al máximo.
+- Un contador se dibuja en barras, con el total de cada periodo.
+- Una duración se dibuja en dos gráficas. Arriba van **Máximo** y **Media**, y abajo, el **Recuento** en barras.
+
+Con varias líneas, por ejemplo una por serie o una por nodo, cada línea se dibuja con el valor que eliges en
+**Estadístico**.
+
+1. Pasa el puntero por la gráfica. Debajo, la leyenda da el **Instante** y el valor de cada línea en él.
+2. Para ampliar un tramo, arrastra sobre la gráfica de un extremo a otro del tramo. Con dos gráficas, las dos se
+   amplían a la vez.
+3. Para volver al intervalo entero, pulsa **Ver todo el intervalo** o haz doble clic sobre la gráfica.
+4. Para ocultar una línea, pulsa su nombre en la leyenda. Vuelve a pulsarlo para que aparezca otra vez.
+
+Ampliar un tramo no cambia el intervalo de la historia, ni la tabla, ni lo que descargas.
+
+Un periodo sin datos es un hueco que la línea no cruza, y su valor sale como «—». Si en todo el intervalo no hay nada
+guardado, en lugar de la gráfica sale un aviso con el motivo.
+
+## Leer los datos
 
 Para ver los números, despliega **Ver los datos**. La tabla tiene una fila por periodo. Con una sola línea, sus
-columnas son los valores del periodo, como **mínimo**, **máximo**, **media** y **último** en una medida de tipo
-indicador. Con varias líneas, cada línea va en una columna con el valor que eliges en **Estadístico**. Los periodos sin
-datos van en una fila con su motivo ([Saber por qué falta un periodo](read-gap.md)).
+columnas son los valores del periodo, como **mínimo**, **máximo**, **media** y **último** en un indicador. Con varias
+líneas, cada línea va en una columna con el valor que eliges en **Estadístico**. Los periodos sin datos van en una
+fila con su motivo ([Saber por qué falta un periodo](read-gap.md)).
 
 ## Elegir las series
 
 Una medida con etiquetas tiene varias series, como `class=identified` y `class=preferred`. La historia lleva como
-mucho 5 líneas, una por serie. Con **Por separado**, cada serie ocupa una línea por nodo. Si quedan líneas fuera, lo
-avisa, por ejemplo con «Se muestran 5 de 12 líneas. Elige las series o los nodos para ver otras.».
+mucho 5 líneas, una por serie. Con **Por separado**, cada serie ocupa una línea por nodo. Si quedan líneas fuera, un
+aviso lo dice.
 
 Para ver otras series, ve a **Series**, al final de la ficha, y marca **En la historia** en las que quieras. Si la
 medida tiene muchas, filtra antes la lista por el valor de sus etiquetas.

@@ -51,7 +51,7 @@ Para volver a ocultar el campo, elimina la variable.
 ## Publicar una descripción
 
 1. Abre la descripción: **Nueva descripción** para una nueva, o el icono **Editar la descripción** de su fila en los
-   resultados de una búsqueda. El icono aparece al pasar el puntero por la fila.
+   resultados de una búsqueda.
 2. En **Visibilidad**, elige **Acceso Libre** y pulsa **Guardar**.
 
 La descripción sale en el OPAC en cuanto la guardas. Para retirarla, cambia su visibilidad a **Archivo** o
@@ -65,8 +65,7 @@ también si se ofrece por OAI-PMH: «En el servidor OAI» o «No está en el ser
 
 ![La cabecera de la ficha de una descripción, con la marca «En el catálogo público» bajo «Editar descripción».](../../assets/screenshots/es/publicar-en-el-opac/marcas-de-la-ficha.png){ width="636" }
 
-nubarchiva lo comprueba con las búsquedas fijas, como lo haría ese visitante o el recolector de metadatos. Lo ves si
-puedes editar la descripción. Si el OPAC no está abierto a quien no tiene cuenta, la ficha no dice nada del catálogo
+Lo ves si puedes editar la descripción. Si el OPAC no está abierto a quien no tiene cuenta, la ficha no dice nada del catálogo
 público.
 
 ## Lo que se puede personalizar

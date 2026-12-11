@@ -14,7 +14,7 @@ La aplicación bloquea una cuenta tras 5 intentos de acceso con una contraseña 
 queda bloqueada una hora. Cada instalación se puede configurar para bloquear tras otro número de intentos o durante
 otro tiempo, o para no bloquear. Si no bloquea, nada de esta página aparece en la aplicación.
 
-1. En **Administración**, apartado **General**, pulsa **Usuarios**. En **Estado**, elige **Bloqueados** y pulsa el
+1. En **Administración**, apartado **Usuarios y auditoría**, pulsa **Usuarios**. En **Estado**, elige **Bloqueados** y pulsa el
    usuario.
 2. En su ficha, pulsa **Desbloquear cuenta**.
 
@@ -57,5 +57,5 @@ la desbloqueas tú.
 
 ## Si ha olvidado su contraseña
 
-Asígnale una temporal ([Asignar una contraseña temporal](assign-temporary-password.md)). Asignarla también desbloquea
+Asígnale una temporal ([Pedir a un usuario una contraseña nueva](assign-temporary-password.md)). Asignarla también desbloquea
 la cuenta.

@@ -15,7 +15,7 @@ otra extensión, o porque [pones una imagen propia](change-file-thumbnail.md).
 
 Desde el mismo gestor puedes hacerlo a la vez con las de una carpeta, las de los ficheros que seleccionas o las de todo
 el almacén ([Regenerar las miniaturas desde el gestor](regenerate-thumbnails-from-manager.md)). Qué ficheros tienen
-miniatura se explica en [Regenerar las miniaturas](regenerate-thumbnails.md).
+miniatura se explica en [Qué miniaturas genera la aplicación](regenerate-thumbnails.md).
 
 ## Regenerar la miniatura
 

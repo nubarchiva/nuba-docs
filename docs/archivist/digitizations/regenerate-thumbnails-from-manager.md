@@ -9,7 +9,7 @@ tags:
 
 Desde el gestor de digitalizaciones, «Imágenes y vídeos del portal» o «Imágenes y vídeos de las plantillas» regeneras
 las miniaturas de una carpeta, de los ficheros y carpetas que seleccionas o de todo el almacén. Mientras se regeneran, puedes seguir trabajando. Qué ficheros tienen miniatura y cuáles cambian se
-explica en [Regenerar las miniaturas](regenerate-thumbnails.md).
+explica en [Qué miniaturas genera la aplicación](regenerate-thumbnails.md).
 
 1. Abre el gestor: en **Administración**, apartado **Imágenes y digitalizaciones**, **Gestión de digitalizaciones**; o, en el
    apartado **Difusión**, **Imágenes y vídeos del portal** o **Imágenes y vídeos de las plantillas**.
