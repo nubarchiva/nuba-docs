@@ -19,10 +19,10 @@ miniatura se explica en [Qué miniaturas genera la aplicación](regenerate-thumb
 
 ## Regenerar la miniatura
 
-1. Abre el gestor (en **Administración**, **Gestión de digitalizaciones**, **Imágenes y vídeos del portal** o **Imágenes y
-   vídeos de las plantillas**) y ve a la carpeta del fichero.
-2. Pulsa **Más acciones** (⋮) en la fila del fichero y, en el menú, **Cambiar miniatura…**. El menú es el mismo en la
-   vista de mosaico y en el panel de detalles, que se abre al pulsar el fichero.
+1. Abre el gestor del fichero ([Antes de empezar](index.md#antes-de-empezar)) y ve a su carpeta.
+2. Pulsa **Más acciones** (⋮) en la fila del fichero y, en el menú, **Cambiar miniatura…**. El botón aparece al pasar el
+   puntero por la fila. El menú es el mismo en la vista de mosaico y en el panel de detalles, que se abre al pulsar el
+   fichero.
 
     ![La fila de libro-de-cuentas.png, con su miniatura y el menú Más acciones abierto, en el que está Cambiar miniatura….](../../assets/screenshots/es/regenerar-una-miniatura/menu.png){ width="400" }
 
@@ -53,4 +53,4 @@ abras para comprobarlo y, si está dañado, que lo sustituyas por una copia corr
 ## En el catálogo público
 
 El catálogo público puede seguir mostrando la miniatura anterior, porque el navegador guarda la que ya había
-descargado. Recarga la página sin la caché del navegador, con **Ctrl+F5** o, en un Mac, **Cmd+Mayús+R**.
+descargado. Recarga la página sin la caché del navegador, con Ctrl+F5 o, en un Mac, Cmd+Mayús+R.
