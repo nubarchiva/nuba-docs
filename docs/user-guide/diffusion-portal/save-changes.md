@@ -50,8 +50,7 @@ abras el bloque.
 
 Un valor que el campo no admite, como un número mayor que el máximo, no se guarda:
 
-- Un aviso dice qué bloque no se ha guardado y qué campo tienes que revisar, por ejemplo, en un **Carrusel de varias
-  imágenes**, «revisa «Imágenes a la vista». El valor debe ser menor o igual que 10.».
+- Un aviso dice qué bloque no se ha guardado, qué campo tienes que revisar y por qué.
 
   ![El aviso de un bloque que no se ha guardado, con el campo que hay que revisar.](../../assets/screenshots/es/diffusion-portal/save-changes/not-saved.png){ width="420" }
 

@@ -1,81 +1,63 @@
 # Montar un carrusel de imágenes
 
-El bloque **Carrusel de cabecera** muestra varias imágenes a todo el ancho de la página, una tras otra. Suele ir en la
-cabecera.
-
-Las imágenes se eligen, o se suben desde tu equipo, en el diálogo de cada elemento
-([Elegir las imágenes de un bloque](choose-images.md)).
+El bloque **Carrusel de imágenes** muestra varias imágenes que se pasan solas o con flechas, de una en una o varias a
+la vez.
 
 ## Añadir el carrusel y sus imágenes
 
 1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)).
-2. Pulsa **Añadir bloque** y elige **Carrusel de cabecera**. Llega con un ejemplo: el título «Lo más destacado» y
-   tres imágenes, cada una con su título. Sus opciones se abren a la derecha.
+2. Pulsa **Añadir bloque** y elige **Carrusel de imágenes**. Llega con un ejemplo: un título e imágenes, cada una con
+   su título. Sus opciones se abren a la derecha.
 3. Pasa a la pestaña **Elementos** y pulsa el primer elemento de la lista.
 4. En **Imagen**, pulsa **Cambiar** y elige tu imagen en el diálogo
    ([Cambiar o quitar la imagen](choose-images.md#cambiar-o-quitar-la-imagen)).
 5. Repite los pasos 3 y 4 con cada elemento del ejemplo. Para quitar uno que no necesitas, pulsa **Quitar** en su
-   tarjeta. Si el elemento tiene datos, antes pregunta qué vas a quitar y cómo se recupera, y después puedes deshacerlo
-   ([Deshacer lo quitado](save-changes.md#deshacer-lo-quitado)).
+   tarjeta ([Deshacer lo quitado](save-changes.md#deshacer-lo-quitado)).
 
-Cada elemento se guarda solo ([Guardar un elemento](save-changes.md#guardar-un-elemento)). Su **Título** se muestra como
-pie de la imagen: cambia el del ejemplo por el tuyo o déjalo vacío, y la imagen saldrá sin pie. Su **Enlace** es la
-dirección a la que lleva la imagen al pulsarla. La imagen es obligatoria: sin ella, el elemento se guarda, pero queda
-marcado como dato que falta ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
+Cada elemento se guarda solo ([Guardar un elemento](save-changes.md#guardar-un-elemento)). Su **Título** se muestra con la
+imagen: cambia el del ejemplo por el tuyo o déjalo vacío, y la imagen saldrá sin título. Su **Enlace** es la dirección a
+la que lleva la imagen al pulsarla. Con **Varias, del mismo tamaño**, cada imagen lleva también su **Descripción**, bajo
+el título. Sin imagen, el elemento se guarda, pero queda marcado como dato
+que falta ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
 
 ![El elemento guardado, con su título y su miniatura.](../../assets/screenshots/es/diffusion-portal/carousel/items-list.png){ width="394" }
 
-Para añadir otra imagen, pulsa **Añadir imagen**. En la lista, una imagen sin título se llama «Imagen sin título» y,
-desde la segunda, lleva su número entre las que no tienen título: «Imagen sin título 2». Con **Subir** y **Bajar**
-cambias el orden.
+Para añadir otra imagen, pulsa **Añadir imagen**. Con **Subir** y **Bajar** cambias el orden.
 
 ![El formulario de un elemento nuevo en la pestaña Elementos.](../../assets/screenshots/es/diffusion-portal/carousel/items-tab.png){ width="394" }
 
-Si ya tienes las imágenes en **Digitalizaciones** o en **Imágenes y vídeos del portal**, puedes añadirlas todas de una vez: en
-**Elementos**, pulsa **Añadir varias imágenes** y marca las que quieras
-([Elegir varias imágenes a la vez](choose-images.md#elegir-varias-imagenes-a-la-vez)). Cada una pasa a ser un elemento
-guardado, sin título.
+Para añadir varias de una vez, pulsa **Añadir varias imágenes** y marca las que quieras
+([Elegir varias imágenes a la vez](choose-images.md#elegir-varias-imagenes-a-la-vez)).
 
-## Ajustar cómo se comporta
+## Elegir cuántas imágenes se ven
 
-En la pestaña **Opciones**, arriba está el **Título**: el encabezado que se muestra sobre el carrusel. El del ejemplo
-es «Lo más destacado». Sin título, no se muestra ninguno.
+En la pestaña **Opciones**, el **Título** es el encabezado que se muestra sobre el carrusel. Sin título, no sale
+ninguno.
 
-Lo demás está en grupos plegados. Pulsa el nombre de un grupo para abrirlo
-([Ver y cambiar las demás opciones de un bloque](block-options.md)).
+En **Cuántas se ven a la vez**, elige **Una, a todo el ancho**, **Varias, del mismo tamaño** o **Varias, cada una con su
+forma**. Si la cambias, el carrusel cambia de forma con las mismas imágenes.
 
-| Grupo | Opción | Qué hace | Si no la cambias |
-|---|---|---|---|
-| **Paso de las imágenes** | **Pasar las imágenes solas** | Pasa de una imagen a la siguiente sin que el visitante haga nada. | Activada |
-| **Paso de las imágenes** | **Tiempo entre imágenes (milisegundos)** | Tiempo que se ve cada imagen: 5000 son 5 segundos. El mínimo es 1000. | 5000 |
-| **Paso de las imágenes** | **Detener al pasar el ratón** | Detiene el paso de las imágenes mientras el ratón está sobre el carrusel. | Activada |
-| **Controles** | **Mostrar puntos de posición** | Muestra un punto por imagen para saltar a cualquiera. | Activada |
-| **Controles** | **Mostrar flechas** | Muestra las flechas de anterior y siguiente al pasar el ratón por el carrusel o al llegar a él con el teclado. | Activada |
+Según lo elegido, sale una de estas opciones:
 
-Con una sola imagen, el carrusel no pasa de imagen ni muestra flechas ni puntos, aunque estén activados.
+- **Altura**, con **Una, a todo el ancho** y con **Varias, cada una con su forma**: **Baja** son 300 píxeles, **Media**,
+  400, y **Alta**, 500. Si no la cambias, **Media**.
+- **Tamaño de las imágenes**, con **Varias, del mismo tamaño**: con **Pequeñas** se ven 5 a la vez, con **Medianas**, 4,
+  y con **Grandes**, 3. En una pantalla estrecha se ven menos. Si no lo cambias, **Medianas**.
 
-En una pantalla táctil las flechas se ven siempre, salvo que el carrusel muestre los puntos de posición: entonces
-solo se ven los puntos.
+Un carrusel que ya tenía una altura o un tiempo que no está en la lista los conserva, y el campo dice «Personalizada».
 
-## Cambiar la altura
+## Ajustar cómo pasan las imágenes
 
-Todas las imágenes del carrusel tienen la misma altura: 400 píxeles si no la cambias. Las que no tienen esa
-proporción se recortan para llenar el espacio.
-
-Para cambiarlo:
-
-1. En **Opciones**, pulsa el grupo **Otros ajustes**.
-2. En **Estilo personalizado**, pulsa **Añadir ajuste**. Se añade una fila con **Ajuste** y **Valor del ajuste**.
-
-| Ajuste | Valor del ajuste | Qué hace |
+| Opción | Qué hace | Si no la cambias |
 |---|---|---|
-| `slideHeight` | La altura, por ejemplo `300px` | Cambia la altura de las imágenes. |
-| `imgObjectFit` | `contain` | Muestra cada imagen entera, sin recortes. Con `cover`, el valor por defecto, la imagen llena el espacio y se recorta. |
+| **Mostrar el título de cada imagen** | Muestra el título de cada imagen, si lo tiene. | Activada |
+| **Pasar las imágenes solas** | Pasa a la siguiente imagen sin que el visitante haga nada. | Activada |
+| **Cada cuánto** | Sale con **Pasar las imágenes solas**: cada 3, 5 u 8 segundos. | **Cada 5 segundos** |
+| **Mostrar flechas** | Muestra las flechas de anterior y siguiente. | Activada |
+| **Mostrar un punto por imagen** | Sale con **Una, a todo el ancho**: un punto por imagen para saltar a cualquiera. | Activada |
 
-Cada ajuste va en su fila.
-
-Para quitar un ajuste, pulsa el botón a la derecha de su fila, **Quitar este ajuste**. Sale al pasar el ratón por la
-fila o al llegar a ella con Tab, y siempre en una pantalla táctil.
+Las imágenes dejan de pasar solas mientras el visitante tiene el ratón encima, cuando llega al carrusel con el teclado y
+en cuanto lo usa.
 
 ## Comprobar el resultado
 

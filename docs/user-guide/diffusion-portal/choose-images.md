@@ -38,8 +38,8 @@ elegida, se abre en la pestaña de su origen.
 ## Elegir varias imágenes a la vez
 
 En los bloques cuyos elementos llevan imagen, puedes elegir varias imágenes de una vez y cada una se convierte en un
-elemento. Son el **Carrusel de cabecera**, la **Tira de imágenes de cabecera**, el **Carrusel de varias imágenes**,
-la **Galería de imágenes** y **Fondos y colecciones**.
+elemento. Son el **Carrusel de imágenes**, la **Galería de imágenes** y
+**Fondos y colecciones**.
 
 1. Selecciona el bloque y pasa a la pestaña **Elementos**.
 2. Pulsa **Añadir varias imágenes**. Se abre el diálogo **Elegir imágenes**, con las pestañas **Del catálogo**,
@@ -86,10 +86,9 @@ El ancho a partir del cual avisa cada bloque es este:
 
 | Bloque | Campo | Ancho |
 |---|---|---|
-| **Carrusel de cabecera**, **Carrusel de varias imágenes** | **Imagen** del elemento | 1140 |
+| **Carrusel de imágenes** | **Imagen** del elemento | 1140 |
 | **Imagen con pie** | **Imagen** | 1140 |
 | **Caja de búsqueda** | **Imagen de fondo** | 1140 |
-| **Tira de imágenes de cabecera** | **Imagen** del elemento | 450 |
 | **Galería de imágenes** | **Imagen** del elemento | 480 |
 | **Fondos y colecciones** | **Portada** | 380 |
 | **Fondos y colecciones** | **Imagen redonda** | 140 |
