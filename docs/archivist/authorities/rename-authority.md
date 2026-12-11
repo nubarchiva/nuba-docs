@@ -19,5 +19,6 @@ Una descripción queda enlazada con la autoridad cuando la guardas con ese nombr
 
 El tipo de la autoridad no se puede cambiar.
 
-Si el nombre que quieres ya es otra autoridad del mismo tipo, no cambies este: [une las dos
+Si el nombre que quieres ya es otra autoridad del mismo tipo, al guardar se abre la ventana **Validación** con el aviso
+«La autoridad no puede crearse porque ya existe una con el mismo nombre y mismo tipo.». En ese caso, [une las dos
 formas](merge-name-forms.md).

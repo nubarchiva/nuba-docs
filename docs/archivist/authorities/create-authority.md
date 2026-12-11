@@ -28,5 +28,5 @@ No puede haber dos autoridades con el mismo nombre y el mismo tipo. Si la hay, a
 
 El mismo nombre sí puede ser autoridad de dos tipos distintos, como una persona y una materia.
 
-Un nombre escrito de otra forma es otra autoridad: «Matias Corbalan Ortega», sin tildes, sería distinta de «Matías
-Corbalán Ortega». Si ya las tienes las dos, [únelas](merge-name-forms.md).
+Un nombre escrito de otra forma es otra autoridad, aunque solo cambien las tildes o las mayúsculas. «Matias Corbalan
+Ortega», sin tildes, sería distinta de «Matías Corbalán Ortega». Si ya las tienes las dos, [únelas](merge-name-forms.md).
