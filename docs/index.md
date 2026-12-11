@@ -23,13 +23,15 @@ hacer.
 
     ---
 
-    Mantener las digitalizaciones y sus miniaturas, publicar descripciones en el OPAC y cambiar tu contraseña.
+    Buscar y describir los documentos del archivo, subir sus digitalizaciones y publicarlos en el OPAC, y cambiar tu
+    contraseña.
 
 -   :material-cog-outline:{ .lg .middle } [**Administrar**](admin/index.md)
 
     ---
 
-    Gestionar los usuarios y sus permisos, y montar las páginas del portal de difusión de tu archivo.
+    Gestionar los usuarios y sus permisos, importar descripciones con una hoja de cálculo y montar las páginas del
+    portal de difusión de tu archivo.
 
 </div>
 
