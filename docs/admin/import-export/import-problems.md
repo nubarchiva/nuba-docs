@@ -46,8 +46,10 @@ que no se guarde ninguna, ni siquiera las que estaban bien. Las filas con avisos
 Corrige el error y vuelve a importar la hoja entera.
 
 En una hoja muy larga, el resultado puede decir que se guardaron las filas hasta una dada. Quita de la hoja esas filas
-antes de importarla otra vez, o importa con **Si la descripción ya existe** en **No importar**
-([Cambiar con una hoja descripciones que ya existen](update-descriptions.md)).
+antes de importarla otra vez. Si la hoja da a cada fila su origen y su identificador en el origen, puedes importarla
+entera con **Si la descripción ya existe** en **No importar**
+([Cambiar con una hoja descripciones que ya existen](update-descriptions.md)). Sin ellos, las filas ya guardadas se
+crearían otra vez.
 
 ## Deshacer una importación
 

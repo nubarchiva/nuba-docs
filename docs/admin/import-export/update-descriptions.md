@@ -35,15 +35,24 @@ Una fila sin ninguno de los dos crea siempre una descripción nueva.
 
 ## Qué cambia y qué se conserva
 
-Con la columna `idItem`, la fila cambia solo los campos que tienen columna en la hoja. Los demás se conservan.
+Con la columna `idItem`, la fila cambia solo los campos que tienen columna en la hoja. Los demás se conservan. Cada
+campo se sustituye entero, con todos sus subcampos: si la hoja trae la fecha desde (`592$a`) y no la fecha hasta
+(`592$b`), la descripción pierde la fecha hasta. Incluye todas las columnas de cada campo que cambias.
 
 Con el origen y su identificador, en cambio, la descripción queda como dice la fila. Los campos sin columna en la
-hoja se borran. Si solo quieres cambiar algunos campos, usa la columna `idItem`.
+hoja se borran, y también sus digitalizaciones si la hoja no trae la columna `attachment`. La comprobación no lo
+avisa. Si solo quieres cambiar algunos campos, usa la columna `idItem`.
 
-En los dos casos, una celda vacía borra ese dato de la descripción. Con `idItem`, deja fuera de la hoja las columnas
-que no quieres tocar.
+En los dos casos, una celda vacía borra ese dato de la descripción. Se conservan, aunque su celda esté vacía, el
+formulario, el nivel, el archivo, el estado, la visibilidad y la descripción superior.
 
 Los valores por defecto de la pantalla y de la pestaña «Configuración» solo cuentan para las descripciones nuevas.
+
+## Conservar el identificador
+
+**Conservar identificador descripción** viene marcada. Con ella, una descripción nueva cuyo identificador en el origen
+es un número que no usa ninguna otra descripción recibe ese mismo número como **Identificador de la descripción** en
+nubarchiva.
 
 ## Marcar como eliminadas las que faltan
 
@@ -54,4 +63,6 @@ ficha, la fecha de la eliminación.
 
 El origen tiene que estar en la pestaña «Configuración». Si solo va en una columna, la casilla no marca nada.
 
-La pantalla recuerda esta casilla para la siguiente importación. Desmárcala o pulsa **Restablecer** al terminar.
+La pantalla guarda esta casilla al importar y la trae marcada en la siguiente importación, aunque luego la desmarques
+o pulses **Restablecer** sin importar. Antes de cada importación, mira en **Configuración avanzada** que está como
+quieres.

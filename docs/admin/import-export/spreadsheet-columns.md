@@ -12,12 +12,13 @@ libre. La definición dice en qué campo se guarda la columna.
 
 ## Campos de la descripción
 
-La definición de un campo es su etiqueta MARC y su subcampo, como `245$a` para el título o `600$a` para las personas.
+La definición de una columna es la etiqueta MARC de su campo y el subcampo, como `245$a` para el título o `600$a` para
+las personas.
 
 Un campo con varios subcampos puede ocupar columnas seguidas. La nota de la primera los enumera, como `592$a,$b` para
 las fechas desde y hasta, y las siguientes van sin nota.
 
-Una columna con una definición que no corresponde a ningún campo no se importa, y la comprobación lo avisa.
+Una columna cuya definición no corresponde a ningún campo no se importa, y la comprobación lo avisa.
 
 ## Datos que no son campos
 
@@ -36,7 +37,7 @@ Una columna con una definición que no corresponde a ningún campo no se importa
 | `visibility` | **Visibilidad**: `F` Acceso Libre, `R` Archivo, `P` Privado. |
 | `attachment` | **Digitalización asociada**: la ruta de un fichero que ya está en el almacén de digitalizaciones. |
 
-Sube antes al almacén las digitalizaciones que cita la hoja. Si falta una, la comprobación lo avisa.
+Sube antes al almacén las digitalizaciones de la hoja. La comprobación avisa de las que faltan.
 
 ## La pestaña «Configuración»
 
@@ -55,6 +56,8 @@ importación.
 Separa con `#` los valores de un campo que se repite: `Nota A#Nota B` crea dos notas.
 
 Separa con `|` los valores repetidos de un subcampo. Si un valor lleva uno de estos signos, escribe antes `\`.
+
+Las rutas de la columna `attachment` se separan, en cambio, con punto y coma: `exp/hoja-1.png;exp/hoja-2.png`.
 
 La pestaña «Configuración» puede cambiar los dos signos.
 

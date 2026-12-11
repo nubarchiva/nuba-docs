@@ -48,8 +48,9 @@ solo la tiene el rol **Administrador**.
 
 ## Las opciones que recuerda la pantalla
 
-La pantalla recuerda las opciones de **Configuración avanzada** de tu última importación. Antes de importar, revisa
-que siguen siendo las que quieres o pulsa **Restablecer**, que las devuelve a las de por defecto
+La pantalla guarda al importar los **Valores por defecto** y las opciones de **Configuración avanzada**, y los trae
+en tu siguiente importación. **Restablecer** los devuelve a los de por defecto en la pantalla, pero no los guarda hasta
+que importas. Antes de cada importación, revisa que siguen siendo los que quieres
 ([Cambiar con una hoja descripciones que ya existen](update-descriptions.md)).
 
 ## Importar un fichero CSV
