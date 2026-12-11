@@ -167,7 +167,9 @@ nav:
           - Saber por qué falta un periodo: operate/metrics/read-gap.md
           - Leer la gráfica: operate/metrics/read-chart.md
           - Descargar los datos: operate/metrics/download-csv.md
-  - Novedades: news/index.md
+  - Novedades:
+      - news/index.md
+      - Novedades del portal de difusión: news/diffusion-portal.md
 
 # Extra
 extra:

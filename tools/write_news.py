@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Writes into the news page the entry of a version, from the changelog of the product.
+"""Writes into a news page the entry of a version, from the changelog of the product or of a module.
 
     python3 tools/write_news.py --changelog <CHANGELOG.md> --version <x.y.z> [--page docs/news/index.md]
 
-The changelog follows Keep a Changelog in Spanish: each version is a section «## 2.26.18 - 2026-12-03» with its
-«###» subsections. The entry copies those subsections, in their order and with their lines as they are, under the
-heading «## 2.26.18 · 3 de diciembre de 2026». It leaves out «Defectos conocidos», the faults not yet fixed, because
+The news of the product are docs/news/index.md, and those of a module, such as the diffusion portal, a page of its own
+in docs/news/, written from the changelog of the module with the same rules. The changelog follows Keep a Changelog in
+Spanish: each version is a section «## 2.26.18 - 2026-12-03» with its «###» subsections. The entry copies those
+subsections, in their order and with their lines as they are, under the heading
+«## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }». The «{ #2.26.18 }» gives the entry the fixed address
+news/#2.26.18, which does not depend on its date: the changelog of each installation links to it, and
+tools/check_pages.py fails on an entry without it. It leaves out «Defectos conocidos», the faults not yet fixed, because
 the page is public. Each item of the changelog ends with the issue keys it comes from; the
 entry leaves them out. The entries of the page go from the newest version to the oldest, and the new one is placed in
 its turn. The page path is relative to the folder where the tool runs, the root of the repository.
@@ -36,8 +40,14 @@ ITEM = re.compile(r"^- .*?(?=^\S|\Z)", re.MULTILINE | re.DOTALL)
 # Items left out because they are about working with several institutions, which the guide does not cover
 # (GUIA-DE-ESTILO.md, «Dónde va cada página»).
 # An installation «sin instituciones» is one institution, and an entry about it stays.
-SEVERAL_INSTITUTIONS = re.compile(r"varias instituciones|con instituciones|multi-?tenan|tenant", re.IGNORECASE)
-ENTRY = re.compile(r"^## (\d+\.\d+\.\d+) · ", re.MULTILINE)
+# The words may fall on two lines of the changelog, so any run of spaces and line breaks separates them.
+SEVERAL_INSTITUTIONS = re.compile(r"(varias|todas\s+las|con)\s+instituciones|multi-?tenan|tenant", re.IGNORECASE)
+# Blank lines between the end of an item and the next one.
+BLANK_BEFORE_ITEM = re.compile(r"\n\n+(?=- )")
+# The title of a changelog or of a news page.
+TITLE = re.compile(r"^# (.+)$", re.MULTILINE)
+# Also one written by hand with another title, such as «## 2.26.18», so that it is not written twice.
+ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)(?=[ \t]|$)", re.MULTILINE)
 KEY = r"\b[A-Z][A-Z0-9]+-\d+\b"
 LOOKS_LIKE_KEY = re.compile(KEY)
 # Technical names written like a key, which are not one: UTF-8, ISO-8859-1, CVE-2026-1234.
@@ -80,18 +90,29 @@ def institution_items(changelog, version):
 
 
 def _without_institutions(subsection):
-    """The subsection without the items about working with several institutions."""
-    return ITEM.sub(lambda item: "" if SEVERAL_INSTITUTIONS.search(item.group(0)) else item.group(0), subsection)
+    """The subsection without the items about working with several institutions. The blank lines that close an item
+    left out stay, because they separate the item before it from the next subsection."""
+    def keep(item):
+        text = item.group(0)
+        return text[len(text.rstrip("\n")) + 1:] if SEVERAL_INSTITUTIONS.search(text) else text
+    return ITEM.sub(keep, subsection)
+
+
+def _tight(subsection):
+    """The subsection without blank lines between its items, which would make Markdown space all of them apart."""
+    first = subsection.find("\n- ") + 1
+    return subsection[:first] + BLANK_BEFORE_ITEM.sub("\n", subsection[first:]) if first else subsection
 
 
 def news_entry(changelog, version):
     """Returns the entry of version for the news page, from the text of the changelog.
 
     Raises NewsError if the version is not in the changelog or if something that looks like an issue key is left.
+    A version with nothing to publish gives only its title, and whoever calls decides what to do with it.
     """
     release, section = _section(changelog, version)
     subsections = list(SUBSECTION.finditer(section))
-    kept = [_without_institutions(m.group(0)) for m in subsections
+    kept = [_tight(_without_institutions(m.group(0))) for m in subsections
             if m.group(0).splitlines()[0][len("### "):].strip() not in LEFT_OUT]
     kept = [text for text in kept if ITEM.search(text)]
     intro = section[:subsections[0].start()] if subsections else section
@@ -105,11 +126,29 @@ def news_entry(changelog, version):
     year, month, day = (int(part) for part in release.group(2, 3, 4))
     if not 1 <= month <= 12:
         raise NewsError(f"La fecha de la versión {version} en el changelog no vale: {release.group(2, 3, 4)}.")
-    return f"## {version} · {day} de {MONTHS[month - 1]} de {year}\n\n{body}\n"
+    return f"## {version} · {day} de {MONTHS[month - 1]} de {year} {{ #{version} }}\n\n{body}\n"
 
 
 def _number(version):
     return tuple(int(part) for part in version.split("."))
+
+
+def _title(text):
+    title = TITLE.search(text)
+    return title.group(1).strip() if title else None
+
+
+def _check_page_of(changelog, page, version):
+    """Fails if the changelog is of another product than the page: «Novedades de nubarchiva» goes into «Novedades», and
+    «Novedades del portal de difusión de nubarchiva» into «Novedades del portal de difusión». A changelog or a page
+    without a title is not checked."""
+    changelog_title, page_title = _title(changelog), _title(page)
+    if not changelog_title or not page_title:
+        return
+    expected = changelog_title.removesuffix(" de nubarchiva")
+    if expected != page_title:
+        raise NewsError(f"La versión {version} es de «{changelog_title}», que va en la página «{expected}», y esta es "
+                        f"«{page_title}». Pasa la página con --page.")
 
 
 def write_news(changelog_path, version, page_path):
@@ -123,7 +162,9 @@ def write_news(changelog_path, version, page_path):
     if any(m.group(1) == version for m in entries):
         return False
     with open(changelog_path, encoding="utf-8") as f:
-        entry = news_entry(f.read(), version)
+        changelog = f.read()
+    _check_page_of(changelog, page, version)
+    entry = news_entry(changelog, version)
     older = next((m for m in entries if _number(m.group(1)) < _number(version)), None)
     if older:
         page = page[:older.start()] + entry + "\n" + page[older.start():]
@@ -172,6 +213,10 @@ def main(argv):
                 print(f"  - {line}")
     else:
         print(f"{page} ya tiene la entrada de la versión {version}; no se toca.")
+        with open(page, encoding="utf-8") as f:
+            if not re.search(rf"^## {re.escape(version)} .*\{{\s*#{re.escape(version)}\s*\}}[ \t]*$", f.read(),
+                             re.MULTILINE):
+                print(f"Le falta su dirección fija: añade «{{ #{version} }}» al final de su título.")
     return 0
 
 
