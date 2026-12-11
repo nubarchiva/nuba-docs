@@ -7,13 +7,14 @@ tags:
 
 # Trabajar en el archivo
 
-Para quien trabaja cada día en el archivo con nubarchiva: buscar, describir, las digitalizaciones, la publicación en
+Para quien trabaja cada día en el archivo con nubarchiva: buscar, describir, las autoridades, las digitalizaciones, la publicación en
 el catálogo público y su propia cuenta.
 
 ## Áreas
 
 - [Búsqueda](search/index.md): lo que encuentras con tu cuenta y la búsqueda experta.
 - [Descripción](describe/index.md): crear, editar, mover y eliminar descripciones.
+- [Autoridades](authorities/index.md): buscar, crear, renombrar y unir las personas, los lugares y las materias.
 - [Digitalizaciones](digitizations/index.md): subir los ficheros, asociarlos a sus descripciones y rehacer sus
   miniaturas.
 - [Publicación en el OPAC](opac/index.md): qué descripciones ve el público y cómo se preparan sus vídeos y audios.

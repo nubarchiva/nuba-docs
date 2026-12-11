@@ -26,9 +26,9 @@ Para añadir otro del mismo tipo, repite los pasos 2 y 3. Para quitar uno, pulsa
 
 Cada nombre que no es todavía una autoridad se da de alta en **Autoridades**, el apartado del menú, como forma
 autorizada. Escribe el nombre igual que la autoridad que ya existe: «Matias Corbalan Ortega», sin tildes, sería otra
-autoridad distinta de «Matías Corbalán Ortega».
+autoridad distinta de «Matías Corbalán Ortega». Si ya ha pasado, [une las dos formas](../authorities/merge-name-forms.md).
 
-Para ver qué autoridades hay, en el menú pulsa **Autoridades**. La lista se filtra por el nombre y por el tipo.
+Para ver qué autoridades hay, [busca en la relación de autoridades](../authorities/find-authority.md).
 
 ## Lo que se puede personalizar
 
