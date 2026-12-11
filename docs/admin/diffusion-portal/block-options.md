@@ -42,13 +42,9 @@ El nombre del bloque y las pestañas se quedan arriba mientras bajas por las opc
 | **Caja de búsqueda** | **Título**, **Subtítulo**, **Imagen de fondo** | **Textos**, **Fondo**, **Filtros**, **Búsqueda avanzada**, **Colocación**, **Al buscar**, **Otros ajustes** | No |
 | **Imagen con pie** | **Imagen**, **Título**, **Pie de foto** | **Imagen**, **Textos**, **Enlace**, **Otros ajustes** | No |
 | **Texto enriquecido** | **Título**, **Texto** | **Otros ajustes** | No |
-| **Carrusel de cabecera** | **Título** | **Paso de las imágenes**, **Controles**, **Otros ajustes** | Sí |
+| **Carrusel de imágenes** | **Título**, **Cuántas se ven a la vez**, **Altura** o **Tamaño de las imágenes** según la forma, **Mostrar el título de cada imagen**, **Pasar las imágenes solas**, **Cada cuánto**, **Mostrar flechas**, **Mostrar un punto por imagen** (solo con **Una, a todo el ancho**) | **Otros ajustes** | Sí |
 | **Fondos y colecciones** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Cómo se ve la galería**, **Otros ajustes** | Sí |
-| **Galería ajustada** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Imágenes y enlaces**, **Otros ajustes** | Sí |
-| **Tira de imágenes de cabecera** | **Título** | **Aspecto**, **Controles**, **Paso de las imágenes**, **Otros ajustes** | Sí |
-| **Carrusel de varias imágenes** | **Título** | **Disposición**, **Controles**, **Paso de las imágenes**, **Transición**, **Otros ajustes** | Sí |
-| **Cuadrícula de imágenes** | **Título** | **General**, **Imágenes por fila**, **Qué se muestra**, **Otros ajustes** | Sí |
-| **Mosaico de fotos** | **Título** | **Columnas**, **Qué se muestra**, **Otros ajustes** | Sí |
+| **Galería de imágenes** | **Título**, **Cómo se colocan**, **Tamaño de las imágenes**, **Mostrar el título de cada imagen**, **Al pulsar una imagen**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto** (solo en filas), **Al pulsar una imagen**, **Otros ajustes** | Sí |
 | **Vídeo** | **De dónde sale**, **Título**, **Pie del vídeo** y, según lo elegido, **Dirección en YouTube**, **Dirección del vídeo en Vimeo** o **Vídeo** | Con YouTube: **Textos**, **Aspecto**, **Al abrir la página**, **Otros ajustes**. Con Vimeo o un vídeo de la institución: **Aspecto**, **Al abrir la página**, **Otros ajustes** | No |
 
 ## Opciones que dependen de otra
@@ -67,8 +63,8 @@ Vimeo, las opciones de YouTube desaparecen del panel ([Poner un vídeo](video.md
 
 La cabecera de cada grupo dice qué opciones suyas tienen un valor distinto del de partida, sin necesidad de abrirlo:
 
-- Con hasta tres opciones cambiadas, las nombra. Por ejemplo: «Con cambios: Tiempo entre imágenes (milisegundos),
-  Detener al pasar el ratón».
+- Con hasta tres opciones cambiadas, las nombra. Por ejemplo: «Con cambios: Al pulsar la imagen, Abrirla en otra
+  pestaña».
 
     ![Cabecera de un grupo con una opción cambiada: «Con cambios:» y su nombre.](../../assets/screenshots/es/diffusion-portal/block-options/changes-header.png){ width="394" }
 
@@ -80,8 +76,8 @@ Si vuelves a poner una opción en su valor de partida, desaparece de la cabecera
 Un bloque nuevo ya muestra «Con cambios» en los grupos en que su ejemplo trae un valor distinto del de partida. Por
 ejemplo, en una **Caja de búsqueda** nueva, el grupo **Textos** dice «Con cambios: Texto dentro del campo vacío».
 
-## Ejemplo: que las imágenes de un carrusel pasen más deprisa
+## Ejemplo: que una imagen se amplíe al pulsarla
 
-En un **Carrusel de cabecera**, la opción **Tiempo entre imágenes (milisegundos)** está en el grupo **Paso de las
-imágenes**. Con `3000`, la cabecera del grupo muestra «Con cambios: Tiempo entre imágenes (milisegundos)». En **Vista
-previa**, cada imagen se ve 3 segundos antes de pasar a la siguiente.
+En una **Imagen con pie**, la opción **Al pulsar la imagen** está en el grupo **Enlace**. Con **Ampliarla en la misma
+página**, la cabecera del grupo muestra «Con cambios: Al pulsar la imagen». En **Vista previa**, al pulsar la imagen se
+ve ampliada sobre la página ([Ampliar una imagen al hacer clic](image-zoom.md)).

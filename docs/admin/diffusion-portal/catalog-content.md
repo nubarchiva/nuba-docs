@@ -70,7 +70,7 @@ El enlace se explica en [Elegir un enlace](choose-images.md#elegir-un-enlace).
 
 ## Un bloque con una búsqueda
 
-Los bloques con elementos, como el **Carrusel de cabecera**, pueden tomarlos de una búsqueda en lugar de escribirlos
+Los bloques con elementos, como el **Carrusel de imágenes**, pueden tomarlos de una búsqueda en lugar de escribirlos
 uno a uno.
 
 1. Selecciona el bloque y pasa a la pestaña **Elementos**.
