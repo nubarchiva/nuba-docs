@@ -1,0 +1,10 @@
+# La versión en preparación, la de develop, que se publica en /preview/. Lo demás lo hereda de mkdocs.yml.
+INHERIT: mkdocs.yml
+
+site_name: Versión en preparación · Documentación de nubarchiva
+site_url: https://docs.nubarchiva.es/preview/
+
+# Las listas no se heredan, se sustituyen: extra.css se repite.
+extra_css:
+  - assets/stylesheets/extra.css
+  - assets/stylesheets/preview.css

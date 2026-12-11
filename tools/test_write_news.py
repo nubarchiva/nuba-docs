@@ -1,0 +1,387 @@
+"""Tests for write_news.py. Run from the repository root: python3 -m unittest discover -s tools"""
+import io
+import os
+import tempfile
+import unittest
+from contextlib import redirect_stderr, redirect_stdout
+
+from write_news import NewsError, institution_items, main, news_entry, strip_keys, write_news
+
+CHANGELOG = """# Novedades de nubarchiva
+
+Texto de presentación que no se copia.
+
+## 2.26.18 - 2026-12-03
+
+### Añadido
+
+- Una cosa nueva que ocupa
+  dos líneas. ABC-10649
+- Otra con dos claves. ABC-10576, ABC-10658
+- Una con la clave sola en su línea, que sigue en la de
+  abajo.
+  ABC-10639
+- Claves partidas entre líneas. ABC-10658,
+  ABC-10657
+
+### Corregido
+
+- Un vídeo MP4 en UTF-8 ya no falla. ABC-10617
+
+### Defectos conocidos
+
+- Un fallo que se conoce, como el de ABC-10680, y no se cuenta. ABC-10679
+
+### Seguridad
+
+- Una contraseña ya no sale en el log. ABC-10700
+
+## 2.26.17 - 2026-11-22
+
+### Añadido
+
+- Lo de la anterior. ABC-10500
+"""
+
+PAGE = """---
+type: news
+hide:
+  - navigation
+  - toc
+---
+
+# Novedades
+
+Lo que cambia en cada versión.
+"""
+
+
+class StripKeysTest(unittest.TestCase):
+
+    def test_trailing_keys_go_without_leaving_spaces_or_commas(self):
+        self.assertEqual("- Una cosa.\n", strip_keys("- Una cosa. ABC-10649\n"))
+        self.assertEqual("- Una cosa.\n", strip_keys("- Una cosa. ABC-10576, ABC-10658\n"))
+
+    def test_keys_split_between_lines_go(self):
+        self.assertEqual("- Una cosa.\n- Otra.\n", strip_keys("- Una cosa. ABC-10658,\n  ABC-10657\n- Otra.\n"))
+
+    def test_key_alone_on_its_line_takes_the_line(self):
+        self.assertEqual("- Una cosa que\n  sigue.\n- Otra.\n",
+                         strip_keys("- Una cosa que\n  sigue.\n  ABC-10639\n- Otra.\n"))
+
+    def test_lines_keep_their_layout(self):
+        text = "- Primera línea larga\n  y segunda. ABC-1\n"
+        self.assertEqual("- Primera línea larga\n  y segunda.\n", strip_keys(text))
+
+    def test_technical_names_that_look_like_keys_stay(self):
+        text = "- Texto en UTF-8 e ISO-8859-1, con CVE-2026-1234. ABC-1\n"
+        self.assertEqual("- Texto en UTF-8 e ISO-8859-1, con CVE-2026-1234.\n", strip_keys(text))
+
+
+class NewsEntryTest(unittest.TestCase):
+
+    def test_entry_has_the_date_in_spanish_and_its_sections_in_order(self):
+        entry = news_entry(CHANGELOG, "2.26.18")
+        self.assertTrue(entry.startswith("## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n\n### Añadido\n\n"), entry)
+        self.assertLess(entry.index("### Añadido"), entry.index("### Corregido"))
+        self.assertIn("- Una cosa nueva que ocupa\n  dos líneas.\n", entry)
+        self.assertIn("- Una con la clave sola en su línea, que sigue en la de\n  abajo.\n- Claves", entry)
+        self.assertIn("- Un vídeo MP4 en UTF-8 ya no falla.\n", entry)
+        self.assertNotIn("ABC-", entry)
+        self.assertNotIn("Lo de la anterior", entry)
+        self.assertNotIn("presentación", entry)
+        self.assertTrue(entry.endswith("- Un vídeo MP4 en UTF-8 ya no falla.\n"), entry)
+
+    def test_last_version_of_the_changelog_ends_at_the_end(self):
+        self.assertEqual("## 2.26.17 · 22 de noviembre de 2026 { #2.26.17 }\n\n### Añadido\n\n- Lo de la anterior.\n",
+                         news_entry(CHANGELOG, "2.26.17"))
+
+    def test_items_about_several_institutions_are_left_out(self):
+        changelog = CHANGELOG.replace("### Corregido\n\n", "### Corregido\n\n- Con varias instituciones, cada una\n"
+                                      "  ve las suyas. ABC-1\n- En una instalación con `multi-tenancy.web`, algo. "
+                                      "ABC-2\n")
+        changelog = changelog.replace("## 2.26.17 - 2026-11-22\n", "### Cambiado\n\n- Con instituciones, lo ve. ABC-3"
+                                      "\n\n### Eliminado\n\n- En una instalación sin instituciones, se va. ABC-4\n\n"
+                                      "## 2.26.17 - 2026-11-22\n")
+        entry = news_entry(changelog, "2.26.18")
+        self.assertNotIn("varias instituciones", entry)
+        self.assertNotIn("Con instituciones", entry)
+        self.assertIn("- En una instalación sin instituciones, se va.\n", entry)   # one institution: it stays
+        self.assertEqual(institution_items(changelog, "2.26.18"),
+                         ["Con varias instituciones, cada una", "En una instalación con `multi-tenancy.web`, algo. ABC-2",
+                          "Con instituciones, lo ve. ABC-3"])
+        self.assertNotIn("multi-tenancy", entry)
+        self.assertNotIn("### Cambiado", entry)   # a subsection left empty goes too
+        self.assertIn("### Corregido\n\n- Un vídeo MP4 en UTF-8 ya no falla.\n", entry)
+
+    def test_entry_has_a_fixed_address_that_is_its_version(self):
+        # The changelog of each installation links to news/#2.26.18: the address does not depend on the date.
+        heading = news_entry(CHANGELOG, "2.26.18").splitlines()[0]
+        self.assertTrue(heading.endswith(" { #2.26.18 }"), heading)
+        self.assertEqual(news_entry(CHANGELOG.replace("2026-12-03", "2026-12-04"), "2.26.18").splitlines()[0],
+                         "## 2.26.18 · 4 de diciembre de 2026 { #2.26.18 }")
+
+    def test_items_for_all_the_institutions_are_left_out(self):
+        changelog = CHANGELOG.replace("### Corregido\n\n", "### Corregido\n\n- Quien mantiene las plantillas para "
+                                      "todas las instituciones las abre. ABC-5\n")
+        entry = news_entry(changelog, "2.26.18")
+        self.assertNotIn("todas las instituciones", entry)
+        self.assertIn("### Corregido\n\n- Un vídeo MP4 en UTF-8 ya no falla.\n", entry)
+
+    def test_item_about_each_institution_stays(self):
+        # «única en cada institución» holds as well with one institution.
+        changelog = CHANGELOG.replace("### Corregido\n\n", "### Corregido\n\n- La abreviatura es única en cada "
+                                      "institución. ABC-6\n")
+        self.assertIn("- La abreviatura es única en cada institución.\n", news_entry(changelog, "2.26.18"))
+
+    def test_institutions_split_between_two_lines_are_left_out(self):
+        # The changelogs are cut at 120 columns, so the words may fall on two lines.
+        changelog = CHANGELOG.replace("### Corregido\n\n", "### Corregido\n\n- Con varias\n  instituciones, algo. "
+                                      "ABC-8\n- En una instalación con\n  instituciones, otra. ABC-9\n- Para todas "
+                                      "las\n  instituciones. ABC-10\n")
+        entry = news_entry(changelog, "2.26.18")
+        self.assertNotIn("instituciones", entry)
+        self.assertEqual(3, len(institution_items(changelog, "2.26.18")))
+
+    def test_version_with_nothing_to_publish_gives_only_its_title(self):
+        # cs-version guide sees an entry that is only a title and takes the guide to main without it.
+        changelog = "## 1.2.0 - 2026-12-20\n\n### Seguridad\n\n- Algo. ABC-1\n\n### Añadido\n\n- Con varias " \
+                    "instituciones, algo. ABC-2\n"
+        self.assertEqual("## 1.2.0 · 20 de diciembre de 2026 { #1.2.0 }\n\n\n", news_entry(changelog, "1.2.0"))
+
+    def test_last_item_left_out_keeps_the_blank_line_before_the_next_subsection(self):
+        changelog = CHANGELOG.replace("  ABC-10657\n", "  ABC-10657\n- Con varias instituciones, algo. ABC-7\n")
+        self.assertIn("- Claves partidas entre líneas.\n\n### Corregido", news_entry(changelog, "2.26.18"))
+
+    def test_blank_line_between_items_of_a_subsection_goes(self):
+        # A blank line inside a list makes Markdown space all its items apart, unlike the other subsections.
+        changelog = CHANGELOG.replace("- Otra con dos claves.", "\n- Otra con dos claves.")
+        self.assertIn("  dos líneas.\n- Otra con dos claves.\n", news_entry(changelog, "2.26.18"))
+
+    def test_known_defects_and_security_are_left_out(self):
+        # The page is public and comes out with the version, before the installations have it.
+        entry = news_entry(CHANGELOG, "2.26.18")
+        self.assertNotIn("Defectos conocidos", entry)
+        self.assertNotIn("Un fallo que se conoce", entry)
+        self.assertNotIn("Seguridad", entry)
+        self.assertNotIn("contraseña", entry)
+
+    def test_missing_version_fails(self):
+        with self.assertRaises(NewsError) as raised:
+            news_entry(CHANGELOG, "2.26.19")
+        self.assertIn("2.26.19", str(raised.exception))
+
+    def test_key_that_cannot_be_removed_fails(self):
+        changelog = CHANGELOG.replace("- Un vídeo MP4", "- Como en ABC-10701, un vídeo MP4")
+        with self.assertRaises(NewsError) as raised:
+            news_entry(changelog, "2.26.18")
+        self.assertIn("ABC-10701", str(raised.exception))
+        self.assertIn("a mano", str(raised.exception))
+        self.assertNotIn("Quítala", str(raised.exception))
+
+    def test_key_of_another_project_also_fails(self):
+        changelog = CHANGELOG.replace("- Un vídeo MP4", "- Como en OPS-12, un vídeo MP4")
+        with self.assertRaises(NewsError) as raised:
+            news_entry(changelog, "2.26.18")
+        self.assertIn("OPS-12", str(raised.exception))
+
+
+PORTAL_CHANGELOG = """# Novedades del portal de difusión de nubarchiva
+
+Qué cambia en cada versión del módulo.
+
+## Próxima versión
+
+### Añadido
+
+- Lo que aún no ha salido. ABC-900
+
+## 1.1.6 - 2026-12-03
+
+### Añadido
+
+- Cada plantilla guarda la página de la que toma su contenido. ABC-10565
+- Quien mantiene las plantillas para todas las instituciones abre «Plantillas de página». ABC-10567
+- Las imágenes del portal admiten su propia cuota, con
+  `resource.store.quota.portal.tenant.maxMb`. ABC-10650
+
+### Corregido
+
+- Si un bloque no se puede mostrar, la página se ve sin él. ABC-10667
+
+### Seguridad
+
+- Algo que no se cuenta. ABC-10700
+
+## 1.1.5 - 2026-11-22
+
+### Añadido
+
+- Lo de la anterior. ABC-10500
+"""
+
+PORTAL_PAGE = """---
+type: news
+hide:
+  - navigation
+  - toc
+---
+
+# Novedades del portal de difusión
+
+Lo que cambia en cada versión del portal de difusión.
+"""
+
+
+class PortalNewsTest(unittest.TestCase):
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.changelog = os.path.join(self.tmp.name, "CHANGELOG.md")
+        self.page = os.path.join(self.tmp.name, "diffusion-portal.md")
+        for path, text in ((self.changelog, PORTAL_CHANGELOG), (self.page, PORTAL_PAGE)):
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(text)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_portal_entry_does_not_go_into_the_page_of_the_product(self):
+        product_page = os.path.join(self.tmp.name, "index.md")
+        with open(product_page, "w", encoding="utf-8") as f:
+            f.write(PAGE)
+        with self.assertRaises(NewsError) as raised:
+            write_news(self.changelog, "1.1.6", product_page)
+        self.assertIn("Novedades del portal de difusión", str(raised.exception))
+        with open(product_page, encoding="utf-8") as f:
+            self.assertEqual(PAGE, f.read())
+
+    def test_portal_entry_comes_from_its_changelog_into_its_page(self):
+        self.assertTrue(write_news(self.changelog, "1.1.6", self.page))
+        with open(self.page, encoding="utf-8") as f:
+            page = f.read()
+        self.assertTrue(page.startswith(PORTAL_PAGE + "\n## 1.1.6 · 3 de diciembre de 2026 { #1.1.6 }\n\n"
+                                        "### Añadido\n\n- Cada plantilla guarda la página de la que toma su "
+                                        "contenido.\n\n### Corregido\n\n"), page)
+        self.assertNotIn("ABC-", page)
+        self.assertNotIn("todas las instituciones", page)
+        self.assertNotIn("tenant", page)
+        self.assertNotIn("Seguridad", page)
+        self.assertNotIn("aún no ha salido", page)
+        self.assertNotIn("Lo de la anterior", page)
+
+
+class WriteNewsTest(unittest.TestCase):
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.changelog = os.path.join(self.tmp.name, "CHANGELOG.md")
+        self.page = os.path.join(self.tmp.name, "index.md")
+        self.write(self.changelog, CHANGELOG)
+        self.write(self.page, PAGE)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def write(self, path, text):
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text)
+
+    def read_page(self):
+        with open(self.page, encoding="utf-8") as f:
+            return f.read()
+
+    def versions(self):
+        return [line.split()[1] for line in self.read_page().splitlines() if line.startswith("## ")]
+
+    def test_first_entry_goes_after_the_introduction(self):
+        self.assertTrue(write_news(self.changelog, "2.26.18", self.page))
+        page = self.read_page()
+        self.assertTrue(page.startswith(PAGE + "\n## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n"), page)
+        self.assertTrue(page.endswith("- Un vídeo MP4 en UTF-8 ya no falla.\n"), page)
+
+    def test_entries_go_from_the_newest_to_the_oldest(self):
+        self.write(self.changelog, CHANGELOG.replace("## 2.26.18", "## 2.26.20 - 2026-12-20\n\n### Añadido\n\n"
+                                                     "- La última.\n\n## 2.26.9 - 2026-10-01\n\n### Añadido\n\n"
+                                                     "- Una vieja.\n\n## 2.26.18"))
+        for version in ("2.26.18", "2.26.9", "2.26.20", "2.26.17"):
+            self.assertTrue(write_news(self.changelog, version, self.page))
+        self.assertEqual(["2.26.20", "2.26.18", "2.26.17", "2.26.9"], self.versions())
+        self.assertNotIn("\n\n\n", self.read_page())
+
+    def test_entry_already_on_the_page_is_not_touched(self):
+        write_news(self.changelog, "2.26.18", self.page)
+        edited = self.read_page().replace("- Una contraseña ya no sale en el log.",
+                                          "- Una contraseña ya no sale en el log. [Ver la página](../a.md)")
+        self.write(self.page, edited)
+        self.assertFalse(write_news(self.changelog, "2.26.18", self.page))
+        self.assertEqual(edited, self.read_page())
+
+    def test_entry_already_on_the_page_without_its_address_is_not_touched(self):
+        # An entry written before the fixed addresses, or by hand, keeps what it has: the address is added by hand.
+        page = PAGE + "\n## 2.26.18 · 3 de diciembre de 2026\n\nEscrita a mano.\n"
+        self.write(self.page, page)
+        self.assertFalse(write_news(self.changelog, "2.26.18", self.page))
+        self.assertEqual(page, self.read_page())
+
+    def test_entry_titled_only_with_its_version_is_not_written_again(self):
+        page = PAGE + "\n## 2.26.18\n\nEscrita a mano.\n"
+        self.write(self.page, page)
+        self.assertFalse(write_news(self.changelog, "2.26.18", self.page))
+        self.assertEqual(page, self.read_page())
+
+    def test_new_entry_goes_before_an_older_one_without_its_address(self):
+        self.write(self.page, PAGE + "\n## 2.26.17 · 22 de noviembre de 2026\n\nEscrita a mano.\n")
+        self.assertTrue(write_news(self.changelog, "2.26.18", self.page))
+        self.assertEqual(["2.26.18", "2.26.17"], self.versions())
+
+    def test_failure_writes_nothing(self):
+        with self.assertRaises(NewsError):
+            write_news(self.changelog, "2.26.19", self.page)
+        self.assertEqual(PAGE, self.read_page())
+
+
+class MainTest(WriteNewsTest):
+
+    def run_main(self, *args):
+        out, err = io.StringIO(), io.StringIO()
+        with redirect_stdout(out), redirect_stderr(err):
+            code = main(["write_news.py", *args])
+        return code, out.getvalue() + err.getvalue()
+
+    def test_written_entry_exits_with_0(self):
+        code, said = self.run_main("--changelog", self.changelog, "--version", "2.26.18", "--page", self.page)
+        self.assertEqual(0, code, said)
+        self.assertIn("2.26.18", said)
+
+    def test_entry_already_there_without_its_address_says_it_is_missing(self):
+        self.write(self.page, PAGE + "\n## 2.26.18 · 3 de diciembre de 2026\n\nEscrita a mano.\n")
+        code, said = self.run_main("--changelog", self.changelog, "--version", "2.26.18", "--page", self.page)
+        self.assertEqual(0, code, said)
+        self.assertIn("{ #2.26.18 }", said)
+
+    def test_entry_already_there_exits_with_0_and_says_so(self):
+        self.run_main("--changelog", self.changelog, "--version", "2.26.18", "--page", self.page)
+        code, said = self.run_main("--changelog", self.changelog, "--version", "2.26.18", "--page", self.page)
+        self.assertEqual(0, code, said)
+        self.assertIn("ya tiene", said)
+
+    def test_missing_version_exits_with_1(self):
+        code, said = self.run_main("--changelog", self.changelog, "--version", "2.26.19", "--page", self.page)
+        self.assertEqual(1, code, said)
+        self.assertIn("2.26.19", said)
+        self.assertEqual(PAGE, self.read_page())
+
+    def test_bad_arguments_exit_with_2(self):
+        for args in ((), ("--version", "2.26.18"), ("--changelog", self.changelog, "--version", "2.26"),
+                     ("--changelog", self.changelog, "--version"),
+                     ("--changelog", os.path.join(self.tmp.name, "no"), "--version", "2.26.18", "--page", self.page),
+                     ("--changelog", self.changelog, "--version", "2.26.18", "--page",
+                      os.path.join(self.tmp.name, "no.md"))):
+            with self.subTest(args=args):
+                self.assertEqual(2, self.run_main(*args)[0])
+        self.assertEqual(PAGE, self.read_page())
+
+
+if __name__ == "__main__":
+    unittest.main()
