@@ -32,3 +32,7 @@ Hay cinco tipos de autoridad: **Lugar**, **Materia**, **Persona**, **Institució
 La mayoría de las autoridades se crean solas. Al guardar una descripción, cada nombre de su apartado **Autoridades:**
 que no es todavía una autoridad se da de alta como forma autorizada, y la descripción queda enlazada con ella
 ([Añadir personas, lugares y materias](../describe/add-access-points.md)).
+
+Las operaciones sobre todas las autoridades a la vez son de quien administra la aplicación. Están en
+**Administración**, apartado **Operaciones sobre los datos**: **Depuración de autoridades** y **Sincronización de
+autoridades**.
