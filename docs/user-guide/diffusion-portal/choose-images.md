@@ -39,7 +39,7 @@ elegida, se abre en la pestaña de su origen.
 
 En los bloques cuyos elementos llevan imagen, puedes elegir varias imágenes de una vez y cada una se convierte en un
 elemento. Son el **Carrusel de cabecera**, la **Tira de imágenes de cabecera**, el **Carrusel de varias imágenes**,
-la **Cuadrícula de imágenes**, el **Mosaico de fotos**, la **Galería ajustada** y **Fondos y colecciones**.
+la **Galería de imágenes** y **Fondos y colecciones**.
 
 1. Selecciona el bloque y pasa a la pestaña **Elementos**.
 2. Pulsa **Añadir varias imágenes**. Se abre el diálogo **Elegir imágenes**, con las pestañas **Del catálogo**,
@@ -56,13 +56,6 @@ título o el enlace de una de ellas se añade en su elemento, como en cualquier 
 
 Para añadir una sola imagen sigue valiendo **Añadir** con el nombre de los elementos del bloque, como **Añadir imagen**
 o **Añadir colección**, y también para usar una dirección web.
-
-### Si al bloque le falta algo más que la imagen
-
-Algunos bloques piden en cada elemento algo más que la imagen. Por ejemplo, cada imagen de una **Galería ajustada**
-necesita su **Enlace**. Las imágenes elegidas se guardan igual y, en la lista, cada una dice lo que le falta, por ejemplo
-«Falta: Enlace». El resumen de encima de las pestañas lleva a cada dato que falta
-([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
 
 ## Cambiar o quitar la imagen
 
@@ -97,9 +90,7 @@ El ancho a partir del cual avisa cada bloque es este:
 | **Imagen con pie** | **Imagen** | 1140 |
 | **Caja de búsqueda** | **Imagen de fondo** | 1140 |
 | **Tira de imágenes de cabecera** | **Imagen** del elemento | 450 |
-| **Galería ajustada** | **Imagen** del elemento | 360 |
-| **Mosaico de fotos** | **Imagen** del elemento | 280 |
-| **Cuadrícula de imágenes** | **Imagen** del elemento | 270 |
+| **Galería de imágenes** | **Imagen** del elemento | 480 |
 | **Fondos y colecciones** | **Portada** | 380 |
 | **Fondos y colecciones** | **Imagen redonda** | 140 |
 | **Fondos y colecciones** | **Fichero** de cada imagen de la galería | 1080 |
@@ -214,5 +205,4 @@ Las imágenes del portal también se suben y se organizan fuera del editor:
 En los bloques con varios elementos, como el [carrusel](carousel.md), la pestaña **Elementos** lista los elementos con
 la miniatura de su imagen. Uno sin título se muestra con el nombre de los elementos del bloque y «sin título», por
 ejemplo «Imagen sin título», y desde el segundo, con su número entre los que no tienen título: «Imagen sin título 2». Un elemento al que le falta un dato lleva al lado lo que le falta,
-por ejemplo «Falta: Enlace» ([Si al bloque le falta algo más que la
-imagen](#si-al-bloque-le-falta-algo-mas-que-la-imagen)).
+por ejemplo «Falta: Imagen» ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).

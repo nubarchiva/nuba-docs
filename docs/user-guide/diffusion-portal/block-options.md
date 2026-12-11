@@ -37,11 +37,9 @@ El nombre del bloque y las pestañas se quedan arriba mientras bajas por las opc
 | **Texto enriquecido** | **Título**, **Texto** | **Otros ajustes** | No |
 | **Carrusel de cabecera** | **Título** | **Paso de las imágenes**, **Controles**, **Otros ajustes** | Sí |
 | **Fondos y colecciones** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Cómo se ve la galería**, **Otros ajustes** | Sí |
-| **Galería ajustada** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Imágenes y enlaces**, **Otros ajustes** | Sí |
+| **Galería de imágenes** | **Título**, **Cómo se colocan**, **Tamaño de las imágenes**, **Mostrar el título de cada imagen**, **Al pulsar una imagen**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto** (solo en filas), **Al pulsar una imagen**, **Otros ajustes** | Sí |
 | **Tira de imágenes de cabecera** | **Título** | **Aspecto**, **Controles**, **Paso de las imágenes**, **Otros ajustes** | Sí |
 | **Carrusel de varias imágenes** | **Título** | **Disposición**, **Controles**, **Paso de las imágenes**, **Transición**, **Otros ajustes** | Sí |
-| **Cuadrícula de imágenes** | **Título** | **General**, **Imágenes por fila**, **Qué se muestra**, **Otros ajustes** | Sí |
-| **Mosaico de fotos** | **Título** | **Columnas**, **Qué se muestra**, **Otros ajustes** | Sí |
 | **Vídeo** | **De dónde sale**, **Título**, **Pie del vídeo** y, según lo elegido, **Dirección en YouTube**, **Dirección del vídeo en Vimeo** o **Vídeo** | Con YouTube: **Textos**, **Aspecto**, **Al abrir la página**, **Otros ajustes**. Con Vimeo o un vídeo de la institución: **Aspecto**, **Al abrir la página**, **Otros ajustes** | No |
 
 ## Opciones que dependen de otra
