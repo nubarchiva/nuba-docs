@@ -12,6 +12,20 @@ respuesta antes y con menos texto.
 - Correcto: «**Continuar a la vista pública** muestra la página, pero cierra tu sesión de gestión.» (`publish.md`).
 - Incorrecto: una tabla de lo que abre cada entrada del menú.
 
+## Lo que la página promete
+
+La guía es una promesa pública a quien la lee. Una página dice solo lo que se ha visto funcionar en la aplicación, y
+enseña la forma recomendada de hacer la tarea, no todo lo que la aplicación admite.
+
+- Correcto: explicar la forma de escribir una fecha que la búsqueda entiende.
+- Incorrecto: enumerar también las formas que hoy acepta sin que nadie lo haya decidido.
+
+Lo que una página dice de cómo se comporta la aplicación lo comprueba un caso de las pruebas de extremo a extremo,
+en `plans/` de `nuba-qa`. El caso nombra la página por su ruta dentro de `docs/`, como
+`archivist/search/simple-search.md`, para que quien lo vea fallar sepa qué página ha dejado de ser cierta. Entonces
+se corrige la aplicación o la página, nunca se quita el caso para que pase. La página nueva de una tarea, un concepto o
+una consulta llega con su caso.
+
 ## Para quién es cada página
 
 La guía tiene cuatro lectores, y cada página es de uno solo. Solo «Novedades» es para todos.
@@ -277,3 +291,5 @@ espera de fundirse; la lista solo mengua. La construcción del sitio falla si en
     está en la carpeta de su área y en `nav` de `mkdocs.yml`.
 14. Si la página se mueve, se funde o se retira, deja su línea en `redirects.yml` y pone al día las suyas de
     `help.yml`.
+15. Lo que dice se ha visto funcionar, es la forma recomendada y, si dice cómo se comporta la aplicación, un caso
+    de `nuba-qa` lo comprueba y nombra la página.
