@@ -18,7 +18,7 @@ users.edit: admin/users/give-user-access.md
 catalog: visitor/index.md
 catalog.simple: visitor/search-catalog.md
 catalog.advanced: visitor/advanced-search.md
-catalog.expert: visitor/index.md
+catalog.expert: archivist/search/expert-search.md
 catalog.classification: visitor/browse-fonds.md
 catalog.results: visitor/refine-results.md
 catalog.item: visitor/view-description.md
