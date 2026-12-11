@@ -108,6 +108,8 @@ nav:
           - Eliminar una descripción: archivist/describe/delete-description.md
       - Digitalizaciones:
           - archivist/digitizations/index.md
+          - Añadir digitalizaciones a una descripción: archivist/digitizations/add-to-description.md
+          - Subir digitalizaciones al gestor: archivist/digitizations/upload-to-manager.md
           - Regenerar la miniatura de un fichero: archivist/digitizations/regenerate-file-thumbnail.md
           - Cambiar la miniatura de un fichero: archivist/digitizations/change-file-thumbnail.md
           - Regenerar las miniaturas: archivist/digitizations/regenerate-thumbnails.md
@@ -154,6 +156,13 @@ nav:
           - Empezar desde una plantilla: admin/diffusion-portal/templates.md
           - Mantener las plantillas: admin/diffusion-portal/maintain-templates.md
           - Elegir contenido del catálogo: admin/diffusion-portal/catalog-content.md
+      - Importación y exportación:
+          - admin/import-export/index.md
+          - Preparar la hoja plantilla de un formulario: admin/import-export/prepare-template.md
+          - Importar descripciones con una hoja de cálculo: admin/import-export/import-spreadsheet.md
+          - Cambiar con una hoja descripciones que ya existen: admin/import-export/update-descriptions.md
+          - Resolver los problemas de una importación: admin/import-export/import-problems.md
+          - Columnas de la hoja de importación: admin/import-export/spreadsheet-columns.md
   - Mantener la instalación:
       - operate/index.md
       - Métricas:
