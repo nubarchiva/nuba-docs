@@ -20,6 +20,6 @@ las descripciones que contiene van con ella.
 La ficha de la descripción dice su nueva ruta en **Cuadro de clasificación**.
 
 Una descripción no puede ir dentro de sí misma ni de una de las suyas. Al recorrer la ventana, su círculo no se puede
-marcar ni se puede entrar en ella. Si escribes en el cuadro de arriba y pulsas **filtrar**, en cambio, salen también
-las que cuelgan de ella, y su círculo sí se marca: no elijas ninguna de ellas.
+marcar ni se puede entrar en ella. Con **filtrar**, en cambio, salen también las que cuelgan de ella, con su círculo
+activo. No elijas ninguna de ellas.
 

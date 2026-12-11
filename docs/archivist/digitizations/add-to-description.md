@@ -30,7 +30,7 @@ pero sus carpetas se quedan vacías en el gestor. Si sales del formulario
 sin guardar, el fichero se queda en el gestor sin asociar a ninguna descripción.
 
 Si uno de los ficheros elegidos pasa del tamaño máximo, no se añade ninguno. El aviso nombra cada fichero que
-pasa, con su tamaño y el máximo. Quítalo y pulsa otra vez **Añadir**.
+pasa, con su tamaño y el máximo. Vuelve a elegir los ficheros sin él y pulsa otra vez **Añadir**.
 
 Si el formato de un fichero no está admitido, o pasa del tamaño que se admite para su tipo, un aviso lo dice y solo
 ese fichero no se sube.
