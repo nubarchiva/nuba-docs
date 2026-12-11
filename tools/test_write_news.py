@@ -143,13 +143,11 @@ class NewsEntryTest(unittest.TestCase):
         self.assertNotIn("instituciones", entry)
         self.assertEqual(3, len(institution_items(changelog, "2.26.18")))
 
-    def test_version_with_nothing_to_publish_fails(self):
+    def test_version_with_nothing_to_publish_gives_only_its_title(self):
+        # cs-version guide sees an entry that is only a title and takes the guide to main without it.
         changelog = "## 1.2.0 - 2026-12-20\n\n### Seguridad\n\n- Algo. ABC-1\n\n### Añadido\n\n- Con varias " \
                     "instituciones, algo. ABC-2\n"
-        with self.assertRaises(NewsError) as raised:
-            news_entry(changelog, "1.2.0")
-        self.assertIn("1.2.0", str(raised.exception))
-        self.assertIn("a mano", str(raised.exception))
+        self.assertEqual("## 1.2.0 · 20 de diciembre de 2026 { #1.2.0 }\n\n\n", news_entry(changelog, "1.2.0"))
 
     def test_last_item_left_out_keeps_the_blank_line_before_the_next_subsection(self):
         changelog = CHANGELOG.replace("  ABC-10657\n", "  ABC-10657\n- Con varias instituciones, algo. ABC-7\n")
@@ -322,6 +320,12 @@ class WriteNewsTest(unittest.TestCase):
     def test_entry_already_on_the_page_without_its_address_is_not_touched(self):
         # An entry written before the fixed addresses, or by hand, keeps what it has: the address is added by hand.
         page = PAGE + "\n## 2.26.18 · 3 de diciembre de 2026\n\nEscrita a mano.\n"
+        self.write(self.page, page)
+        self.assertFalse(write_news(self.changelog, "2.26.18", self.page))
+        self.assertEqual(page, self.read_page())
+
+    def test_entry_titled_only_with_its_version_is_not_written_again(self):
+        page = PAGE + "\n## 2.26.18\n\nEscrita a mano.\n"
         self.write(self.page, page)
         self.assertFalse(write_news(self.changelog, "2.26.18", self.page))
         self.assertEqual(page, self.read_page())

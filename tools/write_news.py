@@ -46,7 +46,8 @@ SEVERAL_INSTITUTIONS = re.compile(r"(varias|todas\s+las|con)\s+instituciones|mul
 BLANK_BEFORE_ITEM = re.compile(r"\n\n+(?=- )")
 # The title of a changelog or of a news page.
 TITLE = re.compile(r"^# (.+)$", re.MULTILINE)
-ENTRY = re.compile(r"^## (\d+\.\d+\.\d+) · ", re.MULTILINE)
+# Also one written by hand with another title, such as «## 2.26.18», so that it is not written twice.
+ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)(?=[ \t]|$)", re.MULTILINE)
 KEY = r"\b[A-Z][A-Z0-9]+-\d+\b"
 LOOKS_LIKE_KEY = re.compile(KEY)
 # Technical names written like a key, which are not one: UTF-8, ISO-8859-1, CVE-2026-1234.
@@ -107,15 +108,13 @@ def news_entry(changelog, version):
     """Returns the entry of version for the news page, from the text of the changelog.
 
     Raises NewsError if the version is not in the changelog or if something that looks like an issue key is left.
+    A version with nothing to publish gives only its title, and whoever calls decides what to do with it.
     """
     release, section = _section(changelog, version)
     subsections = list(SUBSECTION.finditer(section))
     kept = [_tight(_without_institutions(m.group(0))) for m in subsections
             if m.group(0).splitlines()[0][len("### "):].strip() not in LEFT_OUT]
     kept = [text for text in kept if ITEM.search(text)]
-    if not kept:
-        raise NewsError(f"La versión {version} no tiene nada que publicar: todo es «Seguridad», «Defectos conocidos» "
-                        "o trata de varias instituciones. Si hace falta, escribe a mano su entrada en la página.")
     intro = section[:subsections[0].start()] if subsections else section
     body = strip_keys(intro + "".join(kept)).strip("\n")
     for line in body.splitlines():

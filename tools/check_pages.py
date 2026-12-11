@@ -213,8 +213,13 @@ def _check_page(path, text):
 
 def _check_news_entries(body):
     problems = []
+    seen = set()
     for entry in NEWS_ENTRY.finditer(body):
         version, address = entry.group(1), f"{{ #{entry.group(1)} }}"
+        if version in seen:
+            problems.append(f"la entrada de la versión {version} está dos veces")
+            continue
+        seen.add(version)
         if not re.search(rf"\{{\s*#{re.escape(version)}\s*\}}$", entry.group(2).rstrip()):
             problems.append(f"el título de la entrada de la versión {version} no acaba en su dirección fija, "
                             f"«{address}», a la que lleva el changelog de cada instalación")

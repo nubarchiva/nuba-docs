@@ -159,6 +159,11 @@ class CheckPagesTest(unittest.TestCase):
         self.assertIn("2.26.19", errors[0])
         self.assertIn("2.26.18", errors[1])
 
+    def test_news_entry_written_twice_fails(self):
+        entry = "## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n\n- Algo.\n\n"
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n" + entry + entry)
+        self.assert_one_error("news/index.md", "2.26.18", "dos veces")
+
     def test_news_entry_with_the_address_of_another_version_fails(self):
         self.write("news/diffusion-portal.md", "---\ntype: news\n---\n\n# Novedades\n\n## 1.1.6 · 3 de diciembre de "
                    "2026 { #1.1.5 }\n")
