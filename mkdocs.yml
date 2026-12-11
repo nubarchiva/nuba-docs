@@ -95,6 +95,17 @@ nav:
       - Cómo se escribe una búsqueda: visitor/search-syntax.md
   - Trabajar en el archivo:
       - archivist/index.md
+      - Búsqueda:
+          - archivist/search/index.md
+          - Hacer una búsqueda experta: archivist/search/expert-search.md
+      - Descripción:
+          - archivist/describe/index.md
+          - Crear una descripción: archivist/describe/create-description.md
+          - Crear varias parecidas: archivist/describe/create-similar-descriptions.md
+          - Editar una descripción: archivist/describe/edit-description.md
+          - Mover a otra serie o fondo: archivist/describe/move-description.md
+          - Añadir personas, lugares y materias: archivist/describe/add-access-points.md
+          - Eliminar una descripción: archivist/describe/delete-description.md
       - Digitalizaciones:
           - archivist/digitizations/index.md
           - Regenerar la miniatura de un fichero: archivist/digitizations/regenerate-file-thumbnail.md
