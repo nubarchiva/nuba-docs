@@ -14,8 +14,9 @@ respuesta antes y con menos texto.
 
 ## Lo que la página promete
 
-La guía es una promesa pública a quien la lee. Una página dice solo lo que se ha visto funcionar en la aplicación, y
-enseña la forma recomendada de hacer la tarea, no todo lo que la aplicación admite.
+La guía es una promesa pública a quien la lee. Una página dice solo lo que se ha visto funcionar en la aplicación, o
+cómo debe ir lo que al escribirla se encuentra roto o sin configurar, si está claro y su arreglo está pedido. Enseña la
+forma recomendada de hacer la tarea, no todo lo que la aplicación admite.
 
 - Correcto: explicar la forma de escribir una fecha que la búsqueda entiende.
 - Incorrecto: enumerar también las formas que hoy acepta sin que nadie lo haya decidido.
@@ -25,6 +26,26 @@ en `plans/` de `nuba-qa`. El caso nombra la página por su ruta dentro de `docs/
 `archivist/search/simple-search.md`, para que quien lo vea fallar sepa qué página ha dejado de ser cierta. Entonces
 se corrige la aplicación o la página, nunca se quita el caso para que pase. La página nueva de una tarea, un concepto o
 una consulta llega con su caso.
+
+Al escribir una página puede aparecer algo que la aplicación no hace como debe. La página nunca enseña un rodeo:
+
+- Si falla y está claro cómo debe ir, la página cuenta cómo debe ir, y se pide el arreglo en una incidencia.
+- Si falta una configuración de serie, la página da por hecha la más razonable para su lector, y se pide en una
+  incidencia que venga así de serie.
+- Si no está claro cómo debe ir, la página dice solo lo que se ha visto funcionar sin rodeos, aunque la tarea se quede
+  sin página.
+
+Con incidencia, lo que hoy no se cumple se comprueba aparte, con la etiqueta `known-bug` y la referencia de la
+incidencia. Lo demás que dice la página sigue en sus pruebas de siempre. Quien arregla la incidencia quita la
+etiqueta. La página no nombra la incidencia ni dice que algo falla. Esto vale solo para lo que se encuentra al
+escribir: si deja de cumplirse algo que la página ya contaba, se corrige como dice el párrafo anterior.
+
+Por ejemplo, si el icono **Eliminar** de la **Relación de Autoridades** abriera la ficha de consulta en lugar de pedir
+confirmación para borrar:
+
+- Correcto: la página de eliminar una autoridad empieza por pulsar ese icono.
+- Incorrecto: enseñar a llegar a la confirmación por otro camino, o dejar la tarea sin página aunque esté claro cómo
+  debe ir.
 
 ## Para quién es cada página
 
@@ -291,5 +312,6 @@ espera de fundirse; la lista solo mengua. La construcción del sitio falla si en
     está en la carpeta de su área y en `nav` de `mkdocs.yml`.
 14. Si la página se mueve, se funde o se retira, deja su línea en `redirects.yml` y pone al día las suyas de
     `help.yml`.
-15. Lo que dice se ha visto funcionar, es la forma recomendada y, si dice cómo se comporta la aplicación, un caso
-    de `nuba-qa` lo comprueba y nombra la página.
+15. Lo que dice se ha visto funcionar o, si falla o falta configuración y está claro cómo debe ir, lo cuenta así, con
+    su incidencia y su caso `known-bug`. Es la forma recomendada y, si dice cómo se comporta la aplicación, un caso de
+    `nuba-qa` lo comprueba y nombra la página.
