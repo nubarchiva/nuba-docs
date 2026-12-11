@@ -15,9 +15,11 @@ existe.
 1. La página nueva o modificada entra en `develop`.
 2. Al preparar una versión del producto, se corta la rama `release/<fecha>` desde `develop`. Lleva la guía de lo que
    entra en esa versión: lo que llega a `develop` después no se publica con ella. Publicada la versión del producto,
-   esa rama va a `main` con un pull request, con `main` integrado y la entrada de la versión en «Novedades». Una vez
-   mergeado, vuelve a `develop` con otro pull request. Una corrección de la guía de la versión entra en
-   `release/<fecha>` con un pull request desde una rama nacida de ella.
+   esa rama va a `main` con un pull request, con `main` integrado y la entrada de la versión en «Novedades». Si sale
+   también una versión del portal de difusión, su entrada va en `news/diffusion-portal.md`, escrita desde el
+   changelog del módulo con la misma herramienta, `tools/write_news.py`. Una vez mergeado, vuelve a `develop` con
+   otro pull request. Una corrección de la guía de la versión entra en `release/<fecha>` con un pull request desde
+   una rama nacida de ella.
 3. Cada push a `main` o a `develop` construye los dos sitios y los despliega juntos en GitHub Pages: `main` en la
    raíz y `develop` en `preview/`. La vista previa dice «versión en preparación» en la cabecera y queda fuera de los
    buscadores.
@@ -58,7 +60,7 @@ nuba-docs/
 │   ├── archivist/             Trabajar en el archivo: una carpeta por área de la aplicación
 │   ├── admin/                 Administrar
 │   ├── operate/               Mantener la instalación
-│   ├── news/                  Novedades: lo que cambia en cada versión
+│   ├── news/                  Novedades: lo que cambia en cada versión del producto y del portal de difusión
 │   ├── assets/                Logos y hoja de estilos
 │   └── CNAME                  Dominio del sitio
 ├── GUIA-DE-ESTILO.md          Cómo se escribe una página
@@ -69,7 +71,7 @@ nuba-docs/
 ├── requirements.txt           Versiones exactas de las dependencias
 ├── serve.sh                   Previsualización local
 ├── tools/                     Construcción del sitio y comprobación de páginas y direcciones, con sus pruebas
-│   └── write_news.py          Escribe en «Novedades» la entrada de una versión, desde el changelog del producto
+│   └── write_news.py          Escribe en «Novedades» la entrada de una versión, desde el changelog del producto o del portal
 └── .github/workflows/         Construcción y despliegue
 ```
 

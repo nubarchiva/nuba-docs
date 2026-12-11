@@ -7,6 +7,9 @@ Each page under docs/ starts with a YAML header that says what kind of page it i
 except the news page), the site tab of that reader (tags) and may say since which version it holds (since). The site
 home, docs/index.md, and docs/assets/ are left out.
 
+The title of each entry of a news page, «## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }», ends with its fixed
+address, the version, because the changelog of each installation links to news/#2.26.18.
+
 Besides the header, a page other than the news page has at most 600 words after the header, counted like `wc -w`, and
 a home page links at most eight distinct tasks of its folder. tools/limits.yml lists the pages that may pass either
 limit for now, each with its reason; a listed page that no longer passes it, or that does not exist, is a problem too,
@@ -44,6 +47,9 @@ HEADER = re.compile(r"\A---[ \t]*\n(.*?\n)(?:---|\.\.\.)[ \t]*\n", re.DOTALL)
 TITLE = re.compile(r"^# (.+)$|^(\S.*)\n=+[ \t]*$", re.MULTILINE)
 FENCE = re.compile(r"^(`{3,}|~{3,}).*?^\1[ \t]*$", re.MULTILINE | re.DOTALL)
 FIRST_WORD = re.compile(r"[^\W\d_]+")
+# The title of an entry of a news page: «## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }».
+# Also an entry written by hand with another title, such as «## 2.26.18», so that it does not go without its address.
+NEWS_ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)\b(.*)$", re.MULTILINE)
 MAX_WORDS = 600
 MAX_TASKS = 8
 # A word is what `wc -w` counts: a run of characters between ASCII spaces, tabs and line breaks.
@@ -188,9 +194,11 @@ def _check_page(path, text):
     is_index = path == "index.md" or path.endswith("/index.md")
     if kind in HOME_TYPES and not is_index:
         problems.append("una portada se llama index.md, en su carpeta")
-    # «Novedades» is news/index.md, the only page of its folder, so that its address is /news/.
+    # «Novedades» is news/index.md, so that its address is /news/; the news of a module are other pages of news/.
     if is_index and kind in TYPES and kind not in HOME_TYPES and not (kind == "news" and path == "news/index.md"):
         problems.append(f"un index.md es una portada: su tipo es «area» o «audience», no «{kind}»")
+    if kind == "news":
+        problems += _check_news_entries(FENCE.sub("", text[match.end():]))
     if kind == "task":
         title = TITLE.search(FENCE.sub("", text[match.end():]))
         if not title:
@@ -201,6 +209,21 @@ def _check_page(path, text):
             if not INFINITIVE.fullmatch(first):
                 problems.append(f"el título de una tarea empieza por un infinitivo, y «{first}» no lo es")
     return problems, (kind, text[match.end():])
+
+
+def _check_news_entries(body):
+    problems = []
+    seen = set()
+    for entry in NEWS_ENTRY.finditer(body):
+        version, address = entry.group(1), f"{{ #{entry.group(1)} }}"
+        if version in seen:
+            problems.append(f"la entrada de la versión {version} está dos veces")
+            continue
+        seen.add(version)
+        if not re.search(rf"\{{\s*#{re.escape(version)}\s*\}}$", entry.group(2).rstrip()):
+            problems.append(f"el título de la entrada de la versión {version} no acaba en su dirección fija, "
+                            f"«{address}», a la que lleva el changelog de cada instalación")
+    return problems
 
 
 def _check_limits(path, page, kinds, allowed):

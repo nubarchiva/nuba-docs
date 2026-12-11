@@ -66,7 +66,9 @@ necesitan todas antes de empezar. Es el `index.md` de la carpeta del área. Ejem
 Para añadir otra, se funde con una que ya está o se explica en el pull request por qué hace falta.
 
 La portada de un lector lista sus áreas, o sus tareas si no tiene áreas, y es el `index.md` de su carpeta. «Novedades»
-tiene una entrada por versión, con lo que cambia para quien usa nubarchiva.
+tiene una entrada por versión, con lo que cambia para quien usa nubarchiva, y el portal de difusión tiene la suya en
+`news/diffusion-portal.md`. El título de cada entrada acaba en su dirección fija, la versión: `{ #2.26.18 }`. El
+changelog de cada instalación remite a ella, así que no se cambia.
 
 ## Dónde va cada página
 

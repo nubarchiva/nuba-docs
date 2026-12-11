@@ -9,7 +9,10 @@ hide:
 
 Lo que cambia en cada versión de nubarchiva para quien la usa, de la más reciente a la más antigua.
 
-## 2.26.18 · 3 de diciembre de 2026
+Lo que cambia en el portal de difusión, con el que un archivo publica sus propias páginas, está en
+[Novedades del portal de difusión](diffusion-portal.md).
+
+## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }
 
 ### Añadido
 
