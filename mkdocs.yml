@@ -110,8 +110,10 @@ nav:
           - archivist/digitizations/index.md
           - Añadir digitalizaciones a una descripción: archivist/digitizations/add-to-description.md
           - Subir digitalizaciones al gestor: archivist/digitizations/upload-to-manager.md
+          - Previsualizar un fichero: archivist/digitizations/preview-file.md
           - Regenerar la miniatura de un fichero: archivist/digitizations/regenerate-file-thumbnail.md
           - Cambiar la miniatura de un fichero: archivist/digitizations/change-file-thumbnail.md
+          - Ver las estadísticas de una carpeta: archivist/digitizations/folder-statistics.md
           - Qué miniaturas se generan: archivist/digitizations/regenerate-thumbnails.md
           - Regenerar desde el gestor: archivist/digitizations/regenerate-thumbnails-from-manager.md
           - Detener y seguir después: archivist/digitizations/stop-thumbnail-regeneration.md

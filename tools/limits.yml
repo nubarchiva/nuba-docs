@@ -18,3 +18,4 @@ words:
 # Portadas que listan más de ocho tareas
 tasks:
   admin/diffusion-portal/index.md: Pendiente de fundir sus tareas
+  archivist/digitizations/index.md: Pendiente de fundir sus tareas; la previsualización y las estadísticas de una carpeta llegaron de develop al traer la base

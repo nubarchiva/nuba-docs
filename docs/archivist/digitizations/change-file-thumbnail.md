@@ -14,7 +14,8 @@ las demás miniaturas y guarda solo la miniatura, no la imagen que eliges.
 
 1. Abre el gestor del fichero ([Antes de empezar](index.md#antes-de-empezar)) y ve a su carpeta.
 2. Pulsa **Más acciones** (⋮) en la fila del fichero y, en el menú, **Cambiar miniatura…**. El botón aparece al pasar el
-   puntero por la fila. En la vista de mosaico y en el panel de detalles, el menú es el mismo.
+   puntero por la fila. El mismo menú está en la vista de mosaico y en **Más acciones** de la
+   [previsualización](preview-file.md).
 3. Pulsa **Usar una imagen propia** y elige la imagen en tu equipo. Puede ser JPEG, PNG, GIF, BMP o TIFF, y su nombre da
    igual.
 
