@@ -48,7 +48,7 @@ admite.
 
 La última columna, **Política**, dice qué revisión de la política aplica el nodo, como «Aplica la revisión 2». Justo
 después de un cambio sale «No ha aplicado todavía la revisión 3 de la política». El nodo lee el cambio en menos de
-30 segundos, pero esta columna lo recoge al cerrarse el minuto siguiente: el aviso dura hasta un minuto y medio
+30 segundos, pero esta columna lo recoge al acabar el minuto en que lo lee: el aviso dura hasta un minuto y medio
 ([Cambiar la política](change-policy.md)).
 
 ## La historia guardada

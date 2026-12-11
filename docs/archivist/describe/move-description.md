@@ -21,5 +21,5 @@ La ficha de la descripción dice su nueva ruta en **Cuadro de clasificación**.
 
 Una descripción no puede ir dentro de sí misma ni de una de las suyas. Al recorrer la ventana, su círculo no se puede
 marcar ni se puede entrar en ella. Con **filtrar**, en cambio, salen también las que cuelgan de ella, con su círculo
-activo. No elijas ninguna de ellas.
+activo. No elijas ninguna de ellas ([Elegir el nivel superior](create-description.md#elegir-el-nivel-superior)).
 
