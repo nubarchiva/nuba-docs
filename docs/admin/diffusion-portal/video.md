@@ -66,4 +66,4 @@ empiece sin sonido al reproducirlo. Con YouTube, estas opciones solo salen con *
 Pulsa **Vista previa** y reproduce el vídeo antes de publicar la página ([Publicar una página](publish.md)).
 
 Los textos del ejemplo cuentan como contenido de ejemplo al publicar: cambia el **Título** y el **Pie del vídeo**
-([Si la página conserva contenido del ejemplo](publish.md#si-la-pagina-conserva-contenido-del-ejemplo)).
+([Si hay que revisar la página antes de publicarla](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla)).

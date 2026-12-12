@@ -47,22 +47,15 @@ Lo que no se ha guardado no se publica: un valor que no es válido, como un núm
 sale otro que lo dice, por ejemplo «Lo que queda sin guardar en «Pieza destacada» no se ha publicado: corrige los
 valores que no son válidos y vuelve a publicar.».
 
-## Si falta contenido en la página
+## Si hay que revisar la página antes de publicarla
 
-Si a la página le falta algún dato, o usa una imagen, un vídeo o un fichero que ya no está, antes de publicar sale un
-diálogo con cada bloque y cada campo. Pulsa una línea para ir a su campo. **Publicar igualmente** publica la página, y los
-visitantes no verán ese contenido. **Cancelar** no publica, y lo que habías guardado sigue en el borrador.
+Si a la página le falta algún dato, usa una imagen, un vídeo o un fichero que ya no está, o algún bloque conserva
+textos o imágenes del ejemplo, al pulsar **Publicar** sale el diálogo **Revisa la página antes de publicarla**. Arriba
+nombra cada bloque y cada campo cuyo contenido los visitantes no podrán ver, y debajo, cada bloque que conserva algo
+del ejemplo. Pulsa una línea para ir a su campo o a su bloque. **Publicar igualmente** publica la página tal como
+está. **Cancelar** no publica, y lo que habías guardado sigue en el borrador.
 
-![El diálogo Falta contenido en la página.](../../assets/screenshots/es/diffusion-portal/publish/missing-content.png){ width="480" }
-
-## Si la página conserva contenido del ejemplo
-
-La página se publica igual, pero sale un aviso que nombra cada bloque que conserva algo del ejemplo. Por ejemplo:
-«El bloque «Lo más destacado» conserva textos o imágenes del ejemplo, y los visitantes ya los ven. Cámbialos por los
-tuyos y vuelve a publicar.». Con varios bloques dice «Los bloques «A», «B» y «C» conservan…».
-
-El aviso sale en una banda bajo la barra del editor y no se cierra solo: pulsa **Cerrar** cuando lo hayas leído.
-También desaparece al volver a publicar sin contenido de ejemplo y al recargar la página.
+![El diálogo Revisa la página antes de publicarla.](../../assets/screenshots/es/diffusion-portal/publish/missing-content.png){ width="480" }
 
 Cuenta como ejemplo una imagen del ejemplo, aunque la hayas copiado a otro bloque. También un texto igual al del
 ejemplo en el mismo campo. No cuentan el enlace a la portada que trae el ejemplo ni las opciones que no son texto.
