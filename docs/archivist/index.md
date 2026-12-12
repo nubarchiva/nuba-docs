@@ -8,7 +8,8 @@ tags:
 # Trabajar en el archivo
 
 Para quien trabaja cada día en el archivo con nubarchiva: buscar, describir, las autoridades, las solicitudes y los
-préstamos, las valoraciones, las digitalizaciones, la publicación en el catálogo público y su propia cuenta.
+préstamos, los ingresos, las valoraciones, las digitalizaciones, la publicación en el catálogo público y su propia
+cuenta.
 
 ## Áreas
 
@@ -17,6 +18,8 @@ préstamos, las valoraciones, las digitalizaciones, la publicación en el catál
 - [Autoridades](authorities/index.md): buscar, crear, renombrar y unir las personas, los lugares y las materias.
 - [Solicitudes y préstamos](requests/index.md): registrar y atender las solicitudes, prestar los documentos y anotar
   cuándo vuelven.
+- [Ingresos](submissions/index.md): registrar lo que remiten las oficinas, aceptarlo o rechazarlo y crear sus
+  descripciones.
 - [Valoraciones](disposals/index.md): los estudios de tipo de las series.
 - [Digitalizaciones](digitizations/index.md): subir los ficheros, asociarlos a sus descripciones y rehacer sus
   miniaturas.
