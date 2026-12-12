@@ -20,7 +20,7 @@ cierra.
 
 ## Qué lleva cada documento
 
-Los PDF llevan arriba la búsqueda con la que los has sacado. Qué documentos ofrece la lista se puede configurar.
+Si hay algo que listar, los PDF llevan arriba la búsqueda con la que los has sacado. Qué documentos ofrece la lista se puede configurar.
 
 | Documento | Qué lleva |
 |---|---|
