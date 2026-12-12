@@ -1,5 +1,6 @@
 # Páginas que pasan hoy un tope de GUIA-DE-ESTILO.md, cada una con su motivo. tools/check_pages.py no las señala.
-# La lista solo encoge: una página que ya cumple su tope, o que ya no existe, es un error hasta que se quita de aquí.
+# La lista solo encoge: tools/check_pages.py avisa de una página que ya cumple su tope, o que ya no existe, para que
+# se quite de aquí, sin parar la publicación.
 # Cada línea es «página: motivo», con la ruta del fichero dentro de docs/.
 
 # Más de 600 palabras sin la cabecera

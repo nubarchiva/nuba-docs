@@ -14,10 +14,13 @@ index leads to each of those entries.
 
 Besides the header, a page other than the news page has at most 600 words after the header, counted like `wc -w`, and
 a home page links at most eight distinct tasks of its folder. tools/limits.yml lists the pages that may pass either
-limit for now, each with its reason; a listed page that no longer passes it, or that does not exist, is a problem too,
-so that the list only shrinks.
+limit for now, each with its reason. The list only shrinks: a listed page that no longer passes its limit, or that does
+not exist, gets a warning to take it out of the list. It is only a warning, so that a page that gets better never
+stops the site from being published.
 
 Prints one line per problem and exits with 1 if there is any, or with 2 if docs or the limits file cannot be read.
+Prints each warning on the error output, also as a GitHub Actions annotation when it runs there, and does not fail
+for it.
 It runs before the site is built and does not depend on the site generator: it reads the Markdown files only.
 """
 import os
@@ -82,7 +85,8 @@ class _UniqueKeyLoader(yaml.SafeLoader):
 
 
 def check(docs, limits=None):
-    """Returns the problems found in the pages under docs, one per line, prefixed by the page path.
+    """Returns the problems found in the pages under docs and the warnings about the limits file, each a list of
+    lines prefixed by the page path.
 
     limits is the path of the file with the pages that may pass a limit (tools/limits.yml), or None for none.
     Raises FileNotFoundError if docs or limits do not exist, so that a wrong path never passes as a clean guide, and
@@ -92,6 +96,7 @@ def check(docs, limits=None):
         raise FileNotFoundError(f"no existe la carpeta de páginas {docs}")
     allowed = _load_limits(limits) if limits else {name: {} for name in LIMITS}
     problems = {}
+    warnings = {}
     pages = {}
     for path in sorted(_pages(docs)):
         try:
@@ -104,12 +109,18 @@ def check(docs, limits=None):
     kinds = {path: page[0] for path, page in pages.items() if page}
     for path, page in pages.items():
         if page:
-            problems[path].extend(_check_limits(path, page, kinds, allowed))
+            over, stale = _check_limits(path, page, kinds, allowed)
+            problems[path].extend(over)
+            warnings.setdefault(path, []).extend(stale)
     for name, listed in allowed.items():
         for path in listed:
             if path not in kinds:
-                problems.setdefault(path, []).append(f"no existe esa página: quítala de «{name}» en {LIMITS_FILE}")
-    return [f"{path}: {problem}" for path in sorted(problems) for problem in problems[path]]
+                warnings.setdefault(path, []).append(f"no existe esa página: quítala de «{name}» en {LIMITS_FILE}")
+    return _lines(problems), _lines(warnings)
+
+
+def _lines(found):
+    return [f"{path}: {line}" for path in sorted(found) for line in found[path]]
 
 
 def _load_limits(path):
@@ -241,20 +252,22 @@ def _check_news_entries(body):
 
 
 def _check_limits(path, page, kinds, allowed):
+    """Returns the limits the page passes without being listed, and the lists it is in although it fits."""
     kind, body = page
     problems = []
+    stale = []
     words = None if kind == "news" else len(WORD.findall(body))
     if words is not None and words > MAX_WORDS and path not in allowed["words"]:
         problems.append(f"tiene {words} palabras sin la cabecera; el tope es {MAX_WORDS} (GUIA-DE-ESTILO.md, "
                         "«Extensión máxima»)")
     if path in allowed["words"] and (words is None or words <= MAX_WORDS):
-        problems.append(f"ya cumple el tope de {MAX_WORDS} palabras: quítala de «words» en {LIMITS_FILE}")
+        stale.append(f"ya cumple el tope de {MAX_WORDS} palabras: quítala de «words» en {LIMITS_FILE}")
     tasks = len(_linked_tasks(path, body, kinds)) if kind in HOME_TYPES else None
     if tasks is not None and tasks > MAX_TASKS and path not in allowed["tasks"]:
         problems.append(f"la portada lista {tasks} tareas; lista ocho como mucho (GUIA-DE-ESTILO.md, «Tipos de página»)")
     if path in allowed["tasks"] and (tasks is None or tasks <= MAX_TASKS):
-        problems.append(f"ya cumple el tope de {MAX_TASKS} tareas por portada: quítala de «tasks» en {LIMITS_FILE}")
-    return problems
+        stale.append(f"ya cumple el tope de {MAX_TASKS} tareas por portada: quítala de «tasks» en {LIMITS_FILE}")
+    return problems, stale
 
 
 def _linked_tasks(home, body, kinds):
@@ -283,10 +296,14 @@ def main(argv):
         del args[at:at + 2]
     docs = args[0] if args else "docs"
     try:
-        errors = check(docs, limits)
+        errors, warnings = check(docs, limits)
     except (FileNotFoundError, ValueError) as e:
         print(e, file=sys.stderr)
         return 2
+    for warning in warnings:
+        print(f"aviso: {docs}/{warning}", file=sys.stderr)
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            print(f"::warning file={LIMITS_FILE}::{docs}/{warning}")
     for error in errors:
         print(f"{docs}/{error}")
     if errors:

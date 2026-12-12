@@ -294,7 +294,8 @@ el lector sepa de quién es. Repite `audience` con el nombre que ve el lector.
 `python3 tools/check_pages.py` comprueba la cabecera de todas las páginas. Comprueba también que una portada se
 llame `index.md`, que el título de una tarea empiece por una palabra terminada como un infinitivo y los dos topes: 600
 palabras por página y ocho tareas por portada. Las páginas que hoy pasan de un tope están en `tools/limits.yml`, a la
-espera de fundirse; la lista solo mengua. La construcción del sitio falla si encuentra algo.
+espera de fundirse; la lista solo mengua. La construcción del sitio falla si encuentra algo, salvo una página de esa
+lista que ya cumple su tope o que ya no existe: de esa solo avisa, para quitarla de la lista, y el sitio se publica.
 
 ## Lista de comprobación
 
