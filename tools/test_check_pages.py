@@ -169,6 +169,19 @@ class CheckPagesTest(unittest.TestCase):
                    "2026 { #1.1.5 }\n")
         self.assert_one_error("news/diffusion-portal.md", "1.1.6", "{ #1.1.6 }")
 
+    def test_news_index_that_leads_to_every_version_passes(self):
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n<!-- versions:begin -->\n\nIr a una "
+                   "versión:\n\n- **2026**: [2.26.18](#2.26.18)\n\n<!-- versions:end -->\n\n## 2.26.18 · 3 de "
+                   "diciembre de 2026 { #2.26.18 }\n")
+        self.assertEqual([], self.errors())
+
+    def test_news_index_without_a_version_fails(self):
+        # An entry written by hand after the index: whoever reads would not find it without scrolling the whole page.
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n<!-- versions:begin -->\n\nIr a una "
+                   "versión:\n\n- **2026**: [2.26.18](#2.26.18)\n\n<!-- versions:end -->\n\n## 2.26.19 · 9 de "
+                   "diciembre de 2026 { #2.26.19 }\n\n## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n")
+        self.assert_one_error("news/index.md", "2.26.19", "índice")
+
     def test_news_in_the_index_of_another_folder_fails(self):
         self.write("archivist/index.md", "---\ntype: news\n---\n\n# Novedades\n")
         self.assert_one_error("archivist/index.md", "portada")

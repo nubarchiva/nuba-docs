@@ -5,7 +5,8 @@ import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 
-from write_news import NewsError, institution_items, main, news_entry, strip_keys, write_news
+from write_news import (NewsError, PORTAL_AREAS, PRODUCT_AREAS, area_of, grouped, institution_items, main, news_entry,
+                        strip_keys, unplaced_items, with_index, write_news)
 
 CHANGELOG = """# Novedades de nubarchiva
 
@@ -186,6 +187,113 @@ class NewsEntryTest(unittest.TestCase):
         self.assertIn("OPS-12", str(raised.exception))
 
 
+class AreaTest(unittest.TestCase):
+    """Each line of the changelog goes under the area of the guide it is about, by the words that name its screen."""
+
+    def assert_area(self, area, line, areas=PRODUCT_AREAS):
+        self.assertEqual(area, area_of(line, areas), line)
+
+    def test_lines_go_to_the_area_that_names_their_screen(self):
+        self.assert_area("Digitalizaciones", "- En el gestor de digitalizaciones, «Regenerar miniatura» rehace la suya.")
+        self.assert_area("Digitalizaciones", "- Con Poppler instalado en el servidor, tienen miniatura más PDF.")
+        self.assert_area("Importación y exportación", "- La importación por hoja de cálculo admite hojas .xlsx.")
+        self.assert_area("Usuarios y auditoría", "- La ficha de un usuario de Administración dice su fecha de alta.")
+        self.assert_area("Mi perfil", "- «Cambiar mi contraseña», en el menú, pide la contraseña actual.")
+        self.assert_area("Autoridades", "- Una autoridad sin descripciones se puede eliminar.")
+        self.assert_area("Publicación en el OPAC", "- En la ficha de una descripción, quien puede editarla ve si la "
+                         "encuentra quien visita el catálogo público.")
+
+    def test_words_split_between_lines_count(self):
+        self.assert_area("Digitalizaciones", "- Se lanza desde el gestor de\n  digitalizaciones.")
+
+    def test_area_named_first_wins_and_description_last(self):
+        # A line of the changelog starts by where the change is seen. «Descripción» is named in lines of most areas.
+        self.assert_area("Importación y exportación", "- Volver a importar una hoja con las digitalizaciones.")
+        self.assert_area("Ingresos", "- Una remisión importa sus descripciones con su propio origen.")
+        self.assert_area("Ingresos", "- Al terminar «Crear descripciones» en una remisión, se ve el resultado.")
+        self.assert_area("Digitalizaciones", "- «Regenerar miniaturas» deja descargar la lista en un CSV.")
+        self.assert_area("Digitalizaciones", "- «Regenerar miniaturas» deja descargar un CSV con una celda por fichero.")
+        self.assert_area("En toda la aplicación", "- En los diálogos que piden confirmar, como exportar a PDF, algo.")
+        self.assert_area("Páginas del portal", "- Las entradas del portal salen en la administración: «Plantillas de "
+                         "página» e «Imágenes y vídeos del portal».", PORTAL_AREAS)
+
+    def test_line_without_area_has_none(self):
+        self.assertIsNone(area_of("- Una cosa nueva.", PRODUCT_AREAS))
+
+    def test_portal_has_its_own_areas(self):
+        self.assert_area("Editor de páginas", "- En el editor, quitar un bloque pregunta antes.", PORTAL_AREAS)
+        self.assert_area("Bloques", "- Con dos bloques «Fondos y colecciones», cada uno abre su visor.", PORTAL_AREAS)
+        self.assert_area("Plantillas", "- «Ver» una plantilla antes de elegirla.", PORTAL_AREAS)
+
+
+class GroupedTest(unittest.TestCase):
+
+    def test_items_go_under_their_area_in_the_order_of_the_guide(self):
+        subsection = ("### Añadido\n\n- El gestor de digitalizaciones abre antes.\n- La importación admite .xlsx.\n"
+                      "- Una cosa nueva.\n- Una miniatura\n  partida.\n- La ficha de un usuario dice su alta.\n\n")
+        text, unplaced = grouped(subsection, PRODUCT_AREAS)
+        self.assertEqual("### Añadido\n\n"
+                         "#### Digitalizaciones\n\n- El gestor de digitalizaciones abre antes.\n- Una miniatura\n"
+                         "  partida.\n\n"
+                         "#### Usuarios y auditoría\n\n- La ficha de un usuario dice su alta.\n\n"
+                         "#### Importación y exportación\n\n- La importación admite .xlsx.\n\n"
+                         "#### Otros cambios\n\n- Una cosa nueva.\n\n", text)
+        self.assertEqual(["Una cosa nueva."], unplaced)
+
+    def test_last_subsection_keeps_its_end(self):
+        text, _ = grouped("### Corregido\n\n- Una miniatura.\n", PRODUCT_AREAS)
+        self.assertEqual("### Corregido\n\n#### Digitalizaciones\n\n- Una miniatura.\n", text)
+
+    def test_every_line_stays_as_it_is(self):
+        subsection = "### Cambiado\n\n- Una miniatura con `ffmpeg` y\n  «Regenerar».\n- Otra [enlace](../a.md).\n"
+        text, _ = grouped(subsection, PRODUCT_AREAS)
+        for line in subsection.splitlines()[2:]:
+            self.assertIn(line + "\n", text)
+
+
+class GroupedEntryTest(unittest.TestCase):
+
+    def test_entry_with_areas_groups_each_subsection(self):
+        changelog = CHANGELOG.replace("- Otra con dos claves.", "- Otra sobre miniaturas.")
+        entry = news_entry(changelog, "2.26.18", PRODUCT_AREAS)
+        self.assertIn("### Añadido\n\n#### Digitalizaciones\n\n- Otra sobre miniaturas.\n\n#### Otros cambios\n\n"
+                      "- Una cosa nueva que ocupa\n  dos líneas.\n", entry)
+        self.assertIn("### Corregido\n\n#### Digitalizaciones\n\n- Un vídeo MP4 en UTF-8 ya no falla.\n", entry)
+        self.assertNotIn("ABC-", entry)
+
+    def test_unplaced_items_are_listed(self):
+        self.assertEqual(["Una cosa nueva que ocupa dos líneas.", "Otra con dos claves.",
+                          "Una con la clave sola en su línea, que sigue en la de abajo.",
+                          "Claves partidas entre líneas."],
+                         unplaced_items(CHANGELOG, "2.26.18", PRODUCT_AREAS))
+
+
+INDEX = "<!-- versions:begin -->\n\nIr a una versión:\n\n{lines}\n\n<!-- versions:end -->\n"
+
+
+class IndexTest(unittest.TestCase):
+
+    def test_index_goes_after_the_introduction_with_each_version_by_year(self):
+        page = (PAGE + "\n## 2.27.1 · 2 de enero de 2027 { #2.27.1 }\n\n- Algo.\n\n"
+                "## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n\n- Algo.\n\n"
+                "## 2.26.17 · 22 de noviembre de 2026 { #2.26.17 }\n\n- Algo.\n")
+        indexed = with_index(page)
+        lines = "- **2027**: [2.27.1](#2.27.1)\n- **2026**: [2.26.18](#2.26.18) · [2.26.17](#2.26.17)"
+        self.assertEqual(PAGE + "\n" + INDEX.format(lines=lines) + "\n## 2.27.1", indexed[:indexed.index(" · 2 de")])
+
+    def test_index_is_rewritten_not_added_again(self):
+        page = PAGE + "\n## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n\n- Algo.\n"
+        once = with_index(page)
+        self.assertEqual(once, with_index(once))
+        twice = with_index(once.replace("## 2.26.18", "## 2.26.19 · 9 de diciembre de 2026 { #2.26.19 }\n\n- Más."
+                                        "\n\n## 2.26.18"))
+        self.assertEqual(1, twice.count("versions:begin"))
+        self.assertIn("- **2026**: [2.26.19](#2.26.19) · [2.26.18](#2.26.18)\n", twice)
+
+    def test_page_without_entries_has_no_index(self):
+        self.assertEqual(PAGE, with_index(PAGE))
+
+
 PORTAL_CHANGELOG = """# Novedades del portal de difusión de nubarchiva
 
 Qué cambia en cada versión del módulo.
@@ -260,9 +368,10 @@ class PortalNewsTest(unittest.TestCase):
         self.assertTrue(write_news(self.changelog, "1.1.6", self.page))
         with open(self.page, encoding="utf-8") as f:
             page = f.read()
-        self.assertTrue(page.startswith(PORTAL_PAGE + "\n## 1.1.6 · 3 de diciembre de 2026 { #1.1.6 }\n\n"
-                                        "### Añadido\n\n- Cada plantilla guarda la página de la que toma su "
-                                        "contenido.\n\n### Corregido\n\n"), page)
+        index = INDEX.format(lines="- **2026**: [1.1.6](#1.1.6)")
+        self.assertTrue(page.startswith(PORTAL_PAGE + "\n" + index + "\n## 1.1.6 · 3 de diciembre de 2026 { #1.1.6 }"
+                                        "\n\n### Añadido\n\n#### Plantillas\n\n- Cada plantilla guarda la página "
+                                        "de la que toma su contenido.\n\n### Corregido\n\n"), page)
         self.assertNotIn("ABC-", page)
         self.assertNotIn("todas las instituciones", page)
         self.assertNotIn("tenant", page)
@@ -297,7 +406,9 @@ class WriteNewsTest(unittest.TestCase):
     def test_first_entry_goes_after_the_introduction(self):
         self.assertTrue(write_news(self.changelog, "2.26.18", self.page))
         page = self.read_page()
-        self.assertTrue(page.startswith(PAGE + "\n## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n"), page)
+        index = INDEX.format(lines="- **2026**: [2.26.18](#2.26.18)")
+        self.assertTrue(page.startswith(PAGE + "\n" + index + "\n## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n"),
+                        page)
         self.assertTrue(page.endswith("- Un vídeo MP4 en UTF-8 ya no falla.\n"), page)
 
     def test_entries_go_from_the_newest_to_the_oldest(self):
@@ -335,6 +446,27 @@ class WriteNewsTest(unittest.TestCase):
         self.assertTrue(write_news(self.changelog, "2.26.18", self.page))
         self.assertEqual(["2.26.18", "2.26.17"], self.versions())
 
+    def test_entry_goes_grouped_by_the_areas_of_the_page(self):
+        self.write(self.changelog, CHANGELOG.replace("- Otra con dos claves.", "- Otra sobre miniaturas."))
+        write_news(self.changelog, "2.26.18", self.page)
+        self.assertIn("### Añadido\n\n#### Digitalizaciones\n\n- Otra sobre miniaturas.\n", self.read_page())
+
+    def test_page_of_another_module_is_not_grouped(self):
+        self.write(self.page, PAGE.replace("# Novedades", "# Novedades de otro módulo"))
+        self.write(self.changelog, CHANGELOG.replace("# Novedades de nubarchiva", "# Novedades de otro módulo de "
+                                                     "nubarchiva"))
+        write_news(self.changelog, "2.26.18", self.page)
+        self.assertIn("### Añadido\n\n- Una cosa nueva", self.read_page())
+        self.assertNotIn("####", self.read_page())
+
+    def test_entry_already_there_still_gets_the_index(self):
+        # An entry written by hand when the tool could not: running the tool afterwards puts it in the index.
+        page = PAGE + "\n## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n\nEscrita a mano.\n"
+        self.write(self.page, page)
+        self.assertFalse(write_news(self.changelog, "2.26.18", self.page))
+        self.assertIn("[2.26.18](#2.26.18)", self.read_page())
+        self.assertTrue(self.read_page().endswith("{ #2.26.18 }\n\nEscrita a mano.\n"))
+
     def test_failure_writes_nothing(self):
         with self.assertRaises(NewsError):
             write_news(self.changelog, "2.26.19", self.page)
@@ -359,6 +491,12 @@ class MainTest(WriteNewsTest):
         code, said = self.run_main("--changelog", self.changelog, "--version", "2.26.18", "--page", self.page)
         self.assertEqual(0, code, said)
         self.assertIn("{ #2.26.18 }", said)
+
+    def test_unplaced_items_are_listed_after_writing(self):
+        code, said = self.run_main("--changelog", self.changelog, "--version", "2.26.18", "--page", self.page)
+        self.assertEqual(0, code, said)
+        self.assertIn("Otros cambios", said)
+        self.assertIn("  - Claves partidas entre líneas.", said)
 
     def test_entry_already_there_exits_with_0_and_says_so(self):
         self.run_main("--changelog", self.changelog, "--version", "2.26.18", "--page", self.page)

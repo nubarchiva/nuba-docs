@@ -103,7 +103,10 @@ Para añadir otra, se funde con una que ya está o se explica en el pull request
 La portada de un lector lista sus áreas, o sus tareas si no tiene áreas, y es el `index.md` de su carpeta. «Novedades»
 tiene una entrada por versión, con lo que cambia para quien usa nubarchiva, y el portal de difusión tiene la suya en
 `news/diffusion-portal.md`. El título de cada entrada acaba en su dirección fija, la versión: `{ #2.26.18 }`. El
-changelog de cada instalación remite a ella, así que no se cambia.
+changelog de cada instalación remite a ella, así que no se cambia. Dentro de Añadido, Cambiado y Corregido, lo de cada
+versión va agrupado por el área de la guía de la que trata, en su orden, y lo que no es de ninguna, al final, en
+«Otros cambios». Debajo de la introducción, un índice lleva a cada versión. Los dos los escribe
+`tools/write_news.py`; si la herramienta deja una línea en un área que no es la suya, se mueve a mano.
 
 ## Dónde va cada página
 

@@ -8,7 +8,8 @@ except the news page), the site tab of that reader (tags) and may say since whic
 home, docs/index.md, and docs/assets/ are left out.
 
 The title of each entry of a news page, «## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }», ends with its fixed
-address, the version, because the changelog of each installation links to news/#2.26.18.
+address, the version, because the changelog of each installation links to news/#2.26.18. If the page has its index of
+versions, which tools/write_news.py writes under the introduction, the index leads to each of those entries.
 
 Besides the header, a page other than the news page has at most 600 words after the header, counted like `wc -w`, and
 a home page links at most eight distinct tasks of its folder. tools/limits.yml lists the pages that may pass either
@@ -50,6 +51,8 @@ FIRST_WORD = re.compile(r"[^\W\d_]+")
 # The title of an entry of a news page: «## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }».
 # Also an entry written by hand with another title, such as «## 2.26.18», so that it does not go without its address.
 NEWS_ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)\b(.*)$", re.MULTILINE)
+# The index of versions of a news page, as tools/write_news.py writes it.
+NEWS_INDEX = re.compile(r"<!-- versions:begin -->(.*?)<!-- versions:end -->", re.DOTALL)
 MAX_WORDS = 600
 MAX_TASKS = 8
 # A word is what `wc -w` counts: a run of characters between ASCII spaces, tabs and line breaks.
@@ -214,6 +217,7 @@ def _check_page(path, text):
 def _check_news_entries(body):
     problems = []
     seen = set()
+    index = NEWS_INDEX.search(body)
     for entry in NEWS_ENTRY.finditer(body):
         version, address = entry.group(1), f"{{ #{entry.group(1)} }}"
         if version in seen:
@@ -223,6 +227,9 @@ def _check_news_entries(body):
         if not re.search(rf"\{{\s*#{re.escape(version)}\s*\}}$", entry.group(2).rstrip()):
             problems.append(f"el título de la entrada de la versión {version} no acaba en su dirección fija, "
                             f"«{address}», a la que lleva el changelog de cada instalación")
+        elif index and f"](#{version})" not in index.group(1):
+            problems.append(f"el índice de versiones de arriba no lleva a la {version}: lo rehace "
+                            f"tools/write_news.py, o se añade a mano «[{version}](#{version})» en la línea de su año")
     return problems
 
 
