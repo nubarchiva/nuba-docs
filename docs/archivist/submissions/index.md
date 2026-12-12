@@ -23,8 +23,8 @@ Puedes llevar el libro de ingresos con el rol **Archivero** o **Administrador**.
 **Libro de ingresos**, con una fila por ingreso: su **Nº Ingreso**, las fechas, el **Remitente**, el
 **Departamento**, el **Área**, el **Tipo documental** y el **Estado**.
 
-Quien remite es la oficina que entrega los documentos, y quien recibe es el archivo. En el ingreso, el
-**Remitente** es la persona o la oficina que entrega, y el **Departamento**, el servicio del que vienen los documentos.
+En el ingreso, el **Remitente** es la persona o la oficina que entrega los documentos al archivo, y el
+**Departamento**, el servicio del que vienen.
 
 ## Estados de un ingreso
 

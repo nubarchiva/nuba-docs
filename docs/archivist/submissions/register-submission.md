@@ -11,7 +11,7 @@ Al guardar el ingreso, la aplicación le da el número siguiente al último que 
 **Libro de ingresos** como **Enviada**.
 
 1. En el menú, pulsa **Ingresos** y, bajo la lista, **Añadir ...**. Se abre **Creación de Ingreso de Documentos**.
-2. Escribe en **Remitente** quién entrega los documentos.
+2. En **Remitente** sale tu nombre. Cámbialo por el de quien entrega los documentos.
 3. Escribe el **Departamento** del que vienen y su **Tipo documental**, como «Libros de actas del pleno».
 4. Pulsa **Guardar**.
 
@@ -21,18 +21,17 @@ Al guardar el ingreso, la aplicación le da el número siguiente al último que 
 **Fecha de ingreso definitivo** trae la fecha de hoy. **Fecha de recepción**, **Área** y **Observaciones** son
 opcionales.
 
-Los campos obligatorios llevan un asterisco. Si falta uno, el ingreso no se guarda y el formulario lo dice, por
-ejemplo «El campo 'Tipo documental' es obligatorio.».
+Si falta un dato obligatorio, el ingreso no se guarda y el formulario lo dice, por ejemplo «El campo 'Tipo
+documental' es obligatorio.».
 
 Si la oficina te entrega con los documentos una hoja de cálculo con su relación, puedes adjuntarla al registrar el
 ingreso y crear con ella sus descripciones ([Crear las descripciones de un ingreso](create-submission-descriptions.md)).
-
-nubarchiva se puede configurar para que cada ingreso lleve su inventario de cajas y expedientes en una tabla.
 
 ## Cambiar o eliminar un ingreso
 
 Pasa el puntero por la fila del ingreso y pulsa uno de los iconos que aparecen a la derecha:
 
-- **Editar** abre el ingreso para cambiarlo. Guarda con **Guardar**.
+- **Editar** abre el ingreso para cambiarlo, también su **Nº ingreso**. Guarda con **Guardar**.
 - **Eliminar** abre el ingreso sin poder cambiarlo. Abajo, pulsa **Eliminar** y confirma en la ventana. El ingreso
-  desaparece del libro.
+  desaparece del libro. Un ingreso con descripciones no se puede eliminar
+  ([Ver las descripciones del ingreso](create-submission-descriptions.md#ver-las-descripciones-del-ingreso)).

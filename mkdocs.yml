@@ -116,6 +116,7 @@ nav:
           - Eliminar una autoridad: archivist/authorities/delete-authority.md
       - Solicitudes y préstamos:
           - archivist/requests/index.md
+          - Pedir desde la búsqueda: archivist/requests/request-from-search.md
           - Registrar una solicitud: archivist/requests/register-request.md
           - Atender una solicitud: archivist/requests/handle-request.md
           - Registrar una devolución: archivist/requests/register-return.md

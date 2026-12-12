@@ -17,6 +17,9 @@ distinguir mayúsculas de minúsculas.
 El filtro busca el texto seguido, tal como lo escribes: «padrones» encuentra «Padrones de habitantes», pero
 «habitantes padrones» no lo encuentra.
 
+Si sabes el número del estudio, el de la columna **Identificador**, escríbelo en **Identificador:** del filtro y
+pulsa **Filtrar búsqueda**. La lista deja solo ese estudio.
+
 Para volver a ver todos los estudios, pulsa **Mostrar filtro**, **Limpiar** y **Filtrar búsqueda**. **Limpiar**
 solo vacía el filtro.
 

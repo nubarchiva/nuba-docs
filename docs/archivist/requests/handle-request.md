@@ -29,8 +29,10 @@ prestados ya están en [Préstamos](view-loans.md), con la fecha del préstamo y
 
 Cuando ya has atendido lo que vas a atender, abre la solicitud, elige en **Estado:** cómo queda y pulsa **Guardar**:
 
-- **Resuelta**, si la has atendido. Los documentos que siguen **Sin atender** se rechazan al guardar.
-- **Rechazada**, si no la vas a atender. Todos sus documentos se rechazan al guardar.
+- **Resuelta**, si la has atendido.
+- **Rechazada**, si no la vas a atender.
+
+En los dos casos, los documentos que siguen **Sin atender** se rechazan al guardar.
 
 Si al elegir el estado hay documentos que se van a rechazar, se abre **Cambio de estado de documentos** con el aviso,
 por ejemplo «Cuando guarde la solicitud, los documentos que estén sin atender serán rechazados.». Pulsa **Cerrar** y
@@ -39,5 +41,5 @@ después **Guardar**. Debajo del estado sale **Fecha de resolución:**, con la d
 Una solicitud cerrada sale de la lista sin filtro. Para verla, pulsa **Mostrar filtro**, marca **Resuelta** o
 **Rechazada** en **Estado solicitud:** y pulsa **Filtrar búsqueda**.
 
-Cerrar la solicitud no devuelve los documentos prestados: cada préstamo sigue abierto hasta que [registras su
-devolución](register-return.md).
+Cerrar la solicitud no devuelve los documentos prestados, tanto si queda **Resuelta** como si queda **Rechazada**.
+Cada préstamo sigue en **Préstamos** como **Prestado** hasta que [registras su devolución](register-return.md).

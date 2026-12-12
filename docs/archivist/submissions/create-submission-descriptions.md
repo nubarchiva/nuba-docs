@@ -16,6 +16,9 @@ ingreso no hay **Valores por defecto**. Por eso, la pestaña «Configuración» 
 de descripción y el archivo de las descripciones
 ([La pestaña «Configuración»](../../admin/import-export/spreadsheet-columns.md#la-pestana-configuracion)).
 
+Los tres se escriben por su identificador, que te da quien administra nubarchiva. El del formulario está en la columna
+**Id** de **Administración**, **Formularios de descripción**.
+
 1. Registra el ingreso o ábrelo desde su fila con **Editar** ([Registrar un ingreso](register-submission.md)).
 2. En **Relación de documentos**, junto a «Adjuntar hoja de cálculo con el inventario de documentos remitidos», elige
    la hoja. Aparece el botón **Crear descripciones ...**.
@@ -25,9 +28,21 @@ de descripción y el archivo de las descripciones
    sin incidencias: 2 filas procesadas.».
 6. Pulsa **volver** para regresar al ingreso.
 
-Las descripciones quedan en el archivo que dice la hoja, y la búsqueda las encuentra por su título. La hoja queda
-adjunta al ingreso: su nombre, en **Relación de documentos**, es el enlace para descargarla.
+Las descripciones quedan en el archivo que dice la hoja, y la búsqueda las encuentra por su título.
+
+Si te has equivocado de hoja antes de crear las descripciones, pulsa la ✕ que hay junto a su nombre y elige otra. Si
+no eliges otra, el ingreso se queda sin hoja al pulsar **Guardar**.
 
 Si el resultado trae problemas, cada uno dice su fila, su columna y qué hacer
 ([Resolver los problemas de una importación](../../admin/import-export/import-problems.md)). Antes de adjuntar la
-hoja, puedes comprobarla en la pantalla de importación con **Comprobar hoja**, que no guarda nada.
+hoja, puedes comprobarla con **Comprobar hoja**, que no guarda nada. Está en **Administración**, apartado
+**Importación y exportación**, **Importación desde hoja de cálculo**.
+
+## Ver las descripciones del ingreso
+
+Con las descripciones creadas, el ingreso dice cuántas tiene en **Relación de documentos**, por ejemplo «Este ingreso
+tiene 2 descripciones asociadas.». Pulsa el número, **2 descripciones asociadas**, para verlas en los resultados de la
+búsqueda.
+
+Un ingreso con descripciones no se puede eliminar. Si pulsas **Eliminar** en su fila, el **Libro de ingresos** avisa
+«El ingreso no puede ser borrado porque contiene descripciones asociadas.».

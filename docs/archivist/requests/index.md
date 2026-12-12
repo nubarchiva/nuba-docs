@@ -12,6 +12,7 @@ prestas los documentos o los rechazas, anotas cuándo vuelven y la cierras.
 
 ## Tareas
 
+- [Pedir un préstamo o una consulta desde la búsqueda](request-from-search.md)
 - [Registrar una solicitud](register-request.md)
 - [Atender una solicitud](handle-request.md)
 - [Registrar una devolución](register-return.md)
@@ -38,7 +39,7 @@ niveles de descripción.
 - **Enviada**: acaba de llegar y nadie la ha atendido.
 - **Aceptada**: la estás atendiendo. Pasa sola a este estado al prestar su primer documento.
 - **Resuelta**: está atendida y cerrada.
-- **Rechazada**: no se atiende. Todos sus documentos quedan rechazados.
+- **Rechazada**: no se atiende. Sus documentos sin atender quedan rechazados.
 
 Sin filtro, **Solicitudes** muestra solo las **Enviada** y las **Aceptada**, las que tienes pendientes. Para ver las
 demás, pulsa **Mostrar filtro**, marca los estados en **Estado solicitud:** y pulsa **Filtrar búsqueda**.
