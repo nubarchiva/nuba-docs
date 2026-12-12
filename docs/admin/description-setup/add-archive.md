@@ -18,7 +18,6 @@ El archivo sale en la lista, por orden alfabético. Desde entonces:
 
 - Al crear una descripción, se puede elegir en **Archivo:**.
 - En la búsqueda, está entre los archivos sobre los que se busca.
-- En los resultados de una búsqueda, en cuanto tiene descripciones, el filtro **Archivo:** dice cuántas salen de él.
 
 Al crear una descripción, **Archivo:** propone el archivo en el que el usuario tiene su rol. A quien no tiene ningún
 archivo en sus roles le propone el primero por orden alfabético. Si el nombre del archivo nuevo va antes que los demás,

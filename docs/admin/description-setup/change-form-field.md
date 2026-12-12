@@ -30,8 +30,8 @@ Si sales sin el último **Guardar**, o pulsas **Descartar**, el formulario se qu
 | **Editable** | Si lo desmarcas, el campo se ve con su dato, pero no se puede cambiar |
 | **Visible** | Si lo desmarcas, el campo deja de salir en el formulario |
 
-Los formularios de serie dejan huecos entre los números de sus campos, como 10, 20 y 30. Así puedes poner un campo
-entre dos sin cambiar los demás: con **Orden** 15, sale entre el 10 y el 20.
+Para poner un campo entre otros dos sin cambiar los demás, dale un **Orden** entre los de ellos: con 15, sale entre
+el campo del 10 y el del 20.
 
 ## Ocultar un campo que no usas
 

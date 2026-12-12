@@ -28,5 +28,5 @@ Las tres pantallas están en **Administración**, apartado **Configuración de l
 En las tablas de estas pantallas, los iconos **Editar** y **Eliminar** de cada fila aparecen al pasar el ratón por
 ella. **Añadir ...**, debajo de la tabla, crea una fila nueva.
 
-Ningún cambio de esta área borra lo que ya está escrito en las descripciones. Un campo que ocultas, por ejemplo, deja
-de salir al describir, pero su dato sigue guardado y vuelve a verse si lo muestras de nuevo.
+Ocultar un campo de un formulario no borra lo que ya está escrito en las descripciones. El campo deja de salir al
+describir, pero su dato sigue guardado y vuelve a verse si lo muestras de nuevo.

@@ -8,8 +8,7 @@ tags:
 # Exportar descripciones a una hoja de cálculo
 
 La exportación deja en una hoja de cálculo las descripciones que encuentra una búsqueda, una fila por descripción.
-La hoja tiene la forma de la hoja de importación, así que sirve para revisar los datos fuera de nubarchiva o para
-[cambiarlos con una hoja](update-descriptions.md).
+Sirve para revisar o tratar los datos fuera de nubarchiva, con tu programa de hojas de cálculo.
 
 1. Haz la búsqueda. Para exportar solo algunas descripciones, marca sus casillas en los resultados.
 2. Encima de los resultados, pulsa **Más acciones** (⋮) y, en el menú, **Exportar resultados de búsqueda ...**. La
@@ -26,13 +25,10 @@ de la exportación, como `admin_20261212_041608965.xlsx`. Pulsa el nombre para d
 
 ## Qué lleva la hoja
 
-La hoja lleva el **Identificador de la descripción** y una columna por cada dato que tienen las descripciones
-exportadas, con su nombre como cabecera. Cada cabecera lleva en su nota el campo en el que se guarda, como en la hoja
-de importación ([Columnas de la hoja de importación](spreadsheet-columns.md)). Qué columnas lleva, además de los
-datos, se puede configurar: la descripción superior, el estado o el nivel, por ejemplo.
-
-Si conservas la columna del identificador, puedes cambiar los datos en la hoja e importarla de nuevo para cambiar esas
-descripciones ([Cambiar con una hoja descripciones que ya existen](update-descriptions.md)).
+La hoja lleva una columna por cada dato que tienen las descripciones exportadas, con su nombre como cabecera. Cada
+cabecera lleva en su nota el campo en el que se guarda, como en la hoja de importación
+([Columnas de la hoja de importación](spreadsheet-columns.md)). Qué otras columnas lleva, como el identificador de la
+descripción, su descripción superior o su estado, se puede configurar.
 
 ## Exportar todas las descripciones
 

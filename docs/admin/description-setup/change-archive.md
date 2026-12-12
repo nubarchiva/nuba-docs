@@ -18,7 +18,7 @@ descripción que tiene. Lo que cambias se ve al momento, sin tocar las descripci
 
 | Dato | Dónde se ve |
 |---|---|
-| **Archivo** | Al elegir el archivo de una descripción, en la búsqueda y en el filtro **Archivo:** de los resultados |
+| **Archivo** | Al elegir el archivo de una descripción y en la búsqueda |
 | **URL de la imagen** | En la ficha de cada descripción del archivo, a la izquierda del **Cuadro de clasificación** |
 | **Website** | Es el enlace de esa imagen. Sin imagen, no se ve |
 | **Notas** | En la ficha de cada descripción del archivo, debajo de la imagen |
