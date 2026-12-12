@@ -14,7 +14,7 @@ Al guardar el estudio, aparece en la lista de **Valoraciones** con el número qu
 2. Escribe en **1.1. Denominación** el nombre de la serie que estudias, como «Padrones de habitantes».
 3. Pulsa **Guardar**.
 
-Dos estudios no pueden tener la misma denominación. Si ya hay uno con ella, al guardar se abre la ventana
+Dos estudios no pueden tener la misma denominación escrita igual. Si ya hay uno con ella, al guardar se abre la ventana
 **Validación** con el aviso «La valoración no puede crearse porque ya existe una con la misma denominación.». Busca
 el que ya existe ([Buscar un estudio de tipo](find-study.md)) y complétalo.
 

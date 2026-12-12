@@ -25,8 +25,8 @@ devolución](register-return.md).
    préstamo** son los que tienen el estado **Prestado**.
 4. Pulsa **Filtrar búsqueda**.
 
-La lista muestra solo los préstamos que cumplen el filtro. Si marcas solo **Devuelto**, no salen los que siguen
-fuera.
+La lista muestra solo los préstamos que cumplen el filtro. **En préstamo** viene marcado: para ver solo los devueltos,
+desmárcalo y marca **Devuelto**.
 
 ## Imprimir la relación de préstamos
 

@@ -29,7 +29,7 @@ Los documentos se añaden a un préstamo desde la búsqueda.
 2. Debajo de **Documentos:**, pulsa **Añadir documentos...**. Se abre la búsqueda avanzada.
 3. Busca los documentos y pulsa **Buscar**.
 4. En los resultados, marca la casilla de cada documento que quieres añadir.
-5. Abre **Más acciones** y pulsa **Añadir a préstamo/consulta**. Se abre una ventana que dice cuántos has marcado,
+5. Abre **Más acciones** (⋮) y pulsa **Añadir a préstamo/consulta**. Se abre una ventana que dice cuántos has marcado,
    por ejemplo «Ha seleccionado 1 descripción para incluirla en su solicitud».
 6. Pulsa **Guardar**.
 
