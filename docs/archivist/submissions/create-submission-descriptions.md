@@ -16,8 +16,7 @@ ingreso no hay **Valores por defecto**. Por eso, la pestaña «Configuración» 
 de descripción y el archivo de las descripciones
 ([La pestaña «Configuración»](../../admin/import-export/spreadsheet-columns.md#la-pestana-configuracion)).
 
-Los tres se escriben por su identificador, que te da quien administra nubarchiva. El del formulario está en la columna
-**Id** de **Administración**, **Formularios de descripción**.
+Los tres se escriben por su identificador, que te da quien administra nubarchiva.
 
 1. Registra el ingreso o ábrelo desde su fila con **Editar** ([Registrar un ingreso](register-submission.md)).
 2. En **Relación de documentos**, junto a «Adjuntar hoja de cálculo con el inventario de documentos remitidos», elige
@@ -29,9 +28,6 @@ Los tres se escriben por su identificador, que te da quien administra nubarchiva
 6. Pulsa **volver** para regresar al ingreso.
 
 Las descripciones quedan en el archivo que dice la hoja, y la búsqueda las encuentra por su título.
-
-Si te has equivocado de hoja antes de crear las descripciones, pulsa la ✕ que hay junto a su nombre y elige otra. Si
-no eliges otra, el ingreso se queda sin hoja al pulsar **Guardar**.
 
 Si el resultado trae problemas, cada uno dice su fila, su columna y qué hacer
 ([Resolver los problemas de una importación](../../admin/import-export/import-problems.md)). Antes de adjuntar la
