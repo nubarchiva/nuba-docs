@@ -1,9 +1,12 @@
 """Tests for check_pages.py. Run from the repository root: python3 -m unittest discover -s tools"""
+import contextlib
+import io
 import os
 import tempfile
 import unittest
+from unittest import mock
 
-from check_pages import check
+from check_pages import check, main
 
 TASK = "---\naudience: archivist\ntags: [Trabajar en el archivo]\ntype: task\n---\n\n# Publicar una descripción\n\nTexto.\n"
 
@@ -31,7 +34,18 @@ class CheckPagesTest(unittest.TestCase):
             f.write(text)
 
     def errors(self):
-        return check(self.docs, self.limits)
+        return check(self.docs, self.limits)[0]
+
+    def warnings(self):
+        return check(self.docs, self.limits)[1]
+
+    def assert_one_warning(self, path, *fragments):
+        self.assertEqual([], self.errors())
+        warnings = self.warnings()
+        self.assertEqual(1, len(warnings), warnings)
+        self.assertTrue(warnings[0].startswith(path + ":"), warnings[0])
+        for fragment in fragments:
+            self.assertIn(fragment, warnings[0])
 
     def assert_one_error(self, path, *fragments):
         errors = self.errors()
@@ -315,14 +329,21 @@ class CheckPagesTest(unittest.TestCase):
         self.write_limits("words:\n  user-guide/publish.md: Se funde con otra página\n")
         self.assertEqual([], self.errors())
 
-    def test_page_listed_in_limits_that_already_fits_fails(self):
+    def test_page_listed_in_limits_that_already_fits_only_warns(self):
         self.write("user-guide/publish.md", TASK)
         self.write_limits("words:\n  user-guide/publish.md: Se funde con otra página\n")
-        self.assert_one_error("user-guide/publish.md", "ya cumple", "tools/limits.yml")
+        self.assert_one_warning("user-guide/publish.md", "ya cumple", "tools/limits.yml")
 
-    def test_missing_page_listed_in_limits_fails(self):
+    def test_missing_page_listed_in_limits_only_warns(self):
         self.write_limits("words:\n  user-guide/gone.md: Se funde con otra página\n")
-        self.assert_one_error("user-guide/gone.md", "no existe", "tools/limits.yml")
+        self.assert_one_warning("user-guide/gone.md", "no existe", "tools/limits.yml")
+
+    def test_page_over_600_words_fails_beside_a_stale_exception(self):
+        self.write("user-guide/publish.md", TASK.replace("Texto.", words(700)))
+        self.write("user-guide/other.md", TASK)
+        self.write_limits("words:\n  user-guide/other.md: Se funde con otra página\n")
+        self.assert_one_error("user-guide/publish.md", "704 palabras")
+        self.assertEqual(1, len(self.warnings()), self.warnings())
 
     # The eight tasks of a home page
 
@@ -372,11 +393,27 @@ class CheckPagesTest(unittest.TestCase):
         self.write_limits("tasks:\n  portal/index.md: Se funde en otra iteración\n")
         self.assertEqual([], self.errors())
 
-    def test_home_listed_in_limits_that_already_fits_fails(self):
+    def test_home_listed_in_limits_that_already_fits_only_warns(self):
         self.write_tasks("portal", 2)
         self.write_home("portal/index.md", links("sub/task{}.md", 2))
         self.write_limits("tasks:\n  portal/index.md: Se funde en otra iteración\n")
-        self.assert_one_error("portal/index.md", "ya cumple", "tools/limits.yml")
+        self.assert_one_warning("portal/index.md", "ya cumple", "tools/limits.yml")
+
+    def test_stale_exception_is_printed_as_a_warning_and_the_build_goes_on(self):
+        self.write("user-guide/publish.md", TASK)
+        self.write_limits("words:\n  user-guide/publish.md: Se funde con otra página\n")
+        out, err = io.StringIO(), io.StringIO()
+        with mock.patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}), \
+                contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+            code = main(["check_pages.py", self.docs, "--limits", self.limits])
+        self.assertEqual(0, code)
+        self.assertIn(f"aviso: {self.docs}/user-guide/publish.md: ya cumple", err.getvalue())
+        self.assertIn("::warning file=tools/limits.yml::", out.getvalue())
+
+    def test_page_over_a_limit_still_stops_the_build(self):
+        self.write("user-guide/publish.md", TASK.replace("Texto.", words(700)))
+        with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(1, main(["check_pages.py", self.docs]))
 
     def test_limits_with_an_unknown_list_are_rejected(self):
         self.write_limits("lines:\n  user-guide/publish.md: Motivo\n")
