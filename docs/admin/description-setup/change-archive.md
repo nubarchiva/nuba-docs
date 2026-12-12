@@ -23,5 +23,5 @@ descripción que tiene. Lo que cambias se ve al momento, sin tocar las descripci
 | **Website** | Es el enlace de esa imagen. Sin imagen, no se ve |
 | **Notas** | En la ficha de cada descripción del archivo, debajo de la imagen |
 
-**URL de la imagen** y **Website** son direcciones completas, como `https://www.ejemplo.es`. Si **Website** no lo
-es, la pantalla lo avisa y no guarda.
+**URL de la imagen** y **Website** son direcciones completas, que empiezan por `https://` o `http://`. Si
+**Website** no lo es, la pantalla lo avisa y no guarda.
