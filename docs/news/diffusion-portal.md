@@ -22,6 +22,12 @@ Ir a una versión:
 
 ### Añadido
 
+#### Imágenes y vídeos
+
+- «Imágenes y vídeos del portal» enseña el espacio que ocupan y, con cuota, avisa al acercarse a ella. Al subir desde
+  esa pantalla o desde el editor, dice antes de enviar si un fichero no cabe y, si la subida se rechaza por falta de
+  espacio, dice si es la cuota o el servidor y qué hacer.
+
 #### Plantillas
 
 - Cada plantilla de página guarda la página de la que toma su contenido. «Plantillas de página» avisa si esa página ha
@@ -30,12 +36,6 @@ Ir a una versión:
 - «Ver» una plantilla antes de elegirla: en «Nueva página», junto a cada plantilla de «Empezar con», y en «Plantillas
   de página» abre en otra pestaña cómo queda la página con el contenido de la plantilla, también para quien no la
   mantiene. En «Páginas del portal», «Más acciones» de cada página ofrece «Vista previa».
-
-#### Imágenes y vídeos
-
-- «Imágenes y vídeos del portal» enseña el espacio que ocupan y, con cuota, avisa al acercarse a ella. Al subir desde
-  esa pantalla o desde el editor, dice antes de enviar si un fichero no cabe y, si la subida se rechaza por falta de
-  espacio, dice si es la cuota o el servidor y qué hacer.
 
 ### Cambiado
 

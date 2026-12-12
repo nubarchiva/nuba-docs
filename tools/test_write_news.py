@@ -1,6 +1,7 @@
 """Tests for write_news.py. Run from the repository root: python3 -m unittest discover -s tools"""
 import io
 import os
+import re
 import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
@@ -213,12 +214,27 @@ class AreaTest(unittest.TestCase):
         self.assert_area("Ingresos", "- Al terminar «Crear descripciones» en una remisión, se ve el resultado.")
         self.assert_area("Digitalizaciones", "- «Regenerar miniaturas» deja descargar la lista en un CSV.")
         self.assert_area("Digitalizaciones", "- «Regenerar miniaturas» deja descargar un CSV con una celda por fichero.")
-        self.assert_area("En toda la aplicación", "- En los diálogos que piden confirmar, como exportar a PDF, algo.")
+        self.assert_area("Digitalizaciones", "- Con un componente propio, junto al importador, una miniatura.")
         self.assert_area("Páginas del portal", "- Las entradas del portal salen en la administración: «Plantillas de "
                          "página» e «Imágenes y vídeos del portal».", PORTAL_AREAS)
 
     def test_line_without_area_has_none(self):
         self.assertIsNone(area_of("- Una cosa nueva.", PRODUCT_AREAS))
+
+    def test_line_about_the_whole_application_goes_to_the_other_changes_on_purpose(self):
+        # Not as an area of its own: whoever reads would find two places for what is not of one area.
+        self.assert_area("Otros cambios", "- En los diálogos que piden confirmar, como exportar a PDF, algo.")
+        text, unplaced = grouped("### Cambiado\n\n- En los diálogos, algo.\n- Una cosa nueva.\n", PRODUCT_AREAS)
+        self.assertEqual("### Cambiado\n\n#### Otros cambios\n\n- En los diálogos, algo.\n- Una cosa nueva.\n", text)
+        self.assertEqual(["Una cosa nueva."], unplaced)
+
+    def test_areas_of_the_product_are_those_of_the_guide_in_its_order(self):
+        # The names come from the sidebar of the guide: if an area changes its name or its place there, so must this.
+        with open(os.path.join(os.path.dirname(__file__), "..", "mkdocs.yml"), encoding="utf-8") as f:
+            sections = re.findall(r"^ +- ([^:\n]+):\s*$", f.read(), re.MULTILINE)
+        areas = [name for name in PRODUCT_AREAS.words if name != "Otros cambios"]
+        self.assertEqual(areas, [name for name in sections if name in areas])
+        self.assertEqual("Otros cambios", list(PRODUCT_AREAS.words)[-1])
 
     def test_portal_has_its_own_areas(self):
         self.assert_area("Editor de páginas", "- En el editor, quitar un bloque pregunta antes.", PORTAL_AREAS)
@@ -459,13 +475,17 @@ class WriteNewsTest(unittest.TestCase):
         self.assertIn("### Añadido\n\n- Una cosa nueva", self.read_page())
         self.assertNotIn("####", self.read_page())
 
-    def test_entry_already_there_still_gets_the_index(self):
-        # An entry written by hand when the tool could not: running the tool afterwards puts it in the index.
-        page = PAGE + "\n## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n\nEscrita a mano.\n"
-        self.write(self.page, page)
-        self.assertFalse(write_news(self.changelog, "2.26.18", self.page))
-        self.assertIn("[2.26.18](#2.26.18)", self.read_page())
-        self.assertTrue(self.read_page().endswith("{ #2.26.18 }\n\nEscrita a mano.\n"))
+    def test_version_with_nothing_to_publish_adds_only_its_title(self):
+        # cs-version guide sees that only a title was added and takes the guide to main without it: the index of
+        # versions does not change either, so that nothing else is published.
+        write_news(self.changelog, "2.26.18", self.page)
+        before = self.read_page()
+        self.write(self.changelog, CHANGELOG.replace("## 2.26.18", "## 2.26.20 - 2026-12-24\n\n### Seguridad\n\n"
+                                                     "- Algo. ABC-1\n\n## 2.26.18"))
+        self.assertTrue(write_news(self.changelog, "2.26.20", self.page))
+        added = self.read_page().replace(before[:before.index("## 2.26.18 ")], "", 1)
+        self.assertTrue(re.match(r"## 2\.26\.20 · 24 de diciembre de 2026 \{ #2\.26\.20 \}\n+## 2\.26\.18 ", added), added)
+        self.assertNotIn("[2.26.20]", self.read_page())
 
     def test_failure_writes_nothing(self):
         with self.assertRaises(NewsError):
@@ -497,6 +517,14 @@ class MainTest(WriteNewsTest):
         self.assertEqual(0, code, said)
         self.assertIn("Otros cambios", said)
         self.assertIn("  - Claves partidas entre líneas.", said)
+
+    def test_entry_already_there_out_of_the_index_says_it_is_missing(self):
+        page = PAGE + "\n## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n\nEscrita a mano.\n"
+        self.write(self.page, page)
+        code, said = self.run_main("--changelog", self.changelog, "--version", "2.26.18", "--page", self.page)
+        self.assertEqual(0, code, said)
+        self.assertIn("[2.26.18](#2.26.18)", said)
+        self.assertEqual(page, self.read_page())
 
     def test_entry_already_there_exits_with_0_and_says_so(self):
         self.run_main("--changelog", self.changelog, "--version", "2.26.18", "--page", self.page)

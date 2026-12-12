@@ -17,7 +17,8 @@ Inside each subsection, the items go under a «####» heading with the area of t
 of an item comes from the words that name its screen or its task (PRODUCT_AREAS, PORTAL_AREAS); an item without one
 goes last, under «Otros cambios», and the tool lists it, so that whoever publishes the version moves it by hand if it
 has an area. A page of another module, with no areas of its own, gets its items as they come. Under the introduction,
-the page keeps an index with each version, by year, that leads to its entry: the tool writes it again on every run. Each item of the changelog ends with the issue keys it comes from; the
+the page keeps an index with each version, by year, that leads to its entry: the tool writes it again with each entry
+it writes, except with one that has nothing to publish, which gets only its title for whoever calls to take it out. Each item of the changelog ends with the issue keys it comes from; the
 entry leaves them out. The entries of the page go from the newest version to the oldest, and the new one is placed in
 its turn. The page path is relative to the folder where the tool runs, the root of the repository.
 
@@ -94,10 +95,11 @@ PRODUCT_AREAS = Areas(
         "Configuración de la descripción": r"campos? de (un|los) formularios?|listas? de valores|"
                                            r"formulario por defecto",
         "Portal de difusión": r"portal de difusión",
-        "Importación y exportación": r"importa\w*|exporta\w*|hojas? de cálculo|hojas? generadas?|hojas? plantilla|"
+        "Importación y exportación": r"importa(r|n|da|do|das|dos|ción|ciones)?|exporta\w*|hojas? de cálculo|hojas? generadas?|hojas? plantilla|"
                                      r"«Comprobar (hoja|fichero)»|\.xlsx?|OAI(-PMH)?|Archivo 3000",
         "Métricas": r"métricas?|medici(ón|ones)",
-        "En toda la aplicación": r"los diálogos|skin|«Buscar opción»|desplegables con buscador|pie de cada página",
+        # What is about the whole application goes with what has no area, so that there is one place for both.
+        "Otros cambios": r"los diálogos|skin|«Buscar opción»|desplegables con buscador|pie de cada página",
     },
     broad=("Descripción",))
 # The portal is one area of the guide: its news go by the parts of the page editor that its pages explain.
@@ -107,8 +109,8 @@ PORTAL_AREAS = Areas(
         "Páginas del portal": r"importa\w*|descarga\w*|administración",
         "Bloques": r"bloques?|carrusel(es)?|caja de búsqueda|Fondos y colecciones|cuadrícula|mosaico|galería|"
                    r"texto enriquecido|imágenes ampliadas|ampliar|tira de imágenes",
-        "Plantillas": r"plantillas?",
         "Imágenes y vídeos": r"«Imágenes y vídeos del portal»|cuotas?",
+        "Plantillas": r"plantillas?",
     },
     broad=())
 # The areas of each news page, by its title. A page of another module has none.
@@ -147,7 +149,7 @@ def grouped(subsection, areas):
         return subsection, []
     end = subsection[len(subsection.rstrip("\n")):]
     groups = {name: [] for name in areas.words}
-    groups[UNPLACED] = []
+    groups.setdefault(UNPLACED, [])
     unplaced = []
     for item in ITEM.finditer(subsection):
         text = item.group(0).rstrip("\n") + "\n"
@@ -292,30 +294,29 @@ def areas_of(page):
 
 def write_news(changelog_path, version, page_path):
     """Writes the entry of version into the news page in its turn, and its index of versions again. Returns False if
-    the page already has the entry, which is not touched.
+    the page already has the entry: then nothing is touched, and main says if the index lacks it.
 
     Raises NewsError if the entry cannot be written, and OSError if a file cannot be read or written.
     """
     with open(page_path, encoding="utf-8") as f:
-        before = f.read()
-    page = INDEX_BLOCK.sub("", before)
+        page = f.read()
     entries = list(ENTRY.finditer(page))
-    written = not any(m.group(1) == version for m in entries)
-    if written:
-        with open(changelog_path, encoding="utf-8") as f:
-            changelog = f.read()
-        _check_page_of(changelog, page, version)
-        entry = news_entry(changelog, version, areas_of(page))
-        older = next((m for m in entries if _number(m.group(1)) < _number(version)), None)
-        if older:
-            page = page[:older.start()] + entry + "\n" + page[older.start():]
-        else:
-            page = page.rstrip("\n") + "\n\n" + entry
-    page = with_index(page)
-    if page != before:
-        with open(page_path, "w", encoding="utf-8") as f:
-            f.write(page)
-    return written
+    if any(m.group(1) == version for m in entries):
+        return False
+    with open(changelog_path, encoding="utf-8") as f:
+        changelog = f.read()
+    _check_page_of(changelog, page, version)
+    entry = news_entry(changelog, version, areas_of(page))
+    older = next((m for m in entries if _number(m.group(1)) < _number(version)), None)
+    if older:
+        page = page[:older.start()] + entry + "\n" + page[older.start():]
+    else:
+        page = page.rstrip("\n") + "\n\n" + entry
+    # An entry with nothing to publish adds only its title, which whoever publishes the version takes out.
+    nothing = not entry.split("\n", 1)[1].strip()
+    with open(page_path, "w", encoding="utf-8") as f:
+        f.write(page if nothing else with_index(page))
+    return True
 
 
 def main(argv):
@@ -366,9 +367,12 @@ def main(argv):
     else:
         print(f"{page} ya tiene la entrada de la versión {version}; no se toca.")
         with open(page, encoding="utf-8") as f:
-            if not re.search(rf"^## {re.escape(version)} .*\{{\s*#{re.escape(version)}\s*\}}[ \t]*$", f.read(),
-                             re.MULTILINE):
-                print(f"Le falta su dirección fija: añade «{{ #{version} }}» al final de su título.")
+            text = f.read()
+        if not re.search(rf"^## {re.escape(version)} .*\{{\s*#{re.escape(version)}\s*\}}[ \t]*$", text, re.MULTILINE):
+            print(f"Le falta su dirección fija: añade «{{ #{version} }}» al final de su título.")
+        elif f"[{version}](#{version})" not in text:
+            print(f"El índice de versiones de arriba no lleva a ella: añade «[{version}](#{version})» en la línea de su "
+                  "año.")
     return 0
 
 

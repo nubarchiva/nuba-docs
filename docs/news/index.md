@@ -152,7 +152,7 @@ Ir a una versión:
 - El resumen del informe de una importación dice «con problemas» en vez de «con avisos» y, si se ha rechazado alguna
   fila, cuántas no se han importado.
 
-#### En toda la aplicación
+#### Otros cambios
 
 - En los diálogos que piden confirmar, «Cancelar» va a la izquierda y la acción a la derecha, con su nombre en lugar
   de «Aceptar», como «Eliminar campo». Tienen el mismo orden los selectores de contenido, la subida de ficheros,
