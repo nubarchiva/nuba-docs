@@ -15,7 +15,8 @@ cuenta.
 
 - [Búsqueda](search/index.md): lo que encuentras con tu cuenta y la búsqueda experta.
 - [Descripción](describe/index.md): crear, editar, mover y eliminar descripciones.
-- [Autoridades](authorities/index.md): buscar, crear, renombrar y unir las personas, los lugares y las materias.
+- [Autoridades](authorities/index.md): buscar, crear, renombrar, unir y eliminar las personas, los lugares y las
+  materias.
 - [Solicitudes y préstamos](requests/index.md): registrar y atender las solicitudes, prestar los documentos y anotar
   cuándo vuelven.
 - [Ingresos](submissions/index.md): registrar lo que remiten las oficinas, aceptarlo o rechazarlo y crear sus
