@@ -24,5 +24,4 @@ para una serie. Al final, la **Leyenda** dice qué significa cada abreviatura.
 Los fondos y, dentro de cada uno, sus secciones y series salen por orden alfabético de título. Las cajas, los
 expedientes y los documentos no salen.
 
-El cuadro lleva todas las series, también las que tienen visibilidad **Archivo** o **Privado** y no salen en el
-catálogo público. Antes de enviarlo fuera del archivo, mira si lleva alguna que no quieres dar a conocer.
+El cuadro lleva todas las series, también las que no son de **Acceso Libre** y no salen en el catálogo público. Antes de enviarlo fuera del archivo, mira si lleva alguna que no quieres dar a conocer.

@@ -20,7 +20,7 @@ cierra.
 
 ## Qué lleva cada documento
 
-Todos llevan arriba la búsqueda con la que los has sacado.
+Los PDF llevan arriba la búsqueda con la que los has sacado.
 
 | Documento | Qué lleva |
 |---|---|

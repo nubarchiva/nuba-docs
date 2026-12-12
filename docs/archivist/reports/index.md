@@ -22,4 +22,4 @@ Puedes sacar los informes con el rol **Archivero** o **Administrador**. En el me
 los informes del archivo, bajo **Elija un listado:**. Los de una búsqueda salen desde sus resultados.
 
 Todos se descargan como un fichero, que se guarda donde tu navegador guarda las descargas. Cada uno lleva arriba el
-nombre de tu archivo y el día en que lo sacas.
+nombre de la aplicación que ves en su cabecera y el día en que lo sacas.

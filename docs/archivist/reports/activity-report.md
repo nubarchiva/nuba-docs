@@ -15,16 +15,15 @@ estado. Sirve para la memoria del archivo o para saber cuánto trabajo llega de 
    **Generar Informe**. Vienen puestos el primer y el último día del año en curso.
 3. Pulsa **Descargar versión PDF**.
 
-Se descarga el fichero «Informe de actividades.pdf». Los dos días que escribes entran en el periodo. **Volver**
-te lleva a la lista de informes.
+Se descarga el fichero «Informe de actividades.pdf». Los dos días que escribes entran en el periodo.
 
 ## Qué cuenta el informe
 
 Debajo del título, el informe dice el periodo que cuenta. Tiene dos tablas, con una fila por departamento y una
 última fila **TOTAL**. Una celda sin nada que contar lleva un guion.
 
-- **Informe de solicitudes de consulta:** cuenta las solicitudes de todos los tipos, también los préstamos, por la
-  fecha en que se pidieron. Tiene una columna por estado: **Enviadas**, **Aceptadas**, **Rechazadas** y
+- **Informe de solicitudes de consulta:** cuenta las solicitudes, también los préstamos, por la fecha en que se
+  pidieron. Tiene una columna por estado: **Enviadas**, **Aceptadas**, **Rechazadas** y
   **Finalizadas**, que son las resueltas.
 - **Informe de remisiones:** cuenta los ingresos, por la fecha en que se registraron, con una columna por estado.
 
