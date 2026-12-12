@@ -33,4 +33,4 @@ autoridad. La pantalla lo dice al abrirse y no ofrece **Eliminar**: «No se perm
 relaciones existentes.». Si pulsas **Eliminar** en la fila de otra forma del nombre, la pantalla muestra la autoridad
 a la que está unida.
 
-Si quieres eliminarla, [separa antes las formas unidas](merge-name-forms.md#separar-las-dos-formas).
+Para eliminar una autoridad unida a otras, [separa antes las formas unidas](merge-name-forms.md#separar-las-dos-formas).
