@@ -8,7 +8,7 @@ tags:
 # Trabajar en el archivo
 
 Para quien trabaja cada día en el archivo con nubarchiva: buscar, describir, las autoridades, las solicitudes y los
-préstamos, los ingresos, las valoraciones, las digitalizaciones, la publicación en el catálogo público y su propia
+préstamos, los ingresos, las valoraciones, los informes, las digitalizaciones, la publicación en el catálogo público y su propia
 cuenta.
 
 ## Áreas
@@ -21,6 +21,8 @@ cuenta.
 - [Ingresos](submissions/index.md): registrar lo que remiten las oficinas, aceptarlo o rechazarlo y crear sus
   descripciones.
 - [Valoraciones](disposals/index.md): los estudios de tipo de las series.
+- [Informes](reports/index.md): el cuadro de clasificación, la actividad de un periodo y los listados de una
+  búsqueda.
 - [Digitalizaciones](digitizations/index.md): subir los ficheros, asociarlos a sus descripciones y rehacer sus
   miniaturas.
 - [Publicación en el OPAC](opac/index.md): qué descripciones ve el público y cómo se preparan sus vídeos y audios.

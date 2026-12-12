@@ -130,6 +130,11 @@ nav:
           - archivist/disposals/index.md
           - Crear un estudio de tipo: archivist/disposals/create-study.md
           - Buscar un estudio de tipo: archivist/disposals/find-study.md
+      - Informes:
+          - archivist/reports/index.md
+          - Sacar el cuadro de clasificación: archivist/reports/classification-scheme.md
+          - Sacar el informe de actividades: archivist/reports/activity-report.md
+          - Exportar los resultados: archivist/reports/export-results.md
       - Digitalizaciones:
           - archivist/digitizations/index.md
           - Añadir digitalizaciones a una descripción: archivist/digitizations/add-to-description.md
