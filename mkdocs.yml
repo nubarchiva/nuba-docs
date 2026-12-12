@@ -113,6 +113,12 @@ nav:
           - Cambiar el nombre: archivist/authorities/rename-authority.md
           - Unir dos formas de un nombre: archivist/authorities/merge-name-forms.md
           - Ver sus descripciones: archivist/authorities/view-authority-descriptions.md
+      - Solicitudes y préstamos:
+          - archivist/requests/index.md
+          - Registrar una solicitud: archivist/requests/register-request.md
+          - Atender una solicitud: archivist/requests/handle-request.md
+          - Registrar una devolución: archivist/requests/register-return.md
+          - Ver los préstamos sin devolver: archivist/requests/view-loans.md
       - Digitalizaciones:
           - archivist/digitizations/index.md
           - Añadir digitalizaciones a una descripción: archivist/digitizations/add-to-description.md
