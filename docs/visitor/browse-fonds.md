@@ -19,7 +19,8 @@ pantalla más ancha, como la de un ordenador o una tableta.
 
 **ver detalles** abre la descripción del fondo o de la serie, con lo que el archivo cuenta de ellos
 ([Ver una descripción](view-description.md)). El otro enlace dice cuántas descripciones contiene, como **ver 3
-resultados**, y las busca todas: puedes [afinarlas y ordenarlas](refine-results.md) como cualquier búsqueda.
+resultados**, y las busca todas: puedes [afinarlas y ordenarlas](refine-results.md) como cualquier búsqueda. Si el
+fondo o la serie no contienen ninguna descripción, solo aparece **ver detalles**.
 
 Si lo que buscas está en una serie concreta, también puedes limitar a ella la
 [búsqueda avanzada](advanced-search.md#que-busca-cada-campo) con el campo **Cuadro de clasificación:**.

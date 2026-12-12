@@ -106,6 +106,35 @@ nav:
           - Mover a otra serie o fondo: archivist/describe/move-description.md
           - Añadir personas, lugares y materias: archivist/describe/add-access-points.md
           - Eliminar una descripción: archivist/describe/delete-description.md
+      - Autoridades:
+          - archivist/authorities/index.md
+          - Buscar una autoridad: archivist/authorities/find-authority.md
+          - Crear una autoridad: archivist/authorities/create-authority.md
+          - Cambiar el nombre: archivist/authorities/rename-authority.md
+          - Unir dos formas de un nombre: archivist/authorities/merge-name-forms.md
+          - Ver sus descripciones: archivist/authorities/view-authority-descriptions.md
+          - Eliminar una autoridad: archivist/authorities/delete-authority.md
+      - Solicitudes y préstamos:
+          - archivist/requests/index.md
+          - Pedir desde la búsqueda: archivist/requests/request-from-search.md
+          - Registrar una solicitud: archivist/requests/register-request.md
+          - Atender una solicitud: archivist/requests/handle-request.md
+          - Registrar una devolución: archivist/requests/register-return.md
+          - Ver los préstamos sin devolver: archivist/requests/view-loans.md
+      - Ingresos:
+          - archivist/submissions/index.md
+          - Registrar un ingreso: archivist/submissions/register-submission.md
+          - Aceptar o rechazar un ingreso: archivist/submissions/accept-or-reject-submission.md
+          - Crear las descripciones: archivist/submissions/create-submission-descriptions.md
+      - Valoraciones:
+          - archivist/disposals/index.md
+          - Crear un estudio de tipo: archivist/disposals/create-study.md
+          - Buscar un estudio de tipo: archivist/disposals/find-study.md
+      - Informes:
+          - archivist/reports/index.md
+          - Sacar el cuadro de clasificación: archivist/reports/classification-scheme.md
+          - Sacar el informe de actividades: archivist/reports/activity-report.md
+          - Exportar los resultados: archivist/reports/export-results.md
       - Digitalizaciones:
           - archivist/digitizations/index.md
           - Añadir digitalizaciones a una descripción: archivist/digitizations/add-to-description.md
@@ -137,6 +166,14 @@ nav:
           - Desactivar o eliminar: admin/users/deactivate-user.md
           - Pedir una contraseña nueva: admin/users/assign-temporary-password.md
           - Desbloquear una cuenta: admin/users/unlock-account.md
+      - Configuración de la descripción:
+          - admin/description-setup/index.md
+          - Añadir un archivo: admin/description-setup/add-archive.md
+          - Cambiar los datos de un archivo: admin/description-setup/change-archive.md
+          - Eliminar un archivo: admin/description-setup/delete-archive.md
+          - Cambiar un campo de un formulario: admin/description-setup/change-form-field.md
+          - Elegir el formulario de una descripción nueva: admin/description-setup/default-form.md
+          - Añadir un valor a una lista: admin/description-setup/add-list-value.md
       - Portal de difusión:
           - admin/diffusion-portal/index.md
           - Seleccionar un bloque: admin/diffusion-portal/select-block.md
@@ -162,6 +199,7 @@ nav:
           - Importar descripciones con una hoja de cálculo: admin/import-export/import-spreadsheet.md
           - Cambiar con una hoja descripciones que ya existen: admin/import-export/update-descriptions.md
           - Resolver los problemas de una importación: admin/import-export/import-problems.md
+          - Exportar descripciones a una hoja: admin/import-export/export-descriptions.md
           - Columnas de la hoja de importación: admin/import-export/spreadsheet-columns.md
   - Mantener la instalación:
       - operate/index.md

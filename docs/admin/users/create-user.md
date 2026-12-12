@@ -21,8 +21,9 @@ contraseña temporal que ves una sola vez para comunicársela.
 - **Nombre** es el que aparece en la lista de usuarios y en su ficha. Admite hasta 100 caracteres, también al
   cambiarlo en la ficha o en **Mi perfil**.
 - En **Archivos** eliges uno o varios. Si el desplegable tiene muchos, escribe una parte del nombre para encontrarlo.
-- En **Con los roles** marcas al menos uno. El usuario tendrá esos roles en cada archivo que elijas. Si no eliges
-  ningún archivo, los roles no se ciñen a ninguno.
+- En **Con los roles** marcas los que tendrá en cada archivo que elijas. Con algún archivo elegido, marca al menos
+  uno, o sale el aviso «Marca al menos un rol.». Sin ningún archivo, los roles no se ciñen a ninguno, y si no marcas
+  ninguno, el usuario se crea sin roles.
 
 Si algo falta o no es válido, el aviso aparece junto a su campo. Si el usuario ya existe, el aviso dice, por ejemplo,
 «Ya hay un usuario «mgarcia». Elige otro nombre de usuario.».

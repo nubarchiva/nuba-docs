@@ -18,7 +18,8 @@ las personas.
 Un campo con varios subcampos puede ocupar columnas seguidas. La nota de la primera los enumera, como `592$a,$b` para
 las fechas desde y hasta, y las siguientes van sin nota.
 
-Una columna cuya definición no corresponde a ningún campo no se importa, y la comprobación lo avisa.
+La comprobación avisa de una definición mal escrita, y esa columna no se importa. De una etiqueta que no existe,
+como `999$z`, no avisa.
 
 ## Datos que no son campos
 
@@ -37,19 +38,17 @@ Una columna cuya definición no corresponde a ningún campo no se importa, y la 
 | `visibility` | **Visibilidad**: `F` Acceso Libre, `R` Archivo, `P` Privado. |
 | `attachment` | **Digitalización asociada**: la ruta de un fichero que ya está en el almacén de digitalizaciones. |
 
-Sube antes al almacén las digitalizaciones de la hoja. La comprobación avisa de las que faltan.
+Sube antes al almacén las digitalizaciones. La comprobación avisa de las que faltan.
 
 ## La pestaña «Configuración»
 
-Una segunda pestaña, llamada «Configuración», da valores comunes a toda la hoja: una fila por valor, con la definición
-en la primera columna y el valor en la segunda. Por ejemplo, `idArchive` con el identificador del archivo, o `origin`
-con el origen de los datos.
+Una segunda pestaña, «Configuración», da valores comunes a toda la hoja: una fila por valor, con la definición en la
+primera columna y el valor en la segunda. Por ejemplo, `origin` con el origen de los datos.
 
 En las descripciones nuevas, estos valores mandan sobre los **Valores por defecto** de la pantalla, y la columna de la
 fila manda sobre los dos.
 
-Si la hoja no da un origen, la importación usa uno distinto cada vez, y esas descripciones no se reconocen en otra
-importación.
+Sin origen en la hoja, la importación usa su fecha y hora, y esas descripciones no se reconocen en otra.
 
 ## Varios valores en una celda
 
@@ -65,7 +64,7 @@ se separan con `#` si los declara, y con punto y coma si no.
 El fichero CSV sigue las mismas definiciones, con estas diferencias:
 
 - La primera fila lleva las definiciones, no títulos ni notas. Una definición de varias columnas, como `592$a,$b`,
-  ocupa una sola celda de la cabecera.
+  ocupa una sola celda, así que la cabecera tiene menos celdas que las filas.
 - Las columnas se separan con punto y coma, y un valor con punto y coma va entre comillas dobles.
 - El fichero se guarda con la codificación de Windows para Europa occidental (Windows-1252), no en UTF-8.
 - No hay pestaña «Configuración». Los valores comunes se eligen en **Valores por defecto**.

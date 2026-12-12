@@ -22,7 +22,8 @@ Estas páginas valen tal cual para ti:
 - [Hacer una búsqueda avanzada](../../visitor/advanced-search.md).
 - [Cómo se escribe una búsqueda](../../visitor/search-syntax.md): frases exactas, palabras a medias y varias palabras
   a la vez.
-- [Afinar y ordenar los resultados](../../visitor/refine-results.md), también exportarlos a PDF.
+- [Afinar y ordenar los resultados](../../visitor/refine-results.md), también exportarlos a PDF. Con tu cuenta,
+  [exportas además índices y listados de signaturas](../reports/export-results.md).
 - [Ver una descripción](../../visitor/view-description.md).
 - [Recorrer el cuadro de fondos](../../visitor/browse-fonds.md).
 - [Repetir una búsqueda reciente](../../visitor/recent-searches.md).

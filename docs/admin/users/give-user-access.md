@@ -33,7 +33,8 @@ Sin ningún rol en un archivo, el usuario deja de acceder a él.
 
 1. Si quieres cambiar solo algunos archivos, búscalos antes en **Buscar archivo**.
 2. Pulsa el nombre del rol en la cabecera de su columna.
-3. Elige **Marcar en las 3 filas** o **Desmarcar en las 3 filas**, con el número de filas que ves. Si has buscado,
+3. Elige **Marcar en las 3 filas** o **Desmarcar en las 3 filas**, con el número de filas que ves sin contar **Sin
+   archivo**. Si has buscado,
    las opciones terminan en «que cumplen la búsqueda» y solo cambian esas filas.
 4. Pulsa **Guardar cambios**.
 

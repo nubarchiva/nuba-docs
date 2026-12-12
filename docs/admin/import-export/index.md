@@ -8,7 +8,8 @@ tags:
 # Importación y exportación
 
 Con una hoja de cálculo o un fichero CSV creas muchas descripciones de una vez, o cambias las que ya existen. Cada
-fila es una descripción, y cada columna, uno de sus datos.
+fila es una descripción, y cada columna, uno de sus datos. La exportación hace lo contrario: deja descripciones en una
+hoja.
 
 ## Tareas
 
@@ -16,6 +17,7 @@ fila es una descripción, y cada columna, uno de sus datos.
 - [Importar descripciones con una hoja de cálculo](import-spreadsheet.md)
 - [Cambiar con una hoja descripciones que ya existen](update-descriptions.md)
 - [Resolver los problemas de una importación](import-problems.md)
+- [Exportar descripciones a una hoja de cálculo](export-descriptions.md)
 
 ## Consulta
 
@@ -34,8 +36,11 @@ valores por defecto y comprueba el fichero con **Comprobar fichero**. No ofrece 
 
 **Hojas de cálculo plantilla** es el catálogo de las hojas que se descargan para rellenarlas.
 
+**Exportación de descripciones** deja en una hoja todas las descripciones, o las que encuentra una búsqueda si se
+abre desde sus resultados.
+
 De serie, importan los usuarios con el rol **Archivero** o **Administrador**. Solo el rol **Administrador** añade
-hojas al catálogo y ve el resultado de cada importación en **Tareas de larga duración**.
+hojas al catálogo, ve el resultado de cada importación en **Tareas de larga duración** y exporta descripciones.
 
 Una importación no se puede deshacer desde la aplicación. Comprueba antes la hoja, sobre todo si cambia descripciones
 que ya existen.
@@ -44,6 +49,5 @@ que ya existen.
 
 nubarchiva se puede configurar para:
 
-- Dar las pantallas de importación a otros roles, o quitárselas a estos.
+- Dar las pantallas de importación y exportación a otros roles, o quitárselas a estos.
 - Ofrecer la importación desde un fichero XML.
-- Ofrecer la exportación de descripciones a una hoja de cálculo. Viene sin ningún rol que la pueda usar.
