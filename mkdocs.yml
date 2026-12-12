@@ -166,6 +166,14 @@ nav:
           - Desactivar o eliminar: admin/users/deactivate-user.md
           - Pedir una contraseña nueva: admin/users/assign-temporary-password.md
           - Desbloquear una cuenta: admin/users/unlock-account.md
+      - Configuración de la descripción:
+          - admin/description-setup/index.md
+          - Añadir un archivo: admin/description-setup/add-archive.md
+          - Cambiar los datos de un archivo: admin/description-setup/change-archive.md
+          - Eliminar un archivo: admin/description-setup/delete-archive.md
+          - Cambiar un campo de un formulario: admin/description-setup/change-form-field.md
+          - Elegir el formulario de una descripción nueva: admin/description-setup/default-form.md
+          - Añadir un valor a una lista: admin/description-setup/add-list-value.md
       - Portal de difusión:
           - admin/diffusion-portal/index.md
           - Seleccionar un bloque: admin/diffusion-portal/select-block.md
@@ -191,6 +199,7 @@ nav:
           - Importar descripciones con una hoja de cálculo: admin/import-export/import-spreadsheet.md
           - Cambiar con una hoja descripciones que ya existen: admin/import-export/update-descriptions.md
           - Resolver los problemas de una importación: admin/import-export/import-problems.md
+          - Exportar descripciones a una hoja: admin/import-export/export-descriptions.md
           - Columnas de la hoja de importación: admin/import-export/spreadsheet-columns.md
   - Mantener la instalación:
       - operate/index.md
