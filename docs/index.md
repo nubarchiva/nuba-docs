@@ -24,7 +24,8 @@ hacer.
     ---
 
     Buscar y describir los documentos del archivo, mantener sus autoridades, atender las solicitudes y los préstamos,
-    llevar los ingresos y las valoraciones, sacar informes, subir las digitalizaciones y publicar en el OPAC.
+    llevar los ingresos y las valoraciones, sacar informes, subir las digitalizaciones, publicar en el OPAC y cambiar
+    tu contraseña.
 
 -   :material-cog-outline:{ .lg .middle } [**Administrar**](admin/index.md)
 
