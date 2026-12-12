@@ -119,6 +119,10 @@ nav:
           - Atender una solicitud: archivist/requests/handle-request.md
           - Registrar una devolución: archivist/requests/register-return.md
           - Ver los préstamos sin devolver: archivist/requests/view-loans.md
+      - Valoraciones:
+          - archivist/disposals/index.md
+          - Crear un estudio de tipo: archivist/disposals/create-study.md
+          - Buscar un estudio de tipo: archivist/disposals/find-study.md
       - Digitalizaciones:
           - archivist/digitizations/index.md
           - Añadir digitalizaciones a una descripción: archivist/digitizations/add-to-description.md
