@@ -16,7 +16,7 @@ formas de la misma palabra: «padrones» encuentra «padrón».
 | `padrón habitantes` | Las que tienen las dos palabras, en cualquier orden |
 | `"libro de cuentas"` | Las que tienen esa frase, con las palabras en ese orden |
 | `cuent%` | Las que tienen una palabra que empieza por «cuent»: «cuenta», «cuentas» |
-| `%grafía` | Las que tienen una palabra que acaba en «grafía» |
+| `%grafo` | Las que tienen una palabra que acaba en «grafo»: «fotógrafo», «cartógrafo» |
 | `padrón and habitantes` | Lo mismo que sin `and`: las que tienen las dos palabras |
 | `padrón or censo` | Las que tienen una de las dos palabras, o las dos |
 | `pósito not grano` | Las que tienen «pósito» pero no «grano» |
@@ -34,8 +34,10 @@ puede hacer la búsqueda; escribe `"libro de cuentas" padrón`.
 ## Palabras a medias
 
 `%` sustituye a cualquier número de letras, al principio o al final de una palabra. Sirve cuando no sabes cómo se
-escribió una palabra o quieres varias de una vez. Si encuentra demasiadas descripciones, el catálogo te pide que
-afines la búsqueda.
+escribió una palabra o quieres varias de una vez. Lo que escribes junto a `%` va sin tildes: `fotograf%` encuentra
+«fotografía», pero `fotográf%` no la encuentra.
+
+Si `%` encuentra demasiadas descripciones, el catálogo te pide que afines la búsqueda.
 
 ## Una palabra u otra, y excluir
 

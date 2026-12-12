@@ -12,6 +12,41 @@ respuesta antes y con menos texto.
 - Correcto: «**Continuar a la vista pública** muestra la página, pero cierra tu sesión de gestión.» (`publish.md`).
 - Incorrecto: una tabla de lo que abre cada entrada del menú.
 
+## Lo que la página promete
+
+La guía es una promesa pública a quien la lee. Una página dice solo lo que se ha visto funcionar en la aplicación, o
+cómo debe ir lo que al escribirla se encuentra roto o sin configurar, si está claro y su arreglo está pedido. Enseña la
+forma recomendada de hacer la tarea, no todo lo que la aplicación admite.
+
+- Correcto: explicar la forma de escribir una fecha que la búsqueda entiende.
+- Incorrecto: enumerar también las formas que hoy acepta sin que nadie lo haya decidido.
+
+Lo que una página dice de cómo se comporta la aplicación lo comprueba un caso de las pruebas de extremo a extremo,
+en `plans/` de `nuba-qa`. El caso nombra la página por su ruta dentro de `docs/`, como
+`archivist/search/simple-search.md`, para que quien lo vea fallar sepa qué página ha dejado de ser cierta. Entonces
+se corrige la aplicación o la página, nunca se quita el caso para que pase. La página nueva de una tarea, un concepto o
+una consulta llega con su caso.
+
+Al escribir una página puede aparecer algo que la aplicación no hace como debe. La página nunca enseña un rodeo:
+
+- Si falla y está claro cómo debe ir, la página cuenta cómo debe ir, y se pide el arreglo en una incidencia.
+- Si falta una configuración de serie, la página da por hecha la más razonable para su lector, y se pide en una
+  incidencia que venga así de serie.
+- Si no está claro cómo debe ir, la página dice solo lo que se ha visto funcionar sin rodeos, aunque la tarea se quede
+  sin página.
+
+Con incidencia, lo que hoy no se cumple se comprueba aparte, con la etiqueta `known-bug` y la referencia de la
+incidencia. Lo demás que dice la página sigue en sus pruebas de siempre. Quien arregla la incidencia quita la
+etiqueta. La página no nombra la incidencia ni dice que algo falla. Esto vale solo para lo que se encuentra al
+escribir: si deja de cumplirse algo que la página ya contaba, se corrige como dice el párrafo anterior.
+
+Por ejemplo, si el icono **Eliminar** de la **Relación de Autoridades** abriera la ficha de consulta en lugar de pedir
+confirmación para borrar:
+
+- Correcto: la página de eliminar una autoridad empieza por pulsar ese icono.
+- Incorrecto: enseñar a llegar a la confirmación por otro camino, o dejar la tarea sin página aunque esté claro cómo
+  debe ir.
+
 ## Para quién es cada página
 
 La guía tiene cuatro lectores, y cada página es de uno solo. Solo «Novedades» es para todos.
@@ -68,7 +103,10 @@ Para añadir otra, se funde con una que ya está o se explica en el pull request
 La portada de un lector lista sus áreas, o sus tareas si no tiene áreas, y es el `index.md` de su carpeta. «Novedades»
 tiene una entrada por versión, con lo que cambia para quien usa nubarchiva, y el portal de difusión tiene la suya en
 `news/diffusion-portal.md`. El título de cada entrada acaba en su dirección fija, la versión: `{ #2.26.18 }`. El
-changelog de cada instalación remite a ella, así que no se cambia.
+changelog de cada instalación remite a ella, así que no se cambia. Dentro de Añadido, Cambiado y Corregido, lo de cada
+versión va agrupado por el área de la guía de la que trata, en su orden, y lo que no es de ninguna, al final, en
+«Otros cambios». Debajo de la introducción, un índice lleva a cada versión. Los dos los escribe
+`tools/write_news.py`; si la herramienta deja una línea en un área que no es la suya, se mueve a mano.
 
 ## Dónde va cada página
 
@@ -277,3 +315,6 @@ espera de fundirse; la lista solo mengua. La construcción del sitio falla si en
     está en la carpeta de su área y en `nav` de `mkdocs.yml`.
 14. Si la página se mueve, se funde o se retira, deja su línea en `redirects.yml` y pone al día las suyas de
     `help.yml`.
+15. Lo que dice se ha visto funcionar o, si falla o falta configuración y está claro cómo debe ir, lo cuenta así, con
+    su incidencia y su caso `known-bug`. Es la forma recomendada y, si dice cómo se comporta la aplicación, un caso de
+    `nuba-qa` lo comprueba y nombra la página.

@@ -10,8 +10,17 @@ subsections, in their order and with their lines as they are, under the heading
 «## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }». The «{ #2.26.18 }» gives the entry the fixed address
 news/#2.26.18, which does not depend on its date: the changelog of each installation links to it, and
 tools/check_pages.py fails on an entry without it. It leaves out «Defectos conocidos», the faults not yet fixed, because
-the page is public. Each item of the changelog ends with the issue keys it comes from; the
-entry leaves them out. The entries of the page go from the newest version to the oldest, and the new one is placed in
+the page is public.
+
+Inside each subsection, the items go under a «####» heading with the area of the guide they are about, such as
+«Digitalizaciones», in the order of the guide, so that whoever reads finds what touches their work together. The area
+of an item comes from the words that name its screen or its task (PRODUCT_AREAS, PORTAL_AREAS); an item without one
+goes last, under «Otros cambios», and the tool lists it, so that whoever publishes the version moves it by hand if it
+has an area. A page of another module, with no areas of its own, gets its items as they come. Under the introduction,
+the page keeps an index with each version, by year, that leads to its entry: the tool writes it again with each entry
+it writes, except with one that has nothing to publish, which gets only its title for whoever calls to take it out.
+
+Each item of the changelog ends with the issue keys it comes from; the entry leaves them out. The entries of the page go from the newest version to the oldest, and the new one is placed in
 its turn. The page path is relative to the folder where the tool runs, the root of the repository.
 
 An entry already on the page is not touched, because links may have been added to it by hand: the tool says so and
@@ -21,6 +30,7 @@ argument exits with 2. It uses the standard library only, so that it runs with a
 """
 import re
 import sys
+from collections import namedtuple
 
 MONTHS = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
           "noviembre", "diciembre")
@@ -57,9 +67,98 @@ NOT_KEYS = ("UTF", "ISO", "IEC", "CVE", "CWE", "RFC", "SHA", "EN", "UNE", "ECMA"
 SEPARATOR = r"(?:[ \t]+|[ \t]*\n[ \t]+)"
 TRAILING_KEYS = re.compile(rf"{SEPARATOR}{KEY}(?:,{SEPARATOR}{KEY})*[ \t]*(?=\n(?![ \t]+\S)|\Z)")
 
+# The areas of the guide that the news of a product are grouped by: each name, in the order of the guide, with the words
+# that name its screens and its tasks, in a regular expression over the text of an item with its line breaks as
+# spaces, matched whole and ignoring case. An item goes under the area named first in its text, because a line of the
+# changelog starts by where the change is seen: «Al importar una hoja, las digitalizaciones…» is about importing. The
+# broad areas, whose words also appear in lines about other areas, count only if no other area is named: «Al terminar
+# «Crear descripciones» en una remisión» is about submissions.
+Areas = namedtuple("Areas", "words broad")
+
+PRODUCT_AREAS = Areas(
+    words={
+        "Consultar el catálogo": r"visitantes?|catálogo público",
+        "Búsqueda": r"lista de resultados|búsquedas? experta",
+        "Descripción": r"descripci(ón|ones)|puntos? de acceso",
+        "Autoridades": r"autoridad(es)?",
+        "Solicitudes y préstamos": r"solicitud(es)?|préstamos?|devoluci(ón|ones)",
+        "Ingresos": r"remisi(ón|ones)|ingresos?",
+        "Valoraciones": r"valoraci(ón|ones)|estudios? de tipo|expurgos?",
+        "Informes": r"informes? de actividades",
+        "Digitalizaciones": r"digitalizaci(ón|ones)|miniaturas?|adjuntos?|gestor de ficheros|PDF|MP4|vídeos?|Poppler|"
+                            r"ffmpeg|pdftoppm|prlimit|DjVu\w*|ddjvu|JPEG|JBIG2|fotos?|subir varios ficheros|"
+                            r"estadísticas de una carpeta",
+        "Publicación en el OPAC": r"quien visita el catálogo público|abrir su catálogo público|"
+                                  r"publica\w* en el (OPAC|catálogo público)",
+        "Mi perfil": r"«Cambiar mi contraseña»|«?mi perfil»?",
+        "Usuarios y auditoría": r"usuarios?|contraseñas?|(bloqueo de|desbloquear) (la|su|una) cuenta|"
+                                r"cuenta bloqueada|roles|auditoría|al entrar",
+        "Configuración de la descripción": r"campos? de (un|los) formularios?|listas? de valores|"
+                                           r"formulario por defecto",
+        "Portal de difusión": r"portal de difusión",
+        "Importación y exportación": r"importa(r|n|da|do|das|dos|ción|ciones)?|exporta\w*|hojas? de cálculo|"
+                                     r"hojas? generadas?|hojas? plantilla|«Comprobar (hoja|fichero)»|\.xlsx?|OAI(-PMH)?|Archivo 3000",
+        "Métricas": r"métricas?|medici(ón|ones)",
+        # What is about the whole application goes with what has no area, so that there is one place for both.
+        "Otros cambios": r"los diálogos|skin|«Buscar opción»|desplegables con buscador|pie de cada página",
+    },
+    broad=("Descripción",))
+# The portal is one area of the guide: its news go by the parts of the page editor that its pages explain.
+PORTAL_AREAS = Areas(
+    words={
+        "Editor de páginas": r"editor|panel|«Publicar»|guardar",
+        "Páginas del portal": r"importa\w*|descarga\w*|administración",
+        "Bloques": r"bloques?|carrusel(es)?|caja de búsqueda|Fondos y colecciones|cuadrícula|mosaico|galería|"
+                   r"texto enriquecido|imágenes ampliadas|ampliar|tira de imágenes",
+        "Imágenes y vídeos": r"«Imágenes y vídeos del portal»|cuotas?",
+        "Plantillas": r"plantillas?",
+    },
+    broad=())
+# The areas of each news page, by its title. A page of another module has none.
+AREAS_OF_PAGE = {"Novedades": PRODUCT_AREAS, "Novedades del portal de difusión": PORTAL_AREAS}
+UNPLACED = "Otros cambios"
+# The index of versions under the introduction of a news page, between these two marks, which do not show.
+INDEX_BEGIN, INDEX_END = "<!-- versions:begin -->", "<!-- versions:end -->"
+INDEX_BLOCK = re.compile(rf"{re.escape(INDEX_BEGIN)}.*?{re.escape(INDEX_END)}\n*", re.DOTALL)
+# An entry with its fixed address, which the index can lead to, and the year of its date.
+ADDRESSED_ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)\b(?:.*? de (\d{4})\b)?.*\{\s*#\1\s*\}[ \t]*$", re.MULTILINE)
+
 
 class NewsError(Exception):
     """The entry cannot be written; the message says why, in Spanish."""
+
+
+def area_of(item, areas):
+    """The name of the area that item is about, among areas, or None: the one named first, the broad ones last. If two
+    are named at the same place, the longer name wins: «gestor de digitalizaciones» over «gestor»."""
+    text = " ".join(item.split())
+    for names in ([name for name in areas.words if name not in areas.broad], areas.broad):
+        found = [(match.start(), -len(match.group(0)), name) for name in names
+                 for match in [re.search(rf"(?<!\w)({areas.words[name]})(?!\w)", text, re.IGNORECASE)] if match]
+        if found:
+            return min(found)[2]
+    return None
+
+
+def grouped(subsection, areas):
+    """Returns the subsection with its items under the heading of their area, in the order of areas and, in each,
+    in their own order, and the first line of the items without an area, which go last under «Otros cambios». The
+    text before the first item and the line breaks that close the subsection stay as they are."""
+    first = ITEM.search(subsection)
+    if not first:
+        return subsection, []
+    end = subsection[len(subsection.rstrip("\n")):]
+    groups = {name: [] for name in areas.words}
+    groups.setdefault(UNPLACED, [])
+    unplaced = []
+    for item in ITEM.finditer(subsection):
+        text = item.group(0).rstrip("\n") + "\n"
+        area = area_of(text, areas)
+        groups[area or UNPLACED].append(text)
+        if not area:
+            unplaced.append(" ".join(text[2:].split()))
+    parts = [f"#### {name}\n\n" + "".join(items) for name, items in groups.items() if items]
+    return subsection[:first.start()] + "\n".join(parts).rstrip("\n") + end, unplaced
 
 
 def _is_key(text):
@@ -104,18 +203,37 @@ def _tight(subsection):
     return subsection[:first] + BLANK_BEFORE_ITEM.sub("\n", subsection[first:]) if first else subsection
 
 
-def news_entry(changelog, version):
-    """Returns the entry of version for the news page, from the text of the changelog.
-
-    Raises NewsError if the version is not in the changelog or if something that looks like an issue key is left.
-    A version with nothing to publish gives only its title, and whoever calls decides what to do with it.
-    """
+def _kept(changelog, version, areas):
+    """The release of version, the text of its section before the first subsection, its subsections that the page
+    publishes, grouped by areas if any, and the first line of the items without an area."""
     release, section = _section(changelog, version)
     subsections = list(SUBSECTION.finditer(section))
     kept = [_tight(_without_institutions(m.group(0))) for m in subsections
             if m.group(0).splitlines()[0][len("### "):].strip() not in LEFT_OUT]
     kept = [text for text in kept if ITEM.search(text)]
+    unplaced = []
+    if areas:
+        for at, text in enumerate(kept):
+            kept[at], left = grouped(text, areas)
+            unplaced += left
     intro = section[:subsections[0].start()] if subsections else section
+    return release, intro, kept, unplaced
+
+
+def unplaced_items(changelog, version, areas):
+    """The items of version that go under «Otros cambios» because none of areas names them, without their keys and in
+    one line each, so that whoever publishes the version can move them to their area by hand."""
+    return [strip_keys("- " + line).strip()[2:] for line in _kept(changelog, version, areas)[3]]
+
+
+def news_entry(changelog, version, areas=None):
+    """Returns the entry of version for the news page, from the text of the changelog, with the items of each
+    subsection grouped by areas, PRODUCT_AREAS or PORTAL_AREAS, or as they come without them.
+
+    Raises NewsError if the version is not in the changelog or if something that looks like an issue key is left.
+    A version with nothing to publish gives only its title, and whoever calls decides what to do with it.
+    """
+    release, intro, kept, _ = _kept(changelog, version, areas)
     body = strip_keys(intro + "".join(kept)).strip("\n")
     for line in body.splitlines():
         keys = [key for key in LOOKS_LIKE_KEY.findall(line) if _is_key(key)]
@@ -127,6 +245,24 @@ def news_entry(changelog, version):
     if not 1 <= month <= 12:
         raise NewsError(f"La fecha de la versión {version} en el changelog no vale: {release.group(2, 3, 4)}.")
     return f"## {version} · {day} de {MONTHS[month - 1]} de {year} {{ #{version} }}\n\n{body}\n"
+
+
+def with_index(page):
+    """Returns page with its index of versions under the introduction, written again from the entries with a fixed
+    address, by year from the newest; a page without one has no index. An entry without a date goes in a line of its
+    own, at the end."""
+    page = INDEX_BLOCK.sub("", page)
+    entries = list(ADDRESSED_ENTRY.finditer(page))
+    if not entries:
+        return page
+    years = {}
+    for entry in entries:
+        years.setdefault(entry.group(2), []).append(f"[{entry.group(1)}](#{entry.group(1)})")
+    lines = [f"- **{year}**: " + " · ".join(links) for year, links in years.items() if year]
+    lines += ["- " + " · ".join(years[None])] if None in years else []
+    index = f"{INDEX_BEGIN}\n\nIr a una versión:\n\n" + "\n".join(lines) + f"\n\n{INDEX_END}\n\n"
+    first = ENTRY.search(page).start()
+    return page[:first] + index + page[first:]
 
 
 def _number(version):
@@ -151,8 +287,14 @@ def _check_page_of(changelog, page, version):
                         f"«{page_title}». Pasa la página con --page.")
 
 
+def areas_of(page):
+    """The areas the entries of a news page are grouped by, from its title, or None for a page of another module."""
+    return AREAS_OF_PAGE.get(_title(page))
+
+
 def write_news(changelog_path, version, page_path):
-    """Writes the entry of version into the news page in its turn. Returns False if the page already has it.
+    """Writes the entry of version into the news page in its turn, and its index of versions again. Returns False if
+    the page already has the entry: then nothing is touched, and main says if the index lacks it.
 
     Raises NewsError if the entry cannot be written, and OSError if a file cannot be read or written.
     """
@@ -164,14 +306,16 @@ def write_news(changelog_path, version, page_path):
     with open(changelog_path, encoding="utf-8") as f:
         changelog = f.read()
     _check_page_of(changelog, page, version)
-    entry = news_entry(changelog, version)
+    entry = news_entry(changelog, version, areas_of(page))
     older = next((m for m in entries if _number(m.group(1)) < _number(version)), None)
     if older:
         page = page[:older.start()] + entry + "\n" + page[older.start():]
     else:
         page = page.rstrip("\n") + "\n\n" + entry
+    # An entry with nothing to publish adds only its title, which whoever publishes the version takes out.
+    nothing = not entry.split("\n", 1)[1].strip()
     with open(page_path, "w", encoding="utf-8") as f:
-        f.write(page)
+        f.write(page if nothing else with_index(page))
     return True
 
 
@@ -205,7 +349,16 @@ def main(argv):
     if written:
         print(f"Escrita en {page} la entrada de la versión {version}.")
         with open(options["--changelog"], encoding="utf-8") as f:
-            left_out = institution_items(f.read(), version)
+            changelog = f.read()
+        with open(page, encoding="utf-8") as f:
+            areas = areas_of(f.read())
+        unplaced = unplaced_items(changelog, version, areas) if areas else []
+        if unplaced:
+            print(f"En «{UNPLACED}», por no reconocer de qué área de la guía son ({len(unplaced)}). Si alguna tiene "
+                  "área, se mueve a mano bajo la suya:")
+            for line in unplaced:
+                print(f"  - {line}")
+        left_out = institution_items(changelog, version)
         if left_out:
             print(f"Fuera, por hablar de varias instituciones ({len(left_out)}). Si alguna sirve a todas las "
                   "instalaciones, se escribe a mano sin esa parte:")
@@ -214,9 +367,12 @@ def main(argv):
     else:
         print(f"{page} ya tiene la entrada de la versión {version}; no se toca.")
         with open(page, encoding="utf-8") as f:
-            if not re.search(rf"^## {re.escape(version)} .*\{{\s*#{re.escape(version)}\s*\}}[ \t]*$", f.read(),
-                             re.MULTILINE):
-                print(f"Le falta su dirección fija: añade «{{ #{version} }}» al final de su título.")
+            text = f.read()
+        if not re.search(rf"^## {re.escape(version)} .*\{{\s*#{re.escape(version)}\s*\}}[ \t]*$", text, re.MULTILINE):
+            print(f"Le falta su dirección fija: añade «{{ #{version} }}» al final de su título.")
+        elif f"[{version}](#{version})" not in text:
+            print(f"El índice de versiones de arriba no lleva a ella: añade a mano «[{version}](#{version})» en la línea "
+                  f"de su año o, si no la tiene, en una nueva, «- **<año>**: [{version}](#{version})».")
     return 0
 
 

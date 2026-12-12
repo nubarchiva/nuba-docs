@@ -29,7 +29,8 @@ En cada campo vale lo mismo que en la búsqueda sencilla: frases entre comillas,
 | **Soporte:**, **Número de caja o libro:** y **Número de expediente:** | En esos datos, tal como los registró el archivo |
 
 **Cuadro de clasificación:** no se escribe: su lupa abre el cuadro del archivo para elegir un fondo o una serie, y la
-búsqueda se limita a él y a todo lo que contiene. Junto a **Lugar:**, la lupa abre la lista de lugares, para elegir
+búsqueda se limita a lo que contiene. El fondo o la serie elegidos no salen en los resultados, y si no contienen nada,
+la búsqueda no encuentra ninguna descripción. Junto a **Lugar:**, la lupa abre la lista de lugares, para elegir
 uno en lugar de escribirlo.
 
 ## Buscar entre dos fechas

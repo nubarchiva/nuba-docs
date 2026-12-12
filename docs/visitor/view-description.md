@@ -24,7 +24,8 @@ título, las fechas, quién lo produjo y lo que contiene. Cada archivo rellena l
 imágenes, la ficha enseña primero el título, las fechas y la descripción física, y el resto se abre con **Más
 información**.
 
-Las personas, los lugares y las materias son enlaces: buscan las demás descripciones que los tienen.
+Las personas, los lugares y las materias son enlaces a su ficha. En ella, **Ver descripciones asociadas** busca las
+demás descripciones que los tienen. El archivo puede configurar estos enlaces para que busquen directamente.
 
 Si la descripción es una serie o un fondo, al final de la ficha **Consultar descripciones en niveles inferiores**
 busca todo lo que contiene.
