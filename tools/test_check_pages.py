@@ -8,6 +8,11 @@ from check_pages import check
 TASK = "---\naudience: archivist\ntags: [Trabajar en el archivo]\ntype: task\n---\n\n# Publicar una descripción\n\nTexto.\n"
 
 
+# The index of versions of a news page with the 2.26.18, as tools/write_news.py writes it.
+NEWS_INDEX = ("<!-- versions:begin -->\n\nIr a una versión:\n\n- **2026**: [2.26.18](#2.26.18)\n\n"
+              "<!-- versions:end -->\n\n")
+
+
 class CheckPagesTest(unittest.TestCase):
 
     def setUp(self):
@@ -137,8 +142,8 @@ class CheckPagesTest(unittest.TestCase):
         self.assertEqual([], self.errors())
 
     def test_news_entries_with_their_fixed_address_pass(self):
-        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n## 2.26.18 · 3 de diciembre de 2026 "
-                   "{ #2.26.18 }\n\n### Añadido\n\n- Algo.\n")
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n" + NEWS_INDEX + "## 2.26.18 · 3 de "
+                   "diciembre de 2026 { #2.26.18 }\n\n### Añadido\n\n- Algo.\n")
         self.assertEqual([], self.errors())
 
     def test_news_entry_without_its_fixed_address_fails(self):
@@ -147,8 +152,8 @@ class CheckPagesTest(unittest.TestCase):
         self.assert_one_error("news/index.md", "2.26.18", "{ #2.26.18 }")
 
     def test_news_entry_with_its_address_without_spaces_passes(self):
-        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n## 2.26.18 · 3 de diciembre de 2026 "
-                   "{#2.26.18}\n")
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n" + NEWS_INDEX + "## 2.26.18 · 3 de "
+                   "diciembre de 2026 {#2.26.18}\n")
         self.assertEqual([], self.errors())
 
     def test_news_entry_titled_another_way_without_its_address_fails(self):
@@ -161,7 +166,7 @@ class CheckPagesTest(unittest.TestCase):
 
     def test_news_entry_written_twice_fails(self):
         entry = "## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n\n- Algo.\n\n"
-        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n" + entry + entry)
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n" + NEWS_INDEX + entry + entry)
         self.assert_one_error("news/index.md", "2.26.18", "dos veces")
 
     def test_news_entry_with_the_address_of_another_version_fails(self):
@@ -174,6 +179,17 @@ class CheckPagesTest(unittest.TestCase):
                    "versión:\n\n- **2026**: [2.26.18](#2.26.18)\n\n<!-- versions:end -->\n\n## 2.26.18 · 3 de "
                    "diciembre de 2026 { #2.26.18 }\n")
         self.assertEqual([], self.errors())
+
+    def test_news_without_its_index_fails(self):
+        # Without it, whoever reads has to scroll the whole page to reach an older version.
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n## 2.26.18 · 3 de diciembre de 2026 "
+                   "{ #2.26.18 }\n")
+        self.assert_one_error("news/index.md", "índice", "versions:begin")
+
+    def test_news_index_without_its_end_mark_fails(self):
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n"
+                   + NEWS_INDEX.replace("<!-- versions:end -->", "") + "## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n")
+        self.assert_one_error("news/index.md", "índice", "versions:end")
 
     def test_news_index_without_a_version_fails(self):
         # An entry written by hand after the index: whoever reads would not find it without scrolling the whole page.

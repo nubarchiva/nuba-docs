@@ -8,8 +8,9 @@ except the news page), the site tab of that reader (tags) and may say since whic
 home, docs/index.md, and docs/assets/ are left out.
 
 The title of each entry of a news page, «## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }», ends with its fixed
-address, the version, because the changelog of each installation links to news/#2.26.18. If the page has its index of
-versions, which tools/write_news.py writes under the introduction, the index leads to each of those entries.
+address, the version, because the changelog of each installation links to news/#2.26.18. A news page with such an
+entry has the index of versions that tools/write_news.py writes under the introduction, between its two marks, and the
+index leads to each of those entries.
 
 Besides the header, a page other than the news page has at most 600 words after the header, counted like `wc -w`, and
 a home page links at most eight distinct tasks of its folder. tools/limits.yml lists the pages that may pass either
@@ -218,6 +219,12 @@ def _check_news_entries(body):
     problems = []
     seen = set()
     index = NEWS_INDEX.search(body)
+    addressed = [m.group(1) for m in NEWS_ENTRY.finditer(body)
+                 if re.search(rf"\{{\s*#{re.escape(m.group(1))}\s*\}}$", m.group(2).rstrip())]
+    if addressed and not index:
+        problems.append("le falta el índice de versiones de arriba, entre «<!-- versions:begin -->» y "
+                        "«<!-- versions:end -->»: lo escribe tools/write_news.py con la próxima versión, o se escribe a "
+                        "mano como en las demás páginas de «Novedades»")
     for entry in NEWS_ENTRY.finditer(body):
         version, address = entry.group(1), f"{{ #{entry.group(1)} }}"
         if version in seen:

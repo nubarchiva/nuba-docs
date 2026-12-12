@@ -18,8 +18,9 @@ of an item comes from the words that name its screen or its task (PRODUCT_AREAS,
 goes last, under «Otros cambios», and the tool lists it, so that whoever publishes the version moves it by hand if it
 has an area. A page of another module, with no areas of its own, gets its items as they come. Under the introduction,
 the page keeps an index with each version, by year, that leads to its entry: the tool writes it again with each entry
-it writes, except with one that has nothing to publish, which gets only its title for whoever calls to take it out. Each item of the changelog ends with the issue keys it comes from; the
-entry leaves them out. The entries of the page go from the newest version to the oldest, and the new one is placed in
+it writes, except with one that has nothing to publish, which gets only its title for whoever calls to take it out.
+
+Each item of the changelog ends with the issue keys it comes from; the entry leaves them out. The entries of the page go from the newest version to the oldest, and the new one is placed in
 its turn. The page path is relative to the folder where the tool runs, the root of the repository.
 
 An entry already on the page is not touched, because links may have been added to it by hand: the tool says so and
@@ -95,8 +96,8 @@ PRODUCT_AREAS = Areas(
         "Configuración de la descripción": r"campos? de (un|los) formularios?|listas? de valores|"
                                            r"formulario por defecto",
         "Portal de difusión": r"portal de difusión",
-        "Importación y exportación": r"importa(r|n|da|do|das|dos|ción|ciones)?|exporta\w*|hojas? de cálculo|hojas? generadas?|hojas? plantilla|"
-                                     r"«Comprobar (hoja|fichero)»|\.xlsx?|OAI(-PMH)?|Archivo 3000",
+        "Importación y exportación": r"importa(r|n|da|do|das|dos|ción|ciones)?|exporta\w*|hojas? de cálculo|"
+                                     r"hojas? generadas?|hojas? plantilla|«Comprobar (hoja|fichero)»|\.xlsx?|OAI(-PMH)?|Archivo 3000",
         "Métricas": r"métricas?|medici(ón|ones)",
         # What is about the whole application goes with what has no area, so that there is one place for both.
         "Otros cambios": r"los diálogos|skin|«Buscar opción»|desplegables con buscador|pie de cada página",
@@ -125,7 +126,6 @@ ADDRESSED_ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)\b(?:.*? de (\d{4})\b)?.*\{\s*
 
 class NewsError(Exception):
     """The entry cannot be written; the message says why, in Spanish."""
-
 
 
 def area_of(item, areas):
@@ -371,8 +371,8 @@ def main(argv):
         if not re.search(rf"^## {re.escape(version)} .*\{{\s*#{re.escape(version)}\s*\}}[ \t]*$", text, re.MULTILINE):
             print(f"Le falta su dirección fija: añade «{{ #{version} }}» al final de su título.")
         elif f"[{version}](#{version})" not in text:
-            print(f"El índice de versiones de arriba no lleva a ella: añade «[{version}](#{version})» en la línea de su "
-                  "año.")
+            print(f"El índice de versiones de arriba no lleva a ella: añade a mano «[{version}](#{version})» en la línea "
+                  f"de su año o, si no la tiene, en una nueva, «- **<año>**: [{version}](#{version})».")
     return 0
 
 
