@@ -21,5 +21,4 @@ clasificación, cuántas solicitudes e ingresos ha atendido el archivo en un per
 Puedes sacar los informes con el rol **Archivero** o **Administrador**. En el menú, **Informes** abre la lista de
 los informes del archivo, bajo **Elija un listado:**. Los de una búsqueda salen desde sus resultados.
 
-Todos se descargan como un fichero, que se guarda donde tu navegador guarda las descargas. Cada uno lleva arriba el
-nombre de la aplicación que ves en su cabecera y el día en que lo sacas.
+Todos se descargan como un fichero, que se guarda donde tu navegador guarda las descargas.

@@ -30,5 +30,5 @@ Debajo del título, el informe dice el periodo que cuenta. Tiene dos tablas, con
 Cada solicitud y cada ingreso se cuenta en el estado que tiene el día que sacas el informe, no en el que tenía al
 acabar el periodo. Los que no tienen departamento van juntos en la fila **Sin departamento informado**.
 
-Este informe sale si tu archivo atiende solicitudes en nubarchiva. La tabla de ingresos sale si además los registra
+**Informe de actividades** está en la lista de **Informes** si tu archivo atiende solicitudes en nubarchiva. La tabla de ingresos sale si además los registra
 en **Ingresos**.

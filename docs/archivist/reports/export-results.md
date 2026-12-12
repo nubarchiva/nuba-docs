@@ -11,7 +11,7 @@ Con tu cuenta, **Exportar PDF** saca de los resultados de una búsqueda, además
 trabajar: una tabla de signaturas, índices por persona, lugar o materia, y las signaturas en una hoja de cálculo.
 
 1. Haz la búsqueda. Para exportar solo algunas descripciones, marca sus casillas en los resultados.
-2. En **Más acciones**, pulsa **Exportar PDF**. La ventana dice cuántos resultados vas a exportar y con qué
+2. Encima de los resultados, pulsa **Más acciones** (⋮) y, en el menú, **Exportar PDF**. La ventana dice cuántos resultados vas a exportar y con qué
    búsqueda.
 3. En **Seleccione el documento a exportar:**, elige el documento y pulsa **Exportar**.
 
@@ -25,11 +25,11 @@ Los PDF llevan arriba la búsqueda con la que los has sacado.
 | Documento | Qué lleva |
 |---|---|
 | **Catálogo de Documentos** | Una ficha breve de cada descripción: dónde está en el cuadro, la fecha, la signatura y el título |
-| **Ficha ISAD** | La ficha completa de cada descripción, con las áreas de la norma ISAD(G) |
+| **Ficha ISAD** | La ficha completa de cada descripción, por áreas numeradas como en la norma ISAD(G) |
 | **Columnas Completas** | Una tabla con la signatura, el título y los años de cada descripción |
-| **Índice Personas** | Las personas de los puntos de acceso, por orden alfabético, y bajo cada una sus descripciones |
+| **Índice Personas** | Las personas de los puntos de acceso, por orden alfabético, y bajo cada una la signatura y el título de sus descripciones |
 | **Índice Lugares**, **Índice Materias**, **Índice Instituciones** e **Índice Congresos** | Lo mismo con los lugares, las materias, las instituciones o los congresos |
-| **Listado Signaturas** | Las signaturas, una por fila, en un fichero de Excel (`.xls`) |
+| **Listado Signaturas** | La signatura de cada descripción sin el código del archivo, una por fila, en un fichero de Excel (`.xls`) |
 
 Si ninguna descripción de los resultados tiene puntos de acceso de ese tipo, el índice lo dice y no trae nada más.
 
