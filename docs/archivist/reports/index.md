@@ -8,7 +8,8 @@ tags:
 # Informes
 
 Los informes ponen en un documento lo que tienes en nubarchiva, para imprimirlo o enviarlo: el cuadro de
-clasificación, cuántas solicitudes e ingresos ha atendido el archivo en un periodo, o los resultados de una búsqueda.
+clasificación, cuántas solicitudes e ingresos ha recibido el archivo en un periodo, por estado, o los resultados de
+una búsqueda.
 
 ## Tareas
 

@@ -17,8 +17,8 @@ la devolución.
    la de hoy.
 4. Pulsa **Guardar**.
 
-Vuelves a **Préstamos**, donde el documento ya no está. Para verlo, pulsa **Mostrar filtro**, marca **Devuelto** en
-**Estado:** y pulsa **Filtrar búsqueda**: sale con el estado **Devuelto**.
+Vuelves a **Préstamos**, donde el documento ya no está. Para verlo, pulsa **Mostrar filtro**, desmarca **En préstamo**,
+marca **Devuelto** en **Estado:** y pulsa **Filtrar búsqueda**: sale con el estado **Devuelto**.
 
 En la tabla **Documentos:** de su solicitud, el documento queda, por ejemplo, «Prestado el 11-12-2026 y devuelto el
 14-12-2026». La ficha de la descripción guarda el préstamo en su apartado **Préstamos**, en **Histórico de

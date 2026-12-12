@@ -28,7 +28,8 @@ La celda que has cambiado aparece resaltada y la frase de debajo de la tabla cue
 
 1. Si quieres cambiar solo algunas filas, búscalas antes.
 2. Pulsa **Otros roles** en la cabecera de la columna.
-3. Pulsa el rol debajo de **Marcar en las 3 filas** o de **Desmarcar en las 3 filas**, con el número de filas que ves.
+3. Pulsa el rol debajo de **Marcar en las 3 filas** o de **Desmarcar en las 3 filas**, con el número de filas que ves
+   sin contar **Sin archivo**.
 4. Pulsa **Guardar cambios**.
 
 ## Al crear un usuario y al buscarlo

@@ -9,7 +9,7 @@ tags:
 
 Algunos campos se rellenan eligiendo un valor de una lista. Un valor que añades se puede elegir al momento. Por
 ejemplo, los valores de la lista **Prioridad de los prestamos** son los que se eligen en **Prioridad:** al registrar
-una solicitud ([Registrar una solicitud](../../archivist/requests/register-request.md)).
+una solicitud.
 
 1. En **Administración**, apartado **Configuración de la descripción**, pulsa **Listas de valores**.
 2. Debajo de la tabla, pulsa **Añadir ...**.
