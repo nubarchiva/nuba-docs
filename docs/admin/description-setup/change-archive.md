@@ -7,8 +7,8 @@ tags:
 
 # Cambiar los datos de un archivo
 
-El nombre, la imagen, la web y las notas de un archivo se ven en las descripciones que tiene. Lo que cambias se ve
-al momento, sin tocar las descripciones.
+El nombre de un archivo se ve al describir y al buscar, y su imagen, su web y sus notas, en la ficha de cada
+descripción que tiene. Lo que cambias se ve al momento, sin tocar las descripciones.
 
 1. En **Administración**, apartado **Configuración de la descripción**, pulsa **Archivos**.
 2. Pasa el ratón por la fila del archivo y pulsa el icono **Editar**.

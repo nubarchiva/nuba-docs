@@ -17,7 +17,8 @@ una solicitud ([Registrar una solicitud](../../archivist/requests/register-reque
    de para qué sirve.
 4. Pulsa **Guardar**.
 
-Quien rellena el campo ve y elige la **Clave**. El **Valor** solo se ve en esta pantalla.
+En **Prioridad:**, quien registra la solicitud ve y elige la **Clave**. El **Valor** de esa lista solo se ve en esta
+pantalla.
 
 ## Cambiar un valor que ya se usa
 

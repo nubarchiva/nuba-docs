@@ -15,5 +15,5 @@ Solo se elimina un archivo que no tiene ninguna descripción. Así ninguna descr
 
 El archivo desaparece de la lista y de donde se elige el archivo de una descripción.
 
-Si el archivo tiene descripciones, la aplicación lo avisa y no lo elimina. Para saber cuáles son, haz una búsqueda y
-mira el filtro **Archivo:** de los resultados.
+Si el archivo tiene descripciones, la aplicación lo avisa y no lo elimina. Para ver cuáles son, busca `*`, que
+encuentra todas las descripciones, y en el filtro **Archivo:** de los resultados pulsa el nombre del archivo.

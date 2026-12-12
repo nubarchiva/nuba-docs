@@ -16,12 +16,12 @@ La hoja tiene la forma de la hoja de importación, así que sirve para revisar l
    pantalla dice con qué búsqueda y sobre cuántas descripciones se hará la exportación.
 3. Pulsa **Comenzar exportación** y confirma.
 
-La exportación se hace en segundo plano. Cuando termina, la pantalla dice «Proceso Finalizado» con la fecha y la hora.
+La exportación se hace en segundo plano. Cuando termina, la hoja aparece en **Gestión de recursos**.
 
 ## Descargar la hoja
 
-La hoja queda en **Gestión de recursos**, a la que lleva el enlace del pie de la pantalla. También está en
-**Administración**, apartado **Imágenes y digitalizaciones**. El nombre de la hoja es tu usuario, la fecha y la hora
+La hoja queda en **Gestión de recursos**, a la que lleva el enlace de debajo de **Comenzar exportación**. También
+está en **Administración**, apartado **Imágenes y digitalizaciones**. El nombre de la hoja es tu usuario, la fecha y la hora
 de la exportación, como `admin_20261212_041608965.xlsx`. Pulsa el nombre para descargarla.
 
 ## Qué lleva la hoja
