@@ -41,10 +41,7 @@ Si ya conoces la gramática de la política, despliega **Escribir la regla** y e
 
 Cada destino admite un solo cambio de esta instalación. Si ya hay uno, **3. Resultado** lo avisa antes de guardar, con
 «Ya hay un cambio de esta instalación con ese destino, el cambio 5. Quítalo antes de añadir otro.» y el enlace **Ver los
-cambios de esta instalación**, y **Guardar el cambio** sigue desactivado. Hasta que el nodo lee un cambio recién
-guardado, en menos de 30 segundos, **3. Resultado** todavía no lo tiene en cuenta. Mientras tanto, el aviso sale al
-guardar y empieza por «El cambio no se guarda.». Si quitas ese cambio, el aviso sigue hasta que el nodo lee que lo has
-quitado.
+cambios de esta instalación**, y **Guardar el cambio** sigue desactivado.
 
 Si otra persona cambia la política mientras preparas el tuyo, sale «Otra persona ha cambiado la política mientras
 preparabas el cambio, y no se ha guardado nada. Revisa los valores de ahora y vuelve a guardar.». Lo que habías elegido

@@ -16,9 +16,300 @@ Lo que cambia en el portal de difusión, con el que un archivo publica sus propi
 
 Ir a una versión:
 
-- **2026**: [2.26.18](#2.26.18)
+- **2026**: [2.26.19](#2.26.19) · [2.26.18](#2.26.18)
 
 <!-- versions:end -->
+
+## 2.26.19 · 13 de diciembre de 2026 { #2.26.19 }
+
+### Añadido
+
+#### Digitalizaciones
+
+- En el gestor de digitalizaciones, «Cambiar miniatura…» sustituye a «Regenerar miniatura» en el «⋮» de un fichero y
+  deja generarla de nuevo o usar una imagen propia, que se reduce si es mayor que las demás miniaturas y avisa de lo
+  que no encaja con ellas. Ninguna regeneración la cambia. Hace falta que el almacén admita escritura.
+- Con un componente propio, que se instala junto a la aplicación web o al importador sin cambiar el producto ni su
+  configuración, una instalación puede dar miniatura a un tipo de fichero que el producto no genera. Las variables de
+  configuración de ese tipo las documenta el componente; en el importador DESAR valen sus valores por defecto.
+- Con DjVuLibre instalado en el servidor, un DjVu subido al gestor de digitalizaciones recibe la miniatura de su primera
+  página, también el índice de un documento con sus páginas en ficheros aparte, aunque llegue antes que ellas. Los subidos
+  antes de esta versión la reciben al regenerar
+  las que faltan. Sin DjVuLibre, «Regenerar miniaturas» dice que falta.
+- La ruta de `ddjvu`, y la del programa con que un componente propio da miniatura a su tipo de fichero, se ponen en el
+  fichero de configuración de la instalación, como las de `ffmpeg`, `pdftoppm` y `prlimit`: en Administración,
+  «Variables de configuración» no deja darlas de alta, cambiarlas ni borrarlas.
+
+#### Mi perfil
+
+- «Cambiar mi contraseña», en el menú que abre el nombre de la cabecera: pide la contraseña actual y la nueva una
+  sola vez, con un botón para ver lo escrito, y dice la regla antes de escribir. El navegador reconoce el formulario,
+  propone una contraseña que cumple la regla y ofrece guardarla con el usuario.
+
+#### Usuarios y auditoría
+
+- Una instalación puede poner aparte algunos roles: en las fichas de usuario y de institución van juntos en una última
+  columna, «Otros roles», donde se dan y se quitan; en el alta, en su propio grupo, y en el filtro de rol, al final, bajo ese rótulo.
+  Sin roles declarados, todo sigue como estaba.
+- Contraseña temporal: quien administra la genera en la ficha del usuario con «Asignar contraseña temporal» y la ve
+  una sola vez, con un botón para copiarla, para comunicársela. Quien entra con ella tiene que sustituirla por una suya
+  en «Cambia tu contraseña» antes de ir a ninguna otra página. La ficha dice si la contraseña es temporal.
+- Bloqueo de la cuenta, encendido de serie: 5 fallos de contraseña en una hora la bloquean una hora. Sigue entrando
+  desde un navegador donde ya entró. Quien administra la ve con el filtro «Bloqueados» y la desbloquea en su ficha.
+  Cada instalación puede cambiar el tope y el tiempo, o apagarlo.
+- Un fallo al entrar tarda siempre un cuarto de segundo, para que el tiempo de respuesta no diga si una cuenta existe ni
+  si está bloqueada o desactivada.
+- «Exigir cambio de contraseña», en la ficha del usuario, junto a «Asignar contraseña temporal»: la próxima vez que
+  entre, el usuario tendrá que sustituir su contraseña en «Cambia tu contraseña», que le dice que se lo pide quien
+  administra los usuarios. Hasta entonces conserva la actual.
+- Quien entra con su cuenta bloqueada desde un navegador donde ya entró ve un aviso que se queda hasta cerrarlo: le
+  dice hasta cuándo no podrá entrar desde otros navegadores y que, si lo necesita antes, lo pida a quien administra
+  los usuarios. Si puede desbloquear cuentas en la ficha de usuario, el aviso lleva «Desbloquear mi cuenta».
+
+#### Otros cambios
+
+- En Administración, «Buscar opción» deja a la vista las opciones cuyo nombre coincide con lo escrito, sin
+  distinguir mayúsculas, tildes, «ñ» ni «ç», y con lo que coincide marcado. Basta con el comienzo de cada palabra. Sale
+  con más de ocho opciones; «/» lleva a ella, y las flechas recorren las opciones y las columnas.
+- En Administración, «Buscar opción» encuentra también las opciones por palabras que no están en su nombre, como un
+  formato o la palabra corriente de lo que hacen: «xls» o «excel» encuentran la importación desde hoja de cálculo, y
+  «borrar», la eliminación definitiva de descripciones y la depuración de autoridades.
+
+### Cambiado
+
+#### Consultar el catálogo
+
+- En el catálogo público, los adjuntos de una ficha se entregan por partes: un PDF preparado para la web enseña su
+  primera página sin descargarse entero, y una descarga cortada continúa donde se quedó. Se nota con el almacén de
+  ficheros de la instalación; con un almacén remoto, los adjuntos se siguen entregando enteros.
+- En el catálogo público, el vídeo y el audio se reproducen con el reproductor del navegador, bajo el nombre del
+  archivo. El vídeo enseña su miniatura antes de empezar y salta a cualquier punto. Lo que no reproduce, como un AVI,
+  ofrece descargarlo. El aviso de un adjunto que no se puede cargar dice qué hacer.
+- «Ayuda», en el catálogo público, abre en una pestaña nueva la página de la guía de usuario que explica cada
+  pantalla, en lugar de la ayuda antigua de la aplicación, que se retira. Ahora también funciona en la búsqueda
+  experta y el cuadro de fondos. Los enlaces a la ayuda antigua llevan a la guía.
+
+#### Búsqueda
+
+- Siete avisos y descripciones dicen lo mismo sin repetir tres veces una palabra: en la modificación masiva, la
+  búsqueda experta, la importación desde XML y la configurable, la subida con la cuota agotada y la pestaña
+  «Configuración» de la hoja de importación.
+
+#### Digitalizaciones
+
+- En el gestor de digitalizaciones y en «Gestión de recursos», el aviso de lo que no se puede abrir dice cuántos
+  ficheros no se pueden mostrar y cómo se llaman, y pide que los revise quien administra el servidor. El motivo ya no
+  sale en el aviso: va al log. El texto, más oscuro, se lee mejor.
+- En el mosaico del gestor de ficheros, como el de digitalizaciones, la miniatura llena una zona de imagen cuadrada en
+  la tarjeta, ampliada entera, sin recortarse, y la casilla de marcar y el «⋮» van en una franja encima, sin taparla.
+- Tras «Generarla de nuevo», el gestor lleva el fichero a la vista y su tarjeta o su fila quedan realzadas, con un
+  indicador de carga junto a «Generando miniatura…», hasta que llega la nueva. El lector de pantalla anuncia cuándo
+  empieza y cuándo está lista.
+- Con DjVuLibre instalado, un DjVu y un PDF con el mismo nombre en una carpeta, como `acta.djvu` y `acta.pdf`, comparten
+  la miniatura del DjVu, en lugar de la del PDF, al guardar el DjVu o al rehacerla.
+- Una imagen subida al gestor de digitalizaciones con el nombre de la miniatura de un fichero que ya está, como
+  `minfoto.jpg` junto a `foto.jpg`, se reduce si es mayor que las demás miniaturas, y un aviso lo dice al terminar
+  la subida. La que no se puede leer como imagen se guarda como llega, también con su aviso.
+- En el gestor de digitalizaciones, la previsualización de un fichero es una ventana grande con sus datos,
+  «Descargar» y «Más acciones». «‹ ›» o las flechas del teclado pasan al fichero anterior o siguiente de la lista.
+  Al cerrarla, la lista enseña marcado el último visto. Un fichero sin vista previa enseña su icono o su extensión.
+- En el gestor de digitalizaciones ya no está el panel «Detalles». Un clic en la fila o en la tarjeta solo la marca; el
+  nombre, o la miniatura en el mosaico, abre: un fichero se previsualiza y en una carpeta se entra. El doble clic ya no
+  abre nada.
+- En el gestor de digitalizaciones, las estadísticas de una carpeta se ven con «Ver estadísticas» de su menú «⋮», en
+  una capa sobre la lista: ficheros, subcarpetas, tamaño total y recuento por tipo, también de sus subcarpetas.
+- En el gestor de digitalizaciones, el «⋮» de cada fila se ve siempre, sin tapar el tamaño, y en el mosaico su menú
+  abierto no se esconde al sacar el ratón. A 1366 px se ve «Tamaño» con el árbol abierto, y «Seleccionar todo» se
+  alinea con las filas.
+
+#### Mi perfil
+
+- El nombre de la cabecera abre un menú con «Mi perfil» y «Cambiar mi contraseña», en lugar de llevar al perfil. El
+  perfil ya no cambia la contraseña ni la pide para guardar el nombre.
+
+#### Usuarios y auditoría
+
+- Con el bloqueo encendido, cambiar la propia contraseña deja como navegador de confianza el navegador desde el que se
+  cambia: con la cuenta bloqueada, el usuario sigue entrando desde él. Los demás navegadores dejan de valer, como
+  antes.
+- Quien administra ya no escribe la contraseña de otro usuario: al crearlo, la aplicación genera una temporal, y en
+  su ficha «Cambiar contraseña» pasa a ser «Asignar contraseña temporal».
+- La entrada dice a quién escribir si se olvida la contraseña, con el contacto de la instalación, y tutea como el
+  resto de la aplicación. Donde ningún rol puede abrir la pantalla de usuarios, y por tanto nadie puede asignar una
+  contraseña temporal, la entrada da solo la dirección, sin prometer una temporal.
+- Toda contraseña nueva, la que pone el propio usuario o quien administra, tiene que tener al menos 8 caracteres.
+  Cada instalación puede pedir más y exigir mayúsculas, minúsculas y números. Las que ya están guardadas siguen
+  valiendo.
+- «Ayuda», en la lista y en la ficha de usuarios, abre en una pestaña nueva su página de la guía de usuario pública
+  (`docs.nubarchiva.es`), en lugar de la ayuda que traía la aplicación. La lista lleva a «Encontrar un usuario», la
+  ficha a «Dar acceso a varios archivos» y el alta a «Crear un usuario».
+- La ficha de un usuario de Administración enseña sus archivos o instituciones y roles en una tabla, un rol por
+  columna, donde se asignan o quitan varios de una vez. El nombre, la contraseña, la activación y la eliminación están
+  en la ficha, y al crear un usuario se eligen ya sus archivos o instituciones y roles.
+- La lista de usuarios deja de enseñar los iconos de ver, editar y eliminar de cada fila: la ficha se abre pulsando
+  la fila.
+
+#### Importación y exportación
+
+- Los programas de importación ya no cargan las definiciones con que la ficha dice si una descripción sale en el
+  catálogo público y por OAI: pasan a la aplicación web, la única que las usa.
+- Administración reparte sus opciones en bloques nuevos: «Importación y exportación», «Archivo 3000», «Imágenes y
+  digitalizaciones», «Difusión», «Configuración de la descripción», «Usuarios y auditoría», «Operaciones sobre los
+  datos» y «Sistema». Cada persona ve las mismas opciones, en columnas según el ancho de la pantalla. Seis rótulos
+  pierden las mayúsculas en mitad.
+- Al importar desde Archivo 3000 o al recoger de un repositorio OAI, el seguimiento cuenta en una sola línea los errores
+  y los avisos del proceso. Antes, al importar desde Archivo 3000, nombraba los primeros registros con campos que no se
+  importan, y al recoger de OAI, cada descripción que no se ha podido pedir.
+- Las importaciones desde Archivo 3000 y las recolecciones OAI con errores o avisos enseñan su informe bajo el
+  seguimiento y en «Ver informe» de Tareas de larga duración: cada problema con su registro, el filtro por tipo y la
+  descarga. Antes solo lo tenía la hoja de cálculo.
+
+#### Otros cambios
+
+- Los desplegables con buscador, como los de las pantallas de métricas, los filtros de institución y de rol de los
+  usuarios o las instituciones del alta de un usuario, enseñan todas sus opciones al abrirse, y al escribir, todas las
+  que coinciden. Antes enseñaban las 50 primeras y pedían
+  escribir para acotar.
+- En el móvil, las páginas sin barra de menú, como la entrada, enseñan la cabecera con el logotipo y el nombre de la
+  instalación, ajustada al ancho de la pantalla; antes no salía.
+- Una skin que pone la acción antes que «Cancelar» en sus diálogos lo elige ahora con
+  `dialogButtons.first=action` en su `DialogButtons_<skin>.properties`; el token de estilo de la 2.26.18 ya no tiene
+  efecto.
+- En Administración, las opciones de cada bloque van por orden alfabético, también las que añaden los módulos y la
+  instalación, que antes iban al final en un orden que podía cambiar de un arranque a otro. Un módulo o una
+  instalación puede poner las suyas delante.
+
+### Corregido
+
+#### Consultar el catálogo
+
+- En el catálogo público, las sugerencias de búsqueda y el filtro de las listas de autoridades no distinguen ya la «ñ»
+  de la «n», la «ç» de la «c» ni letras como la «ã» de «João»: «penalba» encuentra «Peñalba». Una sugerencia larga
+  escrita sin tildes ya no sale vacía.
+- En la ficha del catálogo público, «Más información» abierto sin JavaScript, como lo hacen los rastreadores,
+  muestra la ficha con la información abierta en lugar de «Error de aplicación».
+- El catálogo público ya no deja abierto el fichero de un adjunto o de una miniatura cada vez que un navegador que lo
+  tiene guardado pregunta si ha cambiado. Con visitas que repiten, el servidor podía quedarse sin ficheros que abrir y
+  dejar de servir.
+- En la ficha del catálogo público se ven la imagen, su miniatura y el documento DjVu con apóstrofo o «&» en el
+  nombre, como «Carta d'Elena & Juan.jpg». Hasta ahora el visor de imágenes decía que no se había podido cargar, y
+  con OpenSeadragon o en un DjVu el visor se quedaba en blanco.
+
+#### Descripción
+
+- En el formulario de una descripción, el visor enseña y descarga una imagen recién vinculada o subida sin esperar a
+  guardar la descripción. Hasta ahora decía que no se había podido cargar.
+- En el formulario de una descripción, el orden elegido para los ficheros recién subidos se conserva al guardar.
+  Hasta ahora, al volver a abrir la descripción, salían en el orden en que se subieron.
+
+#### Autoridades
+
+- En la gestión, los filtros de autoridades, del selector de autoridades, de «Variables de configuración», de
+  expurgos y de préstamos no distinguen ya tildes, «ñ» ni «ç»: «penalba» encuentra «Peñalba». Los «%» y
+  «_» escritos se buscan tal cual.
+- En esos mismos filtros, un texto entre comillas se busca tal como se escribe, con sus tildes, «ñ» y «ç», aunque
+  sin distinguir mayúsculas. Así «"Carinena"» encuentra una autoridad dada de alta sin «ñ», y no «Cariñena», para
+  corregirla.
+
+#### Valoraciones
+
+- Una ficha cuyo bloque repetible lleva el enlace al expurgo vuelve a abrirse, en alta y en edición, y guarda el enlace
+  de cada bloque. Desde 2.25.6.1 daba «Error de aplicación».
+
+#### Digitalizaciones
+
+- Al vincular digitalizaciones o subir ficheros en el formulario de una descripción, sus miniaturas se ven en cuanto
+  se añaden a la lista, sin guardar ni volver a entrar. Hasta ahora salía el icono del tipo de fichero. La de un
+  fichero recién subido sale si ya está generada al pintarse la lista.
+- Dos digitalizaciones de una carpeta con el mismo nombre y distinta extensión, como un PDF y su JPEG, comparten
+  miniatura. Al borrar una, la otra ya no pierde la miniatura puesta a mano: se borra con la última.
+- Con la memoria de existencia del almacén de digitalizaciones encendida
+  (`resource.store.attachments.exists.cache.ttl-seconds` mayor que 0), una miniatura recién generada se ve en cuanto
+  existe, y otra regeneración ya no la cuenta como generada de nuevo.
+- Un PDF del gestor de digitalizaciones tiene miniatura aunque a su lado haya una imagen con el mismo nombre que la
+  aplicación no puede leer, como `plano.jpg` sin permiso de lectura junto a `plano.pdf`: sale del PDF. Antes se
+  quedaba sin ella, y al regenerarla decía que la tapaba la imagen. El log nombra la imagen.
+- En el formulario de una descripción, los adjuntos añadidos uno tras otro se pueden ordenar antes de guardar. Hasta
+  ahora «Bajar» salía desactivado en todos ellos.
+- Al mover o renombrar una de dos digitalizaciones que comparten miniatura, como un PDF y su JPEG, la que se queda ya
+  no pasa a verse con el icono: conserva la miniatura puesta a mano o el gestor le genera la suya, y la que se va
+  tiene la propia.
+- Si la miniatura puesta a mano desaparece del disco, la que el gestor genera en su lugar ya no se trata como puesta a
+  mano: «Cambiar miniatura» deja de avisar de que no se podrá recuperar.
+- Con las miniaturas de calidad alta (`opac.web.thumbnailHigherQuality`), la aplicación cuenta la memoria de la
+  miniatura de un PDF hasta que termina de escribirla, como la de una foto. Con la memoria justa, generar varias a la
+  vez ya no puede agotarla.
+- En el gestor de digitalizaciones, Intro en el campo del nombre de «Renombrar digitalización», «Renombrar carpeta» y
+  «Nueva carpeta» hace lo mismo que el botón del diálogo, con sus mismos avisos. Hasta ahora no hacía nada y había que
+  pulsar el botón.
+- En el formulario de una descripción, tras «Subir» o «Bajar» un adjunto, sus miniaturas siguen abriendo el visor y el
+  foco se queda en el botón pulsado, para seguir moviéndolo con el teclado. Hasta ahora las miniaturas no abrían el
+  visor hasta recargar la página y había que volver a buscar el botón.
+- Al subir varios ficheros a la vez, cada uno que no se sube tiene su aviso con el motivo, aunque los demás sigan
+  subiéndose. Hasta ahora, el que superaba el tamaño máximo de su tipo se descartaba sin aviso. El aviso del tamaño
+  dice el máximo con su unidad; antes, solo un número.
+- En el gestor de digitalizaciones, los tamaños llevan la coma decimal y las unidades de un explorador de ficheros:
+  «1,9 MB» en lugar de «1.9 MiB». Así salen en la lista, el mosaico, la previsualización, las estadísticas de una
+  carpeta, el uso del almacén y los avisos de la subida.
+- En la lista del gestor de digitalizaciones, un fichero sin miniatura, como un DOCX o un CSV, enseña el icono de su
+  tipo o un hueco en su sitio. Los nombres de ficheros y carpetas quedan alineados y todas las filas miden lo mismo.
+  Marcar una fila ya no baja 2 px lo que hay bajo la barra.
+- En las estadísticas de una carpeta, los ficheros sin extensión y los ocultos cuentan juntos como «Sin extensión», en
+  lugar de «?» o de su nombre en mayúsculas. Un fichero oculto tampoco tiene tipo en la columna «Tipo» ni al ordenar por
+  tipo.
+
+#### Usuarios y auditoría
+
+- Las listas de usuarios y de instituciones de Administración encuentran lo escrito sin tildes en los nombres que las
+  llevan: «altorricon» encuentra «Altorricón». Antes había que escribir cada tilde. Vale también para el usuario y el código.
+- El nombre de un usuario admite hasta 100 caracteres, en lugar de 60, para que quepa un nombre completo con dos
+  apellidos compuestos. «Mi perfil» ya no da «Error de aplicación» con un nombre largo: como la ficha y el alta de
+  usuarios, no deja escribir más y, si llega uno más largo, lo dice sin guardarlo.
+
+#### Configuración de la descripción
+
+- «Vaciar caché de segundo nivel», en Administración → Base de datos, vacía también la caché de consultas. Tras un
+  cambio directo en la base de datos, la búsqueda y las listas de valores ya no contestan «Error de aplicación».
+
+#### Importación y exportación
+
+- La importación que actualiza una descripción le conserva las fechas de creación, de expurgo y de borrado que el
+  fichero no trae. Las perdían el XML y, en la hoja de cálculo, el CSV y las remisiones, las filas sin `idItem` o
+  con la celda de la fecha vacía. Las fechas ya perdidas no se recuperan.
+- Al importar desde Archivo 3000, un campo sin etiqueta ya no detiene la importación: ese campo no se importa, y el
+  resto del registro y los demás registros, sí. El seguimiento de la importación avisa de cada campo así, con el
+  número del registro y el contenido del campo.
+
+#### Otros cambios
+
+- En Administración, «Descargar ficheros de Log» ya no lista como registros los enlaces rotos o en bucle ni los
+  ficheros sin permiso de lectura, que fallaban al descargarlos: los nombra debajo de la lista y pide que los revise
+  quien administra el servidor. El motivo va al log.
+- La cabecera del aspecto por defecto sale siempre como se rehízo en 2.26.17, con la barra de menú en una fila desde
+  1024 píxeles y plegada por debajo, y el hueco de la izquierda libre para el logotipo de la institución. Según el
+  servidor, podía salir la anterior, con el logotipo de nubarchiva a la izquierda.
+- Los desplegables con buscador de toda la aplicación encuentran lo escrito sin tildes: en «Rol», «publico» encuentra
+  «Público». Ellos, las listas de usuarios y de instituciones y las tablas de roles de las fichas tampoco distinguen
+  la «ñ» de la «n» ni la «ç» de la «c»: «penalba» encuentra «Peñalba».
+- En Administración, un bloque del que no puedes abrir ninguna opción ya no sale con solo su título.
+- El pie de cada página dice «© nubarchiva» con el año en curso en lugar de 2021, y cambia solo al empezar el año. Las
+  instalaciones que ponen su propio texto en `opac.web.applicationCopyright` lo conservan.
+- El pie ya no lleva los sellos de conformidad WAI-AA y XHTML 1.0, que nadie comprobaba. Tampoco en las plantillas
+  propias de una instalación que les reservan sitio.
+- Las facetas, el cuadro de clasificación y lo demás que se carga después de la página ya no dan «Error de aplicación»
+  cuando su petición llega sin la cookie de sesión, como la hacen los rastreadores, o se repite. Además, aparecen en
+  cuanto la página está lista, sin el segundo de espera de antes.
+- En los formularios que se abren en un diálogo, el tabulador recorre los botones en el orden en que se ven, de
+  izquierda a derecha.
+- En Variables de configuración, «Restaurar valor por defecto» y el alta de una variable de lista escriben su valor por
+  defecto sin corchetes y se guarda con sus elementos. Un valor por defecto vacío, como el de una lista vacía, se lee
+  «Vacío» y no se ofrece restaurarlo; antes, en una lista, se guardaba «[]».
+- Quien recorre la aplicación con el teclado ve dónde está: enlaces, botones, pestañas, casillas e imágenes enlazadas
+  llevan un contorno bien visible en lugar del halo claro que apenas se distinguía.
+  Los campos de texto siguen igual. Con el ratón no cambia nada. Cada instalación puede ajustar el contorno en su
+  tema.
+- En los resultados y en la búsqueda avanzada, en el móvil, los botones «Filtrar», «Menú contenido» y «Menú archivos» se
+  leen: su texto salía en blanco sobre blanco.
 
 ## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }
 
