@@ -67,6 +67,20 @@ class StripKeysTest(unittest.TestCase):
     def test_keys_split_between_lines_go(self):
         self.assertEqual("- Una cosa.\n- Otra.\n", strip_keys("- Una cosa. ABC-10658,\n  ABC-10657\n- Otra.\n"))
 
+    def test_trailing_keys_separated_only_by_spaces_go(self):
+        self.assertEqual("- Una cosa.\n", strip_keys("- Una cosa. ABC-10788 ABC-10795\n"))
+        self.assertEqual("- Una cosa.\n- Otra.\n", strip_keys("- Una cosa. ABC-10788\n  ABC-10795\n- Otra.\n"))
+
+    def test_word_like_a_key_before_keys_separated_by_spaces_stays(self):
+        self.assertEqual("- Se convierten a MPEG-4\n", strip_keys("- Se convierten a MPEG-4 ABC-10900\n"))
+        self.assertEqual("- Admiten JPEG-2000\n- Otra.\n", strip_keys("- Admiten JPEG-2000\n  ABC-10900\n- Otra.\n"))
+        self.assertEqual("- Una cosa.\n", strip_keys("- Una cosa. ABC-1, OPS-2\n"))
+
+    def test_technical_name_just_before_the_keys_stays_and_the_keys_go(self):
+        self.assertEqual("- Sale en UTF-8\n", strip_keys("- Sale en UTF-8 ABC-10900\n"))
+        self.assertEqual("- Sale en ISO-8601\n", strip_keys("- Sale en ISO-8601, ABC-1 ABC-2\n"))
+        self.assertEqual("- Con SHA-256\n- Otra.\n", strip_keys("- Con SHA-256\n  ABC-1\n- Otra.\n"))
+
     def test_key_alone_on_its_line_takes_the_line(self):
         self.assertEqual("- Una cosa que\n  sigue.\n- Otra.\n",
                          strip_keys("- Una cosa que\n  sigue.\n  ABC-10639\n- Otra.\n"))
@@ -180,6 +194,10 @@ class NewsEntryTest(unittest.TestCase):
         self.assertIn("ABC-10701", str(raised.exception))
         self.assertIn("a mano", str(raised.exception))
         self.assertNotIn("Quítala", str(raised.exception))
+
+    def test_entry_is_written_with_keys_separated_by_spaces(self):
+        changelog = CHANGELOG.replace("- Un vídeo MP4", "- Un vídeo MP4 ABC-10788 ABC-10795\n- Otro vídeo MP4")
+        self.assertNotIn("ABC-", news_entry(changelog, "2.26.18"))
 
     def test_key_of_another_project_also_fails(self):
         changelog = CHANGELOG.replace("- Un vídeo MP4", "- Como en OPS-12, un vídeo MP4")

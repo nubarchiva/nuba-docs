@@ -62,10 +62,12 @@ KEY = r"\b[A-Z][A-Z0-9]+-\d+\b"
 LOOKS_LIKE_KEY = re.compile(KEY)
 # Technical names written like a key, which are not one: UTF-8, ISO-8859-1, CVE-2026-1234.
 NOT_KEYS = ("UTF", "ISO", "IEC", "CVE", "CWE", "RFC", "SHA", "EN", "UNE", "ECMA")
-# The keys that close an item: after a space on its last line, or alone on a line of their own, separated by commas,
-# and followed by the end of the item, which is a line that does not continue it or the end of the text.
+# The keys that close an item: after a space on its last line, or alone on a line of their own, separated by commas or
+# only by spaces or line breaks, and followed by the end of the item, which is a line that does not continue it or the
+# end of the text.
 SEPARATOR = r"(?:[ \t]+|[ \t]*\n[ \t]+)"
-TRAILING_KEYS = re.compile(rf"{SEPARATOR}{KEY}(?:,{SEPARATOR}{KEY})*[ \t]*(?=\n(?![ \t]+\S)|\Z)")
+TRAILING_KEYS = re.compile(rf"{SEPARATOR}{KEY}(?:,?{SEPARATOR}{KEY})*[ \t]*(?=\n(?![ \t]+\S)|\Z)")
+TRAILING_PIECE = re.compile(rf"(?P<comma>,?){SEPARATOR}(?P<key>{KEY})")
 
 # The areas of the guide that the news of a product are grouped by: each name, in the order of the guide, with the words
 # that name its screens and its tasks, in a regular expression over the text of an item with its line breaks as
@@ -165,11 +167,29 @@ def _is_key(text):
     return text.split("-")[0] not in NOT_KEYS
 
 
+def _project(key):
+    return key.rsplit("-", 1)[0]
+
+
 def strip_keys(text):
-    """Returns text without the issue keys that close each of its items, keeping its lines as they are."""
+    """Returns text without the issue keys that close each of its items, keeping its lines as they are.
+
+    Of the words written like a key at the end of an item, only the last ones are keys: going back from the last one,
+    each one that is a key, after a comma or of the same project as the one after it. A word before them, such as
+    MPEG-4 or UTF-8, stays."""
     def strip(match):
-        keys = LOOKS_LIKE_KEY.findall(match.group(0))
-        return "" if all(_is_key(key) for key in keys) else match.group(0)
+        pieces = list(TRAILING_PIECE.finditer(match.group(0)))
+        cut = None
+        for i in range(len(pieces) - 1, -1, -1):
+            key = pieces[i].group("key")
+            if not _is_key(key):
+                break
+            if cut is not None:
+                after = pieces[i + 1]
+                if not after.group("comma") and _project(key) != _project(after.group("key")):
+                    break
+            cut = i
+        return match.group(0) if cut is None else match.group(0)[:pieces[cut].start()]
     return TRAILING_KEYS.sub(strip, text)
 
 
