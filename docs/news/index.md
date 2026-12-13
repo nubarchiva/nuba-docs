@@ -29,6 +29,7 @@ Ir a una versión:
 - En el gestor de digitalizaciones, «Cambiar miniatura…» sustituye a «Regenerar miniatura» en el «⋮» de un fichero y
   deja generarla de nuevo o usar una imagen propia, que se reduce si es mayor que las demás miniaturas y avisa de lo
   que no encaja con ellas. Ninguna regeneración la cambia. Hace falta que el almacén admita escritura.
+  En la guía: [Cambiar la miniatura de un fichero](../archivist/digitizations/change-file-thumbnail.md).
 - Con un componente propio, que se instala junto a la aplicación web o al importador sin cambiar el producto ni su
   configuración, una instalación puede dar miniatura a un tipo de fichero que el producto no genera. Las variables de
   configuración de ese tipo las documenta el componente; en el importador DESAR valen sus valores por defecto.
@@ -45,15 +46,18 @@ Ir a una versión:
 - «Cambiar mi contraseña», en el menú que abre el nombre de la cabecera: pide la contraseña actual y la nueva una
   sola vez, con un botón para ver lo escrito, y dice la regla antes de escribir. El navegador reconoce el formulario,
   propone una contraseña que cumple la regla y ofrece guardarla con el usuario.
+  En la guía: [Cambiar mi contraseña](../archivist/profile/change-my-password.md).
 
 #### Usuarios y auditoría
 
 - Una instalación puede poner aparte algunos roles: en las fichas de usuario y de institución van juntos en una última
   columna, «Otros roles», donde se dan y se quitan; en el alta, en su propio grupo, y en el filtro de rol, al final, bajo ese rótulo.
   Sin roles declarados, todo sigue como estaba.
+  En la guía: [Dar un rol de «Otros roles»](../admin/users/other-roles.md).
 - Contraseña temporal: quien administra la genera en la ficha del usuario con «Asignar contraseña temporal» y la ve
   una sola vez, con un botón para copiarla, para comunicársela. Quien entra con ella tiene que sustituirla por una suya
   en «Cambia tu contraseña» antes de ir a ninguna otra página. La ficha dice si la contraseña es temporal.
+  En la guía: [Pedir a un usuario una contraseña nueva: asignar una contraseña temporal](../admin/users/assign-temporary-password.md#asignar-una-contrasena-temporal).
 - Bloqueo de la cuenta, encendido de serie: 5 fallos de contraseña en una hora la bloquean una hora. Sigue entrando
   desde un navegador donde ya entró. Quien administra la ve con el filtro «Bloqueados» y la desbloquea en su ficha.
   Cada instalación puede cambiar el tope y el tiempo, o apagarlo.
@@ -62,6 +66,7 @@ Ir a una versión:
 - «Exigir cambio de contraseña», en la ficha del usuario, junto a «Asignar contraseña temporal»: la próxima vez que
   entre, el usuario tendrá que sustituir su contraseña en «Cambia tu contraseña», que le dice que se lo pide quien
   administra los usuarios. Hasta entonces conserva la actual.
+  En la guía: [Pedir a un usuario una contraseña nueva: exigir un cambio de contraseña](../admin/users/assign-temporary-password.md#exigir-un-cambio-de-contrasena).
 - Quien entra con su cuenta bloqueada desde un navegador donde ya entró ve un aviso que se queda hasta cerrarlo: le
   dice hasta cuándo no podrá entrar desde otros navegadores y que, si lo necesita antes, lo pida a quien administra
   los usuarios. Si puede desbloquear cuentas en la ficha de usuario, el aviso lleva «Desbloquear mi cuenta».
@@ -118,6 +123,7 @@ Ir a una versión:
   abre nada.
 - En el gestor de digitalizaciones, las estadísticas de una carpeta se ven con «Ver estadísticas» de su menú «⋮», en
   una capa sobre la lista: ficheros, subcarpetas, tamaño total y recuento por tipo, también de sus subcarpetas.
+  En la guía: [Ver las estadísticas de una carpeta](../archivist/digitizations/folder-statistics.md).
 - En el gestor de digitalizaciones, el «⋮» de cada fila se ve siempre, sin tapar el tamaño, y en el mosaico su menú
   abierto no se esconde al sacar el ratón. A 1366 px se ve «Tamaño» con el árbol abierto, y «Seleccionar todo» se
   alinea con las filas.
@@ -186,6 +192,9 @@ Ir a una versión:
 - En el catálogo público, las sugerencias de búsqueda y el filtro de las listas de autoridades no distinguen ya la «ñ»
   de la «n», la «ç» de la «c» ni letras como la «ã» de «João»: «penalba» encuentra «Peñalba». Una sugerencia larga
   escrita sin tildes ya no sale vacía.
+- Las facetas, el cuadro de clasificación y lo demás que se carga después de la página ya no dan «Error de aplicación»
+  cuando su petición llega sin la cookie de sesión, como la hacen los rastreadores, o se repite. Además, aparecen en
+  cuanto la página está lista, sin el segundo de espera de antes.
 - En la ficha del catálogo público, «Más información» abierto sin JavaScript, como lo hacen los rastreadores,
   muestra la ficha con la información abierta en lugar de «Error de aplicación».
 - El catálogo público ya no deja abierto el fichero de un adjunto o de una miniatura cada vez que un navegador que lo
@@ -194,6 +203,8 @@ Ir a una versión:
 - En la ficha del catálogo público se ven la imagen, su miniatura y el documento DjVu con apóstrofo o «&» en el
   nombre, como «Carta d'Elena & Juan.jpg». Hasta ahora el visor de imágenes decía que no se había podido cargar, y
   con OpenSeadragon o en un DjVu el visor se quedaba en blanco.
+- En los resultados y en la búsqueda avanzada, en el móvil, los botones «Filtrar», «Menú contenido» y «Menú archivos» se
+  leen: su texto salía en blanco sobre blanco.
 
 #### Descripción
 
@@ -236,6 +247,7 @@ Ir a una versión:
   tiene la propia.
 - Si la miniatura puesta a mano desaparece del disco, la que el gestor genera en su lugar ya no se trata como puesta a
   mano: «Cambiar miniatura» deja de avisar de que no se podrá recuperar.
+  En la guía: [Cambiar la miniatura de un fichero](../archivist/digitizations/change-file-thumbnail.md).
 - Con las miniaturas de calidad alta (`opac.web.thumbnailHigherQuality`), la aplicación cuenta la memoria de la
   miniatura de un PDF hasta que termina de escribirla, como la de una foto. Con la memoria justa, generar varias a la
   vez ya no puede agotarla.
@@ -296,9 +308,6 @@ Ir a una versión:
   instalaciones que ponen su propio texto en `opac.web.applicationCopyright` lo conservan.
 - El pie ya no lleva los sellos de conformidad WAI-AA y XHTML 1.0, que nadie comprobaba. Tampoco en las plantillas
   propias de una instalación que les reservan sitio.
-- Las facetas, el cuadro de clasificación y lo demás que se carga después de la página ya no dan «Error de aplicación»
-  cuando su petición llega sin la cookie de sesión, como la hacen los rastreadores, o se repite. Además, aparecen en
-  cuanto la página está lista, sin el segundo de espera de antes.
 - En los formularios que se abren en un diálogo, el tabulador recorre los botones en el orden en que se ven, de
   izquierda a derecha.
 - En Variables de configuración, «Restaurar valor por defecto» y el alta de una variable de lista escriben su valor por
@@ -308,8 +317,6 @@ Ir a una versión:
   llevan un contorno bien visible en lugar del halo claro que apenas se distinguía.
   Los campos de texto siguen igual. Con el ratón no cambia nada. Cada instalación puede ajustar el contorno en su
   tema.
-- En los resultados y en la búsqueda avanzada, en el móvil, los botones «Filtrar», «Menú contenido» y «Menú archivos» se
-  leen: su texto salía en blanco sobre blanco.
 
 ## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }
 
