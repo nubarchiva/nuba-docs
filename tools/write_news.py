@@ -62,10 +62,11 @@ KEY = r"\b[A-Z][A-Z0-9]+-\d+\b"
 LOOKS_LIKE_KEY = re.compile(KEY)
 # Technical names written like a key, which are not one: UTF-8, ISO-8859-1, CVE-2026-1234.
 NOT_KEYS = ("UTF", "ISO", "IEC", "CVE", "CWE", "RFC", "SHA", "EN", "UNE", "ECMA")
-# The keys that close an item: after a space on its last line, or alone on a line of their own, separated by commas,
-# and followed by the end of the item, which is a line that does not continue it or the end of the text.
+# The keys that close an item: after a space on its last line, or alone on a line of their own, separated by commas or
+# only by spaces or line breaks, and followed by the end of the item, which is a line that does not continue it or the
+# end of the text.
 SEPARATOR = r"(?:[ \t]+|[ \t]*\n[ \t]+)"
-TRAILING_KEYS = re.compile(rf"{SEPARATOR}{KEY}(?:,{SEPARATOR}{KEY})*[ \t]*(?=\n(?![ \t]+\S)|\Z)")
+TRAILING_KEYS = re.compile(rf"{SEPARATOR}{KEY}(?:,?{SEPARATOR}{KEY})*[ \t]*(?=\n(?![ \t]+\S)|\Z)")
 
 # The areas of the guide that the news of a product are grouped by: each name, in the order of the guide, with the words
 # that name its screens and its tasks, in a regular expression over the text of an item with its line breaks as

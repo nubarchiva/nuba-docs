@@ -67,6 +67,10 @@ class StripKeysTest(unittest.TestCase):
     def test_keys_split_between_lines_go(self):
         self.assertEqual("- Una cosa.\n- Otra.\n", strip_keys("- Una cosa. ABC-10658,\n  ABC-10657\n- Otra.\n"))
 
+    def test_trailing_keys_separated_only_by_spaces_go(self):
+        self.assertEqual("- Una cosa.\n", strip_keys("- Una cosa. ABC-10788 ABC-10795\n"))
+        self.assertEqual("- Una cosa.\n- Otra.\n", strip_keys("- Una cosa. ABC-10788\n  ABC-10795\n- Otra.\n"))
+
     def test_key_alone_on_its_line_takes_the_line(self):
         self.assertEqual("- Una cosa que\n  sigue.\n- Otra.\n",
                          strip_keys("- Una cosa que\n  sigue.\n  ABC-10639\n- Otra.\n"))
@@ -180,6 +184,10 @@ class NewsEntryTest(unittest.TestCase):
         self.assertIn("ABC-10701", str(raised.exception))
         self.assertIn("a mano", str(raised.exception))
         self.assertNotIn("Quítala", str(raised.exception))
+
+    def test_entry_is_written_with_keys_separated_by_spaces(self):
+        changelog = CHANGELOG.replace("- Un vídeo MP4", "- Un vídeo MP4 ABC-10788 ABC-10795\n- Otro vídeo MP4")
+        self.assertNotIn("ABC-", news_entry(changelog, "2.26.18"))
 
     def test_key_of_another_project_also_fails(self):
         changelog = CHANGELOG.replace("- Un vídeo MP4", "- Como en OPS-12, un vídeo MP4")
