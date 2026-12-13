@@ -36,10 +36,10 @@ their heading changes.
 Each item of the changelog ends with the issue keys it comes from; the entry leaves them out. The entries of the page go from the newest version to the oldest, and the new one is placed in
 its turn. The page path is relative to the folder where the tool runs, the root of the repository.
 
-Apart from the heading of its areas, an entry already on the page is not touched, because links may have been added to it by hand: the tool says so and
-exits with 0. Nothing is written if the version is not in the changelog or if something that looks like an issue key
-is left after removing the trailing ones: the tool says why and exits with 1. A path that cannot be read or a wrong
-argument exits with 2. It uses the standard library only, so that it runs with any Python 3.11 outside the venv.
+Apart from the heading of its areas, an entry already on the page is not touched, because links may have been added
+to it by hand: the tool says so and exits with 0. Nothing is written if the version is not in the changelog or if
+something that looks like an issue key is left after removing the trailing ones: the tool says why and exits with 1.
+A path that cannot be read or a wrong argument exits with 2. It uses the standard library only, so that it runs with any Python 3.11 outside the venv.
 """
 import os
 import re
@@ -153,10 +153,10 @@ GUIDE = os.path.relpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 # The index of versions under the introduction of a news page, between these two marks, which do not show.
 INDEX_BEGIN, INDEX_END = "<!-- versions:begin -->", "<!-- versions:end -->"
 INDEX_BLOCK = re.compile(rf"{re.escape(INDEX_BEGIN)}.*?{re.escape(INDEX_END)}\n*", re.DOTALL)
-# An entry with its fixed address, which the index can lead to, and the year of its date.
 # The plain heading of an area inside an entry, «#### Digitalizaciones»; one that is already a link does not match the
 # name of any area.
 AREA_HEADING = re.compile(r"^#### (.+?)[ \t]*$", re.MULTILINE)
+# An entry with its fixed address, which the index can lead to, and the year of its date.
 ADDRESSED_ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)\b(?:.*? de (\d{4})\b)?.*\{\s*#\1\s*\}[ \t]*$", re.MULTILINE)
 
 
