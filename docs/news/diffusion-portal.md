@@ -14,9 +14,283 @@ reciente a la más antigua. Lo que cambia en el resto de nubarchiva está en [No
 
 Ir a una versión:
 
-- **2026**: [1.1.6](#1.1.6)
+- **2026**: [1.1.7](#1.1.7) · [1.1.6](#1.1.6)
 
 <!-- versions:end -->
+
+## 1.1.7 · 13 de diciembre de 2026 { #1.1.7 }
+
+### Añadido
+
+#### Editor de páginas
+
+- En el lienzo del editor del portal, el menú de una columna ofrece «Juntar con la columna de la izquierda» y «…de la
+  derecha»: queda una columna con el ancho y los bloques de las dos.
+- En el lienzo del editor del portal, lo que queda libre en una fila que no llega a 12 se ve como una columna más,
+  «Libre: N de 12», con «Añadir columna», que crea ahí una columna vacía de ese ancho.
+- Tras quitar algo con contenido en el editor del portal, un aviso con «Deshacer», que se queda hasta que lo pulsas o
+  lo cierras, lo devuelve tal como estaba. Solo deshace lo último que has quitado y, si la página ha cambiado entre
+  medias, no deshace nada y lo dice.
+
+#### Páginas del portal
+
+- El buscador de Administración encuentra las opciones del portal también por palabras que no están en su nombre:
+  «portada» encuentra «Páginas del portal»; «modelos», «Plantillas de página», y «fotos», las de imágenes y vídeos.
+
+#### Bloques
+
+- En «Fondos y colecciones», «Aspecto» tiene «Colecciones por fila» y «Forma de las portadas», que se eligen por su
+  nombre, como «Tres, dos en el móvil» o «Cuadradas». Unas columnas o una forma escritas a mano se conservan y el campo
+  dice «Personalizada»; al elegir otra, se descartan. Sin elegir nada, el bloque se ve como antes.
+- En la «Caja de búsqueda», el «Valor» de cada filtro se pide según «Buscar por». Las opciones fijas se eligen en
+  cajas; los archivos y los niveles de descripción, en una lista, y un lugar, una persona o un nivel del cuadro se
+  buscan en el catálogo. Una fecha que no existe se marca. Lo guardado no cambia.
+- El menú de una fila del lienzo tiene el campo «Columnas», de 1 a 6, que reparte el ancho de la fila por igual. Al
+  bajar el número, los bloques de las columnas que sobran pasan a la última que queda.
+
+#### Imágenes y vídeos
+
+- «Imágenes y vídeos del portal» y «Imágenes y vídeos de las plantillas» muestran la miniatura de cada imagen y vídeo
+  subido, y el selector de imágenes del editor también. Se regenera desde el gestor, la de un fichero o las de una
+  carpeta o del portal entero. Lo subido antes se ve como hasta ahora hasta regenerarlo.
+- La miniatura no impide subir con la cuota casi llena y, como en digitalizaciones, cuenta en el espacio ocupado cuando
+  se recalcula. Tras subir, la lista enseña lo subido sin volver al principio.
+- La dirección pública de una imagen o un vídeo de «Imágenes y vídeos del portal» da también su miniatura, como la de
+  una digitalización, y la vista previa del editor la muestra también para las de las plantillas; ningún bloque la
+  pide todavía. La miniatura de una digitalización llega como imagen, también la de un PDF.
+- En «Imágenes y vídeos del portal» y «Imágenes y vídeos de las plantillas», «Cambiar miniatura…» sustituye a
+  «Regenerar miniatura» en el «⋮» de un fichero y deja generarla de nuevo o usar una imagen propia, que se reduce si es
+  mayor que las demás miniaturas y avisa de lo que no encaja con ellas. Ninguna regeneración la cambia.
+
+#### Otros cambios
+
+- Una fila que pasa de 12, escrita a mano en «Editar YAML», sale marcada en el lienzo con un aviso y «Repartir el ancho
+  por igual», que reparte los 12 entre sus columnas.
+
+### Cambiado
+
+#### Editor de páginas
+
+- En el editor del portal, «Publicar» reúne en un solo diálogo, «Revisa la página antes de publicarla», lo que falta
+  y los bloques que conservan textos o imágenes del ejemplo, cada uno con su enlace al sitio. Ya no sale la banda
+  después de publicar.
+- En el editor del portal, cada ajuste de «Estilo personalizado» se elige de una lista con su nombre, como
+  «Proporción de las portadas (item-aspect-ratio)», o se escribe uno que no está. Tienen lista «Caja de búsqueda»,
+  «Fondos y colecciones», «Imagen con pie», «Vídeo» y «Texto enriquecido». Lo guardado no cambia.
+- En el editor del portal, el «Texto enriquecido» se escribe como en un procesador de textos, con una barra para el
+  estilo, la negrita, la cursiva, las listas y el enlace, que se elige como en los demás campos. «Título» va primero
+  y el texto que falta se marca sin impedir guardar. Las páginas guardadas se ven igual.
+- En el editor, el «Texto» de un «Texto enriquecido» tiene «Imagen»: inserta una imagen del portal, una
+  digitalización o una del catálogo, que se ve en el editor y se describe al pulsarla. El portal y la vista previa la
+  pintan en su sitio. Como en un bloque, avisa al borrarla y la sigue al renombrarla o moverla.
+- En «Visual» del editor del portal, el texto de un «Texto enriquecido» se escribe sobre la propia página: al pulsarlo
+  sale su barra encima del bloque y el cursor queda donde se pulsó. Se guarda al salir, como en el panel.
+- En el editor del portal, el texto de un «Texto enriquecido» se guarda mientras se escribe, en el panel y sobre la
+  página: a los dos segundos de dejar de teclear y, si no se para, cada veinte, sin mover el cursor. Si algo no se ha
+  guardado, cerrar o recargar la pestaña avisa antes.
+- En el editor del portal, «Imagen con pie» pregunta primero qué pasa «Al pulsar la imagen»: «Nada», «Ampliarla en
+  la misma página» o «Ir a una página», y solo con la última pide la página. Un bloque nuevo no lleva a ninguna. Lo
+  que falta se marca sin impedir guardar.
+- En el editor del portal, el «Vídeo» de YouTube se pone pegando su dirección, sin copiar códigos. Un vídeo que empieza
+  solo va siempre sin sonido, porque los navegadores no dejan que suene solo. Lo que falta se marca sin impedir
+  guardar. Las páginas guardadas se ven igual.
+- En el editor del portal, una dirección que no es de YouTube o de Vimeo lo dice junto al campo: «Esta dirección no es
+  de YouTube.»
+- En el editor del portal, la «Caja de búsqueda» agrupa sus opciones por lo que ve el visitante: «Textos», «Fondo»,
+  «Filtros», «Búsqueda avanzada», «Colocación», «Al buscar» y «Otros ajustes». Cada opción sale solo cuando sirve: el
+  subtítulo, con título; la página de búsqueda avanzada, con «Ir a otra página»; las alineaciones, cuando se aplican.
+- Un filtro sin texto o con «Buscar por» y sin «Valor», e «Ir a otra página» sin página, se marcan con lo que pasa y
+  dejan guardar. En «Visual», el título, el subtítulo, el campo, los filtros y el enlace llevan a su opción.
+- En el editor del portal, cambiar una opción que enseña u oculta otras ya no pliega los grupos abiertos ni mueve el
+  foco.
+- En el editor del portal, lo que una opción oculta y se conserva, como los filtros con «Sin filtros», no cuenta como
+  dato que falta.
+- En el editor del portal, un campo con más de ocho opciones se elige con el desplegable con buscador: enseña todas las
+  opciones al abrirlo y, al escribir, las que coinciden. Con ocho o menos sigue siendo la lista del navegador, como en
+  una instalación sin el módulo `diffusion-portal-nuba-resources`, que es el que lo aporta.
+- En «Elementos» del editor del portal, el aviso de un valor que no vale en un elemento ya no abre ese
+  elemento: su tarjeta dice «Valor no válido: …» y, al pulsarla, el formulario marca el campo con su motivo.
+- En el editor del portal, el panel de propiedades queda al lado de la página desde 1200 píxeles de ancho de ventana,
+  sin taparla; antes, desde 1366. En «Visual», la página se ve como en un escritorio, reducida para caber junto al
+  panel: a 1280 píxeles, al 82 % más o menos.
+- En el editor del portal, el aviso de un fichero cuya ruta no admite el portal ya no repite «fichero».
+
+#### Bloques
+
+- Los bloques del portal se ven como una sola familia: el mismo título, el mismo hueco entre bloques de una columna,
+  enlaces en el color de enlace (subrayados dentro de un párrafo), el mismo radio sin sombra, el mismo ascenso al
+  pasar el ratón y el anillo del foco del producto.
+- Los pies de foto van en una franja abajo a la izquierda, también en «Fondos y colecciones», donde el título se ve
+  siempre; un tema puede dejar la portada limpia hasta pasar el ratón.
+- Los tres carruseles llevan las mismas flechas redondas y los mismos puntos, centrados bajo la imagen; en el de una
+  imagen, «Puntos sobre la imagen» los deja donde estaban.
+- Lo de antes se recupera con los tokens de cada bloque en el tema o en «Estilo personalizado», y el tema da tamaño al
+  título de la página y al de las secciones.
+- Los avisos para lector de pantalla de los carruseles dicen «Imagen anterior», «Imagen siguiente» e «Ir a la imagen
+  3».
+- «Galería ajustada», «Cuadrícula de imágenes» y «Mosaico de fotos» pasan a ser un solo bloque, «Galería de
+  imágenes». «Cómo se colocan» elige en filas, en cuadrícula o en mosaico, y «Tamaño de las imágenes», pequeñas,
+  medianas o grandes, sin rehacer el bloque.
+- En la «Galería de imágenes», pulsar una imagen la amplía en la misma página o va a su enlace, en las tres
+  colocaciones. El enlace de cada imagen solo se pide para ir a él. En «Visual», pulsar el título, una imagen o «Ver
+  más» lleva a su opción.
+- La galería deja de pedir las imágenes por fila, las columnas, el ancho y el alto de cada imagen, «Mostrar las
+  imágenes», «Cargar cada imagen al mostrarla», «Estilo de la cuadrícula» y «Accesibilidad».
+- Una página con uno de esos tres bloques pasa a «Galería de imágenes», con su colocación, al instalar la versión.
+  Una «Galería ajustada» se ve igual.
+- Una cuadrícula o un mosaico ya añadidos toman el tamaño y el título de la galería. La cuadrícula recorta todas las
+  imágenes a la misma forma y, si no mostraban las imágenes, pasan a mostrarlas.
+- «Carrusel de cabecera», «Tira de imágenes de cabecera» y «Carrusel de varias imágenes» pasan a ser un solo bloque,
+  «Carrusel de imágenes». «Cuántas se ven a la vez» elige una a todo el ancho, varias del mismo tamaño o varias con su
+  forma, sin rehacer el bloque. Altura, tamaño y tiempo se eligen por su nombre.
+- Una página con uno de esos tres bloques pasa a «Carrusel de imágenes», con su forma, al instalar la versión. Un
+  carrusel de cabecera o una tira se ven igual.
+- El carrusel de varias imágenes del mismo tamaño ya no lleva puntos ni efectos, y «Tamaño de las imágenes» decide
+  cuántas se ven en cada ancho. Puede ocultar el título de cada imagen, y la que no tiene fichero se queda en su sitio.
+- En ese carrusel, cada imagen es apaisada, con la proporción de la galería en cuadrícula, y lleva debajo su título y
+  su descripción, cortados con puntos suspensivos si no caben. El carrusel mide lo que sus imágenes, así que con
+  imágenes más pequeñas es más bajo, y sus flechas van a media altura de la imagen.
+- Con el tabulador, la imagen del carrusel que tiene el foco se ve marcada, y el foco no se queda en una imagen que ya
+  no se ve.
+- En «Visual», pulsar el título o una imagen del carrusel lleva a su opción. Los puntos se pulsan en una zona mayor,
+  sin cambiar cómo se ven y sin pisar la del vecino. Con una imagen a todo el ancho, «Estilo personalizado» ofrece sus
+  ajustes por su nombre, menos la altura, que se elige en «Altura».
+- El tema de una instalación puede dar a todos los bloques de un tipo el aspecto que hasta ahora había que escribir
+  en el «Estilo personalizado» de cada uno: colores, sombras y la franja del título de la caja de búsqueda. Lo que
+  escribe un bloque en su «Estilo personalizado» sigue mandando.
+- En el portal, los títulos y subtítulos de un «Texto enriquecido» van en negrita y algo más grandes que el texto,
+  también los que ya estaban escritos; antes se veían como un párrafo más. El editor los enseña igual. En el móvil,
+  ningún título de un texto queda menor que el del nivel siguiente.
+- En el portal, un enlace de un «Texto enriquecido» a una página del portal o a una ficha del catálogo, guardado como
+  referencia, lleva a su dirección; antes salía vacío.
+- En la «Caja de búsqueda», «Tipos de contenido» y «Opciones de filtro» pasan a ser una sola lista, «Filtros».
+  «Cómo elige el visitante» dice dónde salen: junto al campo, en botones o en una lista debajo. «Buscar por» va en
+  grupos, con las técnicas al final. Con «Sin filtros», los filtros se conservan.
+- En la «Caja de búsqueda» desaparecen «Nombre corto de la opción», «Mostrar los tipos de contenido» y «Mostrar la
+  imagen de fondo»; la imagen se quita con «Quitar».
+- La «Caja de búsqueda» tiene «Altura»: Baja, Media o Alta. Una altura escrita a mano en «Estilo personalizado» pasa
+  a «Personalizada» y se conserva; elegir otra la quita. «Al pulsar el enlace» ofrece «No hay enlace». Sus listas no
+  ofrecen «Sin elegir».
+- Las páginas guardadas no cambian y se ven igual. Al editar una caja de búsqueda guardada antes, se guarda con la
+  forma nueva.
+- En «Fondos y colecciones», cada colección elige en «Al pulsar la portada» si abre una página, su galería o nada.
+  Su formulario enseña solo el enlace o la galería que usa, y «Opciones», solo lo que usa alguna colección; lo oculto
+  no se borra. Las páginas guardadas no cambian: sus colecciones hacen lo que decía el bloque.
+- En «Fondos y colecciones», «Cómo se ve la galería» enseña seis opciones dichas como se ven, sin píxeles ni
+  milisegundos: el pie de foto, el número de imagen, las miniaturas, si pasan solas, si vuelven a la primera y dónde
+  abre la ficha. Las demás se conservan sin enseñarse; un valor escrito a mano sale como «Personalizada».
+- La galería de una colección se edita en la parte grande del editor: «Editar la galería» la enseña en lugar de la
+  página, con una tarjeta por imagen que se mueve o se quita. «Ver cómo se abren» la abre en el visor del portal, con
+  lo que aún no has publicado. Las páginas guardadas no cambian.
+- En «Visual», pulsar una colección de «Fondos y colecciones» abre su formulario, y pulsar su «Ver más» o el enlace del
+  pie abre esa opción en el panel, señalada. Con el bloque ya seleccionado, el texto que se escribe en la página se
+  sigue escribiendo al pulsarlo. Las páginas guardadas y el portal no cambian.
+- En «Fondos y colecciones», si a una colección le falta la portada, el enlace o la galería, el editor dice qué pasa
+  sin ello junto al campo, en su tarjeta y en la lista de «Publicar». Por ejemplo: «Sin este dato, la colección no se ve en
+  la página.»
+
+#### Plantillas
+
+- Al instalar la versión, todas las páginas guardadas, con sus borradores, su historial y las plantillas, pasan de una
+  vez a los bloques y las opciones de ahora, con un paso de la nota de actualización. Se ven y se editan igual.
+- En los gestores de imágenes y vídeos del portal y de las plantillas y en el editor, la imagen que se sube con el
+  nombre de la miniatura de un fichero que ya está, como `clip.mp4.thumbnail.jpg` junto a un vídeo sin miniatura, se
+  reduce si es mayor que las demás miniaturas, y un aviso lo dice.
+
+#### Otros cambios
+
+- Una altura o un tiempo escritos a mano se conservan como «Personalizada», sin redondear. La altura vale también en
+  vmin, vmax o dvh, o calculada con calc(), min(), max() o clamp(), en las dos formas que la usan.
+- Las tres formas se detienen con el ratón encima o con el foco dentro, dejan de pasar solas al usarlas, se manejan
+  con el teclado y cargan cada imagen al llegar a ella. Por eso dejan de pedirse esas opciones y «Accesibilidad».
+- En el portal, una «Imagen con pie» con «Nada» al pulsarla ya no es un enlace para el teclado ni para un lector de
+  pantalla, y sin imagen no enseña una imagen rota. Un «Vídeo» de una lista de YouTube con «Una imagen que abre
+  YouTube» enseña el reproductor de la lista en lugar de una imagen rota.
+- En el portal, una «Imagen con pie» con «Ir a una página» y sin página ya no es un enlace que lleva al principio de la
+  página.
+- En «Visual», el sitio de esa colección en la página lleva una marca con lo que le falta, y pulsarla lleva al campo.
+  Una colección sin portada se ve como un hueco con borde discontinuo donde iría. Los visitantes no ven nada nuevo, y
+  las páginas guardadas no cambian.
+
+### Cambiado
+
+#### Editor de páginas
+
+- En el lienzo del editor del portal, cada sección, fila y columna tiene su menú «Más acciones», que se ve entero
+  aunque la columna sea estrecha o el panel de propiedades esté abierto. La cabecera de cada columna enseña su ancho,
+  que se cambia desde su menú. Tras una acción, el foco vuelve al botón del menú.
+- En el lienzo del editor del portal, el botón «Más acciones» de la página y las acciones de cada bloque (subir, bajar,
+  duplicar y quitar) se ven como los tres puntos: solo el icono, con el fondo al pasar el ratón o al enfocarlo. Quitar
+  sale en rojo.
+- En el lienzo del editor del portal, una columna no baja de 2 de 12, y «Dividir en dos columnas» se ofrece desde 4. Los
+  anchos que no caben en la fila salen desactivados en el menú de la columna, cada uno con su motivo.
+- En el historial de versiones del editor del portal, lo que quitas aparece como «Quitaste…» en lugar de «Eliminaste…», y
+  el separador dice que al descartar la edición sin publicar «se borra». En la tabla de entradas de un bloque, el botón de
+  quitar una fila dice «Quitar».
+
+#### Páginas del portal
+
+- En Administración, las entradas del portal salen en el bloque «Difusión», junto a «Búsquedas fijas» y «Portales
+  monográficos». El bloque «Portal de difusión» deja de estar.
+
+#### Bloques
+
+- En una pantalla táctil, los botones «Más acciones» del lienzo y las acciones de cada bloque se ven sin pasar el
+  ratón.
+- En «Añadir bloque», las miniaturas de la caja de búsqueda, el carrusel de cabecera, la imagen con pie, la galería
+  ajustada y el texto enseñan el bloque con textos de ejemplo que no nombran a ninguna institución y fotografías de
+  dominio público, y se ven enteras, con su título.
+
+#### Plantillas
+
+- Actualizar una plantilla de página desde su página pide confirmación y avisa de que no se puede deshacer: en
+  «Actualizar desde la página» de «Plantillas de página», en «Actualizar la plantilla «…»» de «Más acciones» del
+  editor y al guardar «Editar» con una página elegida en «Contenido». «Cancelar» no cambia nada.
+
+#### Otros cambios
+
+- Los botones «Más acciones» de cada sección, fila y columna del lienzo son tres puntos sin recuadro, que caben en su
+  cabecera; el fondo sale al pasar el ratón o al enfocarlo.
+- El diálogo de quitar algo con contenido dice que se recupera con «Deshacer» y, si la página está publicada, también
+  descartando los cambios sin publicar. Ya no remite al historial.
+
+### Corregido
+
+#### Editor de páginas
+
+- Al guardar las opciones de un bloque de una página con comentarios en su YAML, cada comentario se queda junto a la
+  opción que comenta, también si se quita la anterior, y una opción nueva ya no aparece bajo el comentario que
+  encabeza el bloque siguiente.
+- En «Elementos» del editor del portal, un número mal escrito en un elemento, como «5e», sigue escrito y marcado al
+  volver a la lista y abrir otra vez el elemento; antes volvía vacío. Mientras tanto, la tarjeta del elemento dice
+  qué valor no es válido.
+- Desde el lienzo del editor ya no se puede dejar una fila de más de 12, que en la página bajaba su última columna a
+  otra línea.
+- En el editor del portal, «Subir» de la primera tarjeta de una lista y «Bajar» de la última se ven desactivados. Los
+  botones desactivados dicen por qué al pasar el ratón, también «Añadir columna», «−» y «+». Con la
+  fila completa, el menú de una columna avisa bajo «Ancho» de que hay que estrechar otra.
+
+#### Bloques
+
+- Con el teclado se ve dónde está el foco en las imágenes de una galería del portal y en los botones de solo icono del
+  editor: llevan el contorno del color principal de toda la aplicación, en lugar del halo claro que apenas se
+  distinguía.
+- En «Carrusel de elementos», el color y el tamaño de las flechas y de los puntos escritos en su «Estilo
+  personalizado» se aplican; antes no cambiaban nada.
+- Mover a otra columna un bloque cuya colocación está escrita en una sola línea en el fichero de la página lo deja en
+  esa columna; antes desaparecía de la página. Cambiar el ancho de una columna cuya rejilla está escrita en una línea
+  ya no da error.
+
+#### Plantillas
+
+- Si una carpeta del portal tiene algo que no se puede abrir, la lista de páginas, el catálogo de plantillas y el
+  historial enseñan lo demás, nombran lo que no pueden mostrar y piden que lo revise quien administra el servidor. El
+  motivo va al log. Antes unas lo callaban y otras lo contaban como página.
+
+#### Otros cambios
+
+- Dividir una columna cuyo ancho solo está escrito para el móvil o la tableta en el fichero de la página
+  reparte ese ancho; antes la partía como si ocupara toda la fila.
 
 ## 1.1.6 · 3 de diciembre de 2026 { #1.1.6 }
 
