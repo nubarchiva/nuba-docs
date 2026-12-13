@@ -71,6 +71,16 @@ class StripKeysTest(unittest.TestCase):
         self.assertEqual("- Una cosa.\n", strip_keys("- Una cosa. ABC-10788 ABC-10795\n"))
         self.assertEqual("- Una cosa.\n- Otra.\n", strip_keys("- Una cosa. ABC-10788\n  ABC-10795\n- Otra.\n"))
 
+    def test_word_like_a_key_before_keys_separated_by_spaces_stays(self):
+        self.assertEqual("- Se convierten a MPEG-4\n", strip_keys("- Se convierten a MPEG-4 ABC-10900\n"))
+        self.assertEqual("- Admiten JPEG-2000\n- Otra.\n", strip_keys("- Admiten JPEG-2000\n  ABC-10900\n- Otra.\n"))
+        self.assertEqual("- Una cosa.\n", strip_keys("- Una cosa. ABC-1, OPS-2\n"))
+
+    def test_technical_name_just_before_the_keys_stays_and_the_keys_go(self):
+        self.assertEqual("- Sale en UTF-8\n", strip_keys("- Sale en UTF-8 ABC-10900\n"))
+        self.assertEqual("- Sale en ISO-8601\n", strip_keys("- Sale en ISO-8601, ABC-1 ABC-2\n"))
+        self.assertEqual("- Con SHA-256\n- Otra.\n", strip_keys("- Con SHA-256\n  ABC-1\n- Otra.\n"))
+
     def test_key_alone_on_its_line_takes_the_line(self):
         self.assertEqual("- Una cosa que\n  sigue.\n- Otra.\n",
                          strip_keys("- Una cosa que\n  sigue.\n  ABC-10639\n- Otra.\n"))
