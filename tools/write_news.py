@@ -116,18 +116,20 @@ PRODUCT_AREAS = Areas(
         "Otros cambios": r"los diálogos|skin|«Buscar opción»|desplegables con buscador|pie de cada página",
     },
     broad=("Descripción",),
-    general=r"Administración|móvil|cabeceras?|aspecto por defecto|pie|diálogos?|tabulador|teclado|foco|"
-            r"lectores? de pantalla|variables de configuración|«Error de aplicación»|página de fallo|"
-            r"acceso denegado")
+    # «Administración» alone is not here: it holds several areas of the guide, and «En Administración, «Añadir
+    # archivo»…» is about the configuration of the description. Only its menu as a whole is.
+    general=r"opciones de cada bloque|bloque del que no puedes abrir|«Descargar ficheros de Log»|móvil|cabeceras?|"
+            r"aspecto por defecto|pie|diálogos?|tabulador|recorre la aplicación|foco|lectores? de pantalla|"
+            r"variables de configuración|«Error de aplicación»|página de fallo|acceso denegado")
 # The portal is one area of the guide: its news go by the parts of the page editor that its pages explain.
 PORTAL_AREAS = Areas(
     words={
-        "Editor de páginas": r"editor|panel|«Publicar»|guardar|lienzo|«Visual»|«Deshacer»|«Vista previa»|"
+        "Editor de páginas": r"editor|panel|«Publicar»|guardar|lienzo|«Deshacer»|«Vista previa»|"
                              r"«Elegir enlace»|dividir una columna",
         "Páginas del portal": r"importa\w*|descarga\w*|administración|«Más acciones» de una página",
         "Bloques": r"bloques?|carrusel(es)?|caja de búsqueda|Fondos y colecciones|cuadrícula|mosaico|galería|"
                    r"texto enriquecido|imágenes ampliadas|ampliar|tira de imágenes|«Imagen con pie»|«Vídeo»|"
-                   r"alturas?|pasar solas|pestaña de elementos",
+                   r"alturas?|pasar solas|pestaña de elementos|colecci(ón|ones)",
         "Imágenes y vídeos": r"«Imágenes y vídeos del portal»|cuotas?|diálogo de imagen|campo de imagen|"
                              r"«Subir carpeta»",
         "Plantillas": r"plantillas?",
@@ -173,7 +175,13 @@ STOP_WORDS = frozenset("a al como con de del e el en la las lo los mi mis o para
 STEM = 6
 LABEL = re.compile(r"«([^«»]+)»")
 FIRST_SENTENCE = re.compile(r"(?<=\.)\s")
-HEADING = re.compile(r"^(#{1,2}) (.+?)(?:\s*\{[^}]*\})?[ \t]*$", re.MULTILINE)
+HEADING = re.compile(r"^(#{1,2}) (.+?)(?:\s*\{\s*#([^\s}]+)[^}]*\})?[ \t]*$", re.MULTILINE)
+
+
+def _anchor(heading):
+    """The anchor MkDocs gives a heading without its own: in lower case, without accents and with hyphens."""
+    plain = "".join(c for c in unicodedata.normalize("NFD", heading.lower()) if unicodedata.category(c) != "Mn")
+    return re.sub(r"[\s-]+", "-", re.sub(r"[^\w\s-]", "", plain)).strip("-")
 
 
 def _stems(text):
@@ -214,7 +222,7 @@ class Guide:
             open_sections = [(at, name) for at, name in open_sections if at < indent]
             if title and not path:
                 open_sections.append((indent, title.strip()))
-            elif path and not path.endswith("index.md"):
+            elif path and os.path.basename(path) != "index.md":
                 for _, name in open_sections:
                     sections.setdefault(name, []).append(((title or "").strip(), path))
         return cls(os.path.join(os.path.dirname(os.path.abspath(mkdocs)), "docs"), sections)
@@ -223,8 +231,8 @@ class Guide:
         if path not in self._pages:
             with open(os.path.join(self.docs, path), encoding="utf-8") as f:
                 found = HEADING.findall(f.read())
-            self._pages[path] = ([text for level, text in found if level == "#"][:1],
-                                 [text for level, text in found if level == "##"])
+            self._pages[path] = ([text for level, text, _ in found if level == "#"][:1],
+                                 [(text, anchor or _anchor(text)) for level, text, anchor in found if level == "##"])
         return self._pages[path]
 
     def title(self, path):
@@ -233,29 +241,38 @@ class Guide:
 
     def page_of(self, item, section):
         """The page of section that explains item, as a path inside docs/, or None if none is clear."""
+        found = self._place_of(item, section)
+        return found[0] if found else None
+
+    def _place_of(self, item, section):
+        """The page of section that explains item and, if a heading of it names the label and not its title, that
+        heading with its anchor; or None."""
         pages = self.sections.get(section, [])
         first = FIRST_SENTENCE.split(" ".join(item.split()).removeprefix("- "), maxsplit=1)[0]
         label = LABEL.search(first)
         if not label:
             return None
         words = _stems(label.group(1))
-        found = {path for nav, path in pages if self._names(words, path, nav)}
-        return found.pop() if len(found) == 1 else None
+        found = {path: place for nav, path in pages for place in [self._names(words, path, nav)] if place}
+        return (*found.popitem(),) if len(found) == 1 else None
 
     def _titles(self, path, nav):
         return self._headings(path)[0] + ([nav] if nav else [])
 
     def _names(self, label, path, nav):
+        """«title» if a title of the page names label, the (heading, anchor) of the heading that names it, or None."""
         if not label:
-            return False
+            return None
         for title in self._titles(path, nav):
             words = _stems(title)
             if label in (words, words[1:]) or label in [_stems(quoted) for quoted in LABEL.findall(title)]:
-                return True
+                return "title"
             if len(label) >= 2 and words[:len(label)] == label:
-                return True
-        return len(label) >= 2 and any(words == label or words[:len(label)] == label
-                                       for words in map(_stems, self._headings(path)[1]))
+                return "title"
+        if len(label) < 2:
+            return None
+        return next(((heading, anchor) for heading, anchor in self._headings(path)[1]
+                     if _stems(heading)[:len(label)] == label), None)
 
     def linker(self, page):
         """The function that gives the link of a line of section from the news page page, or None if page is not in
@@ -265,11 +282,15 @@ class Guide:
             return None
 
         def link(item, section):
-            path = self.page_of(item, section)
-            if not path:
+            found = self._place_of(item, section)
+            if not found:
                 return None
+            path, place = found
             target = os.path.relpath(os.path.join(docs, path), os.path.dirname(page)).replace(os.sep, "/")
-            return f"[{self.title(path)}]({target})"
+            if place == "title":
+                return f"[{self.title(path)}]({target})"
+            heading, anchor = place
+            return f"[{self.title(path)}: {heading[0].lower() + heading[1:]}]({target}#{anchor})"
         return link
 
 
@@ -494,7 +515,11 @@ def main(argv):
         print(f"«{version}» no es una versión como 2.26.18", file=sys.stderr)
         return 2
     try:
-        guide = Guide.load(options["--guide"]) if os.path.exists(options["--guide"]) else None
+        guide = Guide.load(options["--guide"])
+        if not guide.linker(page):
+            print(f"{page} no está en la carpeta docs/ de la guía de {options['--guide']}: la entrada sale sin "
+                  "enlaces. Si es una página de la guía, pásala con --page desde la raíz del repositorio o pasa la "
+                  "guía con --guide.", file=sys.stderr)
         written = write_news(options["--changelog"], version, page, guide)
     except NewsError as e:
         print(f"{e} No se ha escrito nada en {page}.", file=sys.stderr)
@@ -514,13 +539,14 @@ def main(argv):
                   "área, se mueve a mano bajo la suya:")
             for line in unplaced:
                 print(f"  - {line}")
-        link = guide.linker(page) if guide else None
+        link = guide.linker(page)
         unlinked = unlinked_items(changelog, version, areas, link) if areas and link else []
         if unlinked:
-            print(f"Sin enlace a la guía, por no encontrar una página que lo explique claramente ({len(unlinked)}). Si "
-                  "alguna tiene página, se añade a mano «En la guía: [título](página).» al final:")
+            print(f"Sin enlace a la guía, por no encontrar una página que lo explique claramente ({len(unlinked)}), "
+                  "cada una por su primera frase. Si alguna tiene página, se añade a mano «En la guía: "
+                  "[título](página).» al final:")
             for line in unlinked:
-                print(f"  - {line}")
+                print(f"  - {FIRST_SENTENCE.split(line, maxsplit=1)[0]}")
         left_out = institution_items(changelog, version)
         if left_out:
             print(f"Fuera, por hablar de varias instituciones ({len(left_out)}). Si alguna sirve a todas las "

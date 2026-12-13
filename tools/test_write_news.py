@@ -243,8 +243,9 @@ class AreaTest(unittest.TestCase):
                             "solas al usarlas."),
                 ("Bloques", "- En el portal, una «Imagen con pie» con «Nada» al pulsarla ya no es un enlace para el "
                             "teclado."),
-                ("Editor de páginas", "- En «Visual», el sitio de esa colección en la página lleva una marca con lo que "
-                                      "le falta."),
+                ("Bloques", "- En «Visual», el sitio de esa colección en la página lleva una marca con lo que le "
+                            "falta."),
+                ("Bloques", "- En «Visual», pulsar el título o una imagen del carrusel lleva a su opción."),
                 ("Editor de páginas", "- Los botones «Más acciones» de cada sección, fila y columna del lienzo son tres "
                                       "puntos sin recuadro."),
                 ("Editor de páginas", "- El diálogo de quitar algo con contenido dice que se recupera con «Deshacer»."),
@@ -265,6 +266,10 @@ class AreaTest(unittest.TestCase):
             self.assert_area("Otros cambios", line)
         _, unplaced = grouped("### Corregido\n\n- El pie ya no lleva los sellos.\n", PRODUCT_AREAS)
         self.assertEqual([], unplaced)
+
+    def test_administration_alone_is_not_the_whole_application(self):
+        # Its menu holds several areas of the guide: a line that names only one of its screens is left pending.
+        self.assertIsNone(area_of("- En Administración, «Añadir archivo» pide el código del archivo.", PRODUCT_AREAS))
 
     def test_words_of_the_whole_application_count_only_without_an_area(self):
         self.assert_area("Importación y exportación", "- En Administración, «Hojas de cálculo plantilla» avisa antes.")
@@ -688,6 +693,15 @@ class GuidePageTest(GuideTestCase):
         self.assert_page("admin/users/assign-temporary-password.md", "- «Exigir cambio de contraseña», en la ficha "
                          "del usuario: la próxima vez que entre, tendrá que sustituirla.", "Usuarios y auditoría")
 
+    def test_link_by_a_heading_leads_to_it_and_says_it(self):
+        link = self.guide.linker(os.path.join(self.docs, "news", "index.md"))
+        self.assertEqual("[Pedir a un usuario una contraseña nueva: exigir un cambio de contraseña]"
+                         "(../admin/users/assign-temporary-password.md#exigir-un-cambio-de-contrasena)",
+                         link("- «Exigir cambio de contraseña», en la ficha del usuario.", "Usuarios y auditoría"))
+        self.assertEqual("[Cambiar la miniatura de un fichero: poner una imagen propia]"
+                         "(../archivist/digitizations/change-file-thumbnail.md#propia)",
+                         link("- «Poner una imagen propia» ya avisa.", "Digitalizaciones"))
+
     def test_line_without_a_label_has_none(self):
         # «Previsualizar un fichero» is said of the manager, and «ampliar una imagen» of a block and of a gallery.
         self.assert_page(None, "- En el gestor de digitalizaciones, la previsualización de un fichero es una ventana "
@@ -766,6 +780,30 @@ class LinkedEntryTest(GuideTestCase):
         self.assertTrue(write_news(changelog, "2.26.19", page, self.guide))
         with open(page, encoding="utf-8") as f:
             self.assertIn("(../archivist/digitizations/change-file-thumbnail.md).\n", f.read())
+
+    def test_guide_that_is_not_there_exits_with_2(self):
+        changelog = os.path.join(self.tmp.name, "CHANGELOG.md")
+        with open(changelog, "w", encoding="utf-8") as f:
+            f.write(LINKED_CHANGELOG)
+        out = io.StringIO()
+        with redirect_stdout(out), redirect_stderr(out):
+            code = main(["write_news.py", "--changelog", changelog, "--version", "2.26.19", "--page",
+                         os.path.join(self.docs, "news", "index.md"), "--guide", os.path.join(self.tmp.name, "no.yml")])
+        self.assertEqual(2, code, out.getvalue())
+        with open(os.path.join(self.docs, "news", "index.md"), encoding="utf-8") as f:
+            self.assertEqual(PAGE, f.read())
+
+    def test_page_outside_the_guide_is_written_and_says_it_has_no_links(self):
+        changelog, page = os.path.join(self.tmp.name, "CHANGELOG.md"), os.path.join(self.tmp.name, "index.md")
+        for path, text in ((changelog, LINKED_CHANGELOG), (page, PAGE)):
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(text)
+        out = io.StringIO()
+        with redirect_stdout(out), redirect_stderr(out):
+            code = main(["write_news.py", "--changelog", changelog, "--version", "2.26.19", "--page", page,
+                         "--guide", self.mkdocs])
+        self.assertEqual(0, code, out.getvalue())
+        self.assertIn("sin enlaces", out.getvalue())
 
     def test_main_says_which_lines_have_no_link(self):
         changelog = os.path.join(self.tmp.name, "CHANGELOG.md")
