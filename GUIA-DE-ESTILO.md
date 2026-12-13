@@ -105,8 +105,9 @@ tiene una entrada por versión, con lo que cambia para quien usa nubarchiva, y e
 `news/diffusion-portal.md`. El título de cada entrada acaba en su dirección fija, la versión: `{ #2.26.18 }`. El
 changelog de cada instalación remite a ella, así que no se cambia. Dentro de Añadido, Cambiado y Corregido, lo de cada
 versión va agrupado por el área de la guía de la que trata, en su orden, y lo que no es de ninguna, al final, en
-«Otros cambios». Debajo de la introducción, un índice lleva a cada versión. Los dos los escribe
-`tools/write_news.py`; si la herramienta deja una línea en un área que no es la suya, se mueve a mano.
+«Otros cambios». El título de cada área lleva a su portada en la guía, y el de un área sin portada, como las del
+portal, y «Otros cambios» van sin enlace. Debajo de la introducción, un índice lleva a cada versión. Todo ello lo
+escribe `tools/write_news.py`; si la herramienta deja una línea en un área que no es la suya, se mueve a mano.
 
 ## Dónde va cada página
 

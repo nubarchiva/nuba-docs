@@ -7,7 +7,8 @@ import unittest
 from contextlib import redirect_stderr, redirect_stdout
 
 from write_news import (Guide, NewsError, PORTAL_AREAS, PRODUCT_AREAS, area_of, grouped, institution_items, main,
-                        news_entry, strip_keys, unlinked_items, unplaced_items, with_index, write_news)
+                        news_entry, strip_keys, unlinked_areas, unlinked_items, unplaced_items, with_area_links,
+                        with_index, write_news)
 
 CHANGELOG = """# Novedades de nubarchiva
 
@@ -839,6 +840,110 @@ class LinkedEntryTest(GuideTestCase):
         self.assertIn("  - Un DjVu recibe la miniatura de su primera página.", said)
         self.assertIn("  - Una cosa nueva.", said)
         self.assertNotIn("tabulador", said)
+
+
+AREAS_CHANGELOG = """# Novedades de nubarchiva
+
+## 2.26.19 - 2026-12-13
+
+### Añadido
+
+- En el gestor de digitalizaciones, «Cambiar miniatura…» deja usar una imagen propia. ABC-1
+- Una remisión se acepta antes. ABC-2
+- En los diálogos, el tabulador va en orden. ABC-3
+
+### Corregido
+
+- Un usuario bloqueado ya ve el aviso. ABC-4
+"""
+
+PORTAL_AREAS_CHANGELOG = """# Novedades del portal de difusión de nubarchiva
+
+## 1.1.8 - 2026-12-13
+
+### Añadido
+
+- Cada plantilla guarda su página. ABC-1
+"""
+
+
+class AreaHeadingLinkTest(GuideTestCase):
+    """The heading of each area of an entry leads to the front page of that area in the guide, taken from the guide
+    itself, so that every line with an area leads at least to its area."""
+
+    def write_entry(self, changelog_text, version, page):
+        changelog = os.path.join(self.tmp.name, "CHANGELOG.md")
+        with open(changelog, "w", encoding="utf-8") as f:
+            f.write(changelog_text)
+        page = os.path.join(self.docs, "news", page)
+        self.assertTrue(write_news(changelog, version, page, self.guide))
+        with open(page, encoding="utf-8") as f:
+            return f.read()
+
+    def test_front_page_of_an_area_comes_from_the_guide(self):
+        self.assertEqual("archivist/digitizations/index.md", self.guide.front("Digitalizaciones"))
+        self.assertEqual("admin/users/index.md", self.guide.front("Usuarios y auditoría"))
+        self.assertIsNone(self.guide.front("Ingresos"))
+
+    def test_heading_of_an_area_with_a_front_page_leads_to_it(self):
+        page = self.write_entry(AREAS_CHANGELOG, "2.26.19", "index.md")
+        self.assertIn("\n#### [Digitalizaciones](../archivist/digitizations/index.md)\n\n- En el gestor", page)
+        self.assertIn("### Corregido\n\n#### [Usuarios y auditoría](../admin/users/index.md)\n\n- Un usuario", page)
+
+    def test_area_without_a_front_page_and_other_changes_have_no_link(self):
+        page = self.write_entry(AREAS_CHANGELOG, "2.26.19", "index.md")
+        self.assertIn("\n#### Ingresos\n\n- Una remisión", page)
+        self.assertIn("\n#### Otros cambios\n\n- En los diálogos", page)
+
+    def test_links_of_each_line_stay(self):
+        page = self.write_entry(AREAS_CHANGELOG, "2.26.19", "index.md")
+        self.assertIn("  En la guía: [Cambiar la miniatura de un fichero]"
+                      "(../archivist/digitizations/change-file-thumbnail.md).\n", page)
+
+    def test_areas_of_the_portal_without_a_page_of_their_own_have_no_link(self):
+        page = self.write_entry(PORTAL_AREAS_CHANGELOG, "1.1.8", "diffusion-portal.md")
+        self.assertIn("\n#### Plantillas\n\n- Cada plantilla", page)
+
+    def test_entries_already_on_the_page_get_their_area_links_too(self):
+        old = "\n## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n\n### Añadido\n\n#### Digitalizaciones\n\n- Algo.\n"
+        with open(os.path.join(self.docs, "news", "index.md"), "a", encoding="utf-8") as f:
+            f.write(old)
+        page = self.write_entry(AREAS_CHANGELOG, "2.26.19", "index.md")
+        self.assertEqual(2, page.count("#### [Digitalizaciones](../archivist/digitizations/index.md)"), page)
+        self.assertNotIn("#### Digitalizaciones\n", page)
+
+    def test_linking_twice_changes_nothing(self):
+        front = self.guide.front_linker(os.path.join(self.docs, "news", "index.md"))
+        once = with_area_links("#### Digitalizaciones\n\n- Algo.\n", PRODUCT_AREAS, front)
+        self.assertEqual("#### [Digitalizaciones](../archivist/digitizations/index.md)\n\n- Algo.\n", once)
+        self.assertEqual(once, with_area_links(once, PRODUCT_AREAS, front))
+
+    def test_only_headings_of_areas_are_linked(self):
+        front = self.guide.front_linker(os.path.join(self.docs, "news", "index.md"))
+        text = "#### Portal de difusión de otra cosa\n\nDigitalizaciones\n"
+        self.assertEqual(text, with_area_links(text, PRODUCT_AREAS, front))
+
+    def test_page_outside_the_guide_has_no_front_links(self):
+        self.assertIsNone(self.guide.front_linker(os.path.join(self.tmp.name, "index.md")))
+
+    def test_areas_without_a_front_page_are_listed(self):
+        front = self.guide.front_linker(os.path.join(self.docs, "news", "index.md"))
+        entry = news_entry(AREAS_CHANGELOG, "2.26.19", PRODUCT_AREAS)
+        self.assertEqual(["Ingresos"], unlinked_areas(entry, PRODUCT_AREAS, front))
+
+    def test_main_says_which_areas_have_no_link(self):
+        changelog = os.path.join(self.tmp.name, "CHANGELOG.md")
+        with open(changelog, "w", encoding="utf-8") as f:
+            f.write(AREAS_CHANGELOG)
+        out = io.StringIO()
+        with redirect_stdout(out), redirect_stderr(out):
+            code = main(["write_news.py", "--changelog", changelog, "--version", "2.26.19", "--page",
+                         os.path.join(self.docs, "news", "index.md"), "--guide", self.mkdocs])
+        said = out.getvalue()
+        self.assertEqual(0, code, said)
+        self.assertIn("  - Ingresos", said)
+        self.assertNotIn("  - Otros cambios", said)
+        self.assertNotIn("  - Digitalizaciones", said)
 
 
 if __name__ == "__main__":

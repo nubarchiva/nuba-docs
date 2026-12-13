@@ -27,10 +27,16 @@ without a clear page goes without a link, because a wrong link is worse than non
 the news must be inside the guide for its items to get links. The guide is the mkdocs.yml of the repository of the
 tool, or the one of --guide.
 
+The heading of each area, «#### Digitalizaciones», leads to the front page of that area in the guide, the index.md of
+the section of the sidebar with its name, so that every line with an area leads at least to its area. An area without
+a section of its own, such as those of the portal, goes without a link, and the tool lists it; «Otros cambios» has no
+area, and goes without one on purpose. The headings of the entries already on the page are linked too, because only
+their heading changes.
+
 Each item of the changelog ends with the issue keys it comes from; the entry leaves them out. The entries of the page go from the newest version to the oldest, and the new one is placed in
 its turn. The page path is relative to the folder where the tool runs, the root of the repository.
 
-An entry already on the page is not touched, because links may have been added to it by hand: the tool says so and
+Apart from the heading of its areas, an entry already on the page is not touched, because links may have been added to it by hand: the tool says so and
 exits with 0. Nothing is written if the version is not in the changelog or if something that looks like an issue key
 is left after removing the trailing ones: the tool says why and exits with 1. A path that cannot be read or a wrong
 argument exits with 2. It uses the standard library only, so that it runs with any Python 3.11 outside the venv.
@@ -148,6 +154,9 @@ GUIDE = os.path.relpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 INDEX_BEGIN, INDEX_END = "<!-- versions:begin -->", "<!-- versions:end -->"
 INDEX_BLOCK = re.compile(rf"{re.escape(INDEX_BEGIN)}.*?{re.escape(INDEX_END)}\n*", re.DOTALL)
 # An entry with its fixed address, which the index can lead to, and the year of its date.
+# The plain heading of an area inside an entry, «#### Digitalizaciones»; one that is already a link does not match the
+# name of any area.
+AREA_HEADING = re.compile(r"^#### (.+?)[ \t]*$", re.MULTILINE)
 ADDRESSED_ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)\b(?:.*? de (\d{4})\b)?.*\{\s*#\1\s*\}[ \t]*$", re.MULTILINE)
 
 
@@ -206,19 +215,21 @@ class Guide:
     text, such as «ampliar una imagen», is also said of other screens. Better without a link than with a wrong one.
     """
 
-    def __init__(self, docs, sections):
+    def __init__(self, docs, sections, fronts=None):
         self.docs = docs
         self.sections = sections
+        self.fronts = fronts or {}
         self._pages = {}
 
     @classmethod
     def load(cls, mkdocs):
         """Reads the sidebar of mkdocs.yml: each section with the pages under it, at any depth, without the front page
-        of each area, its index.md. The pages are in docs/, next to mkdocs.yml."""
+        of each area, its index.md, which is kept apart as the front page of the section right above it. The pages are
+        in docs/, next to mkdocs.yml."""
         with open(mkdocs, encoding="utf-8") as f:
             text = f.read()
         nav = re.search(r"^nav:[ \t]*\n((?:[ \t]+.*\n|[ \t]*\n)*)", text, re.MULTILINE)
-        sections, open_sections = {}, []
+        sections, fronts, open_sections = {}, {}, []
         for line in (nav.group(1) if nav else "").splitlines():
             entry = re.match(r"^( *)- (?:([^:]+):)?\s*(\S+\.md)?\s*$", line)
             if not entry:
@@ -227,10 +238,17 @@ class Guide:
             open_sections = [(at, name) for at, name in open_sections if at < indent]
             if title and not path:
                 open_sections.append((indent, title.strip()))
-            elif path and os.path.basename(path) != "index.md":
+            elif path and os.path.basename(path) == "index.md":
+                if open_sections:
+                    fronts.setdefault(open_sections[-1][1], path)
+            elif path:
                 for _, name in open_sections:
                     sections.setdefault(name, []).append(((title or "").strip(), path))
-        return cls(os.path.join(os.path.dirname(os.path.abspath(mkdocs)), "docs"), sections)
+        return cls(os.path.join(os.path.dirname(os.path.abspath(mkdocs)), "docs"), sections, fronts)
+
+    def front(self, section):
+        """The front page of section, its index.md as a path inside docs/, or None if it has none."""
+        return self.fronts.get(section)
 
     def _headings(self, path):
         if path not in self._pages:
@@ -279,11 +297,27 @@ class Guide:
         return next(((heading, anchor) for heading, anchor in self._headings(path)[1]
                      if _stems(heading)[:len(label)] == label), None)
 
+    def _target(self, page):
+        """The function that gives the address of a page of the guide from the news page page, or None if page is not
+        in the guide, whose links would not lead anywhere."""
+        docs, page = os.path.realpath(self.docs), os.path.realpath(page)
+        if os.path.commonpath([docs, page]) != docs:
+            return None
+        return lambda path: os.path.relpath(os.path.join(docs, path), os.path.dirname(page)).replace(os.sep, "/")
+
+    def front_linker(self, page):
+        """The function that gives the address of the front page of an area from the news page page, or None for an
+        area without one; None instead of the function if page is not in the guide."""
+        target = self._target(page)
+        if not target:
+            return None
+        return lambda area: target(self.front(area)) if self.front(area) else None
+
     def linker(self, page):
         """The function that gives the link of a line of section from the news page page, or None if page is not in
         the guide, whose links would not lead anywhere."""
-        docs, page = os.path.realpath(self.docs), os.path.realpath(page)
-        if os.path.commonpath([docs, page]) != docs:
+        to = self._target(page)
+        if not to:
             return None
 
         def link(item, section):
@@ -291,7 +325,7 @@ class Guide:
             if not found:
                 return None
             path, place = found
-            target = os.path.relpath(os.path.join(docs, path), os.path.dirname(page)).replace(os.sep, "/")
+            target = to(path)
             if place == "title":
                 return f"[{self.title(path)}]({target})"
             heading, anchor = place
@@ -329,6 +363,30 @@ def grouped(subsection, areas, link=None):
             unplaced.append(" ".join(text[2:].split()))
     parts = [f"#### {name}\n\n" + "".join(items) for name, items in groups.items() if items]
     return subsection[:first.start()] + "\n".join(parts).rstrip("\n") + end, unplaced
+
+
+def _area_headings(text, areas):
+    """The plain headings of areas in text, «#### Digitalizaciones», without «Otros cambios», which has no area."""
+    return [m for m in AREA_HEADING.finditer(text) if m.group(1) in areas.words and m.group(1) != UNPLACED]
+
+
+def with_area_links(text, areas, front):
+    """Returns text with the plain heading of each area that has a front page as a link to it, «#### [Digitalizaciones]
+    (../archivist/digitizations/index.md)»; front is the function of Guide.front_linker. The headings already linked,
+    those of an area without a front page and «Otros cambios» stay as they are."""
+    def link(match):
+        target = front(match.group(1))
+        return f"#### [{match.group(1)}]({target})" if target else match.group(0)
+    for match in reversed(_area_headings(text, areas)):
+        text = text[:match.start()] + link(match) + text[match.end():]
+    return text
+
+
+def unlinked_areas(text, areas, front):
+    """The areas of text whose heading goes without a link because the guide has no front page for them, in order and
+    once each, so that whoever publishes the version knows; «Otros cambios» is not listed."""
+    names = [m.group(1) for m in _area_headings(text, areas) if not front(m.group(1))]
+    return list(dict.fromkeys(names))
 
 
 def _is_key(text):
@@ -492,8 +550,9 @@ def areas_of(page):
 
 def write_news(changelog_path, version, page_path, guide=None):
     """Writes the entry of version into the news page in its turn, and its index of versions again, with the links of
-    its items to the pages of guide if the page is in it. Returns False if the page already has the entry: then
-    nothing is touched, and main says if the index lacks it.
+    its items to the pages of guide if the page is in it, and the heading of each area of every entry to its front
+    page. Returns False if the page already has the entry: then nothing is touched, and main says if the index lacks
+    it.
 
     Raises NewsError if the entry cannot be written, and OSError if a file cannot be read or written.
     """
@@ -505,7 +564,8 @@ def write_news(changelog_path, version, page_path, guide=None):
     with open(changelog_path, encoding="utf-8") as f:
         changelog = f.read()
     _check_page_of(changelog, page, version)
-    entry = news_entry(changelog, version, areas_of(page), guide.linker(page_path) if guide else None)
+    areas = areas_of(page)
+    entry = news_entry(changelog, version, areas, guide.linker(page_path) if guide else None)
     older = next((m for m in entries if _number(m.group(1)) < _number(version)), None)
     if older:
         page = page[:older.start()] + entry + "\n" + page[older.start():]
@@ -513,8 +573,13 @@ def write_news(changelog_path, version, page_path, guide=None):
         page = page.rstrip("\n") + "\n\n" + entry
     # An entry with nothing to publish adds only its title, which whoever publishes the version takes out.
     nothing = not entry.split("\n", 1)[1].strip()
+    if not nothing:
+        page = with_index(page)
+        front = guide.front_linker(page_path) if guide and areas else None
+        if front:
+            page = with_area_links(page, areas, front)
     with open(page_path, "w", encoding="utf-8") as f:
-        f.write(page if nothing else with_index(page))
+        f.write(page)
     return True
 
 
@@ -573,6 +638,13 @@ def main(argv):
                   "[título](página).» al final:")
             for line in unlinked:
                 print(f"  - {FIRST_SENTENCE.split(line, maxsplit=1)[0]}")
+        front = guide.front_linker(page)
+        no_front = unlinked_areas(news_entry(changelog, version, areas), areas, front) if areas and front else []
+        if no_front:
+            print(f"Títulos de área sin enlace, por no tener portada en la guía ({len(no_front)}). Si alguna la "
+                  "tiene, se enlaza a mano «#### [Área](página)»:")
+            for name in no_front:
+                print(f"  - {name}")
         left_out = institution_items(changelog, version)
         if left_out:
             print(f"Fuera, por hablar de varias instituciones ({len(left_out)}). Si alguna sirve a todas las "
