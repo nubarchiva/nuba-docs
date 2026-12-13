@@ -270,6 +270,9 @@ class AreaTest(unittest.TestCase):
     def test_administration_alone_is_not_the_whole_application(self):
         # Its menu holds several areas of the guide: a line that names only one of its screens is left pending.
         self.assertIsNone(area_of("- En Administración, «Añadir archivo» pide el código del archivo.", PRODUCT_AREAS))
+        # Nor is the focus: whatever has it is of one area.
+        self.assertIsNone(area_of("- Las acciones de cada nodo del árbol de entidades se ven también con el foco.",
+                                  PRODUCT_AREAS))
 
     def test_words_of_the_whole_application_count_only_without_an_area(self):
         self.assert_area("Importación y exportación", "- En Administración, «Hojas de cálculo plantilla» avisa antes.")

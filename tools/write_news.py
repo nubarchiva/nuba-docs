@@ -24,7 +24,8 @@ publish, which gets only its title for whoever calls to take it out.
 An item of an area ends with a link to the page of the guide that explains what changes, «En la guía: [title](page).»,
 when the titles of the pages of that area in the sidebar of the guide (Guide, from mkdocs.yml) name it clearly; an item
 without a clear page goes without a link, because a wrong link is worse than none, and the tool lists it. The page of
-the news must be inside the guide for its items to get links.
+the news must be inside the guide for its items to get links. The guide is the mkdocs.yml of the repository of the
+tool, or the one of --guide.
 
 Each item of the changelog ends with the issue keys it comes from; the entry leaves them out. The entries of the page go from the newest version to the oldest, and the new one is placed in
 its turn. The page path is relative to the folder where the tool runs, the root of the repository.
@@ -119,7 +120,7 @@ PRODUCT_AREAS = Areas(
     # «Administración» alone is not here: it holds several areas of the guide, and «En Administración, «Añadir
     # archivo»…» is about the configuration of the description. Only its menu as a whole is.
     general=r"opciones de cada bloque|bloque del que no puedes abrir|«Descargar ficheros de Log»|móvil|cabeceras?|"
-            r"aspecto por defecto|pie|diálogos?|tabulador|recorre la aplicación|foco|lectores? de pantalla|"
+            r"aspecto por defecto|pie|diálogos?|tabulador|recorre la aplicación|lectores? de pantalla|"
             r"variables de configuración|«Error de aplicación»|página de fallo|acceso denegado")
 # The portal is one area of the guide: its news go by the parts of the page editor that its pages explain.
 PORTAL_AREAS = Areas(
@@ -139,6 +140,8 @@ PORTAL_AREAS = Areas(
 # The areas of each news page, by its title. A page of another module has none.
 AREAS_OF_PAGE = {"Novedades": PRODUCT_AREAS, "Novedades del portal de difusión": PORTAL_AREAS}
 UNPLACED = "Otros cambios"
+# The guide of the repository the tool is in, wherever it runs from.
+GUIDE = os.path.relpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "mkdocs.yml"))
 # The index of versions under the introduction of a news page, between these two marks, which do not show.
 INDEX_BEGIN, INDEX_END = "<!-- versions:begin -->", "<!-- versions:end -->"
 INDEX_BLOCK = re.compile(rf"{re.escape(INDEX_BEGIN)}.*?{re.escape(INDEX_END)}\n*", re.DOTALL)
@@ -497,7 +500,7 @@ def write_news(changelog_path, version, page_path, guide=None):
 
 def main(argv):
     args = argv[1:]
-    options = {"--changelog": None, "--version": None, "--page": "docs/news/index.md", "--guide": "mkdocs.yml"}
+    options = {"--changelog": None, "--version": None, "--page": "docs/news/index.md", "--guide": GUIDE}
     usage = __doc__.strip().splitlines()[2].strip()
     for name in options:
         if name in args:
@@ -513,6 +516,9 @@ def main(argv):
     version, page = options["--version"], options["--page"]
     if not VERSION.match(version):
         print(f"«{version}» no es una versión como 2.26.18", file=sys.stderr)
+        return 2
+    if not os.path.isfile(options["--guide"]):
+        print(f"No está la guía en «{options['--guide']}»: pasa su mkdocs.yml con --guide.", file=sys.stderr)
         return 2
     try:
         guide = Guide.load(options["--guide"])
