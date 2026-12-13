@@ -1,0 +1,16 @@
+/* Versión en preparación: una franja de aviso sobre la cabecera la distingue del sitio publicado */
+:root {
+  --preview-warning-color: #ffb300;
+  --preview-header-color: #1f2933;
+}
+
+.md-header {
+  border-top: 0.3rem solid transparent;
+  border-image: repeating-linear-gradient(-45deg, var(--preview-warning-color) 0 0.6rem,
+    var(--preview-header-color) 0.6rem 1.2rem) 1;
+}
+
+.md-header,
+.md-tabs {
+  background-color: var(--preview-header-color);
+}

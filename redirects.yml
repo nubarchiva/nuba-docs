@@ -1,0 +1,62 @@
+# Adónde lleva cada dirección que ya no tiene página. La construcción escribe una página de salto por cada una
+# (tools/write_redirects.py). Una página que se mueve, se funde o se retira deja aquí su línea: nunca se borra una.
+# Cada línea es «página antigua: página nueva», con las rutas de los ficheros dentro de docs/.
+
+# Movidas al ordenar el sitio por lector
+user-guide/assign-temporary-password.md: admin/users/assign-temporary-password.md
+user-guide/change-file-thumbnail.md: archivist/digitizations/change-file-thumbnail.md
+user-guide/change-my-password.md: archivist/profile/change-my-password.md
+user-guide/create-user.md: admin/users/create-user.md
+user-guide/deactivate-user.md: admin/users/deactivate-user.md
+user-guide/delete-user.md: admin/users/deactivate-user.md
+user-guide/diffusion-portal/block-options.md: admin/diffusion-portal/block-options.md
+user-guide/diffusion-portal/carousel.md: admin/diffusion-portal/carousel.md
+user-guide/diffusion-portal/catalog-content.md: admin/diffusion-portal/catalog-content.md
+user-guide/diffusion-portal/choose-images.md: admin/diffusion-portal/choose-images.md
+user-guide/diffusion-portal/download-pages.md: admin/diffusion-portal/download-pages.md
+user-guide/diffusion-portal/image-zoom.md: admin/diffusion-portal/image-zoom.md
+user-guide/diffusion-portal/import-page.md: admin/diffusion-portal/import-page.md
+user-guide/diffusion-portal/index.md: admin/diffusion-portal/index.md
+user-guide/diffusion-portal/maintain-templates.md: admin/diffusion-portal/maintain-templates.md
+user-guide/diffusion-portal/page-structure.md: admin/diffusion-portal/page-structure.md
+user-guide/diffusion-portal/publish.md: admin/diffusion-portal/publish.md
+user-guide/diffusion-portal/save-changes.md: admin/diffusion-portal/save-changes.md
+user-guide/diffusion-portal/search-box.md: admin/diffusion-portal/search-box.md
+user-guide/diffusion-portal/select-block.md: admin/diffusion-portal/select-block.md
+user-guide/diffusion-portal/templates.md: admin/diffusion-portal/templates.md
+user-guide/diffusion-portal/video.md: admin/diffusion-portal/video.md
+user-guide/find-unused-accounts.md: admin/users/find-unused-accounts.md
+user-guide/find-user.md: admin/users/find-user.md
+user-guide/give-user-access.md: admin/users/give-user-access.md
+user-guide/metrics/change-policy.md: operate/metrics/change-policy.md
+user-guide/metrics/download-csv.md: operate/metrics/download-csv.md
+user-guide/metrics/find-measure.md: operate/metrics/find-measure.md
+user-guide/metrics/index.md: operate/metrics/index.md
+user-guide/metrics/node-status.md: operate/metrics/node-status.md
+user-guide/metrics/read-chart.md: operate/metrics/read-history.md
+user-guide/metrics/read-gap.md: operate/metrics/read-gap.md
+user-guide/metrics/read-history.md: operate/metrics/read-history.md
+user-guide/metrics/read-policy.md: operate/metrics/read-policy.md
+user-guide/metrics/stop-measurement.md: operate/metrics/stop-measurement.md
+user-guide/other-roles.md: admin/users/other-roles.md
+user-guide/prepare-video-and-audio-for-opac.md: archivist/opac/prepare-video-and-audio-for-opac.md
+user-guide/publish-in-opac.md: archivist/opac/publish-in-opac.md
+user-guide/regenerate-file-thumbnail.md: archivist/digitizations/regenerate-file-thumbnail.md
+user-guide/regenerate-thumbnails-from-manager.md: archivist/digitizations/regenerate-thumbnails-from-manager.md
+user-guide/regenerate-thumbnails.md: archivist/digitizations/regenerate-thumbnails.md
+user-guide/require-password-change.md: admin/users/assign-temporary-password.md
+user-guide/stop-thumbnail-regeneration.md: archivist/digitizations/stop-thumbnail-regeneration.md
+user-guide/thumbnail-regeneration-report.md: archivist/digitizations/thumbnail-regeneration-report.md
+user-guide/unlock-account.md: admin/users/unlock-account.md
+
+# Retiradas o fundidas: llevan a la portada que las recoge
+user-guide/regenerate-thumbnails-from-administration.md: archivist/digitizations/regenerate-thumbnails-from-manager.md
+user-guide/unreadable-folder-entries.md: archivist/digitizations/index.md
+user-guide/find-admin-option.md: admin/index.md
+user-guide/find-institution.md: admin/users/index.md
+user-guide/give-institution-access.md: admin/users/index.md
+
+# Fundidas con otra página para que ninguna pase de los topes de la guía de estilo
+admin/users/delete-user.md: admin/users/deactivate-user.md
+admin/users/require-password-change.md: admin/users/assign-temporary-password.md
+operate/metrics/read-chart.md: operate/metrics/read-history.md
