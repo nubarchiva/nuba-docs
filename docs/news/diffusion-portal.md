@@ -26,8 +26,12 @@ Ir a una versión:
 
 - En el lienzo del editor del portal, el menú de una columna ofrece «Juntar con la columna de la izquierda» y «…de la
   derecha»: queda una columna con el ancho y los bloques de las dos.
+- El menú de una fila del lienzo tiene el campo «Columnas», de 1 a 6, que reparte el ancho de la fila por igual. Al
+  bajar el número, los bloques de las columnas que sobran pasan a la última que queda.
 - En el lienzo del editor del portal, lo que queda libre en una fila que no llega a 12 se ve como una columna más,
   «Libre: N de 12», con «Añadir columna», que crea ahí una columna vacía de ese ancho.
+- Una fila que pasa de 12, escrita a mano en «Editar YAML», sale marcada en el lienzo con un aviso y «Repartir el ancho
+  por igual», que reparte los 12 entre sus columnas.
 - Tras quitar algo con contenido en el editor del portal, un aviso con «Deshacer», que se queda hasta que lo pulsas o
   lo cierras, lo devuelve tal como estaba. Solo deshace lo último que has quitado y, si la página ha cambiado entre
   medias, no deshace nada y lo dice.
@@ -45,8 +49,7 @@ Ir a una versión:
 - En la «Caja de búsqueda», el «Valor» de cada filtro se pide según «Buscar por». Las opciones fijas se eligen en
   cajas; los archivos y los niveles de descripción, en una lista, y un lugar, una persona o un nivel del cuadro se
   buscan en el catálogo. Una fecha que no existe se marca. Lo guardado no cambia.
-- El menú de una fila del lienzo tiene el campo «Columnas», de 1 a 6, que reparte el ancho de la fila por igual. Al
-  bajar el número, los bloques de las columnas que sobran pasan a la última que queda.
+  En la guía: [Configurar la caja de búsqueda](../admin/diffusion-portal/search-box.md).
 
 #### Imágenes y vídeos
 
@@ -61,11 +64,6 @@ Ir a una versión:
 - En «Imágenes y vídeos del portal» y «Imágenes y vídeos de las plantillas», «Cambiar miniatura…» sustituye a
   «Regenerar miniatura» en el «⋮» de un fichero y deja generarla de nuevo o usar una imagen propia, que se reduce si es
   mayor que las demás miniaturas y avisa de lo que no encaja con ellas. Ninguna regeneración la cambia.
-
-#### Otros cambios
-
-- Una fila que pasa de 12, escrita a mano en «Editar YAML», sale marcada en el lienzo con un aviso y «Repartir el ancho
-  por igual», que reparte los 12 entre sus columnas.
 
 ### Cambiado
 
@@ -94,11 +92,13 @@ Ir a una versión:
 - En el editor del portal, el «Vídeo» de YouTube se pone pegando su dirección, sin copiar códigos. Un vídeo que empieza
   solo va siempre sin sonido, porque los navegadores no dejan que suene solo. Lo que falta se marca sin impedir
   guardar. Las páginas guardadas se ven igual.
+  En la guía: [Poner un vídeo](../admin/diffusion-portal/video.md).
 - En el editor del portal, una dirección que no es de YouTube o de Vimeo lo dice junto al campo: «Esta dirección no es
   de YouTube.»
 - En el editor del portal, la «Caja de búsqueda» agrupa sus opciones por lo que ve el visitante: «Textos», «Fondo»,
   «Filtros», «Búsqueda avanzada», «Colocación», «Al buscar» y «Otros ajustes». Cada opción sale solo cuando sirve: el
   subtítulo, con título; la página de búsqueda avanzada, con «Ir a otra página»; las alineaciones, cuando se aplican.
+  En la guía: [Configurar la caja de búsqueda](../admin/diffusion-portal/search-box.md).
 - Un filtro sin texto o con «Buscar por» y sin «Valor», e «Ir a otra página» sin página, se marcan con lo que pasa y
   dejan guardar. En «Visual», el título, el subtítulo, el campo, los filtros y el enlace llevan a su opción.
 - En el editor del portal, cambiar una opción que enseña u oculta otras ya no pliega los grupos abiertos ni mueve el
@@ -145,6 +145,9 @@ Ir a una versión:
   forma, sin rehacer el bloque. Altura, tamaño y tiempo se eligen por su nombre.
 - Una página con uno de esos tres bloques pasa a «Carrusel de imágenes», con su forma, al instalar la versión. Un
   carrusel de cabecera o una tira se ven igual.
+  En la guía: [Montar un carrusel de imágenes](../admin/diffusion-portal/carousel.md).
+- Una altura o un tiempo escritos a mano se conservan como «Personalizada», sin redondear. La altura vale también en
+  vmin, vmax o dvh, o calculada con calc(), min(), max() o clamp(), en las dos formas que la usan.
 - El carrusel de varias imágenes del mismo tamaño ya no lleva puntos ni efectos, y «Tamaño de las imágenes» decide
   cuántas se ven en cada ancho. Puede ocultar el título de cada imagen, y la que no tiene fichero se queda en su sitio.
 - En ese carrusel, cada imagen es apaisada, con la proporción de la galería en cuadrícula, y lleva debajo su título y
@@ -152,6 +155,8 @@ Ir a una versión:
   imágenes más pequeñas es más bajo, y sus flechas van a media altura de la imagen.
 - Con el tabulador, la imagen del carrusel que tiene el foco se ve marcada, y el foco no se queda en una imagen que ya
   no se ve.
+- Las tres formas se detienen con el ratón encima o con el foco dentro, dejan de pasar solas al usarlas, se manejan
+  con el teclado y cargan cada imagen al llegar a ella. Por eso dejan de pedirse esas opciones y «Accesibilidad».
 - En «Visual», pulsar el título o una imagen del carrusel lleva a su opción. Los puntos se pulsan en una zona mayor,
   sin cambiar cómo se ven y sin pisar la del vecino. Con una imagen a todo el ancho, «Estilo personalizado» ofrece sus
   ajustes por su nombre, menos la altura, que se elige en «Altura».
@@ -163,14 +168,22 @@ Ir a una versión:
   ningún título de un texto queda menor que el del nivel siguiente.
 - En el portal, un enlace de un «Texto enriquecido» a una página del portal o a una ficha del catálogo, guardado como
   referencia, lleva a su dirección; antes salía vacío.
+- En el portal, una «Imagen con pie» con «Nada» al pulsarla ya no es un enlace para el teclado ni para un lector de
+  pantalla, y sin imagen no enseña una imagen rota. Un «Vídeo» de una lista de YouTube con «Una imagen que abre
+  YouTube» enseña el reproductor de la lista en lugar de una imagen rota.
+- En el portal, una «Imagen con pie» con «Ir a una página» y sin página ya no es un enlace que lleva al principio de la
+  página.
 - En la «Caja de búsqueda», «Tipos de contenido» y «Opciones de filtro» pasan a ser una sola lista, «Filtros».
   «Cómo elige el visitante» dice dónde salen: junto al campo, en botones o en una lista debajo. «Buscar por» va en
   grupos, con las técnicas al final. Con «Sin filtros», los filtros se conservan.
+  En la guía: [Configurar la caja de búsqueda](../admin/diffusion-portal/search-box.md).
 - En la «Caja de búsqueda» desaparecen «Nombre corto de la opción», «Mostrar los tipos de contenido» y «Mostrar la
   imagen de fondo»; la imagen se quita con «Quitar».
+  En la guía: [Configurar la caja de búsqueda](../admin/diffusion-portal/search-box.md).
 - La «Caja de búsqueda» tiene «Altura»: Baja, Media o Alta. Una altura escrita a mano en «Estilo personalizado» pasa
   a «Personalizada» y se conserva; elegir otra la quita. «Al pulsar el enlace» ofrece «No hay enlace». Sus listas no
   ofrecen «Sin elegir».
+  En la guía: [Configurar la caja de búsqueda](../admin/diffusion-portal/search-box.md).
 - Las páginas guardadas no cambian y se ven igual. Al editar una caja de búsqueda guardada antes, se guarda con la
   forma nueva.
 - En «Fondos y colecciones», cada colección elige en «Al pulsar la portada» si abre una página, su galería o nada.
@@ -188,6 +201,9 @@ Ir a una versión:
 - En «Fondos y colecciones», si a una colección le falta la portada, el enlace o la galería, el editor dice qué pasa
   sin ello junto al campo, en su tarjeta y en la lista de «Publicar». Por ejemplo: «Sin este dato, la colección no se ve en
   la página.»
+- En «Visual», el sitio de esa colección en la página lleva una marca con lo que le falta, y pulsarla lleva al campo.
+  Una colección sin portada se ve como un hueco con borde discontinuo donde iría. Los visitantes no ven nada nuevo, y
+  las páginas guardadas no cambian.
 
 #### Plantillas
 
@@ -197,21 +213,6 @@ Ir a una versión:
   nombre de la miniatura de un fichero que ya está, como `clip.mp4.thumbnail.jpg` junto a un vídeo sin miniatura, se
   reduce si es mayor que las demás miniaturas, y un aviso lo dice.
 
-#### Otros cambios
-
-- Una altura o un tiempo escritos a mano se conservan como «Personalizada», sin redondear. La altura vale también en
-  vmin, vmax o dvh, o calculada con calc(), min(), max() o clamp(), en las dos formas que la usan.
-- Las tres formas se detienen con el ratón encima o con el foco dentro, dejan de pasar solas al usarlas, se manejan
-  con el teclado y cargan cada imagen al llegar a ella. Por eso dejan de pedirse esas opciones y «Accesibilidad».
-- En el portal, una «Imagen con pie» con «Nada» al pulsarla ya no es un enlace para el teclado ni para un lector de
-  pantalla, y sin imagen no enseña una imagen rota. Un «Vídeo» de una lista de YouTube con «Una imagen que abre
-  YouTube» enseña el reproductor de la lista en lugar de una imagen rota.
-- En el portal, una «Imagen con pie» con «Ir a una página» y sin página ya no es un enlace que lleva al principio de la
-  página.
-- En «Visual», el sitio de esa colección en la página lleva una marca con lo que le falta, y pulsarla lleva al campo.
-  Una colección sin portada se ve como un hueco con borde discontinuo donde iría. Los visitantes no ven nada nuevo, y
-  las páginas guardadas no cambian.
-
 ### Cambiado
 
 #### Editor de páginas
@@ -219,6 +220,10 @@ Ir a una versión:
 - En el lienzo del editor del portal, cada sección, fila y columna tiene su menú «Más acciones», que se ve entero
   aunque la columna sea estrecha o el panel de propiedades esté abierto. La cabecera de cada columna enseña su ancho,
   que se cambia desde su menú. Tras una acción, el foco vuelve al botón del menú.
+- En una pantalla táctil, los botones «Más acciones» del lienzo y las acciones de cada bloque se ven sin pasar el
+  ratón.
+- Los botones «Más acciones» de cada sección, fila y columna del lienzo son tres puntos sin recuadro, que caben en su
+  cabecera; el fondo sale al pasar el ratón o al enfocarlo.
 - En el lienzo del editor del portal, el botón «Más acciones» de la página y las acciones de cada bloque (subir, bajar,
   duplicar y quitar) se ven como los tres puntos: solo el icono, con el fondo al pasar el ratón o al enfocarlo. Quitar
   sale en rojo.
@@ -227,6 +232,8 @@ Ir a una versión:
 - En el historial de versiones del editor del portal, lo que quitas aparece como «Quitaste…» en lugar de «Eliminaste…», y
   el separador dice que al descartar la edición sin publicar «se borra». En la tabla de entradas de un bloque, el botón de
   quitar una fila dice «Quitar».
+- El diálogo de quitar algo con contenido dice que se recupera con «Deshacer» y, si la página está publicada, también
+  descartando los cambios sin publicar. Ya no remite al historial.
 
 #### Páginas del portal
 
@@ -235,8 +242,6 @@ Ir a una versión:
 
 #### Bloques
 
-- En una pantalla táctil, los botones «Más acciones» del lienzo y las acciones de cada bloque se ven sin pasar el
-  ratón.
 - En «Añadir bloque», las miniaturas de la caja de búsqueda, el carrusel de cabecera, la imagen con pie, la galería
   ajustada y el texto enseñan el bloque con textos de ejemplo que no nombran a ninguna institución y fotografías de
   dominio público, y se ven enteras, con su título.
@@ -246,13 +251,6 @@ Ir a una versión:
 - Actualizar una plantilla de página desde su página pide confirmación y avisa de que no se puede deshacer: en
   «Actualizar desde la página» de «Plantillas de página», en «Actualizar la plantilla «…»» de «Más acciones» del
   editor y al guardar «Editar» con una página elegida en «Contenido». «Cancelar» no cambia nada.
-
-#### Otros cambios
-
-- Los botones «Más acciones» de cada sección, fila y columna del lienzo son tres puntos sin recuadro, que caben en su
-  cabecera; el fondo sale al pasar el ratón o al enfocarlo.
-- El diálogo de quitar algo con contenido dice que se recupera con «Deshacer» y, si la página está publicada, también
-  descartando los cambios sin publicar. Ya no remite al historial.
 
 ### Corregido
 
@@ -264,6 +262,8 @@ Ir a una versión:
 - En «Elementos» del editor del portal, un número mal escrito en un elemento, como «5e», sigue escrito y marcado al
   volver a la lista y abrir otra vez el elemento; antes volvía vacío. Mientras tanto, la tarjeta del elemento dice
   qué valor no es válido.
+- Dividir una columna cuyo ancho solo está escrito para el móvil o la tableta en el fichero de la página
+  reparte ese ancho; antes la partía como si ocupara toda la fila.
 - Desde el lienzo del editor ya no se puede dejar una fila de más de 12, que en la página bajaba su última columna a
   otra línea.
 - En el editor del portal, «Subir» de la primera tarjeta de una lista y «Bajar» de la última se ven desactivados. Los
@@ -286,11 +286,6 @@ Ir a una versión:
 - Si una carpeta del portal tiene algo que no se puede abrir, la lista de páginas, el catálogo de plantillas y el
   historial enseñan lo demás, nombran lo que no pueden mostrar y piden que lo revise quien administra el servidor. El
   motivo va al log. Antes unas lo callaban y otras lo contaban como página.
-
-#### Otros cambios
-
-- Dividir una columna cuyo ancho solo está escrito para el móvil o la tableta en el fichero de la página
-  reparte ese ancho; antes la partía como si ocupara toda la fila.
 
 ## 1.1.6 · 3 de diciembre de 2026 { #1.1.6 }
 
