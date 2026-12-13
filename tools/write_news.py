@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Writes into a news page the entry of a version, from the changelog of the product or of a module.
 
-    python3 tools/write_news.py --changelog <CHANGELOG.md> --version <x.y.z> [--page docs/news/index.md]
+    python3 tools/write_news.py --changelog <CHANGELOG.md> --version <x.y.z> [--page <page>] [--guide <mkdocs.yml>]
 
 The news of the product are docs/news/index.md, and those of a module, such as the diffusion portal, a page of its own
 in docs/news/, written from the changelog of the module with the same rules. The changelog follows Keep a Changelog in
@@ -14,11 +14,17 @@ the page is public.
 
 Inside each subsection, the items go under a «####» heading with the area of the guide they are about, such as
 «Digitalizaciones», in the order of the guide, so that whoever reads finds what touches their work together. The area
-of an item comes from the words that name its screen or its task (PRODUCT_AREAS, PORTAL_AREAS); an item without one
-goes last, under «Otros cambios», and the tool lists it, so that whoever publishes the version moves it by hand if it
-has an area. A page of another module, with no areas of its own, gets its items as they come. Under the introduction,
-the page keeps an index with each version, by year, that leads to its entry: the tool writes it again with each entry
-it writes, except with one that has nothing to publish, which gets only its title for whoever calls to take it out.
+of an item comes from the words that name its screen or its task (PRODUCT_AREAS, PORTAL_AREAS); an item about the whole
+application goes last, under «Otros cambios», on purpose, and one without an area goes there too, and the tool lists
+it, so that whoever publishes the version moves it by hand if it has an area. A page of another module, with no areas
+of its own, gets its items as they come. Under the introduction, the page keeps an index with each version, by year,
+that leads to its entry: the tool writes it again with each entry it writes, except with one that has nothing to
+publish, which gets only its title for whoever calls to take it out.
+
+An item of an area ends with a link to the page of the guide that explains what changes, «En la guía: [title](page).»,
+when the titles of the pages of that area in the sidebar of the guide (Guide, from mkdocs.yml) name it clearly; an item
+without a clear page goes without a link, because a wrong link is worse than none, and the tool lists it. The page of
+the news must be inside the guide for its items to get links.
 
 Each item of the changelog ends with the issue keys it comes from; the entry leaves them out. The entries of the page go from the newest version to the oldest, and the new one is placed in
 its turn. The page path is relative to the folder where the tool runs, the root of the repository.
@@ -28,8 +34,10 @@ exits with 0. Nothing is written if the version is not in the changelog or if so
 is left after removing the trailing ones: the tool says why and exits with 1. A path that cannot be read or a wrong
 argument exits with 2. It uses the standard library only, so that it runs with any Python 3.11 outside the venv.
 """
+import os
 import re
 import sys
+import unicodedata
 from collections import namedtuple
 
 MONTHS = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
@@ -73,13 +81,17 @@ TRAILING_KEYS = re.compile(rf"{SEPARATOR}{KEY}(?:,{SEPARATOR}{KEY})*[ \t]*(?=\n(
 # changelog starts by where the change is seen: «Al importar una hoja, las digitalizaciones…» is about importing. The
 # broad areas, whose words also appear in lines about other areas, count only if no other area is named: «Al terminar
 # «Crear descripciones» en una remisión» is about submissions.
-Areas = namedtuple("Areas", "words broad")
+# The words of «general» name what is about the whole application, such as the header, the footer or the dialogs: an
+# item with them goes under «Otros cambios» on purpose, and is not listed as pending, but only if no area is named, so
+# that «En Administración, «Hojas de cálculo plantilla»…» is about importing. «section» is the section of the sidebar
+# of the guide whose pages explain the items, if it is not the area itself.
+Areas = namedtuple("Areas", "words broad general section", defaults=("", None))
 
 PRODUCT_AREAS = Areas(
     words={
-        "Consultar el catálogo": r"visitantes?|catálogo público",
-        "Búsqueda": r"lista de resultados|búsquedas? experta",
-        "Descripción": r"descripci(ón|ones)|puntos? de acceso",
+        "Consultar el catálogo": r"visitantes?|catálogo público|facetas?|búsquedas? avanzadas?",
+        "Búsqueda": r"lista de resultados|búsquedas? experta|búsquedas? mal formadas?",
+        "Descripción": r"descripci(ón|ones)|puntos? de acceso|campos? repetidos?",
         "Autoridades": r"autoridad(es)?",
         "Solicitudes y préstamos": r"solicitud(es)?|préstamos?|devoluci(ón|ones)",
         "Ingresos": r"remisi(ón|ones)|ingresos?",
@@ -99,21 +111,29 @@ PRODUCT_AREAS = Areas(
         "Importación y exportación": r"importa(r|n|da|do|das|dos|ción|ciones)?|exporta\w*|hojas? de cálculo|"
                                      r"hojas? generadas?|hojas? plantilla|«Comprobar (hoja|fichero)»|\.xlsx?|OAI(-PMH)?|Archivo 3000",
         "Métricas": r"métricas?|medici(ón|ones)",
-        # What is about the whole application goes with what has no area, so that there is one place for both.
+        # What is about the whole application goes with what has no area, so that there is one place for both. These
+        # words win as any area, by where they are named; those of «general», only if no area is named.
         "Otros cambios": r"los diálogos|skin|«Buscar opción»|desplegables con buscador|pie de cada página",
     },
-    broad=("Descripción",))
+    broad=("Descripción",),
+    general=r"Administración|móvil|cabeceras?|aspecto por defecto|pie|diálogos?|tabulador|teclado|foco|"
+            r"lectores? de pantalla|variables de configuración|«Error de aplicación»|página de fallo|"
+            r"acceso denegado")
 # The portal is one area of the guide: its news go by the parts of the page editor that its pages explain.
 PORTAL_AREAS = Areas(
     words={
-        "Editor de páginas": r"editor|panel|«Publicar»|guardar",
-        "Páginas del portal": r"importa\w*|descarga\w*|administración",
+        "Editor de páginas": r"editor|panel|«Publicar»|guardar|lienzo|«Visual»|«Deshacer»|«Vista previa»|"
+                             r"«Elegir enlace»|dividir una columna",
+        "Páginas del portal": r"importa\w*|descarga\w*|administración|«Más acciones» de una página",
         "Bloques": r"bloques?|carrusel(es)?|caja de búsqueda|Fondos y colecciones|cuadrícula|mosaico|galería|"
-                   r"texto enriquecido|imágenes ampliadas|ampliar|tira de imágenes",
-        "Imágenes y vídeos": r"«Imágenes y vídeos del portal»|cuotas?",
+                   r"texto enriquecido|imágenes ampliadas|ampliar|tira de imágenes|«Imagen con pie»|«Vídeo»|"
+                   r"alturas?|pasar solas|pestaña de elementos",
+        "Imágenes y vídeos": r"«Imágenes y vídeos del portal»|cuotas?|diálogo de imagen|campo de imagen|"
+                             r"«Subir carpeta»",
         "Plantillas": r"plantillas?",
     },
-    broad=())
+    broad=(),
+    section="Portal de difusión")
 # The areas of each news page, by its title. A page of another module has none.
 AREAS_OF_PAGE = {"Novedades": PRODUCT_AREAS, "Novedades del portal de difusión": PORTAL_AREAS}
 UNPLACED = "Otros cambios"
@@ -128,22 +148,143 @@ class NewsError(Exception):
     """The entry cannot be written; the message says why, in Spanish."""
 
 
+def _named(words, text):
+    return re.search(rf"(?<!\w)({words})(?!\w)", text, re.IGNORECASE)
+
+
 def area_of(item, areas):
-    """The name of the area that item is about, among areas, or None: the one named first, the broad ones last. If two
-    are named at the same place, the longer name wins: «gestor de digitalizaciones» over «gestor»."""
+    """The name of the area that item is about, among areas, or None: the one named first, the broad ones last, and
+    «Otros cambios» for an item about the whole application. If two are named at the same place, the longer name
+    wins: «gestor de digitalizaciones» over «gestor»."""
     text = " ".join(item.split())
     for names in ([name for name in areas.words if name not in areas.broad], areas.broad):
         found = [(match.start(), -len(match.group(0)), name) for name in names
-                 for match in [re.search(rf"(?<!\w)({areas.words[name]})(?!\w)", text, re.IGNORECASE)] if match]
+                 for match in [_named(areas.words[name], text)] if match]
         if found:
             return min(found)[2]
-    return None
+    return UNPLACED if areas.general and _named(areas.general, text) else None
 
 
-def grouped(subsection, areas):
+# Words left out when comparing a line with the titles of the guide: «Ver las estadísticas de una carpeta» names
+# «Ver estadísticas».
+STOP_WORDS = frozenset("a al como con de del e el en la las lo los mi mis o para por que se su sus tu un una unas unos "
+                       "y".split())
+# Long enough to take «miniaturas» for «miniatura», and «estadísticas» for «estadística».
+STEM = 6
+LABEL = re.compile(r"«([^«»]+)»")
+FIRST_SENTENCE = re.compile(r"(?<=\.)\s")
+HEADING = re.compile(r"^(#{1,2}) (.+?)(?:\s*\{[^}]*\})?[ \t]*$", re.MULTILINE)
+
+
+def _stems(text):
+    plain = "".join(c for c in unicodedata.normalize("NFD", text.lower()) if unicodedata.category(c) != "Mn")
+    return [word[:STEM] for word in re.findall(r"\w+", plain) if word not in STOP_WORDS]
+
+
+class Guide:
+    """The pages of the user guide by section of its sidebar, read from mkdocs.yml and docs/, to find the page that
+    explains a line of the news.
+
+    The page of a line is found only by the first label, «…», of its first sentence, which says what changes, and only
+    among the pages of its area: the page whose title is that label, that title without its verb («Carrusel de
+    imágenes» for «Montar un carrusel de imágenes»), its beginning («Cambiar miniatura» for «Cambiar la miniatura de un
+    fichero») or a title that quotes it, or whose heading of two words or more is it or begins with it. A label of no
+    page, or of several, leaves the line without a link, and so does a line without a label: a title written in the
+    text, such as «ampliar una imagen», is also said of other screens. Better without a link than with a wrong one.
+    """
+
+    def __init__(self, docs, sections):
+        self.docs = docs
+        self.sections = sections
+        self._pages = {}
+
+    @classmethod
+    def load(cls, mkdocs):
+        """Reads the sidebar of mkdocs.yml: each section with the pages under it, at any depth, without the front page
+        of each area, its index.md. The pages are in docs/, next to mkdocs.yml."""
+        with open(mkdocs, encoding="utf-8") as f:
+            text = f.read()
+        nav = re.search(r"^nav:[ \t]*\n((?:[ \t]+.*\n|[ \t]*\n)*)", text, re.MULTILINE)
+        sections, open_sections = {}, []
+        for line in (nav.group(1) if nav else "").splitlines():
+            entry = re.match(r"^( *)- (?:([^:]+):)?\s*(\S+\.md)?\s*$", line)
+            if not entry:
+                continue
+            indent, title, path = len(entry.group(1)), entry.group(2), entry.group(3)
+            open_sections = [(at, name) for at, name in open_sections if at < indent]
+            if title and not path:
+                open_sections.append((indent, title.strip()))
+            elif path and not path.endswith("index.md"):
+                for _, name in open_sections:
+                    sections.setdefault(name, []).append(((title or "").strip(), path))
+        return cls(os.path.join(os.path.dirname(os.path.abspath(mkdocs)), "docs"), sections)
+
+    def _headings(self, path):
+        if path not in self._pages:
+            with open(os.path.join(self.docs, path), encoding="utf-8") as f:
+                found = HEADING.findall(f.read())
+            self._pages[path] = ([text for level, text in found if level == "#"][:1],
+                                 [text for level, text in found if level == "##"])
+        return self._pages[path]
+
+    def title(self, path):
+        """The title of the page: its first heading."""
+        return self._headings(path)[0][0]
+
+    def page_of(self, item, section):
+        """The page of section that explains item, as a path inside docs/, or None if none is clear."""
+        pages = self.sections.get(section, [])
+        first = FIRST_SENTENCE.split(" ".join(item.split()).removeprefix("- "), maxsplit=1)[0]
+        label = LABEL.search(first)
+        if not label:
+            return None
+        words = _stems(label.group(1))
+        found = {path for nav, path in pages if self._names(words, path, nav)}
+        return found.pop() if len(found) == 1 else None
+
+    def _titles(self, path, nav):
+        return self._headings(path)[0] + ([nav] if nav else [])
+
+    def _names(self, label, path, nav):
+        if not label:
+            return False
+        for title in self._titles(path, nav):
+            words = _stems(title)
+            if label in (words, words[1:]) or label in [_stems(quoted) for quoted in LABEL.findall(title)]:
+                return True
+            if len(label) >= 2 and words[:len(label)] == label:
+                return True
+        return len(label) >= 2 and any(words == label or words[:len(label)] == label
+                                       for words in map(_stems, self._headings(path)[1]))
+
+    def linker(self, page):
+        """The function that gives the link of a line of section from the news page page, or None if page is not in
+        the guide, whose links would not lead anywhere."""
+        docs, page = os.path.realpath(self.docs), os.path.realpath(page)
+        if os.path.commonpath([docs, page]) != docs:
+            return None
+
+        def link(item, section):
+            path = self.page_of(item, section)
+            if not path:
+                return None
+            target = os.path.relpath(os.path.join(docs, path), os.path.dirname(page)).replace(os.sep, "/")
+            return f"[{self.title(path)}]({target})"
+        return link
+
+
+def _link_of(text, area, areas, link):
+    """The link of an item of area to its page of the guide, or None: the items of «Otros cambios» have none."""
+    if not link or not area or area == UNPLACED:
+        return None
+    return link(text, areas.section or area)
+
+
+def grouped(subsection, areas, link=None):
     """Returns the subsection with its items under the heading of their area, in the order of areas and, in each,
     in their own order, and the first line of the items without an area, which go last under «Otros cambios». The
-    text before the first item and the line breaks that close the subsection stay as they are."""
+    text before the first item and the line breaks that close the subsection stay as they are. With link, the function
+    of Guide.linker, an item with a page of the guide ends with a line that leads to it, after its keys."""
     first = ITEM.search(subsection)
     if not first:
         return subsection, []
@@ -154,6 +295,9 @@ def grouped(subsection, areas):
     for item in ITEM.finditer(subsection):
         text = item.group(0).rstrip("\n") + "\n"
         area = area_of(text, areas)
+        page = _link_of(text, area, areas, link)
+        if page:
+            text = strip_keys(text).rstrip("\n") + f"\n  En la guía: {page}.\n"
         groups[area or UNPLACED].append(text)
         if not area:
             unplaced.append(" ".join(text[2:].split()))
@@ -203,9 +347,9 @@ def _tight(subsection):
     return subsection[:first] + BLANK_BEFORE_ITEM.sub("\n", subsection[first:]) if first else subsection
 
 
-def _kept(changelog, version, areas):
+def _kept(changelog, version, areas, link=None):
     """The release of version, the text of its section before the first subsection, its subsections that the page
-    publishes, grouped by areas if any, and the first line of the items without an area."""
+    publishes, grouped by areas if any, with the links of link, and the first line of the items without an area."""
     release, section = _section(changelog, version)
     subsections = list(SUBSECTION.finditer(section))
     kept = [_tight(_without_institutions(m.group(0))) for m in subsections
@@ -214,7 +358,7 @@ def _kept(changelog, version, areas):
     unplaced = []
     if areas:
         for at, text in enumerate(kept):
-            kept[at], left = grouped(text, areas)
+            kept[at], left = grouped(text, areas, link)
             unplaced += left
     intro = section[:subsections[0].start()] if subsections else section
     return release, intro, kept, unplaced
@@ -226,14 +370,24 @@ def unplaced_items(changelog, version, areas):
     return [strip_keys("- " + line).strip()[2:] for line in _kept(changelog, version, areas)[3]]
 
 
-def news_entry(changelog, version, areas=None):
+def unlinked_items(changelog, version, areas, link):
+    """The items of version with an area and without a page of the guide, without their keys and in one line each, so
+    that whoever publishes the version adds the link by hand if they have one. The items of «Otros cambios» are not
+    listed: they have no page of their own."""
+    items = [item.group(0) for text in _kept(changelog, version, areas)[2] for item in ITEM.finditer(text)]
+    return [" ".join(strip_keys(item).split())[2:] for item in items
+            if area_of(item, areas) not in (None, UNPLACED) and not _link_of(item, area_of(item, areas), areas, link)]
+
+
+def news_entry(changelog, version, areas=None, link=None):
     """Returns the entry of version for the news page, from the text of the changelog, with the items of each
-    subsection grouped by areas, PRODUCT_AREAS or PORTAL_AREAS, or as they come without them.
+    subsection grouped by areas, PRODUCT_AREAS or PORTAL_AREAS, or as they come without them, and with link, the
+    function of Guide.linker, each item with its page of the guide.
 
     Raises NewsError if the version is not in the changelog or if something that looks like an issue key is left.
     A version with nothing to publish gives only its title, and whoever calls decides what to do with it.
     """
-    release, intro, kept, _ = _kept(changelog, version, areas)
+    release, intro, kept, _ = _kept(changelog, version, areas, link)
     body = strip_keys(intro + "".join(kept)).strip("\n")
     for line in body.splitlines():
         keys = [key for key in LOOKS_LIKE_KEY.findall(line) if _is_key(key)]
@@ -292,9 +446,10 @@ def areas_of(page):
     return AREAS_OF_PAGE.get(_title(page))
 
 
-def write_news(changelog_path, version, page_path):
-    """Writes the entry of version into the news page in its turn, and its index of versions again. Returns False if
-    the page already has the entry: then nothing is touched, and main says if the index lacks it.
+def write_news(changelog_path, version, page_path, guide=None):
+    """Writes the entry of version into the news page in its turn, and its index of versions again, with the links of
+    its items to the pages of guide if the page is in it. Returns False if the page already has the entry: then
+    nothing is touched, and main says if the index lacks it.
 
     Raises NewsError if the entry cannot be written, and OSError if a file cannot be read or written.
     """
@@ -306,7 +461,7 @@ def write_news(changelog_path, version, page_path):
     with open(changelog_path, encoding="utf-8") as f:
         changelog = f.read()
     _check_page_of(changelog, page, version)
-    entry = news_entry(changelog, version, areas_of(page))
+    entry = news_entry(changelog, version, areas_of(page), guide.linker(page_path) if guide else None)
     older = next((m for m in entries if _number(m.group(1)) < _number(version)), None)
     if older:
         page = page[:older.start()] + entry + "\n" + page[older.start():]
@@ -321,7 +476,7 @@ def write_news(changelog_path, version, page_path):
 
 def main(argv):
     args = argv[1:]
-    options = {"--changelog": None, "--version": None, "--page": "docs/news/index.md"}
+    options = {"--changelog": None, "--version": None, "--page": "docs/news/index.md", "--guide": "mkdocs.yml"}
     usage = __doc__.strip().splitlines()[2].strip()
     for name in options:
         if name in args:
@@ -339,7 +494,8 @@ def main(argv):
         print(f"«{version}» no es una versión como 2.26.18", file=sys.stderr)
         return 2
     try:
-        written = write_news(options["--changelog"], version, page)
+        guide = Guide.load(options["--guide"]) if os.path.exists(options["--guide"]) else None
+        written = write_news(options["--changelog"], version, page, guide)
     except NewsError as e:
         print(f"{e} No se ha escrito nada en {page}.", file=sys.stderr)
         return 1
@@ -357,6 +513,13 @@ def main(argv):
             print(f"En «{UNPLACED}», por no reconocer de qué área de la guía son ({len(unplaced)}). Si alguna tiene "
                   "área, se mueve a mano bajo la suya:")
             for line in unplaced:
+                print(f"  - {line}")
+        link = guide.linker(page) if guide else None
+        unlinked = unlinked_items(changelog, version, areas, link) if areas and link else []
+        if unlinked:
+            print(f"Sin enlace a la guía, por no encontrar una página que lo explique claramente ({len(unlinked)}). Si "
+                  "alguna tiene página, se añade a mano «En la guía: [título](página).» al final:")
+            for line in unlinked:
                 print(f"  - {line}")
         left_out = institution_items(changelog, version)
         if left_out:
