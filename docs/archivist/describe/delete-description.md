@@ -7,9 +7,9 @@ tags:
 
 # Eliminar una descripción
 
-**Borrar la descripción** la elimina del todo, después de que lo confirmes. No se puede deshacer.
+**Eliminar la descripción** la elimina del todo, después de que lo confirmes. No se puede deshacer.
 
-1. En los resultados, pasa el puntero por la descripción y pulsa **Borrar la descripción**, el icono de la papelera.
+1. En los resultados, pasa el puntero por la descripción y pulsa **Eliminar la descripción**, el icono de la papelera.
 2. Se abre el formulario con sus datos. Comprueba que es la que quieres y pulsa **Eliminar**.
 
 Una ventana pide que lo confirmes: «Por favor, confirme la eliminación». Al pulsar en ella **Eliminar**, vuelves a
@@ -21,7 +21,7 @@ Si la descripción contiene otras, el formulario lo dice al abrirse y no ofrece 
 esta descripción (#…). Contiene otras descripciones de nivel inferior.». Elimina antes las que contiene, o muévelas a
 otra serie o fondo ([Mover una descripción a otra serie o fondo](move-description.md)).
 
-Tampoco se puede eliminar una descripción con solicitudes o préstamos: «La descripción no se puede borrar porque se
+Tampoco se puede eliminar una descripción con solicitudes o préstamos: «La descripción no se puede eliminar porque
 tiene asociadas consultas o préstamos.».
 
 ## Retirarla sin borrarla

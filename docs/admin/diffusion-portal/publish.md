@@ -49,10 +49,11 @@ valores que no son válidos y vuelve a publicar.».
 
 ## Si hay que revisar la página antes de publicarla
 
-Si a la página le falta algún dato, usa una imagen, un vídeo o un fichero que ya no está, o algún bloque conserva
-textos o imágenes del ejemplo, al pulsar **Publicar** sale el diálogo **Revisa la página antes de publicarla**. Arriba
-nombra cada bloque y cada campo cuyo contenido los visitantes no podrán ver, y debajo, cada bloque que conserva algo
-del ejemplo. Pulsa una línea para ir a su campo o a su bloque. **Publicar igualmente** publica la página tal como
+Si a la página le falta algún dato, usa una imagen, un vídeo, un fichero o una ficha que los visitantes no pueden ver,
+algún bloque conserva textos o imágenes del ejemplo o enlaza a una página sin publicar o a una dirección sin página, al
+pulsar **Publicar** sale el diálogo **Revisa la página antes de publicarla**. Arriba nombra cada bloque y cada campo
+cuyo contenido los visitantes no podrán ver; debajo, cada bloque que conserva algo del ejemplo, y al final, cada enlace
+que lleva a una página que los visitantes no pueden ver. Pulsa una línea para ir a su campo o a su bloque. **Publicar igualmente** publica la página tal como
 está. **Cancelar** no publica, y lo que habías guardado sigue en el borrador.
 
 ![El diálogo Revisa la página antes de publicarla.](../../assets/screenshots/es/diffusion-portal/publish/missing-content.png){ width="480" }

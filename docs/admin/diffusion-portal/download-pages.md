@@ -16,7 +16,7 @@ público.
 
 Hay dos sitios:
 
-- En la lista de **Páginas** ([Antes de empezar](index.md#antes-de-empezar)), abre **Más acciones** en la tarjeta de la
+- En la lista **Páginas del portal** ([Antes de empezar](index.md#antes-de-empezar)), abre **Más acciones** en la fila de la
   página y pulsa **Descargar**.
 - En el editor de la página, abre **Más acciones** y pulsa **Descargar YAML**. Antes de descargar, la aplicación guarda
   lo que tengas a medias en el panel de propiedades, así que el fichero lo incluye.
@@ -25,13 +25,13 @@ El fichero se llama como la clave que se dio a la página al crearla, que no cam
 
 ## Descargar todas las páginas
 
-En la lista de **Páginas**, pulsa **Descargar todo como ZIP**. El ZIP lleva un fichero por página, también de las que
+En la lista **Páginas del portal**, abre **Más acciones**, arriba a la derecha, y pulsa **Descargar todo como ZIP**. El ZIP lleva un fichero por página, también de las que
 solo tienen borrador.
 
 ## Si la página ya no existe
 
 Si alguien ha borrado la página en otra pestaña o desde otro ordenador, la aplicación avisa de que ya no existe y no
-descarga nada. Recarga la lista de **Páginas** para ver las que quedan.
+descarga nada. Recarga la lista **Páginas del portal** para ver las que quedan.
 
 ## Volver a usar un fichero descargado
 
