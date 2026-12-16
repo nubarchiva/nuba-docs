@@ -12,7 +12,7 @@ revisa el fichero y dice qué le falta, con el bloque y el campo.
 
 ## Importar el fichero
 
-1. En la lista de **Páginas** ([Antes de empezar](index.md#antes-de-empezar)), despliega el menú de al lado de **Nueva
+1. En la lista **Páginas del portal** ([Antes de empezar](index.md#antes-de-empezar)), despliega el menú de al lado de **Nueva
    página** y pulsa **Importar desde archivo…**.
 
     ![El menú de al lado de Nueva página, con Importar desde archivo….](../../assets/screenshots/es/diffusion-portal/import-page/menu.png){ width="220" }

@@ -13,7 +13,7 @@ creadas.
 
 ## Empezar una página desde una plantilla
 
-1. En la lista de **Páginas**, pulsa **Nueva página** ([Antes de empezar](index.md#antes-de-empezar)).
+1. En la lista **Páginas del portal**, pulsa **Nueva página** ([Antes de empezar](index.md#antes-de-empezar)).
 2. En **Empezar con**, elige una plantilla. Bajo su nombre se lee su descripción. Con **Una página en blanco** no hay
    contenido de partida.
 
