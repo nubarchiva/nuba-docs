@@ -48,9 +48,13 @@ abre en otra pestaña.
 
 ![El menú de una tarjeta.](../../assets/screenshots/es/diffusion-portal/templates/page-card-menu.png){ width="310" }
 
-Para crear una página, pulsa **Nueva página**. Su **Ruta** se propone a partir del título. Si hay plantillas que ofrecer, en **Empezar con** eliges una página en blanco o una plantilla ([Empezar desde una plantilla](templates.md)).
+Para crear una página, pulsa **Nueva página**. Si hay plantillas que ofrecer, primero eliges en **Empezar con** una
+página en blanco o una plantilla ([Empezar desde una plantilla](templates.md)) y pulsas **Siguiente**. Después
+escribes el **Título**, y su **Dirección** se rellena con él. En **Dentro de** eliges, si quieres, la página que
+contendrá a la nueva: su dirección empezará por la de esa página. Para crear una página ya dentro de otra, en la
+tarjeta de esa página pulsa **Más acciones** y **Añadir página dentro**.
 
-![La ventana Nueva página, con la Ruta propuesta.](../../assets/screenshots/es/diffusion-portal/index/new-page.png){ width="640" }
+![La ventana Nueva página, con la Dirección rellenada con el título.](../../assets/screenshots/es/diffusion-portal/index/new-page.png){ width="640" }
 
 ## Cómo funciona el editor
 
