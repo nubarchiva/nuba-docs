@@ -41,7 +41,7 @@ ve, marcadas «Borrada».
 Al pasar el puntero por un resultado aparecen tres iconos: **Ver detalles de la descripción**, **Editar la
 descripción** y **Eliminar la descripción**.
 
-![Un resultado con sus tres iconos: ver los detalles, editar y borrar la descripción.](../../assets/screenshots/es/archivist/search/result-row.png){ width="485" }
+![Un resultado con sus tres iconos: ver los detalles, editar y eliminar la descripción.](../../assets/screenshots/es/archivist/search/result-row.png){ width="485" }
 
 En la ficha de una descripción, **Editar descripción** abre su formulario. Si la aplicación tiene abierto el
 catálogo a quien no tiene cuenta, la ficha dice además si la descripción sale en él ([Publicar una descripción en el
