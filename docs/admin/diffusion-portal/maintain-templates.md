@@ -30,7 +30,7 @@ También se guarda una página como plantilla desde su editor: en **Más accione
 plantilla…**. El **Nombre** se propone con el título de la página. Al guardar sale el aviso «Se ha guardado la plantilla
 «…».».
 
-Las acciones de cada plantilla salen al pasar el ratón por ella o al llegar con Tab. **Ver** la abre en otra pestaña,
+Las acciones de cada plantilla salen al pasar el ratón por ella o al llegar con Tab. **Vista previa** la abre en otra pestaña,
 como se vería al crear una página desde ella.
 
 ## Saber si la página de una plantilla ha cambiado
@@ -49,7 +49,7 @@ Antes de actualizar, la aplicación pide confirmación: el contenido que tenía 
 página y no se puede deshacer. Las páginas creadas desde la plantilla no cambian. Pulsa **Actualizar plantilla** para
 confirmar o **Cancelar** para dejarla como estaba.
 
-En la lista de **Páginas**, la página de la que sale una plantilla lleva la marca **Origen de plantilla**. Al dejar el
+En la lista **Páginas del portal**, la página de la que sale una plantilla lleva la marca **Origen de plantilla**. Al dejar el
 ratón sobre la marca se lee «Se guardó como plantilla «…»».
 
 Una plantilla sin página de origen no avisa hasta que vuelve a tomar el contenido de una página.
