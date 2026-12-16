@@ -38,7 +38,7 @@ La aplicación pasa a la pantalla de seguimiento, que al acabar muestra el **Res
 
 Cada descripción cuelga de la descripción superior que indica su fila. Para las filas que no la indican, elige en
 **Valores por defecto** el **Cuadro de clasificación** del que van a colgar. Si la fila cita una superior que no
-existe, la descripción se crea en la raíz del cuadro.
+existe, la descripción se crea bajo ese **Cuadro de clasificación**, o en la raíz del cuadro si no elegiste ninguno.
 
 ## Si sales de la pantalla
 
@@ -49,7 +49,8 @@ solo la tiene el rol **Administrador**.
 ## Las opciones que recuerda la pantalla
 
 La pantalla guarda al importar los **Valores por defecto** y las opciones de **Configuración avanzada**, y los trae
-en tu siguiente importación. **Restablecer** los devuelve a los de por defecto en la pantalla, pero no los guarda hasta
+en tu siguiente importación desde el mismo navegador. En otro navegador o en otro equipo empiezas con los de por
+defecto. **Restablecer** los devuelve a los de por defecto en la pantalla, pero no los guarda hasta
 que importas. Antes de cada importación, revisa que siguen siendo los que quieres
 ([Cambiar con una hoja descripciones que ya existen](update-descriptions.md)).
 

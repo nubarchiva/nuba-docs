@@ -26,9 +26,9 @@ pasar el ratón por la plantilla o al llegar a ella con Tab: se abre en otra pes
 ![Nueva página con Ver a la vista junto a la plantilla de Empezar con.](../../assets/screenshots/es/diffusion-portal/templates/new-page-view.png){ width="640" }
 
 La página nace como borrador: los visitantes no la ven hasta que la publicas ([Publicar una página](publish.md)). Si la
-plantilla conserva textos o imágenes del ejemplo de un bloque, la página también los conserva, y al publicarla sale el
-aviso de contenido de ejemplo
-([Si la página conserva contenido del ejemplo](publish.md#si-la-pagina-conserva-contenido-del-ejemplo)).
+plantilla conserva textos o imágenes del ejemplo de un bloque, la página también los conserva, y al publicarla el
+editor te los señala
+([Si hay que revisar la página antes de publicarla](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla)).
 
 La página creada usa las imágenes y los vídeos de la plantilla, que están en **Imágenes y vídeos del portal**.
 

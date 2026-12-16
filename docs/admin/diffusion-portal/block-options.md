@@ -11,7 +11,7 @@ Al seleccionar un bloque, el panel de la derecha muestra arriba solo las opcione
 imagen, el título o el pie de foto. Las demás opciones están debajo, en grupos plegados. Para el uso normal de un
 bloque puedes dejarlas como están. Si el bloque es nuevo, revisa los textos que trae su ejemplo en esos grupos, porque
 cuentan como contenido de ejemplo al publicar
-([Si la página conserva contenido del ejemplo](publish.md#si-la-pagina-conserva-contenido-del-ejemplo)).
+([Si hay que revisar la página antes de publicarla](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla)).
 
 ## Abrir un grupo
 

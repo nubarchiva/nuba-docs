@@ -8,14 +8,19 @@ except the news page), the site tab of that reader (tags) and may say since whic
 home, docs/index.md, and docs/assets/ are left out.
 
 The title of each entry of a news page, «## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }», ends with its fixed
-address, the version, because the changelog of each installation links to news/#2.26.18.
+address, the version, because the changelog of each installation links to news/#2.26.18. A news page with such an
+entry has the index of versions that tools/write_news.py writes under the introduction, between its two marks, and the
+index leads to each of those entries.
 
 Besides the header, a page other than the news page has at most 600 words after the header, counted like `wc -w`, and
 a home page links at most eight distinct tasks of its folder. tools/limits.yml lists the pages that may pass either
-limit for now, each with its reason; a listed page that no longer passes it, or that does not exist, is a problem too,
-so that the list only shrinks.
+limit for now, each with its reason. The list only shrinks: a listed page that no longer passes its limit, or that does
+not exist, gets a warning to take it out of the list. It is only a warning, so that a page that gets better never
+stops the site from being published.
 
 Prints one line per problem and exits with 1 if there is any, or with 2 if docs or the limits file cannot be read.
+Prints each warning on the error output, also as a GitHub Actions annotation when it runs there, and does not fail
+for it.
 It runs before the site is built and does not depend on the site generator: it reads the Markdown files only.
 """
 import os
@@ -50,6 +55,8 @@ FIRST_WORD = re.compile(r"[^\W\d_]+")
 # The title of an entry of a news page: «## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }».
 # Also an entry written by hand with another title, such as «## 2.26.18», so that it does not go without its address.
 NEWS_ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)\b(.*)$", re.MULTILINE)
+# The index of versions of a news page, as tools/write_news.py writes it.
+NEWS_INDEX = re.compile(r"<!-- versions:begin -->(.*?)<!-- versions:end -->", re.DOTALL)
 MAX_WORDS = 600
 MAX_TASKS = 8
 # A word is what `wc -w` counts: a run of characters between ASCII spaces, tabs and line breaks.
@@ -78,7 +85,8 @@ class _UniqueKeyLoader(yaml.SafeLoader):
 
 
 def check(docs, limits=None):
-    """Returns the problems found in the pages under docs, one per line, prefixed by the page path.
+    """Returns the problems found in the pages under docs and the warnings about the limits file, each a list of
+    lines prefixed by the page path.
 
     limits is the path of the file with the pages that may pass a limit (tools/limits.yml), or None for none.
     Raises FileNotFoundError if docs or limits do not exist, so that a wrong path never passes as a clean guide, and
@@ -88,6 +96,7 @@ def check(docs, limits=None):
         raise FileNotFoundError(f"no existe la carpeta de páginas {docs}")
     allowed = _load_limits(limits) if limits else {name: {} for name in LIMITS}
     problems = {}
+    warnings = {}
     pages = {}
     for path in sorted(_pages(docs)):
         try:
@@ -100,12 +109,18 @@ def check(docs, limits=None):
     kinds = {path: page[0] for path, page in pages.items() if page}
     for path, page in pages.items():
         if page:
-            problems[path].extend(_check_limits(path, page, kinds, allowed))
+            over, stale = _check_limits(path, page, kinds, allowed)
+            problems[path].extend(over)
+            warnings.setdefault(path, []).extend(stale)
     for name, listed in allowed.items():
         for path in listed:
             if path not in kinds:
-                problems.setdefault(path, []).append(f"no existe esa página: quítala de «{name}» en {LIMITS_FILE}")
-    return [f"{path}: {problem}" for path in sorted(problems) for problem in problems[path]]
+                warnings.setdefault(path, []).append(f"no existe esa página: quítala de «{name}» en {LIMITS_FILE}")
+    return _lines(problems), _lines(warnings)
+
+
+def _lines(found):
+    return [f"{path}: {line}" for path in sorted(found) for line in found[path]]
 
 
 def _load_limits(path):
@@ -214,6 +229,13 @@ def _check_page(path, text):
 def _check_news_entries(body):
     problems = []
     seen = set()
+    index = NEWS_INDEX.search(body)
+    addressed = [m.group(1) for m in NEWS_ENTRY.finditer(body)
+                 if re.search(rf"\{{\s*#{re.escape(m.group(1))}\s*\}}$", m.group(2).rstrip())]
+    if addressed and not index:
+        problems.append("le falta el índice de versiones de arriba, entre «<!-- versions:begin -->» y "
+                        "«<!-- versions:end -->»: lo escribe tools/write_news.py con la próxima versión, o se escribe a "
+                        "mano como en las demás páginas de «Novedades»")
     for entry in NEWS_ENTRY.finditer(body):
         version, address = entry.group(1), f"{{ #{entry.group(1)} }}"
         if version in seen:
@@ -223,24 +245,29 @@ def _check_news_entries(body):
         if not re.search(rf"\{{\s*#{re.escape(version)}\s*\}}$", entry.group(2).rstrip()):
             problems.append(f"el título de la entrada de la versión {version} no acaba en su dirección fija, "
                             f"«{address}», a la que lleva el changelog de cada instalación")
+        elif index and f"](#{version})" not in index.group(1):
+            problems.append(f"el índice de versiones de arriba no lleva a la {version}: lo rehace "
+                            f"tools/write_news.py, o se añade a mano «[{version}](#{version})» en la línea de su año")
     return problems
 
 
 def _check_limits(path, page, kinds, allowed):
+    """Returns the limits the page passes without being listed, and the lists it is in although it fits."""
     kind, body = page
     problems = []
+    stale = []
     words = None if kind == "news" else len(WORD.findall(body))
     if words is not None and words > MAX_WORDS and path not in allowed["words"]:
         problems.append(f"tiene {words} palabras sin la cabecera; el tope es {MAX_WORDS} (GUIA-DE-ESTILO.md, "
                         "«Extensión máxima»)")
     if path in allowed["words"] and (words is None or words <= MAX_WORDS):
-        problems.append(f"ya cumple el tope de {MAX_WORDS} palabras: quítala de «words» en {LIMITS_FILE}")
+        stale.append(f"ya cumple el tope de {MAX_WORDS} palabras: quítala de «words» en {LIMITS_FILE}")
     tasks = len(_linked_tasks(path, body, kinds)) if kind in HOME_TYPES else None
     if tasks is not None and tasks > MAX_TASKS and path not in allowed["tasks"]:
         problems.append(f"la portada lista {tasks} tareas; lista ocho como mucho (GUIA-DE-ESTILO.md, «Tipos de página»)")
     if path in allowed["tasks"] and (tasks is None or tasks <= MAX_TASKS):
-        problems.append(f"ya cumple el tope de {MAX_TASKS} tareas por portada: quítala de «tasks» en {LIMITS_FILE}")
-    return problems
+        stale.append(f"ya cumple el tope de {MAX_TASKS} tareas por portada: quítala de «tasks» en {LIMITS_FILE}")
+    return problems, stale
 
 
 def _linked_tasks(home, body, kinds):
@@ -269,10 +296,14 @@ def main(argv):
         del args[at:at + 2]
     docs = args[0] if args else "docs"
     try:
-        errors = check(docs, limits)
+        errors, warnings = check(docs, limits)
     except (FileNotFoundError, ValueError) as e:
         print(e, file=sys.stderr)
         return 2
+    for warning in warnings:
+        print(f"aviso: {docs}/{warning}", file=sys.stderr)
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            print(f"::warning file={LIMITS_FILE}::{docs}/{warning}")
     for error in errors:
         print(f"{docs}/{error}")
     if errors:

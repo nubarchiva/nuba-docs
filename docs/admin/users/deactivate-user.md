@@ -20,9 +20,9 @@ deja de trabajar con la aplicación, aunque sea por un tiempo, basta con desacti
 No se pide confirmación, porque se deshace con el mismo botón. El aviso empieza por su nombre y sigue con «ya no
 puede acceder. Conserva sus archivos y roles.».
 
-Junto a su nombre aparece la marca **Inactivo**, en la ficha y en la lista de usuarios. **Estado** dice «Inactivo», y
-el botón pasa a ser **Activar usuario**. De entrada, la lista muestra solo los usuarios activos: para verlo, elige
-**Inactivos** o **Todos** en **Estado**.
+Junto a su nombre aparece la marca **Inactivo**, en la ficha y en la lista de usuarios. **Estado** dice «Inactivo», o
+«Bloqueado» si además la cuenta está bloqueada. El botón pasa a ser **Activar usuario**. De entrada, la lista muestra
+solo los usuarios activos: para verlo, elige **Inactivos** o **Todos** en **Estado**.
 
 La pantalla de entrada no dice que el usuario está desactivado. Da el mismo aviso que una contraseña incorrecta: «El
 usuario o la contraseña no son correctos. Revísalos e inténtalo de nuevo.». Lo da aunque escriba bien su contraseña.

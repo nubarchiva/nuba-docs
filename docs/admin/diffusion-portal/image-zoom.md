@@ -29,7 +29,7 @@ también el **Título**. El ejemplo trae además una **Descripción para quien n
 secundario**, en el grupo **Textos**. Por eso la cabecera de **Imagen** dice «Con cambios: Descripción para quien no ve la imagen»
 y la de **Textos**, «Con cambios: Texto secundario». Cámbialos por los tuyos o déjalos vacíos: si conservan el texto
 del ejemplo, el editor avisa al publicar
-([Si la página conserva contenido del ejemplo](publish.md#si-la-pagina-conserva-contenido-del-ejemplo)).
+([Si hay que revisar la página antes de publicarla](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla)).
 
 Si dejas vacía la imagen o el pie de foto, el bloque se guarda, pero el campo se marca y dice qué pasa sin él
 ([Guardar los cambios](save-changes.md)).
