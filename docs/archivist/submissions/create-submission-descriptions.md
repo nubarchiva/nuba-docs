@@ -41,4 +41,4 @@ tiene 2 descripciones asociadas.». Pulsa el número, **2 descripciones asociada
 búsqueda.
 
 Un ingreso con descripciones no se puede eliminar. Si pulsas **Eliminar** en su fila, el **Libro de ingresos** avisa
-«El ingreso no puede ser borrado porque contiene descripciones asociadas.».
+«No se puede eliminar el ingreso porque contiene descripciones asociadas.».

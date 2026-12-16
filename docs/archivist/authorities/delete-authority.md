@@ -29,7 +29,7 @@ pasan a mostrar la forma autorizada.
 ## Lo que impide eliminarla
 
 No se puede eliminar una autoridad que tiene otras formas del nombre, ni la que es otra forma del nombre de una
-autoridad. La pantalla lo dice al abrirse y no ofrece **Eliminar**: «No se permite el borrado de autoridades con
+autoridad. La pantalla lo dice al abrirse y no ofrece **Eliminar**: «No se permite eliminar autoridades con
 relaciones existentes.». Si pulsas **Eliminar** en la fila de otra forma del nombre, la pantalla muestra la autoridad
 a la que está unida.
 
