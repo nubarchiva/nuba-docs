@@ -176,23 +176,34 @@ nav:
           - Añadir un valor a una lista: admin/description-setup/add-list-value.md
       - Portal de difusión:
           - admin/diffusion-portal/index.md
-          - Seleccionar un bloque: admin/diffusion-portal/select-block.md
+          - Crear una página: admin/diffusion-portal/create-page.md
+          - Organizar las páginas: admin/diffusion-portal/manage-pages.md
           - Organizar secciones, filas y columnas: admin/diffusion-portal/page-structure.md
+          - Seleccionar un bloque: admin/diffusion-portal/select-block.md
           - Ver las demás opciones: admin/diffusion-portal/block-options.md
-          - Guardar los cambios: admin/diffusion-portal/save-changes.md
-          - Publicar una página: admin/diffusion-portal/publish.md
-          - Importar una página: admin/diffusion-portal/import-page.md
-          - Descargar páginas: admin/diffusion-portal/download-pages.md
+          - Los bloques del editor: admin/diffusion-portal/blocks.md
+          - Escribir un texto: admin/diffusion-portal/rich-text.md
+          - Ampliar una imagen: admin/diffusion-portal/image-zoom.md
           - Montar un carrusel: admin/diffusion-portal/carousel.md
+          - Montar una galería: admin/diffusion-portal/image-gallery.md
+          - Destacar fondos y colecciones: admin/diffusion-portal/collections.md
+          - Abrir la galería de una colección: admin/diffusion-portal/collection-gallery.md
           - Configurar la caja de búsqueda: admin/diffusion-portal/search-box.md
           - Añadir filtros a la caja de búsqueda: admin/diffusion-portal/search-box-filters.md
-          - Ampliar una imagen: admin/diffusion-portal/image-zoom.md
-          - Abrir la galería de una colección: admin/diffusion-portal/collection-gallery.md
-          - Elegir imágenes: admin/diffusion-portal/choose-images.md
           - Poner un vídeo: admin/diffusion-portal/video.md
-          - Empezar desde una plantilla: admin/diffusion-portal/templates.md
-          - Mantener las plantillas: admin/diffusion-portal/maintain-templates.md
+          - Elegir imágenes: admin/diffusion-portal/choose-images.md
+          - Subir imágenes y vídeos: admin/diffusion-portal/upload-images.md
+          - Elegir un enlace: admin/diffusion-portal/choose-link.md
           - Elegir contenido del catálogo: admin/diffusion-portal/catalog-content.md
+          - Llenar un bloque con una búsqueda: admin/diffusion-portal/catalog-search-block.md
+          - Guardar los cambios: admin/diffusion-portal/save-changes.md
+          - Completar lo que falta: admin/diffusion-portal/missing-data.md
+          - Ver la página como un visitante: admin/diffusion-portal/preview.md
+          - Publicar una página: admin/diffusion-portal/publish.md
+          - Volver a una versión anterior: admin/diffusion-portal/versions.md
+          - Importar una página: admin/diffusion-portal/import-page.md
+          - Descargar páginas: admin/diffusion-portal/download-pages.md
+          - Mantener las plantillas: admin/diffusion-portal/maintain-templates.md
       - Importación y exportación:
           - admin/import-export/index.md
           - Preparar la hoja plantilla de un formulario: admin/import-export/prepare-template.md

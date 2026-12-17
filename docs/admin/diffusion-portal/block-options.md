@@ -13,6 +13,9 @@ bloque puedes dejarlas como están. Si el bloque es nuevo, revisa los textos que
 cuentan como contenido de ejemplo al publicar
 ([Si hay que revisar la página antes de publicarla](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla)).
 
+Qué opciones hay arriba y en qué grupos, en cada tipo de bloque, se lee en
+[Los bloques del editor](blocks.md#donde-esta-cada-opcion).
+
 ## Abrir un grupo
 
 1. Selecciona el bloque ([Seleccionar un bloque](select-block.md)).
@@ -27,37 +30,15 @@ cuentan como contenido de ejemplo al publicar
 
 4. Para plegarlo, vuelve a pulsar su nombre.
 
-Cada vez que abres un bloque, sus grupos aparecen plegados, aunque tengan opciones cambiadas.
-
-## Qué muestra cada tipo de bloque
-
-Todos los tipos de bloque muestran arriba las opciones que definen su contenido y, debajo, sus grupos plegados. Los
-que muestran una serie de imágenes o elementos, marcados con «Sí» en la tabla, los editan en la pestaña
-**Elementos**, junto a **Opciones**. Los demás no tienen pestañas.
-
-El nombre del bloque y las pestañas se quedan arriba mientras bajas por las opciones.
-
-| Bloque | Arriba | Grupos plegados | Pestaña **Elementos** |
-|---|---|---|---|
-| **Caja de búsqueda** | **Título**, **Subtítulo**, **Imagen de fondo** | **Textos**, **Fondo**, **Filtros**, **Búsqueda avanzada**, **Colocación**, **Al buscar**, **Otros ajustes** | No |
-| **Imagen con pie** | **Imagen**, **Título**, **Pie de foto** | **Imagen**, **Textos**, **Enlace**, **Otros ajustes** | No |
-| **Texto enriquecido** | **Título**, **Texto** | **Otros ajustes** | No |
-| **Carrusel de imágenes** | **Título**, **Cuántas se ven a la vez**, **Altura** o **Tamaño de las imágenes** según la forma, **Mostrar el título de cada imagen**, **Pasar las imágenes solas**, **Cada cuánto**, **Mostrar flechas**, **Mostrar un punto por imagen** (solo con **Una, a todo el ancho**) | **Otros ajustes** | Sí |
-| **Fondos y colecciones** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Cómo se ve la galería**, **Otros ajustes** | Sí |
-| **Galería de imágenes** | **Título**, **Cómo se colocan**, **Tamaño de las imágenes**, **Mostrar el título de cada imagen**, **Al pulsar una imagen**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto** (solo en filas), **Al pulsar una imagen**, **Otros ajustes** | Sí |
-| **Vídeo** | **De dónde sale**, **Título**, **Pie del vídeo** y, según lo elegido, **Dirección en YouTube**, **Dirección del vídeo en Vimeo** o **Vídeo** | Con YouTube: **Textos**, **Aspecto**, **Al abrir la página**, **Otros ajustes**. Con Vimeo o un vídeo de la institución: **Aspecto**, **Al abrir la página**, **Otros ajustes** | No |
+Cada vez que abres un bloque, sus grupos aparecen plegados, aunque tengan opciones cambiadas. El nombre del bloque y
+sus pestañas se quedan arriba mientras bajas por las opciones.
 
 ## Opciones que dependen de otra
 
-Algunas opciones solo valen si otra tiene un valor concreto, y su ayuda lo dice. Otras solo salen con ese valor. Por
-ejemplo, en un **Vídeo** de YouTube, el grupo **Al abrir la página** solo sale con **El reproductor en la página**
-elegido en **Cómo se ve**, del grupo **Aspecto**. **Sin cookies de YouTube hasta que se reproduzca** solo existe con
-YouTube; **El vídeo** vale también con Vimeo y con un vídeo de la institución, y **Sin sonido** sale solo con
-**Espera a que el visitante lo reproduzca** elegido en **El vídeo**. En una **Imagen con
-pie**, **Página** y sus dos casillas solo salen con **Ir a una página** elegido en **Al pulsar la imagen**.
-
-El panel del bloque **Vídeo** muestra solo las opciones de lo elegido en **De dónde sale**: al pasar de YouTube a
-Vimeo, las opciones de YouTube desaparecen del panel ([Poner un vídeo](video.md)).
+Algunas opciones solo salen cuando otra tiene un valor concreto. Por ejemplo, en una **Imagen con pie**, **Página** y
+sus dos casillas solo salen con **Ir a una página** elegido en **Al pulsar la imagen**. En un **Vídeo**, el panel
+muestra solo las opciones de lo elegido en **De dónde sale**: al pasar de YouTube a Vimeo, las de YouTube desaparecen
+([Poner un vídeo](video.md)).
 
 ## Saber qué opciones has cambiado
 
@@ -75,6 +56,12 @@ Si vuelves a poner una opción en su valor de partida, desaparece de la cabecera
 
 Un bloque nuevo ya muestra «Con cambios» en los grupos en que su ejemplo trae un valor distinto del de partida. Por
 ejemplo, en una **Caja de búsqueda** nueva, el grupo **Textos** dice «Con cambios: Texto dentro del campo vacío».
+
+## Un valor que no está en la lista
+
+Algunas opciones se eligen de una lista, como **Altura**. Si el equipo técnico ha escrito a mano un valor que no está
+en la lista, la opción dice **Personalizada** y lo conserva. Si eliges otro valor de la lista, el escrito a mano se
+descarta.
 
 ## Ejemplo: que una imagen se amplíe al pulsarla
 

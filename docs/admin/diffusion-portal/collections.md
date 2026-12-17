@@ -1,0 +1,57 @@
+---
+audience: administrator
+type: task
+tags:
+  - Administrar
+---
+
+# Destacar fondos y colecciones
+
+El bloque **Fondos y colecciones** pone en la página tus colecciones destacadas, cada una con su portada y su título,
+en una cuadrícula. Al pulsar una portada, el visitante abre una página o recorre la galería de esa colección.
+
+## Añadir el bloque y sus colecciones
+
+1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)).
+2. Pulsa **Añadir bloque** y elige **Fondos y colecciones**, en **Destacados**. Llega con un ejemplo de tres
+   colecciones.
+3. Pasa a la pestaña **Elementos** y pulsa una colección.
+4. Escribe su **Título** y, en **Portada**, pulsa **Cambiar** y elige su imagen
+   ([Elegir las imágenes de un bloque](choose-images.md)).
+5. En **Al pulsar la portada**, elige qué pasa:
+    - Con **Abrir una página**, elige la página en **Enlace** ([Elegir un enlace](choose-link.md)).
+    - Con **Abrir su galería**, prepara sus imágenes ([Abrir la galería de una colección](collection-gallery.md)).
+    - Con **Nada**, la portada se muestra sin enlace.
+6. Pulsa **← Volver** y repite con cada colección.
+
+Para añadir una, pulsa **Añadir colección**; para quitar una del ejemplo, **Quitar**. Con **Subir** y **Bajar** cambias
+el orden.
+
+Una colección sin **Portada** se guarda, pero no se ve en la página. Tampoco funciona la portada que abre una página
+sin **Enlace** ni la que abre su galería sin imágenes. El editor te lo señala
+([Completar lo que le falta a un bloque](missing-data.md)).
+
+**Imagen redonda** es opcional: una imagen pequeña que se ve sobre la portada al pasar el ratón.
+
+Las colecciones también pueden salir de una búsqueda del catálogo
+([Llenar un bloque con una búsqueda del catálogo](catalog-search-block.md)).
+
+## Elegir cómo se ven
+
+En la pestaña **Opciones**, el grupo **Aspecto** tiene:
+
+| Opción | Qué hace |
+|---|---|
+| **Colecciones por fila** | Cuántas se ven en cada fila, en un ordenador y en un móvil, por ejemplo **Tres, una en el móvil**. |
+| **Forma de las portadas** | Recorta cada portada a una forma: **Todas de la misma altura**, **Apaisadas**, **Cuadradas** o **Verticales**. |
+| **Título y capa al pasar el ratón** | El título va en una franja al pie de la portada. Al pasar el ratón o llegar con el teclado, la portada se oscurece y enseña el título y, si abre una página, su enlace. |
+| **Título siempre visible** | Sin la capa, el título se ve siempre en la franja. |
+| **Texto del enlace de cada colección** | El texto del enlace que sale sobre la portada con la capa. Vacío, no sale enlace. |
+
+Arriba, **Enlace «Ver más»** pone al pie del bloque un enlace a otra página, por ejemplo con todos tus fondos, con el
+**Texto del enlace «Ver más»**. Si lo dejas vacío, no sale.
+
+## Comprobar el resultado
+
+Pulsa **Vista previa** y pulsa la portada de cada colección ([Ver la página como la verá un visitante](preview.md)).
+Cuando esté a tu gusto, vuelve al editor y pulsa **Publicar**.

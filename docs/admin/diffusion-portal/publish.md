@@ -5,33 +5,11 @@ tags:
   - Administrar
 ---
 
-# Publicar una página y ver cómo la ve un visitante
+# Publicar una página
 
 Los visitantes del portal no ven nada de lo que cambias hasta que publicas. Una vez publicada, el editor te da la
-dirección pública de la página, la que puedes compartir o enlazar.
-
-## Ver la página en cada dispositivo
-
-Antes de publicar, puedes ver la página con tus cambios tal como la verá un visitante en un móvil, una tableta o un
-ordenador.
-
-1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)).
-2. Pulsa **Vista previa**. Se abre una pestaña nueva con la página, la cabecera y el pie de la web pública, sin el
-   menú de nubarchiva.
-3. Arriba, pulsa **Móvil**, **Tableta** o **Escritorio**. La página se dibuja con el ancho de ese dispositivo: 375,
-   768 o 1280 píxeles. La pestaña se abre en **Escritorio**.
-
-    ![Los botones Móvil, Tableta y Escritorio de la vista previa, con Escritorio activo.](../../assets/screenshots/es/diffusion-portal/publish/device-preview.png){ width="251" }
-
-4. Si haces más cambios en el editor, recarga la pestaña de la vista previa para verlos. Al recargarla, vuelve a
-   **Escritorio**.
-
-Si la ventana es más estrecha que el dispositivo elegido, la página se ve más pequeña para que quepa a lo ancho, con
-la misma disposición que tendría en ese dispositivo.
-
-En la vista previa, una imagen configurada para ampliarse se abre ampliada sobre la página. Para seguir los enlaces o
-buscar como lo haría un visitante, publica la página y abre su dirección pública en una ventana privada
-([Copiar la dirección pública](#copiar-la-direccion-publica)).
+dirección pública de la página, la que puedes compartir o enlazar. Antes de publicar, mira cómo queda en **Vista
+previa** ([Ver la página como la verá un visitante](preview.md)).
 
 ## Publicar
 
@@ -41,60 +19,60 @@ buscar como lo haría un visitante, publica la página y abre su dirección púb
 
     ![El aviso «¡Publicado!», con el texto «Los visitantes ya ven tus cambios».](../../assets/screenshots/es/diffusion-portal/publish/published.png){ width="415" }
 
-4. El estado de la página pasa a **Publicada** y el botón **Publicar** desaparece hasta que hagas otro cambio.
+El estado de la página pasa a **Publicada** y el botón **Publicar** desaparece hasta que hagas otro cambio.
 
-Lo que no se ha guardado no se publica: un valor que no es válido, como un número con letras. Tras el aviso de éxito
-sale otro que lo dice, por ejemplo «Lo que queda sin guardar en «Pieza destacada» no se ha publicado: corrige los
-valores que no son válidos y vuelve a publicar.».
+Si te has equivocado, pulsa **Deshacer la publicación** en el mismo aviso. Los visitantes vuelven a ver la versión
+anterior, y tus cambios siguen como borrador.
+
+Lo que no se ha guardado, como un valor que no es válido, no se publica. Tras el aviso de éxito sale otro que lo dice,
+por ejemplo «Lo que queda sin guardar en «Pieza destacada» no se ha publicado: corrige los valores que no son válidos y
+vuelve a publicar.».
 
 ## Si hay que revisar la página antes de publicarla
 
-Si a la página le falta algún dato, usa una imagen, un vídeo, un fichero o una ficha que los visitantes no pueden ver,
-algún bloque conserva textos o imágenes del ejemplo o enlaza a una página sin publicar o a una dirección sin página, al
-pulsar **Publicar** sale el diálogo **Revisa la página antes de publicarla**. Arriba nombra cada bloque y cada campo
-cuyo contenido los visitantes no podrán ver; debajo, cada bloque que conserva algo del ejemplo, y al final, cada enlace
-que lleva a una página que los visitantes no pueden ver. Pulsa una línea para ir a su campo o a su bloque. **Publicar igualmente** publica la página tal como
-está. **Cancelar** no publica, y lo que habías guardado sigue en el borrador.
+Al pulsar **Publicar** puede salir el diálogo **Revisa la página antes de publicarla**. Sale si a la página le falta
+algún dato, si usa algo que los visitantes no pueden ver, si conserva textos o imágenes del ejemplo o si enlaza a una
+página que los visitantes no pueden ver. El diálogo nombra cada caso, y cada línea lleva a su campo o a su bloque.
 
 ![El diálogo Revisa la página antes de publicarla.](../../assets/screenshots/es/diffusion-portal/publish/missing-content.png){ width="480" }
 
-Cuenta como ejemplo una imagen del ejemplo, aunque la hayas copiado a otro bloque. También un texto igual al del
-ejemplo en el mismo campo. No cuentan el enlace a la portada que trae el ejemplo ni las opciones que no son texto.
+**Publicar igualmente** publica la página tal como está. **Cancelar** no publica, y lo que habías guardado sigue en el
+borrador.
+
+Cuentan como ejemplo una imagen del ejemplo, aunque la hayas copiado a otro bloque, y un texto igual al del ejemplo en
+el mismo campo.
 
 ## Copiar la dirección pública
 
-1. Pulsa **Más acciones**, el último botón de la barra del editor, a la derecha de **Vista previa**.
+1. Pulsa **Más acciones**, el último botón de la barra del editor.
 
     ![El menú Más acciones desplegado.](../../assets/screenshots/es/diffusion-portal/publish/more-actions.png){ width="349" }
 
-2. Pulsa **Copiar dirección pública**. Sale el aviso «Dirección pública copiada.». Ya puedes pegarla donde quieras
-   compartirla o enlazarla.
+2. Pulsa **Copiar dirección pública**. Sale el aviso «Dirección pública copiada.».
 
     ![El aviso «Dirección pública copiada.».](../../assets/screenshots/es/diffusion-portal/publish/address-copied.png){ width="276" }
 
-Si la página aún no se ha publicado, el menú dice «Publica la página para tener su dirección pública.» en lugar de
-copiarla.
+Si la página aún no se ha publicado, el menú dice «Publica la página para tener su dirección pública.».
 
-Para ver la página como un visitante sin cerrar tu sesión, pega la dirección en una ventana privada del navegador. La
-página se ve sin pedir usuario ni contraseña, como la ve un visitante.
+Para ver la página como un visitante sin cerrar tu sesión, pega la dirección en una ventana privada del navegador.
 
 !!! warning "Si abres la dirección con la sesión abierta"
-    Si pegas la dirección en una pestaña del mismo navegador en que tienes la sesión abierta, sale el aviso «Vas a
-    entrar en la vista pública».
-
-    - **Continuar a la vista pública** muestra la página, pero cierra tu sesión de gestión. Para seguir editando
-      tendrás que volver a entrar.
-    - **Volver a la gestión** mantiene tu sesión.
-
-    La dirección que muestra la barra mientras sale este aviso no sirve para compartir la página. Usa siempre la que
-    copia **Copiar dirección pública**.
-
-!!! warning "La vista previa no sirve para compartir"
-    **Vista previa** muestra tus cambios sin publicar y solo se ve con sesión iniciada. Quien la abra sin sesión
-    llega a la pantalla de acceso. Para enlazar la página, usa siempre su dirección pública.
+    En una pestaña del mismo navegador en que tienes la sesión abierta, sale el aviso «Vas a entrar en la vista
+    pública». **Continuar a la vista pública** muestra la página, pero cierra tu sesión de gestión. **Volver a la
+    gestión** mantiene tu sesión. La dirección que muestra la barra mientras sale este aviso no sirve para compartir
+    la página.
 
 ## Cambiar una página publicada
 
-1. Haz el cambio en el editor. El estado de la página pasa a **Cambios sin publicar** y vuelve el botón **Publicar**.
-2. Mientras no publiques, los visitantes siguen viendo la versión anterior en la dirección pública.
-3. Pulsa **Publicar**. Al recargar la dirección pública, los visitantes ya ven el cambio.
+Al hacer un cambio en el editor, el estado de la página pasa a **Cambios sin publicar** y vuelve el botón
+**Publicar**. Mientras no publiques, los visitantes siguen viendo la versión anterior. Para dejar la página como está
+publicada, pulsa **Más acciones** y **Descartar cambios sin publicar** ([Volver a una versión anterior](versions.md)).
+
+## Retirar una página de público
+
+Para que los visitantes dejen de verla sin eliminarla, pulsa **Más acciones** y **Retirar de público**. La página
+queda como borrador: puedes seguir editándola y publicarla de nuevo. Lo mismo está en **Más acciones** de su fila, en
+la lista **Páginas del portal**.
+
+**Comprobar páginas** encuentra los enlaces de otras páginas que llevan a ella
+([Comprobar las páginas publicadas](manage-pages.md#comprobar-las-paginas-publicadas)).
