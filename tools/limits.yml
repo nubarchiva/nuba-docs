@@ -5,6 +5,7 @@
 
 # Más de 600 palabras sin la cabecera
 words:
+  admin/check-search-index.md: Pendiente de recortar; llegó de la migración a Solr 9 al traer la base, ya escrita
 
 # Portadas que listan más de ocho tareas
 tasks:
