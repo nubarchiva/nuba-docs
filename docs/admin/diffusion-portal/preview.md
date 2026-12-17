@@ -17,7 +17,7 @@ o un ordenador. Se abre en otra pestaña, con la cabecera y el pie de la web pú
 3. Arriba, pulsa **Móvil**, **Tableta** o **Escritorio**. La página se dibuja con el ancho de ese dispositivo: 375,
    768 o 1280 píxeles.
 
-    ![Los botones Móvil, Tableta y Escritorio de la vista previa, con Escritorio activo.](../../assets/screenshots/es/diffusion-portal/publish/device-preview.png){ width="251" }
+    ![Los botones Móvil, Tableta y Escritorio de la vista previa, con Escritorio activo.](../../assets/screenshots/es/diffusion-portal/publish/device-preview.png){ width="233" }
 
 4. Si haces más cambios en el editor, recarga la pestaña de la vista previa para verlos. Al recargarla, vuelve a
    **Escritorio**.

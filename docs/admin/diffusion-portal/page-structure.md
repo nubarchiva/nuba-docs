@@ -58,7 +58,7 @@ arreglarla.
 
 ## Ordenar las secciones
 
-![El menú de una sección, con sus acciones.](../../assets/screenshots/es/diffusion-portal/page-structure/section-menu.png){ width="637" }
+![El menú de una sección, con sus acciones.](../../assets/screenshots/es/diffusion-portal/page-structure/section-menu.png){ width="646" }
 
 Con **Subir sección** y **Bajar sección** la cambias de sitio en la página. **Añadir fila** pone al final de la sección
 una fila de una sola columna. **Quitar sección** la quita con sus filas y sus bloques.

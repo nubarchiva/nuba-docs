@@ -18,13 +18,13 @@ dentro de otra página. Nace como borrador: los visitantes no la ven hasta que l
 
     ![La ventana Nueva página con una plantilla elegida en Empezar con.](../../assets/screenshots/es/diffusion-portal/templates/new-page-from-template.png){ width="640" }
 
-3. Escribe el **Título**. La **Dirección** se rellena con él y puedes cambiarla.
-4. En **Dentro de**, elige la página que contendrá a la nueva, o déjalo en **Ninguna: directamente en el portal**.
+3. En **Dentro de**, elige la página que contendrá a la nueva, o déjalo en **Ninguna: directamente en el portal**.
+4. Escribe el **Título**. La **Dirección** se rellena con él y puedes cambiarla.
 5. Pulsa **Crear página**.
 
     ![La ventana Nueva página, con la Dirección rellenada con el título.](../../assets/screenshots/es/diffusion-portal/index/new-page.png){ width="640" }
 
-Si el portal no tiene plantillas, la ventana empieza directamente en el título.
+Si el portal no tiene plantillas, la ventana empieza directamente en **Dentro de**.
 
 La **Dirección** es la última parte de la dirección pública de la página. Si la página va dentro de otra, su dirección
 empieza por la de esa página: dentro de `/galerias`, la página `fotografos` se abre en `/galerias/fotografos`. Bajo el

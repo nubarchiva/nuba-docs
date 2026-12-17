@@ -35,7 +35,7 @@ Un bloque que acabas de añadir con **Añadir bloque** queda ya seleccionado.
 2. Pulsa sobre el bloque, en cualquier punto. Un bloque sin contenido se ve como una franja con borde de
    puntos, y también responde.
 
-    ![Vista Visual: un bloque de Texto enriquecido seleccionado, resaltado y con su barra de acciones.](../../assets/screenshots/es/diffusion-portal/select-block/visual-view.png){ width="689" }
+    ![Vista Visual: un bloque de Texto enriquecido seleccionado, resaltado y con su barra de acciones.](../../assets/screenshots/es/diffusion-portal/select-block/visual-view.png){ width="695" }
 
 3. Como en el lienzo, el panel muestra «Cargando propiedades…» y después las opciones. El bloque queda resaltado.
    Si la página no cabe a lo ancho, junto al panel o en una ventana estrecha, se ve más pequeña.

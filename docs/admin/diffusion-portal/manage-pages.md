@@ -12,8 +12,8 @@ dentro de otra, y su dirección empieza entonces por la de esa página.
 
 ## Encontrar una página
 
-Las páginas que van dentro de otra salen plegadas bajo ella, que dice cuántas tiene, por ejemplo «2 páginas dentro».
-Pulsa la flecha de su fila para desplegarlas.
+Las páginas que van dentro de otra salen bajo ella, que dice cuántas tiene, por ejemplo «2 páginas dentro». La
+flecha de su fila las pliega y las vuelve a desplegar.
 
 Para buscar una página, escribe parte de su título o de su dirección en **Título o dirección**. Para ver solo las
 páginas que tiene dentro otra, elígela en **Dentro de**, o pulsa **Ver las páginas de dentro** en **Más acciones** de
@@ -23,7 +23,7 @@ Debajo, la lista dice cuántas páginas cumplen los filtros. **Limpiar filtros**
 
 **Más acciones** sale al pasar el ratón por la fila o al llegar a ella con Tab.
 
-![El menú de una página de la lista.](../../assets/screenshots/es/diffusion-portal/templates/page-card-menu.png){ width="310" }
+![El menú de una página de la lista.](../../assets/screenshots/es/diffusion-portal/templates/page-card-menu.png){ width="636" }
 
 ## Mover una página o cambiar su dirección
 
@@ -48,8 +48,8 @@ En la fila de la página, pulsa **Más acciones** y **Duplicar**. La copia apare
 En la fila de la página, pulsa **Más acciones** y **Eliminar**, y confirma con **Eliminar página**. Los visitantes
 dejan de verla y se pierde su historial de versiones. No se puede deshacer.
 
-Si tiene páginas dentro, el diálogo las nombra y el botón dice cuántas se eliminan con ella, por ejemplo **Eliminar también las 2 páginas que tiene dentro**. Para conservar alguna, cancela
-y muévela antes.
+Si tiene páginas dentro, el diálogo las nombra. Marca **Eliminar también las 2 páginas que tiene dentro** y pulsa
+**Eliminar 3 páginas**. Para conservar alguna, cancela y muévela antes.
 
 ## Comprobar las páginas publicadas
 

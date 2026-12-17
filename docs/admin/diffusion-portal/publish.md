@@ -34,7 +34,7 @@ Al pulsar **Publicar** puede salir el diálogo **Revisa la página antes de publ
 algún dato, si usa algo que los visitantes no pueden ver, si conserva textos o imágenes del ejemplo o si enlaza a una
 página que los visitantes no pueden ver. El diálogo nombra cada caso, y cada línea lleva a su campo o a su bloque.
 
-![El diálogo Revisa la página antes de publicarla.](../../assets/screenshots/es/diffusion-portal/publish/missing-content.png){ width="480" }
+![El diálogo Revisa la página antes de publicarla.](../../assets/screenshots/es/diffusion-portal/publish/missing-content.png){ width="640" }
 
 **Publicar igualmente** publica la página tal como está. **Cancelar** no publica, y lo que habías guardado sigue en el
 borrador.
