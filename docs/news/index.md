@@ -16,15 +16,71 @@ Lo que cambia en el portal de difusión, con el que un archivo publica sus propi
 
 Ir a una versión:
 
-- **2026**: [2.26.19](#2.26.19) · [2.26.18](#2.26.18)
+- **2026**: [2.26.20](#2.26.20) · [2.26.19](#2.26.19) · [2.26.18](#2.26.18)
 
 <!-- versions:end -->
+
+## 2.26.20 · 17 de diciembre de 2026 { #2.26.20 }
+
+### Añadido
+
+#### [Portal de difusión](../admin/diffusion-portal/index.md)
+
+- El desplegable con buscador de la gestión sabe enseñar una lista en árbol: cada opción, sangrada según lo hondo que
+  está y, al buscar, con el camino de las de encima en gris, que también se busca. Hoy solo lo usa «Dentro de», en el
+  editor del portal de difusión.
+
+### Cambiado
+
+#### [Digitalizaciones](../archivist/digitizations/index.md)
+
+- Lo que quita algo para siempre dice «Eliminar», como el resto de la aplicación, y no «Borrar»: el enlace
+  «Eliminar la descripción» de los resultados, la eliminación en bloque de digitalizaciones, los avisos que impiden
+  eliminar algo y el historial de cambios.
+
+#### [Portal de difusión](../admin/diffusion-portal/index.md)
+
+- Las pestañas de la gestión toman los colores del tema: las no elegidas, en gris, y la elegida, en su caja con una
+  barra arriba en el color principal. Ya no cambian de color según dónde estén ni parecen pulsadas al recibir el foco.
+  Hoy solo las usa el editor del portal de difusión.
+
+#### [Importación y exportación](../admin/import-export/index.md)
+
+- En Administración, el bloque de Archivo 3000 se llama «Importación desde Archivo 3000» y sus opciones dicen solo qué
+  importan: «Descripciones», la primera, «Autoridades», «Ingresos» y «Valoraciones». El buscador del menú las sigue
+  encontrando por «importación» y por «a3000».
+
+### Corregido
+
+#### [Búsqueda](../archivist/search/index.md)
+
+- En el menú de acciones de la lista de resultados, «Realizar modificaciones sobre los resultados obtenidos ...»,
+  «Exportar resultados de búsqueda ...» y «Solicitar préstamo/consulta» llevan su icono y quedan alineadas con las
+  demás entradas.
+- En el móvil, el menú de acciones y el de ordenar de la lista de resultados se ven enteros, dentro de la pantalla, y
+  una entrada larga sigue en otra línea.
+- Con un aspecto personalizado que trae su propia versión de Bootstrap, el menú de acciones de la lista de resultados
+  ya no se queda estrecho: se ensancha hasta su entrada más larga y ningún texto se sale del recuadro.
+
+#### [Descripción](../archivist/describe/index.md)
+
+- «Eliminación definitiva de descripciones» ya no deja la pantalla bloqueada cuando el índice de búsqueda guarda
+  descripciones que ya no existen: las retira del índice y elimina las demás.
+
+#### Otros cambios
+
+- Un botón desactivado, pulsado o con su menú abierto toma los colores del tema, y no el azul, el verde o el rojo de
+  serie: en un tema rojo, el botón del menú de al lado de «Nueva página» del portal salía azul al abrirlo. También la
+  paginación, las listas y las etiquetas.
+- Las páginas ya no se quedan en blanco cuando no contesta el servidor de Internet del que se cargaban el JavaScript de
+  Bootstrap y sus iconos: los sirve la propia aplicación, en la misma versión. No
+  alcanza a la plantilla propia de una instalación que todavía los pide a ese servidor.
 
 ## 2.26.19 · 13 de diciembre de 2026 { #2.26.19 }
 
 ### Añadido
 
-#### Digitalizaciones
+#### [Digitalizaciones](../archivist/digitizations/index.md)
 
 - En el gestor de digitalizaciones, «Cambiar miniatura…» sustituye a «Regenerar miniatura» en el «⋮» de un fichero y
   deja generarla de nuevo o usar una imagen propia, que se reduce si es mayor que las demás miniaturas y avisa de lo
@@ -41,14 +97,14 @@ Ir a una versión:
   fichero de configuración de la instalación, como las de `ffmpeg`, `pdftoppm` y `prlimit`: en Administración,
   «Variables de configuración» no deja darlas de alta, cambiarlas ni borrarlas.
 
-#### Mi perfil
+#### [Mi perfil](../archivist/profile/index.md)
 
 - «Cambiar mi contraseña», en el menú que abre el nombre de la cabecera: pide la contraseña actual y la nueva una
   sola vez, con un botón para ver lo escrito, y dice la regla antes de escribir. El navegador reconoce el formulario,
   propone una contraseña que cumple la regla y ofrece guardarla con el usuario.
   En la guía: [Cambiar mi contraseña](../archivist/profile/change-my-password.md).
 
-#### Usuarios y auditoría
+#### [Usuarios y auditoría](../admin/users/index.md)
 
 - Una instalación puede poner aparte algunos roles: en las fichas de usuario y de institución van juntos en una última
   columna, «Otros roles», donde se dan y se quitan; en el alta, en su propio grupo, y en el filtro de rol, al final, bajo ese rótulo.
@@ -82,7 +138,7 @@ Ir a una versión:
 
 ### Cambiado
 
-#### Consultar el catálogo
+#### [Consultar el catálogo](../visitor/index.md)
 
 - En el catálogo público, los adjuntos de una ficha se entregan por partes: un PDF preparado para la web enseña su
   primera página sin descargarse entero, y una descarga cortada continúa donde se quedó. Se nota con el almacén de
@@ -94,13 +150,13 @@ Ir a una versión:
   pantalla, en lugar de la ayuda antigua de la aplicación, que se retira. Ahora también funciona en la búsqueda
   experta y el cuadro de fondos. Los enlaces a la ayuda antigua llevan a la guía.
 
-#### Búsqueda
+#### [Búsqueda](../archivist/search/index.md)
 
 - Siete avisos y descripciones dicen lo mismo sin repetir tres veces una palabra: en la modificación masiva, la
   búsqueda experta, la importación desde XML y la configurable, la subida con la cuota agotada y la pestaña
   «Configuración» de la hoja de importación.
 
-#### Digitalizaciones
+#### [Digitalizaciones](../archivist/digitizations/index.md)
 
 - En el gestor de digitalizaciones y en «Gestión de recursos», el aviso de lo que no se puede abrir dice cuántos
   ficheros no se pueden mostrar y cómo se llaman, y pide que los revise quien administra el servidor. El motivo ya no
@@ -128,12 +184,12 @@ Ir a una versión:
   abierto no se esconde al sacar el ratón. A 1366 px se ve «Tamaño» con el árbol abierto, y «Seleccionar todo» se
   alinea con las filas.
 
-#### Mi perfil
+#### [Mi perfil](../archivist/profile/index.md)
 
 - El nombre de la cabecera abre un menú con «Mi perfil» y «Cambiar mi contraseña», en lugar de llevar al perfil. El
   perfil ya no cambia la contraseña ni la pide para guardar el nombre.
 
-#### Usuarios y auditoría
+#### [Usuarios y auditoría](../admin/users/index.md)
 
 - Con el bloqueo encendido, cambiar la propia contraseña deja como navegador de confianza el navegador desde el que se
   cambia: con la cuenta bloqueada, el usuario sigue entrando desde él. Los demás navegadores dejan de valer, como
@@ -155,7 +211,7 @@ Ir a una versión:
 - La lista de usuarios deja de enseñar los iconos de ver, editar y eliminar de cada fila: la ficha se abre pulsando
   la fila.
 
-#### Importación y exportación
+#### [Importación y exportación](../admin/import-export/index.md)
 
 - Los programas de importación ya no cargan las definiciones con que la ficha dice si una descripción sale en el
   catálogo público y por OAI: pasan a la aplicación web, la única que las usa.
@@ -187,7 +243,7 @@ Ir a una versión:
 
 ### Corregido
 
-#### Consultar el catálogo
+#### [Consultar el catálogo](../visitor/index.md)
 
 - En el catálogo público, las sugerencias de búsqueda y el filtro de las listas de autoridades no distinguen ya la «ñ»
   de la «n», la «ç» de la «c» ni letras como la «ã» de «João»: «penalba» encuentra «Peñalba». Una sugerencia larga
@@ -206,14 +262,14 @@ Ir a una versión:
 - En los resultados y en la búsqueda avanzada, en el móvil, los botones «Filtrar», «Menú contenido» y «Menú archivos» se
   leen: su texto salía en blanco sobre blanco.
 
-#### Descripción
+#### [Descripción](../archivist/describe/index.md)
 
 - En el formulario de una descripción, el visor enseña y descarga una imagen recién vinculada o subida sin esperar a
   guardar la descripción. Hasta ahora decía que no se había podido cargar.
 - En el formulario de una descripción, el orden elegido para los ficheros recién subidos se conserva al guardar.
   Hasta ahora, al volver a abrir la descripción, salían en el orden en que se subieron.
 
-#### Autoridades
+#### [Autoridades](../archivist/authorities/index.md)
 
 - En la gestión, los filtros de autoridades, del selector de autoridades, de «Variables de configuración», de
   expurgos y de préstamos no distinguen ya tildes, «ñ» ni «ç»: «penalba» encuentra «Peñalba». Los «%» y
@@ -222,12 +278,12 @@ Ir a una versión:
   sin distinguir mayúsculas. Así «"Carinena"» encuentra una autoridad dada de alta sin «ñ», y no «Cariñena», para
   corregirla.
 
-#### Valoraciones
+#### [Valoraciones](../archivist/disposals/index.md)
 
 - Una ficha cuyo bloque repetible lleva el enlace al expurgo vuelve a abrirse, en alta y en edición, y guarda el enlace
   de cada bloque. Desde 2.25.6.1 daba «Error de aplicación».
 
-#### Digitalizaciones
+#### [Digitalizaciones](../archivist/digitizations/index.md)
 
 - Al vincular digitalizaciones o subir ficheros en el formulario de una descripción, sus miniaturas se ven en cuanto
   se añaden a la lista, sin guardar ni volver a entrar. Hasta ahora salía el icono del tipo de fichero. La de un
@@ -270,7 +326,7 @@ Ir a una versión:
   lugar de «?» o de su nombre en mayúsculas. Un fichero oculto tampoco tiene tipo en la columna «Tipo» ni al ordenar por
   tipo.
 
-#### Usuarios y auditoría
+#### [Usuarios y auditoría](../admin/users/index.md)
 
 - Las listas de usuarios y de instituciones de Administración encuentran lo escrito sin tildes en los nombres que las
   llevan: «altorricon» encuentra «Altorricón». Antes había que escribir cada tilde. Vale también para el usuario y el código.
@@ -278,12 +334,12 @@ Ir a una versión:
   apellidos compuestos. «Mi perfil» ya no da «Error de aplicación» con un nombre largo: como la ficha y el alta de
   usuarios, no deja escribir más y, si llega uno más largo, lo dice sin guardarlo.
 
-#### Configuración de la descripción
+#### [Configuración de la descripción](../admin/description-setup/index.md)
 
 - «Vaciar caché de segundo nivel», en Administración → Base de datos, vacía también la caché de consultas. Tras un
   cambio directo en la base de datos, la búsqueda y las listas de valores ya no contestan «Error de aplicación».
 
-#### Importación y exportación
+#### [Importación y exportación](../admin/import-export/index.md)
 
 - La importación que actualiza una descripción le conserva las fechas de creación, de expurgo y de borrado que el
   fichero no trae. Las perdían el XML y, en la hoja de cálculo, el CSV y las remisiones, las filas sin `idItem` o
@@ -322,12 +378,12 @@ Ir a una versión:
 
 ### Añadido
 
-#### Ingresos
+#### [Ingresos](../archivist/submissions/index.md)
 
 - Al terminar «Crear descripciones» en una remisión, la página de seguimiento muestra el resultado de la importación con
   los avisos de cada fila, como Importación desde hoja de cálculo.
 
-#### Digitalizaciones
+#### [Digitalizaciones](../archivist/digitizations/index.md)
 
 - «Regenerar miniaturas» genera las miniaturas que faltan de las digitalizaciones, también las de los PDF subidos antes
   de que tuvieran miniatura, sin cambiar las que existen ni las puestas a mano. Se lanza desde el gestor de
@@ -365,7 +421,7 @@ Ir a una versión:
 - Las fotos que se suben a la vez comparten ahora con los PDF la memoria con que se leen, y pueden esperar turno, sobre
   todo con miniaturas grandes.
 
-#### Publicación en el OPAC
+#### [Publicación en el OPAC](../archivist/opac/index.md)
 
 - En la ficha de una descripción, quien puede editarla ve si la encuentra quien visita el catálogo público sin
   identificarse. Se nota en las instalaciones con catálogo público.
@@ -374,14 +430,14 @@ Ir a una versión:
   consulta, `opac.namespace.user.login`, y los roles que puede tener, `opac.namespace.user.allowedRoles`. El catálogo se
   ve en `/app/opac/`, y el prefijo `opac` se cambia con `opac.namespace.prefix`.
 
-#### Usuarios y auditoría
+#### [Usuarios y auditoría](../admin/users/index.md)
 
 - La lista de usuarios de Administración dice cuándo entró cada usuario por última vez y se ordena por ello. Se filtra
   por quien ha entrado en los últimos 30 días, quien lleva más de 6 meses o un año sin entrar y quien nunca ha entrado.
   De los usuarios anteriores no consta hasta que vuelven a entrar.
 - La ficha de un usuario de Administración dice su fecha de alta y el día y la hora de su último acceso.
 
-#### Importación y exportación
+#### [Importación y exportación](../admin/import-export/index.md)
 
 - Cada instalación puede elegir los caracteres que separan varios valores en una celda de las hojas de cálculo y los
   CSV, con las variables de configuración `import.cell.repeatedValueSeparator` e
@@ -406,7 +462,7 @@ Ir a una versión:
 
 ### Cambiado
 
-#### Ingresos
+#### [Ingresos](../archivist/submissions/index.md)
 
 - «Crear descripciones» en una remisión importa la hoja como Importación desde hoja de cálculo: aplica los valores
   comunes de «Configuración» y, al repetirla, las descripciones que ya existen conservan su formulario, nivel, archivo,
@@ -418,7 +474,7 @@ Ir a una versión:
   digitalizaciones y la sede de «Configuración» y lo editado, salvo estado, visibilidad, formulario, nivel y superior.
   Solo pasa la primera vez.
 
-#### Digitalizaciones
+#### [Digitalizaciones](../archivist/digitizations/index.md)
 
 - En el gestor de digitalizaciones, tras subir ficheros la lista sigue donde estaba, con la vista y el detalle abierto.
   Los nuevos aparecen en su sitio, y la miniatura nueva de un homónimo o la puesta a mano se ve sin recargar, también
@@ -434,13 +490,13 @@ Ir a una versión:
 - Regenerar PDF escaneados pide libres unos 125 MB por PDF con miniaturas de 2000 píxeles, unos 35 con 1200, unos 10
   con 800 y menos con miniaturas más pequeñas: con 2000, la aplicación necesita 1 GB para generarlas todas ella misma.
 
-#### Usuarios y auditoría
+#### [Usuarios y auditoría](../admin/users/index.md)
 
 - La lista de usuarios de Administración se filtra al escribir o al elegir: nombre o usuario, institución o archivo, rol
   y estado, con los activos de entrada. Dice cuántos usuarios cumplen los filtros, resume las instituciones o archivos
   y los roles de cada uno y lleva un paginador nuevo. Cada página sale enseguida.
 
-#### Importación y exportación
+#### [Importación y exportación](../admin/import-export/index.md)
 
 - Al importar una hoja de cálculo o un CSV, una barra invertida delante de un separador hace que forme parte del valor,
   también en los atributos y en las columnas que declaran su propio separador.
@@ -459,12 +515,12 @@ Ir a una versión:
 
 ### Corregido
 
-#### Búsqueda
+#### [Búsqueda](../archivist/search/index.md)
 
 - Con un módulo que aporta acciones a la lista de resultados y al cuadro de clasificación, como el portal de difusión,
   pasar el ratón por una fila o un nivel, o llegar a ellos con el teclado, ya no los alarga ni mueve su texto.
 
-#### Ingresos
+#### [Ingresos](../archivist/submissions/index.md)
 
 - Una remisión importa sus descripciones siempre con su propio origen, así que ya no cambia las de otra remisión
   importada con la misma hoja.
@@ -476,7 +532,7 @@ Ir a una versión:
   rechaza con un error, que «Comprobar hoja» muestra antes; el resto se importa, sin marcar como eliminadas las que
   faltan, y el informe lo avisa. La fila nueva rechazada gasta su número del contador de «Configuración».
 
-#### Digitalizaciones
+#### [Digitalizaciones](../archivist/digitizations/index.md)
 
 - Con menos memoria de la que piden las miniaturas configuradas, subir o regenerar PDF escaneados ya no agota la
   memoria. Lo que la aplicación no puede generar con la memoria libre lo genera Poppler, más despacio; sin Poppler, el
@@ -508,12 +564,12 @@ Ir a una versión:
   `pdftoppm` ni `prlimit`, los programas que el servidor ejecuta para generar las miniaturas de los vídeos y los PDF. Se
   configuran en el fichero de configuración de la instalación.
 
-#### Usuarios y auditoría
+#### [Usuarios y auditoría](../admin/users/index.md)
 
 - La ficha de un usuario ya no enseña los rótulos «Cuenta no expirada», «Cuenta no bloqueada» y «Credenciales no
   expirados», que salían sin casilla y no correspondían a ningún dato.
 
-#### Importación y exportación
+#### [Importación y exportación](../admin/import-export/index.md)
 
 - Al elegir en la hoja generada una opción del desplegable que contiene «#», «|» o «\», se guarda entera.
 - Al importar una hoja de cálculo o un CSV, un aviso indica qué columna declara un separador y además continúa el

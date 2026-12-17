@@ -13,17 +13,18 @@ creadas.
 
 ## Empezar una página desde una plantilla
 
-1. En la lista de **Páginas**, pulsa **Nueva página** ([Antes de empezar](index.md#antes-de-empezar)).
-2. En **Empezar con**, elige una plantilla. Bajo su nombre se lee su descripción, y la ayuda de la **Ruta** avisa de
-   que la página se creará con el contenido de la plantilla. Con **Una página en blanco** no hay contenido de
-   partida.
+1. En la lista **Páginas del portal**, pulsa **Nueva página** ([Antes de empezar](index.md#antes-de-empezar)).
+2. En **Empezar con**, elige una plantilla. Bajo su nombre se lee su descripción. Con **Una página en blanco** no hay
+   contenido de partida.
 
     ![La ventana Nueva página con una plantilla elegida en Empezar con.](../../assets/screenshots/es/diffusion-portal/templates/new-page-from-template.png){ width="640" }
 
-**Empezar con** solo aparece si el portal tiene plantillas. Para ver una antes de elegirla, pulsa **Ver**, que sale al
-pasar el ratón por la plantilla o al llegar a ella con Tab: se abre en otra pestaña cómo queda la página.
+3. Pulsa **Siguiente**. Arriba se lee con qué empiezas; escribe el título y pulsa **Crear página**.
 
-![Nueva página con Ver a la vista junto a la plantilla de Empezar con.](../../assets/screenshots/es/diffusion-portal/templates/new-page-view.png){ width="640" }
+**Empezar con** solo aparece si el portal tiene plantillas. Para ver una antes de elegirla, pulsa **Vista previa**, que
+sale al pasar el ratón por la plantilla o al llegar a ella con Tab: se abre en otra pestaña cómo queda la página.
+
+![Nueva página con Vista previa a la vista junto a la plantilla de Empezar con.](../../assets/screenshots/es/diffusion-portal/templates/new-page-view.png){ width="640" }
 
 La página nace como borrador: los visitantes no la ven hasta que la publicas ([Publicar una página](publish.md)). Si la
 plantilla conserva textos o imágenes del ejemplo de un bloque, la página también los conserva, y al publicarla el

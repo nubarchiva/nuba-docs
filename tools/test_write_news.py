@@ -6,8 +6,9 @@ import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 
-from write_news import (NewsError, PORTAL_AREAS, PRODUCT_AREAS, area_of, grouped, institution_items, main, news_entry,
-                        strip_keys, unplaced_items, with_index, write_news)
+from write_news import (Guide, NewsError, PORTAL_AREAS, PRODUCT_AREAS, area_of, grouped, institution_items, main,
+                        news_entry, strip_keys, unlinked_areas, unlinked_items, unplaced_items, with_area_links,
+                        with_index, write_news)
 
 CHANGELOG = """# Novedades de nubarchiva
 
@@ -66,6 +67,20 @@ class StripKeysTest(unittest.TestCase):
 
     def test_keys_split_between_lines_go(self):
         self.assertEqual("- Una cosa.\n- Otra.\n", strip_keys("- Una cosa. ABC-10658,\n  ABC-10657\n- Otra.\n"))
+
+    def test_trailing_keys_separated_only_by_spaces_go(self):
+        self.assertEqual("- Una cosa.\n", strip_keys("- Una cosa. ABC-10788 ABC-10795\n"))
+        self.assertEqual("- Una cosa.\n- Otra.\n", strip_keys("- Una cosa. ABC-10788\n  ABC-10795\n- Otra.\n"))
+
+    def test_word_like_a_key_before_keys_separated_by_spaces_stays(self):
+        self.assertEqual("- Se convierten a MPEG-4\n", strip_keys("- Se convierten a MPEG-4 ABC-10900\n"))
+        self.assertEqual("- Admiten JPEG-2000\n- Otra.\n", strip_keys("- Admiten JPEG-2000\n  ABC-10900\n- Otra.\n"))
+        self.assertEqual("- Una cosa.\n", strip_keys("- Una cosa. ABC-1, OPS-2\n"))
+
+    def test_technical_name_just_before_the_keys_stays_and_the_keys_go(self):
+        self.assertEqual("- Sale en UTF-8\n", strip_keys("- Sale en UTF-8 ABC-10900\n"))
+        self.assertEqual("- Sale en ISO-8601\n", strip_keys("- Sale en ISO-8601, ABC-1 ABC-2\n"))
+        self.assertEqual("- Con SHA-256\n- Otra.\n", strip_keys("- Con SHA-256\n  ABC-1\n- Otra.\n"))
 
     def test_key_alone_on_its_line_takes_the_line(self):
         self.assertEqual("- Una cosa que\n  sigue.\n- Otra.\n",
@@ -181,6 +196,10 @@ class NewsEntryTest(unittest.TestCase):
         self.assertIn("a mano", str(raised.exception))
         self.assertNotIn("Quítala", str(raised.exception))
 
+    def test_entry_is_written_with_keys_separated_by_spaces(self):
+        changelog = CHANGELOG.replace("- Un vídeo MP4", "- Un vídeo MP4 ABC-10788 ABC-10795\n- Otro vídeo MP4")
+        self.assertNotIn("ABC-", news_entry(changelog, "2.26.18"))
+
     def test_key_of_another_project_also_fails(self):
         changelog = CHANGELOG.replace("- Un vídeo MP4", "- Como en OPS-12, un vídeo MP4")
         with self.assertRaises(NewsError) as raised:
@@ -227,6 +246,56 @@ class AreaTest(unittest.TestCase):
         text, unplaced = grouped("### Cambiado\n\n- En los diálogos, algo.\n- Una cosa nueva.\n", PRODUCT_AREAS)
         self.assertEqual("### Cambiado\n\n#### Otros cambios\n\n- En los diálogos, algo.\n- Una cosa nueva.\n", text)
         self.assertEqual(["Una cosa nueva."], unplaced)
+
+    def test_lines_of_2_26_19_left_in_the_other_changes_go_to_their_area(self):
+        self.assert_area("Consultar el catálogo", "- Las facetas, el cuadro de clasificación y lo demás que se carga "
+                         "después de la página ya no dan «Error de aplicación» cuando su petición llega sin la cookie.")
+        self.assert_area("Consultar el catálogo", "- En los resultados y en la búsqueda avanzada, en el móvil, los "
+                         "botones «Filtrar», «Menú contenido» y «Menú archivos» se leen.")
+
+    def test_portal_lines_of_1_1_7_left_in_the_other_changes_go_to_their_area(self):
+        for area, line in (
+                ("Editor de páginas", "- Una fila que pasa de 12, escrita a mano en «Editar YAML», sale marcada en el "
+                                      "lienzo con un aviso."),
+                ("Bloques", "- Una altura o un tiempo escritos a mano se conservan como «Personalizada», sin redondear."),
+                ("Bloques", "- Las tres formas se detienen con el ratón encima o con el foco dentro, dejan de pasar "
+                            "solas al usarlas."),
+                ("Bloques", "- En el portal, una «Imagen con pie» con «Nada» al pulsarla ya no es un enlace para el "
+                            "teclado."),
+                ("Bloques", "- En «Visual», el sitio de esa colección en la página lleva una marca con lo que le "
+                            "falta."),
+                ("Bloques", "- En «Visual», pulsar el título o una imagen del carrusel lleva a su opción."),
+                ("Editor de páginas", "- Los botones «Más acciones» de cada sección, fila y columna del lienzo son tres "
+                                      "puntos sin recuadro."),
+                ("Editor de páginas", "- El diálogo de quitar algo con contenido dice que se recupera con «Deshacer»."),
+                ("Editor de páginas", "- Dividir una columna cuyo ancho solo está escrito para el móvil reparte ese "
+                                      "ancho.")):
+            self.assert_area(area, line, PORTAL_AREAS)
+
+    def test_lines_about_the_whole_application_go_to_the_other_changes_without_being_pending(self):
+        for line in ("- En el móvil, las páginas sin barra de menú, como la entrada, enseñan la cabecera.",
+                     "- En Administración, las opciones de cada bloque van por orden alfabético.",
+                     "- En Administración, «Descargar ficheros de Log» ya no lista los enlaces rotos.",
+                     "- La cabecera del aspecto por defecto sale siempre como se rehízo en 2.26.17.",
+                     "- En Administración, un bloque del que no puedes abrir ninguna opción ya no sale.",
+                     "- El pie ya no lleva los sellos de conformidad WAI-AA y XHTML 1.0.",
+                     "- En los formularios que se abren en un diálogo, el tabulador recorre los botones en orden.",
+                     "- En Variables de configuración, «Restaurar valor por defecto» escribe su valor sin corchetes.",
+                     "- Quien recorre la aplicación con el teclado ve dónde está: un contorno bien visible."):
+            self.assert_area("Otros cambios", line)
+        _, unplaced = grouped("### Corregido\n\n- El pie ya no lleva los sellos.\n", PRODUCT_AREAS)
+        self.assertEqual([], unplaced)
+
+    def test_administration_alone_is_not_the_whole_application(self):
+        # Its menu holds several areas of the guide: a line that names only one of its screens is left pending.
+        self.assertIsNone(area_of("- En Administración, «Añadir archivo» pide el código del archivo.", PRODUCT_AREAS))
+        # Nor is the focus: whatever has it is of one area.
+        self.assertIsNone(area_of("- Las acciones de cada nodo del árbol de entidades se ven también con el foco.",
+                                  PRODUCT_AREAS))
+
+    def test_words_of_the_whole_application_count_only_without_an_area(self):
+        self.assert_area("Importación y exportación", "- En Administración, «Hojas de cálculo plantilla» avisa antes.")
+        self.assert_area("Usuarios y auditoría", "- En el móvil, la ficha de un usuario se lee entera.")
 
     def test_areas_of_the_product_are_those_of_the_guide_in_its_order(self):
         # The names come from the sidebar of the guide: if an area changes its name or its place there, so must this.
@@ -547,6 +616,334 @@ class MainTest(WriteNewsTest):
             with self.subTest(args=args):
                 self.assertEqual(2, self.run_main(*args)[0])
         self.assertEqual(PAGE, self.read_page())
+
+
+GUIDE_NAV = """site_name: Guía
+
+nav:
+  - Inicio: index.md
+  - Trabajar en el archivo:
+      - archivist/index.md
+      - Digitalizaciones:
+          - archivist/digitizations/index.md
+          - Previsualizar un fichero: archivist/digitizations/preview-file.md
+          - Regenerar la miniatura: archivist/digitizations/regenerate-file-thumbnail.md
+          - Regenerar las de una carpeta: archivist/digitizations/regenerate-thumbnails.md
+          - Cambiar la miniatura: archivist/digitizations/change-file-thumbnail.md
+  - Administrar:
+      - admin/index.md
+      - Usuarios y auditoría:
+          - admin/users/index.md
+          - Encontrar un usuario: admin/users/find-user.md
+          - Dar un rol de «Otros roles»: admin/users/other-roles.md
+          - Pedir una contraseña nueva: admin/users/assign-temporary-password.md
+      - Portal de difusión:
+          - admin/diffusion-portal/index.md
+          - Montar un carrusel: admin/diffusion-portal/carousel.md
+          - Poner un vídeo: admin/diffusion-portal/video.md
+  - Novedades:
+      - news/index.md
+      - Novedades del portal de difusión: news/diffusion-portal.md
+
+extra:
+  generator: false
+"""
+
+GUIDE_PAGES = {
+    "archivist/digitizations/index.md": "# Digitalizaciones\n",
+    "archivist/digitizations/preview-file.md": "# Previsualizar un fichero\n\n## Abrir la previsualización\n",
+    "archivist/digitizations/regenerate-file-thumbnail.md": "# Regenerar la miniatura de un fichero\n",
+    "archivist/digitizations/regenerate-thumbnails.md": "# Regenerar las miniaturas de una carpeta\n",
+    "archivist/digitizations/change-file-thumbnail.md": ("---\naudience: archivist\n---\n\n"
+                                                         "# Cambiar la miniatura de un fichero\n\n"
+                                                         "## Poner una imagen propia { #propia }\n"),
+    "admin/users/index.md": "# Usuarios y auditoría\n",
+    "admin/users/find-user.md": "# Encontrar un usuario\n\n## Fichero\n",
+    "admin/users/other-roles.md": "# Dar un rol de «Otros roles»\n",
+    "admin/users/assign-temporary-password.md": ("# Pedir a un usuario una contraseña nueva\n\n"
+                                                 "## Asignar una contraseña temporal\n\n"
+                                                 "## Exigir un cambio de contraseña\n"),
+    "admin/diffusion-portal/index.md": "# Portal de difusión\n",
+    "admin/diffusion-portal/carousel.md": "# Montar un carrusel de imágenes\n",
+    "admin/diffusion-portal/video.md": "# Poner un vídeo\n",
+}
+
+
+class GuideTestCase(unittest.TestCase):
+    """A guide with a few pages in a folder of its own, as the repository has it: mkdocs.yml and docs/."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.mkdocs = os.path.join(self.tmp.name, "mkdocs.yml")
+        self.docs = os.path.join(self.tmp.name, "docs")
+        for path, text in [("mkdocs.yml", GUIDE_NAV), ("docs/news/index.md", PAGE),
+                           ("docs/news/diffusion-portal.md", PORTAL_PAGE)] + [
+                ("docs/" + path, text) for path, text in GUIDE_PAGES.items()]:
+            path = os.path.join(self.tmp.name, path)
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(text)
+        self.guide = Guide.load(self.mkdocs)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+
+class GuidePageTest(GuideTestCase):
+    """Each line of the news leads to the page of the guide that explains what changes, found by the titles of the
+    pages of its area: better without a link than with a wrong one."""
+
+    def assert_page(self, page, line, section="Digitalizaciones"):
+        self.assertEqual(page, self.guide.page_of(line, section), line)
+
+    def test_label_that_is_the_beginning_of_a_title(self):
+        self.assert_page("archivist/digitizations/change-file-thumbnail.md", "- En el gestor de digitalizaciones, "
+                         "«Cambiar miniatura…» sustituye a «Regenerar miniatura» en el «⋮» de un fichero.")
+
+    def test_label_that_is_the_title_without_its_verb(self):
+        self.assert_page("admin/diffusion-portal/carousel.md", "- Una página con uno de esos tres bloques pasa a "
+                         "«Carrusel de imágenes» al instalar la versión.", "Portal de difusión")
+        self.assert_page("admin/diffusion-portal/video.md", "- En el editor del portal, el «Vídeo» de YouTube se pone "
+                         "pegando su dirección.", "Portal de difusión")
+
+    def test_label_that_is_quoted_in_a_title(self):
+        self.assert_page("admin/users/other-roles.md", "- Una instalación puede poner aparte algunos roles: van "
+                         "juntos en una última columna, «Otros roles», donde se dan y se quitan.",
+                         "Usuarios y auditoría")
+
+    def test_label_that_is_a_heading_of_the_page(self):
+        self.assert_page("admin/users/assign-temporary-password.md", "- «Exigir cambio de contraseña», en la ficha "
+                         "del usuario: la próxima vez que entre, tendrá que sustituirla.", "Usuarios y auditoría")
+
+    def test_link_by_a_heading_leads_to_it_and_says_it(self):
+        link = self.guide.linker(os.path.join(self.docs, "news", "index.md"))
+        self.assertEqual("[Pedir a un usuario una contraseña nueva: exigir un cambio de contraseña]"
+                         "(../admin/users/assign-temporary-password.md#exigir-un-cambio-de-contrasena)",
+                         link("- «Exigir cambio de contraseña», en la ficha del usuario.", "Usuarios y auditoría"))
+        self.assertEqual("[Cambiar la miniatura de un fichero: poner una imagen propia]"
+                         "(../archivist/digitizations/change-file-thumbnail.md#propia)",
+                         link("- «Poner una imagen propia» ya avisa.", "Digitalizaciones"))
+
+    def test_line_without_a_label_has_none(self):
+        # «Previsualizar un fichero» is said of the manager, and «ampliar una imagen» of a block and of a gallery.
+        self.assert_page(None, "- En el gestor de digitalizaciones, la previsualización de un fichero es una ventana "
+                         "grande con sus datos.")
+
+    def test_first_label_of_the_line_decides(self):
+        # The first label is what the line is about: «Ayuda» has no page, and «Encontrar un usuario» is where it leads.
+        self.assert_page(None, "- «Ayuda», en la lista de usuarios, lleva a «Encontrar un usuario».",
+                         "Usuarios y auditoría")
+
+    def test_label_of_several_pages_has_none(self):
+        self.assert_page(None, "- «Regenerar miniatura» rehace la del fichero.")
+
+    def test_label_of_a_later_sentence_does_not_count(self):
+        self.assert_page(None, "- El gestor abre antes. «Cambiar miniatura…» también.")
+
+    def test_one_word_label_is_not_a_heading(self):
+        # A heading of one word, such as «Fichero», names a part of the page, not what the line is about.
+        self.assert_page(None, "- El aviso ya no repite «Fichero».", "Usuarios y auditoría")
+
+    def test_page_of_another_area_does_not_count(self):
+        self.assert_page(None, "- «Cambiar miniatura…» deja usar una imagen propia.", "Usuarios y auditoría")
+        self.assert_page(None, "- «Cambiar miniatura…» deja usar una imagen propia.", "Otros cambios")
+
+    def test_front_page_of_an_area_is_not_linked(self):
+        self.assert_page(None, "- En «Digitalizaciones», algo cambia.")
+
+    def test_title_of_the_page_is_its_first_heading(self):
+        self.assertEqual("Cambiar la miniatura de un fichero",
+                         self.guide.title("archivist/digitizations/change-file-thumbnail.md"))
+
+
+LINKED_CHANGELOG = """# Novedades de nubarchiva
+
+## 2.26.19 - 2026-12-13
+
+### Añadido
+
+- En el gestor de digitalizaciones, «Cambiar miniatura…» deja usar una imagen propia. ABC-1, ABC-2
+- Un DjVu recibe la miniatura de su primera
+  página. ABC-3
+- En los diálogos, el tabulador va en orden. ABC-4
+- Una cosa nueva. ABC-5
+"""
+
+
+class LinkedEntryTest(GuideTestCase):
+
+    def entry(self, page="news/index.md"):
+        return news_entry(LINKED_CHANGELOG, "2.26.19", PRODUCT_AREAS, self.guide.linker(os.path.join(self.docs, page)))
+
+    def test_line_with_a_page_ends_with_its_link(self):
+        self.assertIn("- En el gestor de digitalizaciones, «Cambiar miniatura…» deja usar una imagen propia.\n"
+                      "  En la guía: [Cambiar la miniatura de un fichero]"
+                      "(../archivist/digitizations/change-file-thumbnail.md).\n", self.entry())
+
+    def test_line_without_a_clear_page_stays_as_it_is(self):
+        entry = self.entry()
+        self.assertIn("- Un DjVu recibe la miniatura de su primera\n  página.\n\n#### Otros cambios", entry)
+        self.assertEqual(1, entry.count("En la guía"))
+        self.assertNotIn("ABC-", entry)
+
+    def test_lines_with_an_area_and_without_a_link_are_listed(self):
+        self.assertEqual(["Un DjVu recibe la miniatura de su primera página."],
+                         unlinked_items(LINKED_CHANGELOG, "2.26.19", PRODUCT_AREAS,
+                                        self.guide.linker(os.path.join(self.docs, "news/index.md"))))
+
+    def test_page_outside_the_guide_gets_no_links(self):
+        self.assertIsNone(self.guide.linker(os.path.join(self.tmp.name, "index.md")))
+
+    def test_entry_written_into_the_page_of_the_guide_has_its_links(self):
+        page = os.path.join(self.docs, "news", "index.md")
+        changelog = os.path.join(self.tmp.name, "CHANGELOG.md")
+        with open(changelog, "w", encoding="utf-8") as f:
+            f.write(LINKED_CHANGELOG)
+        self.assertTrue(write_news(changelog, "2.26.19", page, self.guide))
+        with open(page, encoding="utf-8") as f:
+            self.assertIn("(../archivist/digitizations/change-file-thumbnail.md).\n", f.read())
+
+    def test_guide_that_is_not_there_exits_with_2(self):
+        changelog = os.path.join(self.tmp.name, "CHANGELOG.md")
+        with open(changelog, "w", encoding="utf-8") as f:
+            f.write(LINKED_CHANGELOG)
+        out = io.StringIO()
+        with redirect_stdout(out), redirect_stderr(out):
+            code = main(["write_news.py", "--changelog", changelog, "--version", "2.26.19", "--page",
+                         os.path.join(self.docs, "news", "index.md"), "--guide", os.path.join(self.tmp.name, "no.yml")])
+        self.assertEqual(2, code, out.getvalue())
+        with open(os.path.join(self.docs, "news", "index.md"), encoding="utf-8") as f:
+            self.assertEqual(PAGE, f.read())
+
+    def test_page_outside_the_guide_is_written_and_says_it_has_no_links(self):
+        changelog, page = os.path.join(self.tmp.name, "CHANGELOG.md"), os.path.join(self.tmp.name, "index.md")
+        for path, text in ((changelog, LINKED_CHANGELOG), (page, PAGE)):
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(text)
+        out = io.StringIO()
+        with redirect_stdout(out), redirect_stderr(out):
+            code = main(["write_news.py", "--changelog", changelog, "--version", "2.26.19", "--page", page,
+                         "--guide", self.mkdocs])
+        self.assertEqual(0, code, out.getvalue())
+        self.assertIn("sin enlaces", out.getvalue())
+
+    def test_main_says_which_lines_have_no_link(self):
+        changelog = os.path.join(self.tmp.name, "CHANGELOG.md")
+        with open(changelog, "w", encoding="utf-8") as f:
+            f.write(LINKED_CHANGELOG)
+        out = io.StringIO()
+        with redirect_stdout(out), redirect_stderr(out):
+            code = main(["write_news.py", "--changelog", changelog, "--version", "2.26.19", "--page",
+                         os.path.join(self.docs, "news", "index.md"), "--guide", self.mkdocs])
+        said = out.getvalue()
+        self.assertEqual(0, code, said)
+        self.assertIn("  - Un DjVu recibe la miniatura de su primera página.", said)
+        self.assertIn("  - Una cosa nueva.", said)
+        self.assertNotIn("tabulador", said)
+
+
+AREAS_CHANGELOG = """# Novedades de nubarchiva
+
+## 2.26.19 - 2026-12-13
+
+### Añadido
+
+- En el gestor de digitalizaciones, «Cambiar miniatura…» deja usar una imagen propia. ABC-1
+- Una remisión se acepta antes. ABC-2
+- En los diálogos, el tabulador va en orden. ABC-3
+
+### Corregido
+
+- Un usuario bloqueado ya ve el aviso. ABC-4
+"""
+
+PORTAL_AREAS_CHANGELOG = """# Novedades del portal de difusión de nubarchiva
+
+## 1.1.8 - 2026-12-13
+
+### Añadido
+
+- Cada plantilla guarda su página. ABC-1
+"""
+
+
+class AreaHeadingLinkTest(GuideTestCase):
+    """The heading of each area of an entry leads to the front page of that area in the guide, taken from the guide
+    itself, so that every line with an area leads at least to its area."""
+
+    def write_entry(self, changelog_text, version, page):
+        changelog = os.path.join(self.tmp.name, "CHANGELOG.md")
+        with open(changelog, "w", encoding="utf-8") as f:
+            f.write(changelog_text)
+        page = os.path.join(self.docs, "news", page)
+        self.assertTrue(write_news(changelog, version, page, self.guide))
+        with open(page, encoding="utf-8") as f:
+            return f.read()
+
+    def test_front_page_of_an_area_comes_from_the_guide(self):
+        self.assertEqual("archivist/digitizations/index.md", self.guide.front("Digitalizaciones"))
+        self.assertEqual("admin/users/index.md", self.guide.front("Usuarios y auditoría"))
+        self.assertIsNone(self.guide.front("Ingresos"))
+
+    def test_heading_of_an_area_with_a_front_page_leads_to_it(self):
+        page = self.write_entry(AREAS_CHANGELOG, "2.26.19", "index.md")
+        self.assertIn("\n#### [Digitalizaciones](../archivist/digitizations/index.md)\n\n- En el gestor", page)
+        self.assertIn("### Corregido\n\n#### [Usuarios y auditoría](../admin/users/index.md)\n\n- Un usuario", page)
+
+    def test_area_without_a_front_page_and_other_changes_have_no_link(self):
+        page = self.write_entry(AREAS_CHANGELOG, "2.26.19", "index.md")
+        self.assertIn("\n#### Ingresos\n\n- Una remisión", page)
+        self.assertIn("\n#### Otros cambios\n\n- En los diálogos", page)
+
+    def test_links_of_each_line_stay(self):
+        page = self.write_entry(AREAS_CHANGELOG, "2.26.19", "index.md")
+        self.assertIn("  En la guía: [Cambiar la miniatura de un fichero]"
+                      "(../archivist/digitizations/change-file-thumbnail.md).\n", page)
+
+    def test_areas_of_the_portal_without_a_page_of_their_own_have_no_link(self):
+        page = self.write_entry(PORTAL_AREAS_CHANGELOG, "1.1.8", "diffusion-portal.md")
+        self.assertIn("\n#### Plantillas\n\n- Cada plantilla", page)
+
+    def test_entries_already_on_the_page_get_their_area_links_too(self):
+        old = "\n## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }\n\n### Añadido\n\n#### Digitalizaciones\n\n- Algo.\n"
+        with open(os.path.join(self.docs, "news", "index.md"), "a", encoding="utf-8") as f:
+            f.write(old)
+        page = self.write_entry(AREAS_CHANGELOG, "2.26.19", "index.md")
+        self.assertEqual(2, page.count("#### [Digitalizaciones](../archivist/digitizations/index.md)"), page)
+        self.assertNotIn("#### Digitalizaciones\n", page)
+
+    def test_linking_twice_changes_nothing(self):
+        front = self.guide.front_linker(os.path.join(self.docs, "news", "index.md"))
+        once = with_area_links("#### Digitalizaciones\n\n- Algo.\n", PRODUCT_AREAS, front)
+        self.assertEqual("#### [Digitalizaciones](../archivist/digitizations/index.md)\n\n- Algo.\n", once)
+        self.assertEqual(once, with_area_links(once, PRODUCT_AREAS, front))
+
+    def test_only_headings_of_areas_are_linked(self):
+        front = self.guide.front_linker(os.path.join(self.docs, "news", "index.md"))
+        text = "#### Portal de difusión de otra cosa\n\nDigitalizaciones\n"
+        self.assertEqual(text, with_area_links(text, PRODUCT_AREAS, front))
+
+    def test_page_outside_the_guide_has_no_front_links(self):
+        self.assertIsNone(self.guide.front_linker(os.path.join(self.tmp.name, "index.md")))
+
+    def test_areas_without_a_front_page_are_listed(self):
+        front = self.guide.front_linker(os.path.join(self.docs, "news", "index.md"))
+        entry = news_entry(AREAS_CHANGELOG, "2.26.19", PRODUCT_AREAS)
+        self.assertEqual(["Ingresos"], unlinked_areas(entry, PRODUCT_AREAS, front))
+
+    def test_main_says_which_areas_have_no_link(self):
+        changelog = os.path.join(self.tmp.name, "CHANGELOG.md")
+        with open(changelog, "w", encoding="utf-8") as f:
+            f.write(AREAS_CHANGELOG)
+        out = io.StringIO()
+        with redirect_stdout(out), redirect_stderr(out):
+            code = main(["write_news.py", "--changelog", changelog, "--version", "2.26.19", "--page",
+                         os.path.join(self.docs, "news", "index.md"), "--guide", self.mkdocs])
+        said = out.getvalue()
+        self.assertEqual(0, code, said)
+        self.assertIn("  - Ingresos", said)
+        self.assertNotIn("  - Otros cambios", said)
+        self.assertNotIn("  - Digitalizaciones", said)
 
 
 if __name__ == "__main__":

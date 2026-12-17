@@ -33,24 +33,28 @@ escribir código. Esta sección explica, tarea a tarea, cómo hacerlo.
 
 Para editar el portal necesitas una cuenta con permiso de administración del portal.
 
-1. En **Administración**, apartado **Difusión**, pulsa **Páginas del portal**. Se abre la lista de **Páginas**.
+1. En **Administración**, apartado **Difusión**, pulsa **Páginas del portal**. Se abre la lista **Páginas del portal**.
 
     ![El apartado Difusión del menú de Administración, con las opciones del portal.](../../assets/screenshots/es/diffusion-portal/index/admin-menu.png){ width="330" }
 
-    ![Lista de Páginas del Portal de Difusión.](../../assets/screenshots/es/diffusion-portal/index/pages-list.png){ width="638" }
+    ![La lista Páginas del portal.](../../assets/screenshots/es/diffusion-portal/index/pages-list.png){ width="638" }
 
-2. Pulsa el título de una página para abrir el **Editor de página del portal**.
+2. Pulsa el título de una página para abrir su editor. Arriba, **Páginas** te devuelve a la lista.
 
-    ![Editor de página del portal, sin bloques.](../../assets/screenshots/es/diffusion-portal/index/page-editor.png){ width="738" }
+    ![El editor de una página sin bloques, con Páginas y el nombre de la página arriba.](../../assets/screenshots/es/diffusion-portal/index/page-editor.png){ width="738" }
 
-Para ver una página sin abrir su editor, pasa el ratón por su tarjeta y pulsa **Más acciones** y **Vista previa**: se
+Para ver una página sin abrir su editor, pasa el ratón por su fila y pulsa **Más acciones** y **Vista previa**: se
 abre en otra pestaña.
 
-![El menú de una tarjeta.](../../assets/screenshots/es/diffusion-portal/templates/page-card-menu.png){ width="310" }
+![El menú de una página de la lista.](../../assets/screenshots/es/diffusion-portal/templates/page-card-menu.png){ width="310" }
 
-Para crear una página, pulsa **Nueva página**. Su **Ruta** se propone a partir del título. Si hay plantillas que ofrecer, en **Empezar con** eliges una página en blanco o una plantilla ([Empezar desde una plantilla](templates.md)).
+Para crear una página, pulsa **Nueva página**. Si hay plantillas que ofrecer, primero eliges en **Empezar con** una
+página en blanco o una plantilla ([Empezar desde una plantilla](templates.md)) y pulsas **Siguiente**. Después
+escribes el **Título**, y su **Dirección** se rellena con él. En **Dentro de** eliges, si quieres, la página que
+contendrá a la nueva: su dirección empezará por la de esa página. Para crear una página ya dentro de otra, en la
+fila de esa página pulsa **Más acciones** y **Añadir página dentro**.
 
-![La ventana Nueva página, con la Ruta propuesta.](../../assets/screenshots/es/diffusion-portal/index/new-page.png){ width="640" }
+![La ventana Nueva página, con la Dirección rellenada con el título.](../../assets/screenshots/es/diffusion-portal/index/new-page.png){ width="640" }
 
 ## Cómo funciona el editor
 
