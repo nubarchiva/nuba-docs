@@ -7,7 +7,8 @@ tags:
 
 # Seleccionar un bloque
 
-Para cambiar un bloque, primero lo seleccionas. Sus opciones se abren en el panel de la derecha. Puedes seleccionarlo
+Para cambiar un bloque, primero lo seleccionas. Sus opciones se abren en el panel de la derecha
+([Ver y cambiar las demás opciones de un bloque](block-options.md)). Puedes seleccionarlo
 en las dos vistas del editor: **Lienzo**, la vista con que se abre, y **Visual**.
 
 El editor ocupa todo el ancho de la ventana. Con 1200 píxeles de ancho o más, el panel queda a la derecha de la página
@@ -34,16 +35,18 @@ Un bloque que acabas de añadir con **Añadir bloque** queda ya seleccionado.
 2. Pulsa sobre el bloque, en cualquier punto. Un bloque sin contenido se ve como una franja con borde de
    puntos, y también responde.
 
-    ![Vista Visual: un bloque de Texto enriquecido seleccionado, resaltado y con su barra de acciones.](../../assets/screenshots/es/diffusion-portal/select-block/visual-view.png){ width="689" }
+    ![Vista Visual: un bloque de Texto enriquecido seleccionado, resaltado y con su barra de acciones.](../../assets/screenshots/es/diffusion-portal/select-block/visual-view.png){ width="695" }
 
 3. Como en el lienzo, el panel muestra «Cargando propiedades…» y después las opciones. El bloque queda resaltado.
    Si la página no cabe a lo ancho, junto al panel o en una ventana estrecha, se ve más pequeña.
 
-Algunas partes de un bloque llevan directamente a lo que las cambia. En **Fondos y colecciones**, pulsar una colección
-abre su formulario, y pulsar su **Ver más** o el enlace del pie abre esa opción: el panel abre su grupo, pliega los
-demás y la señala con una barra a la izquierda, lista para escribir. Con el bloque ya seleccionado, un texto que se
-escribe en la propia página, como el del enlace del pie, se escribe al pulsarlo. Pulsar cualquier otra parte del bloque
-lo selecciona sin más.
+Las partes de un bloque llevan directamente a lo que las cambia, como su título, una imagen o el enlace del pie: el
+panel abre su grupo, pliega los demás y señala la opción con una barra a la izquierda, lista para escribir. Pulsar una
+imagen de una lista, como una colección de **Fondos y colecciones**, abre su formulario. Pulsar cualquier otra parte
+del bloque lo selecciona sin más.
+
+Con el bloque ya seleccionado, un texto que se escribe en la propia página, como un título o el texto de un **Texto
+enriquecido**, se escribe al pulsarlo ([Escribir un texto enriquecido](rich-text.md)).
 
 En las dos vistas, un clic selecciona el bloque. Lo que hace un clic del visitante, como seguir un enlace o ampliar una
 imagen, se prueba en **Vista previa**.

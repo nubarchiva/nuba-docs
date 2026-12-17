@@ -6,17 +6,7 @@
 # Más de 600 palabras sin la cabecera
 words:
   admin/check-search-index.md: Pendiente de recortar; llegó de la migración a Solr 9 al traer la base, ya escrita
-  admin/diffusion-portal/block-options.md: Pendiente de fundir o recortar
-  admin/diffusion-portal/catalog-content.md: Pendiente de fundir o recortar
-  admin/diffusion-portal/choose-images.md: Pendiente de fundir o recortar
-  admin/diffusion-portal/index.md: Pendiente de fundir o recortar
-  admin/diffusion-portal/maintain-templates.md: Pendiente de fundir o recortar
-  admin/diffusion-portal/page-structure.md: Pendiente de fundir o recortar
-  admin/diffusion-portal/publish.md: Pendiente de fundir o recortar
-  admin/diffusion-portal/save-changes.md: Pendiente de fundir o recortar
-  admin/diffusion-portal/video.md: Pendiente de fundir o recortar
 
 # Portadas que listan más de ocho tareas
 tasks:
-  admin/diffusion-portal/index.md: Pendiente de fundir sus tareas
   archivist/digitizations/index.md: Pendiente de fundir sus tareas; la previsualización y las estadísticas de una carpeta llegaron de develop al traer la base
