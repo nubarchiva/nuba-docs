@@ -14,9 +14,143 @@ reciente a la más antigua. Lo que cambia en el resto de nubarchiva está en [No
 
 Ir a una versión:
 
-- **2026**: [1.1.7](#1.1.7) · [1.1.6](#1.1.6)
+- **2026**: [1.1.8](#1.1.8) · [1.1.7](#1.1.7) · [1.1.6](#1.1.6)
 
 <!-- versions:end -->
+
+## 1.1.8 · 17 de diciembre de 2026 { #1.1.8 }
+
+### Añadido
+
+#### Editor de páginas
+
+- En el editor del portal, una página puede ir dentro de otra, con su dirección debajo de la de ella, como
+  `/galerias/fotografos`. «Añadir página dentro», en «Más acciones» de cada página de la lista y del editor, la crea
+  ya dentro.
+- «Comprobar páginas», en el menú de arriba de «Páginas del portal», dice a qué páginas publicadas les falta
+  contenido, como una imagen que ya no está o una ficha que el catálogo ya no publica, y cuáles enlazan a páginas que
+  los visitantes no pueden ver. Cada línea abre el editor con el bloque abierto.
+
+#### Plantillas
+
+- La miga del visitante de una página dentro de otra lleva las páginas de encima, con su enlace. Si la plantilla
+  no trae miga, el portal pinta la suya en todas las páginas menos la portada, y empieza por ella. Para conservar la
+  de antes: `nubarchiva.diffusion.portal.breadcrumb.ancestors=false`.
+
+#### Otros cambios
+
+- «Mover o cambiar la dirección…», en esos mismos menús y en «Propiedades de la página», mueve una página con las
+  que tiene dentro. Dice antes lo que pasará; los enlaces que llevan a ellas se corrigen solos y la dirección
+  anterior sigue llevando a la nueva. No se ofrece en la portada.
+- En «Páginas del portal», un buscador por título o dirección, que filtra al escribir sin distinguir tildes ni
+  mayúsculas, y los filtros «Dentro de» y «Estado», con la cuenta de páginas y «Limpiar filtros».
+- «Ver las páginas de dentro», en el menú de cada página, deja puesto «Dentro de», y con él «Nueva página» empieza
+  dentro de esa página.
+- La fila de una página publicada a la que le falta contenido lo dice con «Le falta contenido».
+- De una ficha que el catálogo no publica, «Comprobar páginas», «Le falta contenido» y el aviso al publicar dicen que
+  los visitantes no la ven y que hay que publicarla o elegir otra.
+- Al publicar, «Revisa la página antes de publicarla» avisa también de los enlaces a páginas que no están publicadas o
+  a direcciones sin página.
+
+### Cambiado
+
+#### Editor de páginas
+
+- En el editor del portal, la miga va en su propia línea, encima del nombre de la página, con las páginas de encima;
+  con más de una, las del medio se pliegan en «…». El nombre ocupa hasta dos líneas y su dirección va debajo.
+- En el panel del editor del portal, las opciones que se eligen de una en una van en tarjetas solo si cada una lleva
+  su explicación, como «Cómo se colocan» de la galería; si no, en lista simple, como «De dónde sale» del vídeo. Las
+  casillas de varias opciones, también. Lo que se guarda no cambia.
+- En «Lienzo», los rótulos «Sección» y «Fila», con sus tres puntos, van sobre el borde de su recuadro, y la franja del
+  ancho de cada columna es más baja: los bloques se ven más arriba. Un nombre de sección que no cabe se corta y se
+  lee entero al pasar el ratón. Los menús se abren igual.
+- En el editor del portal, la página empieza más arriba: encima solo quedan «Páginas ›», que vuelve a la lista, el
+  nombre de la página como título y, a la derecha, el estado, las vistas y los demás botones. Ya no están el título
+  «Editor de página del portal» ni el botón «Páginas» de encima.
+- En el editor del portal, «Visual» se desplaza como «Lienzo»: la página entera, con la rueda o con el teclado, sin una
+  barra propia en la vista, y el pie de la aplicación queda al final, tras toda la página que se edita.
+
+#### Páginas del portal
+
+- «Páginas del portal», antes «Administración del Portal de Difusión», es una lista con una fila por página, en lugar
+  de tarjetas. Las páginas de dentro van sangradas bajo la suya, que se pliega. El menú de cada página sale al pasar el
+  ratón y «Descargar todo como ZIP» pasa al menú de arriba.
+
+#### Bloques
+
+- La orden de conversión de las páginas del portal pasa también al bloque de ahora, con sus opciones, los bloques
+  guardados con otro nombre de la galería, del carrusel, de la caja de búsqueda o de «Imagen con pie», y sigue pasando
+  los seis fundidos.
+
+#### Plantillas
+
+- «Nueva página» va en dos pasos: primero, con qué empezar, en blanco o desde una plantilla con su «Vista previa»;
+  después, «Dentro de», el título y la dirección, que se compone con la de la página de encima y el título. Sin
+  plantillas, el primer paso no sale.
+- En «Plantillas de página», «Ver» pasa a llamarse «Vista previa». En «Importar desde archivo…», «Cancelar» va a la
+  izquierda.
+  En la guía: [Mantener las plantillas de página](../admin/diffusion-portal/maintain-templates.md).
+
+#### Otros cambios
+
+- En «Propiedades de la página», la dirección ya no se escribe a mano: se ve y se cambia con «Mover o cambiar la
+  dirección…».
+- Eliminar una página con otras dentro las elimina todas: el diálogo las enumera, dice qué enlaces dejan de
+  funcionar y pide marcar que se eliminan también las de dentro. La acción dice «Eliminar», no «Borrar».
+
+### Eliminado
+
+#### Bloques
+
+- El portal ya no lee las páginas en la forma de antes: los seis bloques de galería y carrusel que se fundieron en
+  dos, ni las opciones guardadas de otra forma. Las páginas se convirtieron al instalar la 1.1.7; la que quede sin
+  convertir la convierte la orden de conversión de esta versión, como pide la nota.
+
+### Corregido
+
+#### Editor de páginas
+
+- En el editor del portal, las pestañas de «Elegir imagen», «Elegir vídeo» y «Elegir enlace» se ven como las del panel
+  de propiedades, con los colores del tema. Antes podían salir en el color de los enlaces, y la primera, gris al abrir
+  el diálogo, como si estuviera pulsada.
+- En el editor del portal, la cabecera del panel de propiedades va en una línea, con la misma letra en cada bloque y
+  en «Añadir bloque». Un nombre que no cabe se corta y se lee entero al pasar el ratón. Antes el tipo podía partirse
+  en dos líneas y «Añadir bloque» iba en negrita.
+- En la vista previa de una página del portal, «Móvil», «Tableta» y «Escritorio» se ven como «Lienzo» y «Visual» del
+  editor, con su letra y sus colores: antes salían en un azul que no aparecía en ningún otro sitio.
+- En «Lienzo», los bloques de una misma fila miden lo mismo de alto aunque uno diga más que otro, como «6 colecciones»,
+  y sus «Añadir bloque» quedan a la misma altura, al pie de la fila. En una pantalla estrecha, con las columnas una
+  debajo de otra, no cambia nada.
+- En el editor del portal, el panel de propiedades termina donde termina el editor y ya no pisa el pie de la aplicación
+  al final de la página. En una ventana baja conserva un alto mínimo. En una página corta, como una recién creada, el
+  editor llega hasta abajo de la ventana y el panel aprovecha ese alto.
+- En el editor del portal, una dirección larga de un campo de enlace, como «Enlace a la ficha» de cada imagen de la
+  galería de una colección, se parte en varias líneas y no se sale de su tarjeta.
+- En el editor del portal, pulsar un bloque o cerrar el panel de propiedades ya no mueve la página: lo que se estaba
+  viendo sigue a la vista.
+- En «Páginas del portal», «Duplicar» copia también una página que todavía no se ha publicado; antes no creaba la
+  copia y avisaba de que no encontraba el fichero de origen. La copia sale con lo que enseña el editor.
+
+#### Bloques
+
+- En «Imagen con pie», la ayuda del «Título» dice que es el título del bloque y va encima de la imagen: antes decía
+  «Va sobre la imagen», que se leía como si el título tapara parte de ella.
+- En «Visual», cada bloque mide lo que mide en la página publicada: antes salía más ancho y, en algunas plantillas, un
+  bloque sin nada que empujara su ancho, como una galería de portadas, se encogía. Solo se ocultan la cabecera y el
+  pie.
+- En «Visual», el texto de un bloque que se escribe sobre la página se lee mientras se escribe, también el que el
+  bloque pinta en claro, como «Búsqueda avanzada» sobre una imagen: antes podía quedar blanco sobre blanco.
+
+#### Plantillas
+
+- Cualquier título crea una página del portal, también uno muy largo o sin letras ni cifras, como ya se podía poner
+  al duplicarla o en sus propiedades; antes «Nueva página» no la creaba. También se duplica una página de título muy
+  largo y se guarda una plantilla con un nombre muy largo, que antes fallaban.
+
+#### Otros cambios
+
+- En el menú de acciones de la lista de resultados, «Copiar búsqueda para el portal» lleva el icono de copiar y queda
+  alineada con las demás entradas.
 
 ## 1.1.7 · 13 de diciembre de 2026 { #1.1.7 }
 
