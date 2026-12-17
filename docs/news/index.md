@@ -16,9 +16,65 @@ Lo que cambia en el portal de difusión, con el que un archivo publica sus propi
 
 Ir a una versión:
 
-- **2026**: [2.26.19](#2.26.19) · [2.26.18](#2.26.18)
+- **2026**: [2.26.20](#2.26.20) · [2.26.19](#2.26.19) · [2.26.18](#2.26.18)
 
 <!-- versions:end -->
+
+## 2.26.20 · 17 de diciembre de 2026 { #2.26.20 }
+
+### Añadido
+
+#### [Portal de difusión](../admin/diffusion-portal/index.md)
+
+- El desplegable con buscador de la gestión sabe enseñar una lista en árbol: cada opción, sangrada según lo hondo que
+  está y, al buscar, con el camino de las de encima en gris, que también se busca. Hoy solo lo usa «Dentro de», en el
+  editor del portal de difusión.
+
+### Cambiado
+
+#### [Digitalizaciones](../archivist/digitizations/index.md)
+
+- Lo que quita algo para siempre dice «Eliminar», como el resto de la aplicación, y no «Borrar»: el enlace
+  «Eliminar la descripción» de los resultados, la eliminación en bloque de digitalizaciones, los avisos que impiden
+  eliminar algo y el historial de cambios.
+
+#### [Portal de difusión](../admin/diffusion-portal/index.md)
+
+- Las pestañas de la gestión toman los colores del tema: las no elegidas, en gris, y la elegida, en su caja con una
+  barra arriba en el color principal. Ya no cambian de color según dónde estén ni parecen pulsadas al recibir el foco.
+  Hoy solo las usa el editor del portal de difusión.
+
+#### [Importación y exportación](../admin/import-export/index.md)
+
+- En Administración, el bloque de Archivo 3000 se llama «Importación desde Archivo 3000» y sus opciones dicen solo qué
+  importan: «Descripciones», la primera, «Autoridades», «Ingresos» y «Valoraciones». El buscador del menú las sigue
+  encontrando por «importación» y por «a3000».
+
+### Corregido
+
+#### [Búsqueda](../archivist/search/index.md)
+
+- En el menú de acciones de la lista de resultados, «Realizar modificaciones sobre los resultados obtenidos ...»,
+  «Exportar resultados de búsqueda ...» y «Solicitar préstamo/consulta» llevan su icono y quedan alineadas con las
+  demás entradas.
+- En el móvil, el menú de acciones y el de ordenar de la lista de resultados se ven enteros, dentro de la pantalla, y
+  una entrada larga sigue en otra línea.
+- Con un aspecto personalizado que trae su propia versión de Bootstrap, el menú de acciones de la lista de resultados
+  ya no se queda estrecho: se ensancha hasta su entrada más larga y ningún texto se sale del recuadro.
+
+#### [Descripción](../archivist/describe/index.md)
+
+- «Eliminación definitiva de descripciones» ya no deja la pantalla bloqueada cuando el índice de búsqueda guarda
+  descripciones que ya no existen: las retira del índice y elimina las demás.
+
+#### Otros cambios
+
+- Un botón desactivado, pulsado o con su menú abierto toma los colores del tema, y no el azul, el verde o el rojo de
+  serie: en un tema rojo, el botón del menú de al lado de «Nueva página» del portal salía azul al abrirlo. También la
+  paginación, las listas y las etiquetas.
+- Las páginas ya no se quedan en blanco cuando no contesta el servidor de Internet del que se cargaban el JavaScript de
+  Bootstrap y sus iconos: los sirve la propia aplicación, en la misma versión. No
+  alcanza a la plantilla propia de una instalación que todavía los pide a ese servidor.
 
 ## 2.26.19 · 13 de diciembre de 2026 { #2.26.19 }
 
