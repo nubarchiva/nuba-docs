@@ -22,8 +22,8 @@ El historial tiene dos partes:
 - **Publicadas**, con cada versión que ha estado publicada y su fecha. La que ven hoy los visitantes lleva **Visible
   ahora**.
 
-Cada versión publicada tiene **Vista previa**, que la abre en otra pestaña, y **Ver qué cambió**, que la compara con la
-versión publicada ahora.
+Cada versión publicada tiene **Vista previa**, que la abre en otra pestaña. Las que no son iguales a la que se ve
+ahora tienen además **Ver qué cambió**, que las compara con ella.
 
 Una versión con «Cambio automático: se renombró o se movió un fichero que usa la página» la escribió la aplicación
 al corregir la página por ese cambio, sin que nadie la editara.
