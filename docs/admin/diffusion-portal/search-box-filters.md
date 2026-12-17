@@ -46,7 +46,7 @@ que cambias con **Subir** y **Bajar**. Estos botones y **Quitar** salen al pasar
 Un valor guardado que ya no está en el catálogo se conserva. Un filtro sin **Texto que ve el visitante** se guarda,
 pero no se muestra en la caja. Uno que busca por algo y no tiene valor no limita la búsqueda. Su tarjeta dice qué le
 falta y qué pasa sin ello, por ejemplo «Falta: Valor. Sin este dato, el filtro no limita la búsqueda.», y
-**Publicar** te lo recuerda ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)). Con **Sin filtros**, los
+**Publicar** te lo recuerda ([Completar lo que le falta a un bloque](missing-data.md)). Con **Sin filtros**, los
 filtros se conservan y vuelven si eliges otra forma.
 
 Para comprobarlo, pulsa **Vista previa**, elige un filtro y busca. Después, vuelve al editor y pulsa **Publicar**.

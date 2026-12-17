@@ -8,7 +8,8 @@ tags:
 # Mantener las plantillas de página
 
 Las plantillas se mantienen en **Plantillas de página**: se añaden, se ponen al día cuando cambia la página de la que
-salen, se ocultan y se eliminan. Se usan al crear una página ([Empezar desde una plantilla](templates.md)).
+salen, se ocultan y se eliminan. Se usan al crear una página
+([Empezar desde una plantilla](create-page.md#empezar-desde-una-plantilla)).
 
 ## Añadir una plantilla
 
@@ -49,15 +50,14 @@ Antes de actualizar, la aplicación pide confirmación: el contenido que tenía 
 página y no se puede deshacer. Las páginas creadas desde la plantilla no cambian. Pulsa **Actualizar plantilla** para
 confirmar o **Cancelar** para dejarla como estaba.
 
-En la lista **Páginas del portal**, la página de la que sale una plantilla lleva la marca **Origen de plantilla**. Al dejar el
-ratón sobre la marca se lee «Se guardó como plantilla «…»».
+En la lista **Páginas del portal**, la página de la que sale una plantilla lleva la marca **Origen de plantilla**.
 
 Una plantilla sin página de origen no avisa hasta que vuelve a tomar el contenido de una página.
 
 ## Corregir una plantilla
 
-La plantilla no se edita en el editor de páginas, que trabaja con páginas: corrige la página de la que sale y pulsa
-**Actualizar desde la página**. Si la plantilla no tiene página de origen o esa página ya no existe, crea una página
+La plantilla no se edita en el editor de páginas: corrige la página de la que sale y pulsa **Actualizar desde la
+página**. Si la plantilla no tiene página de origen o esa página ya no existe, crea una página
 desde ella y corrígela. Después pulsa **Editar** en la plantilla, elige esa página en **Contenido** y pulsa **Guardar
 plantilla**.
 

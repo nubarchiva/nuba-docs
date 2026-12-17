@@ -46,13 +46,12 @@ Para subir un vídeo de tu equipo:
    hasta 100 MB.».
 
 Subir funciona como con las imágenes
-([Subir una imagen desde el diálogo](choose-images.md#subir-una-imagen-desde-el-dialogo)).
+([Subir imágenes y vídeos al portal](upload-images.md)).
 
 Si la pestaña no ofrece **Subir** y avisa «Este almacén no admite subir vídeos MP4. Para subir uno, pide a quien
 administra el portal que lo permita.», la instalación no admite vídeos MP4 en ese almacén.
 
-Si el vídeo no se reproduce, expórtalo de nuevo como MP4 (H.264) desde tu programa de vídeo. Si es largo, es preferible
-publicarlo en YouTube o Vimeo.
+Si el vídeo no se reproduce, expórtalo de nuevo como MP4 (H.264). Un vídeo largo va mejor en YouTube o Vimeo.
 
 ## Al abrir la página
 

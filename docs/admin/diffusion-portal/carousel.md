@@ -25,7 +25,7 @@ Cada elemento se guarda solo ([Guardar un elemento](save-changes.md#guardar-un-e
 imagen: cambia el del ejemplo por el tuyo o déjalo vacío, y la imagen saldrá sin título. Su **Enlace** es la dirección a
 la que lleva la imagen al pulsarla. Con **Varias, del mismo tamaño**, cada imagen lleva también su **Descripción**, bajo
 el título. Sin imagen, el elemento se guarda, pero queda marcado como dato
-que falta ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
+que falta ([Completar lo que le falta a un bloque](missing-data.md)).
 
 ![El elemento guardado, con su título y su miniatura.](../../assets/screenshots/es/diffusion-portal/carousel/items-list.png){ width="394" }
 
@@ -33,7 +33,7 @@ Para añadir otra imagen, pulsa **Añadir imagen**. Con **Subir** y **Bajar** ca
 
 ![El formulario de un elemento nuevo en la pestaña Elementos.](../../assets/screenshots/es/diffusion-portal/carousel/items-tab.png){ width="394" }
 
-Para añadir varias de una vez, pulsa **Añadir varias imágenes** y marca las que quieras
+Para añadir varias de una vez, pulsa **Añadir varias imágenes**
 ([Elegir varias imágenes a la vez](choose-images.md#elegir-varias-imagenes-a-la-vez)).
 
 ## Elegir cuántas imágenes se ven

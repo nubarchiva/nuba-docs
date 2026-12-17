@@ -39,12 +39,12 @@ primeras en miniatura.
 3. Pulsa **Volver a la página**.
 
 En cada tarjeta, el **Título** sale como pie de la imagen, y el **Enlace a la ficha** puede ser la
-referencia de su descripción en el archivo ([Elegir un enlace](choose-images.md#elegir-un-enlace)). Las flechas y la
+referencia de su descripción en el archivo ([Elegir un enlace](choose-link.md)). Las flechas y la
 papelera de arriba de la tarjeta la mueven o la quitan. Salen al pasar el ratón o al llegar con Tab, y siempre en una
 pantalla táctil. Cada cambio se guarda solo.
 
 Una colección que abre su galería necesita al menos una imagen. Si no tiene ninguna, se guarda igual y el panel lo
-resume en su cabecera; pulsa la línea para ir al campo ([Cuando falta un dato](save-changes.md#cuando-falta-un-dato)).
+resume en su cabecera; pulsa la línea para ir al campo ([Completar lo que le falta a un bloque](missing-data.md)).
 
 ## Ajustar cómo se ve la galería
 
@@ -56,7 +56,7 @@ equipo técnico que no está en la lista sale como **Personalizada** y se conser
 
 ## Comprobar la galería de una colección
 
-Mientras editas la galería, pulsa **Ver cómo se abren**: se abre encima del editor, como la verá el visitante, con lo que aún no has publicado. Ciérrala con **Cerrar**.
+Mientras editas la galería, pulsa **Ver cómo se abren**: se abre encima del editor, como la verá el visitante. Ciérrala con **Cerrar**.
 
 Para verla desde la página:
 

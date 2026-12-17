@@ -23,7 +23,7 @@ user-guide/diffusion-portal/publish.md: admin/diffusion-portal/publish.md
 user-guide/diffusion-portal/save-changes.md: admin/diffusion-portal/save-changes.md
 user-guide/diffusion-portal/search-box.md: admin/diffusion-portal/search-box.md
 user-guide/diffusion-portal/select-block.md: admin/diffusion-portal/select-block.md
-user-guide/diffusion-portal/templates.md: admin/diffusion-portal/templates.md
+user-guide/diffusion-portal/templates.md: admin/diffusion-portal/create-page.md
 user-guide/diffusion-portal/video.md: admin/diffusion-portal/video.md
 user-guide/find-unused-accounts.md: admin/users/find-unused-accounts.md
 user-guide/find-user.md: admin/users/find-user.md
@@ -60,3 +60,6 @@ user-guide/give-institution-access.md: admin/users/index.md
 admin/users/delete-user.md: admin/users/deactivate-user.md
 admin/users/require-password-change.md: admin/users/assign-temporary-password.md
 operate/metrics/read-chart.md: operate/metrics/read-history.md
+
+# Fundidas al dejar la guía del portal dentro de los topes de la guía de estilo
+admin/diffusion-portal/templates.md: admin/diffusion-portal/create-page.md
