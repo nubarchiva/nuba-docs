@@ -68,10 +68,10 @@ Al hacer un cambio en el editor, el estado de la página pasa a **Cambios sin pu
 **Publicar**. Mientras no publiques, los visitantes siguen viendo la versión anterior. Para dejar la página como está
 publicada, pulsa **Más acciones** y **Descartar cambios sin publicar** ([Volver a una versión anterior](versions.md)).
 
-## Retirar una página de público
+## Dejar de publicar una página
 
-Para que los visitantes dejen de verla sin eliminarla, pulsa **Más acciones** y **Retirar de público**. La página
-queda como borrador: puedes seguir editándola y publicarla de nuevo. Lo mismo está en **Más acciones** de su fila, en
+Para que los visitantes dejen de verla sin eliminarla, pulsa **Más acciones** y **Dejar de publicar**. La página pasa
+a **Sin publicar**: puedes seguir editándola y volver a publicarla. Lo mismo está en **Más acciones** de su fila, en
 la lista **Páginas del portal**.
 
 **Comprobar páginas** encuentra los enlaces de otras páginas que llevan a ella
