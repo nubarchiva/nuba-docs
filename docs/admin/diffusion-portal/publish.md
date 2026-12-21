@@ -22,11 +22,11 @@ previa** ([Ver la página como la verá un visitante](preview.md)).
 El estado de la página pasa a **Publicada** y el botón **Publicar** desaparece hasta que hagas otro cambio.
 
 Si te has equivocado, pulsa **Deshacer la publicación** en el mismo aviso. Los visitantes vuelven a ver la versión
-anterior, y tus cambios siguen como borrador. El botón solo sale si los visitantes ya veían la página: no en la
-primera publicación ni al volver a publicarla después de **Dejar de publicar**.
+anterior, y tus cambios siguen como borrador. Solo sale si los visitantes ya veían la página, no en la primera
+publicación ni tras **Dejar de publicar**.
 
-Lo que no se ha guardado, como un valor que no es válido, no se publica. Tras el aviso de éxito sale otro que lo dice
-y te pide corregir esos valores y volver a publicar.
+Lo que no se ha guardado, como un valor que no es válido, no se publica. Otro aviso lo dice y pide corregirlo y volver
+a publicar.
 
 ## Si hay que revisar la página antes de publicarla
 
