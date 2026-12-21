@@ -16,7 +16,8 @@ Al guardar el ingreso, la aplicación le da el número siguiente al último que 
 4. Pulsa **Guardar**.
 
 **Nº ingreso:** no se escribe. Mientras creas el ingreso, dice «El último valor asignado ha sido:» y un número, como
-0007. Al guardar, tu ingreso será el 0008.
+0007. Al guardar, tu ingreso será el 0008. Si todavía no se ha dado ningún número, dice
+«Se asignará al guardar el ingreso», y el tuyo será el 0001.
 
 **Fecha de ingreso definitivo:** trae la fecha de hoy. **Fecha de recepción:**, **Área:** y **Observaciones:** son
 opcionales.
