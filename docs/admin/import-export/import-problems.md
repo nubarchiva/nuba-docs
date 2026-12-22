@@ -56,6 +56,6 @@ crearían otra vez.
 
 La aplicación no deshace una importación. Si las descripciones nuevas no son las que querías, elimínalas desde el
 cuadro de clasificación. Si cambiaste descripciones que ya existían, vuelve a importar una hoja con sus datos
-anteriores.
+anteriores. Para quitar un dato que no tenían, incluye su columna con la celda vacía.
 
 El resultado de cada importación queda en **Tareas de larga duración**, con **Ver informe**.
