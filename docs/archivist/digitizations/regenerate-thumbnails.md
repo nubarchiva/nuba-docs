@@ -32,8 +32,8 @@ Quien administra la instalación puede elegir otra página de los PDF u otro mom
 no tengan miniatura. El cambio vale para las miniaturas que se generen desde entonces.
 
 En las digitalizaciones, los ficheros de la misma carpeta que se llaman igual salvo la extensión comparten miniatura;
-en el portal, cada uno tiene la suya. Si la comparten y uno es una imagen, se genera desde ella, salvo que esté
-dañada. Si ninguno lo es, como un PDF y un vídeo, se queda la del que subiste primero, salvo que de ese no se haya podido
+en el portal, cada uno tiene la suya. Si la comparten y uno es una imagen, se genera desde ella, salvo que no
+se haya podido. Si ninguno lo es, como un PDF y un vídeo, se queda la del que subiste primero, salvo que de ese no se haya podido
 generar.
 
 Un fichero del que no se puede generar la miniatura, como un PDF dañado, un MP4 sin `ffmpeg` o un DjVu sin DjVuLibre,

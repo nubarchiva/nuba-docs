@@ -40,15 +40,15 @@ miniatura, con la parte que falta en gris.
 
     - Si el fichero puede estar dañado, descárgalo y ábrelo para comprobarlo. Si lo está, sube una copia correcta con el
       mismo nombre y elige **Sobrescribir**. En los gestores del portal un fichero no se sustituye al subir otro: elimina
-      el dañado y sube después la copia. Si no lo está, avisa a quien administra el servidor.
+      el dañado y sube la copia con el mismo nombre. Si no lo está, avisa a quien administra el servidor.
     - Si está cifrado, sustitúyelo del mismo modo por una copia sin protección.
     - Si es el índice de un DjVu, sube su primera página a la misma carpeta.
     - Si generar la miniatura necesita más memoria o más tiempo, puedes [asignarla a mano](change-file-thumbnail.md). Si la
       explicación lo indica, pide a quien administra el servidor que dé más memoria a la aplicación.
-    - Si en el servidor falta un programa, se lee «El problema no está en el fichero.». Pide a quien administra el
-      servidor que lo instale y después [regenera la miniatura](regenerate-file-thumbnail.md).
+    - Si se lee «El problema no está en el fichero.», falta un programa en el servidor. Pide a quien lo administra que lo
+      instale y después [regenera la miniatura](regenerate-file-thumbnail.md).
 
-En cuanto el fichero tiene miniatura, el aviso y la explicación desaparecen sin que recargues la página.
+En cuanto el fichero tiene miniatura, el aviso y la explicación desaparecen sin recargar la página.
 
 ## Dar los detalles a quien administra el servidor
 
