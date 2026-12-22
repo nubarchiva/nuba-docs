@@ -8,7 +8,7 @@ tags:
 # Saber por qué un fichero no tiene miniatura
 
 Cuando no se ha podido generar la miniatura de un fichero, su previsualización dice el problema y qué puedes hacer. Si el
-fichero puede estar dañado, el gestor lo señala además en la lista, sin que tengas que abrirlo.
+fichero puede estar dañado, el gestor lo señala además en la lista.
 
 Funciona así en el gestor de digitalizaciones, en «Imágenes y vídeos del portal» y en «Imágenes y vídeos de las
 plantillas». Un fichero de un tipo que nunca tiene miniatura, como un documento de texto, no lleva ninguna explicación
@@ -16,8 +16,8 @@ plantillas». Un fichero de un tipo que nunca tiene miniatura, como un documento
 
 ## Encontrar los ficheros que pueden estar dañados
 
-El icono de un fichero que puede estar dañado lleva un aviso, y a su lado se lee «Puede estar dañado». En la vista de
-mosaico, el texto está debajo del icono.
+El icono de un fichero que puede estar dañado lleva un aviso, con el texto «Puede estar dañado», en la lista y en la
+vista de mosaico.
 
 ![Tres ficheros de la lista. acta-1612.tif lleva un aviso sobre su icono y, debajo del nombre, Puede estar dañado; libro-de-cuentas.png tiene su miniatura y padron-1970.pdf, el icono de su tipo.](../../assets/screenshots/es/archivist/digitizations/damaged-mark.png){ width="384" }
 
@@ -25,7 +25,7 @@ El aviso sale cuando la aplicación no ha podido leer el fichero, cuando no tien
 con él el programa que genera la miniatura. Los demás problemas, como que el fichero esté cifrado, solo se explican en la
 previsualización.
 
-Un fichero sin el aviso también puede estar dañado. Por ejemplo, una foto JPEG a la que le falta el final recibe su
+Un fichero sin el aviso puede estar dañado. Por ejemplo, un JPEG al que le falta el final recibe su
 miniatura, con la parte que falta en gris.
 
 ## Ver el problema y qué hacer
@@ -40,10 +40,11 @@ miniatura, con la parte que falta en gris.
 
     - Si el fichero puede estar dañado, descárgalo y ábrelo para comprobarlo. Si lo está, sube una copia correcta con el
       mismo nombre y elige **Sobrescribir**. En los gestores del portal un fichero no se sustituye al subir otro: elimina
-      el dañado y sube después la copia.
+      el dañado y sube después la copia. Si no lo está, avisa a quien administra el servidor.
     - Si está cifrado, sustitúyelo del mismo modo por una copia sin protección.
-    - Si generar la miniatura necesita más memoria o más tiempo del permitido, puedes
-      [asignarla a mano](change-file-thumbnail.md).
+    - Si es el índice de un DjVu, sube su primera página a la misma carpeta.
+    - Si generar la miniatura necesita más memoria o más tiempo, puedes [asignarla a mano](change-file-thumbnail.md). Si la
+      explicación lo indica, pide a quien administra el servidor que dé más memoria a la aplicación.
     - Si en el servidor falta un programa, se lee «El problema no está en el fichero.». Pide a quien administra el
       servidor que lo instale y después [regenera la miniatura](regenerate-file-thumbnail.md).
 
@@ -52,7 +53,7 @@ En cuanto el fichero tiene miniatura, el aviso y la explicación desaparecen sin
 ## Dar los detalles a quien administra el servidor
 
 Si el programa que ha fallado ha dado algún mensaje, debajo de la explicación está **Mensaje del programa**. Púlsalo para
-verlo y cópialo cuando pidas ayuda a quien administra el servidor. Suele estar en inglés.
+verlo y cópialo cuando pidas ayuda a quien administra el servidor.
 
 ## Si no consta el motivo
 
