@@ -29,6 +29,9 @@ Un fichero que el navegador no puede mostrar, como un documento de texto o una h
 tipo o su extensión y el aviso «Este tipo de fichero no admite vista previa.». En ese caso, **Descargar** es la acción
 destacada.
 
+Si no se ha podido generar la miniatura, debajo de los botones se lee por qué ([Saber por qué un fichero no
+tiene miniatura](know-why-no-thumbnail.md)).
+
 ## Pasar al fichero anterior o al siguiente
 
 Pulsa **‹** (**Fichero anterior**) o **›** (**Fichero siguiente**) en la cabecera de la ventana. También sirven las
