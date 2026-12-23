@@ -40,11 +40,10 @@ Otra búsqueda fija, «Filtrar descripciones marcadas para borrado», oculta ade
 Lo hace una vez un administrador, y vale para todos los formularios de descripción.
 
 1. En **Administración**, apartado **Sistema**, pulsa **Variables de configuración**.
-2. Pulsa **Añadir ...** y crea la variable `desar.web.forms.hidedescriptionstate`. Su valor, `false`, se rellena solo.
+2. Pulsa **Añadir ...** y crea la variable `desar.web.forms.hidevisibility`. Su valor, `false`, se rellena solo.
 
-El formulario muestra **Visibilidad** desde ese momento, sin reiniciar la aplicación. El nombre de esta variable y su
-descripción en la pantalla hablan del estado de la descripción, pero es la que muestra la visibilidad. La otra,
-`desar.web.forms.hidevisibility`, hace lo mismo con el campo **Estado de la descripción**.
+El formulario muestra **Visibilidad** desde ese momento, sin reiniciar la aplicación. La variable
+`desar.web.forms.hidedescriptionstate` hace lo mismo con el campo **Estado de la descripción**.
 
 Para volver a ocultar el campo, elimina la variable.
 
