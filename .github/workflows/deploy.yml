@@ -54,7 +54,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment-retry.outputs.page_url }}
     steps:
       - name: Checkout main
         uses: actions/checkout@v4
@@ -109,11 +109,32 @@ jobs:
         run: |
           printf 'User-agent: *\nDisallow: /preview/\n' > _site/robots.txt
 
+      # El nombre lleva el intento: al relanzar, el sitio anterior sigue en la ejecución, y deploy-pages falla si
+      # encuentra dos con el mismo nombre.
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: ./_site
 
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+
+      # GitHub puede tardar hasta un minuto en encontrar el sitio recién subido (actions/deploy-pages#451). Se espera y se
+      # publica otra vez; si vuelve a fallar, falla el trabajo. La subida y la publicación van en el mismo trabajo para
+      # que el turno `pages` cubra las dos y para que relanzarlo construya las ramas como estén entonces, y no publique
+      # un sitio antiguo.
+      - name: Wait before retrying the deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - name: Retry the deployment to GitHub Pages
+        id: deployment-retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
