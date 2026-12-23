@@ -33,6 +33,12 @@ Para trabajar la lista fuera de la aplicación, pulsa **Descargar el informe**.
   una autoridad nueva porque el valor no coincide con ninguna. Si debía coincidir con una que ya existe, escríbelo
   igual que en ella.
 
+## Signaturas repetidas
+
+Si tu instalación controla las signaturas repetidas, avisa de cada fila cuya signatura ya está en otra descripción o en
+otra fila. Suele pasar al importar otra vez una hoja de altas, que crea las descripciones de nuevo. Para actualizarlas,
+[identifica en la hoja la descripción de cada fila](update-descriptions.md).
+
 ## Si la importación se detiene
 
 Si importas una hoja con un error, la importación se detiene en esa fila. El resultado dice en qué fila se detuvo y
