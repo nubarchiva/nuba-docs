@@ -12,7 +12,7 @@ ejemplo, los valores de la lista **Prioridad de los prestamos** son los que se e
 una solicitud.
 
 1. En **Administración**, apartado **Configuración de la descripción**, pulsa **Listas de valores**.
-2. Junto al título, pulsa **Añadir lista de valores**.
+2. Junto al título, pulsa **Añadir valor**.
 3. En **Lista**, elige la lista. En **Clave**, escribe el valor tal como se elegirá, y en **Valor**, una explicación
    de para qué sirve.
 4. Pulsa **Guardar**.
