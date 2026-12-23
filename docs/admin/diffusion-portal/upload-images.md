@@ -24,12 +24,12 @@ ofrece subir.
 La imagen se guarda en la carpeta en que estás y queda elegida: el diálogo se cierra y el campo la muestra. Si la
 arrastras sobre una carpeta de la lista, se guarda en esa carpeta.
 
-Desde el diálogo se sube una sola imagen cada vez. Si subes varias sueltas a la vez, no se guarda ninguna y la pestaña
-lo dice con el nombre de cada una. Las que ya están subidas sí se eligen varias a la vez
+Desde el diálogo se sube una sola imagen cada vez. Si subes varias sueltas, no se guarda ninguna y la pestaña las
+nombra. Las que ya están subidas sí se eligen varias a la vez
 ([Elegir varias imágenes a la vez](choose-images.md#elegir-varias-imagenes-a-la-vez)).
 
 Para subir una carpeta entera, pulsa **Subir** y después **Subir carpeta**. Sus imágenes se guardan en una carpeta con
-el mismo nombre, dentro de la carpeta en que estás. No se elige ninguna: entra en la carpeta nueva y elige la imagen.
+el mismo nombre, dentro de la actual. No se elige ninguna: entra en la carpeta nueva y elige la imagen.
 
 ## Subir desde la administración
 
@@ -58,11 +58,13 @@ La pestaña o la ventana dicen qué fichero no se ha guardado y por qué:
   en la cuota de espacio (1017,3KB disponibles). Libera espacio eliminando archivos que ya no necesites o solicita
   ampliar la cuota.».
 
-La pantalla **Imágenes y vídeos del portal** de la administración enseña cuánto ocupa tu institución y su cuota. Si lo
-que falta es espacio en el servidor, el aviso lo dice y te pide que avises a quien administra la instalación.
+La pantalla **Imágenes y vídeos del portal** enseña cuánto ocupa tu institución y su cuota. Si lo que falta es espacio
+en el servidor, el aviso lo dice y te pide que avises a quien administra la instalación.
+
+De los ficheros que crea el sistema operativo, como `Thumbs.db`, solo se dice cuántos se han omitido.
 
 ## Qué se guarda en el campo
 
 Al elegir una imagen de **Digitalizaciones** o de **Imágenes y vídeos del portal**, el campo guarda una referencia a esa
-imagen, por ejemplo `media://escudo.png`. No se copia nada: la página usa la imagen del almacén. Esa referencia solo
-la entiende el portal: no sirve para abrirla en el navegador ni para compartirla.
+imagen, por ejemplo `media://escudo.png`. No se copia nada: la página usa la imagen del almacén. Esa referencia no
+sirve para abrirla en el navegador ni para compartirla.
