@@ -37,8 +37,8 @@ La versión pasa a ser tu edición sin publicar: sale el aviso «Versión traíd
 publícala cuando quieras.». Si tenías cambios sin publicar, se sustituyen. Los visitantes siguen viendo lo de antes
 hasta que pulsas **Publicar** ([Publicar una página](publish.md)).
 
-Justo después de publicar, el aviso «¡Publicado!» ofrece **Deshacer la publicación**, que devuelve a los visitantes la
-versión anterior sin pasar por el historial.
+Justo después de publicar una página que los visitantes ya veían, el aviso «¡Publicado!» ofrece **Deshacer la
+publicación**, que les devuelve la versión anterior sin pasar por el historial.
 
 ## Descartar los cambios sin publicar
 
