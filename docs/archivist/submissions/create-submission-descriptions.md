@@ -25,7 +25,7 @@ Los tres se escriben por su identificador, que te da quien administra nubarchiva
 4. Pulsa **Crear descripciones**. El ingreso se guarda y se abre la página de la importación.
 5. Espera al **Resultado de la importación**. Si todo ha ido bien, dice, por ejemplo, «La importación ha terminado
    sin incidencias: 2 filas procesadas.».
-6. Pulsa **volver** para regresar al ingreso.
+6. Pulsa **Volver al ingreso**.
 
 Las descripciones quedan en el archivo que dice la hoja, y la búsqueda las encuentra por su título.
 
