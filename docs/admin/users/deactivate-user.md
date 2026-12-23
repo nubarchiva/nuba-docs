@@ -15,13 +15,13 @@ deja de trabajar con la aplicación, aunque sea por un tiempo, basta con desacti
 
 1. En **Administración**, apartado **Usuarios y auditoría**, pulsa **Usuarios** y, en la lista, el usuario
    ([Encontrar un usuario](find-user.md)).
-2. En su ficha, pulsa **Desactivar usuario**.
+2. En su ficha, abre el menú **Más acciones**, a la derecha de su nombre, y pulsa **Desactivar usuario**.
 
-No se pide confirmación, porque se deshace con el mismo botón. El aviso empieza por su nombre y sigue con «ya no
+No se pide confirmación, porque se deshace en el mismo sitio. El aviso empieza por su nombre y sigue con «ya no
 puede acceder. Conserva sus archivos y roles.».
 
 Junto a su nombre aparece la marca **Inactivo**, en la ficha y en la lista de usuarios. **Estado** dice «Inactivo», o
-«Bloqueado» si además la cuenta está bloqueada. El botón pasa a ser **Activar usuario**. De entrada, la lista muestra
+«Bloqueado» si además la cuenta está bloqueada. En el menú, la opción pasa a ser **Activar usuario**. De entrada, la lista muestra
 solo los usuarios activos: para verlo, elige **Inactivos** o **Todos** en **Estado**.
 
 La pantalla de entrada no dice que el usuario está desactivado. Da el mismo aviso que una contraseña incorrecta: «El
@@ -30,7 +30,7 @@ usuario o la contraseña no son correctos. Revísalos e inténtalo de nuevo.». 
 ## Activarlo de nuevo
 
 1. En la lista de usuarios, elige **Inactivos** en **Estado** y pulsa el usuario.
-2. En su ficha, pulsa **Activar usuario**.
+2. En su ficha, abre el menú **Más acciones** y pulsa **Activar usuario**.
 
 El aviso empieza por su nombre y sigue con «puede acceder de nuevo.». La marca **Inactivo** desaparece.
 
