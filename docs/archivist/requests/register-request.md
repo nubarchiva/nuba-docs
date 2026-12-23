@@ -10,8 +10,7 @@ tags:
 La solicitud que registras queda en **Solicitudes** como **Enviada**, con los documentos que pide. Sirve para anotar
 una petición que te llega por teléfono, por correo o en persona.
 
-1. En el menú, pulsa **Solicitudes** y después **Añadir ...**. Se abre **Creación de Solicitud de préstamo o
-   consulta de Archivo**.
+1. En el menú, pulsa **Solicitudes** y, arriba a la derecha, **Añadir solicitud**. Se abre **Nueva solicitud**.
 2. En **Tipo solicitud:**, deja **Préstamo** o elige **Consulta** o **Consulta externa**. El tipo no se puede cambiar
    después.
 3. En **Solicitante:** sale tu nombre. Cámbialo por el de quien pide los documentos y, si quieres, escribe su

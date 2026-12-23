@@ -40,5 +40,5 @@ Con las descripciones creadas, el ingreso dice cuántas tiene en **Relación de 
 tiene 2 descripciones asociadas.». Pulsa el número, **2 descripciones asociadas**, para verlas en los resultados de la
 búsqueda.
 
-Un ingreso con descripciones no se puede eliminar. Si pulsas **Eliminar** en su fila, el **Libro de ingresos** avisa
+Un ingreso con descripciones no se puede eliminar. Si pulsas **Eliminar** en su fila, la lista de **Ingresos** avisa
 «No se puede eliminar el ingreso porque contiene descripciones asociadas.».

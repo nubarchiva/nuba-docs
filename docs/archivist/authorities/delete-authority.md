@@ -7,9 +7,9 @@ tags:
 
 # Eliminar una autoridad
 
-**Eliminar** quita la autoridad de la **Relación de Autoridades**, después de que lo confirmes. No se puede deshacer.
+**Eliminar** quita la autoridad de la lista de **Autoridades**, después de que lo confirmes. No se puede deshacer.
 
-1. [Busca la autoridad](find-authority.md) en la **Relación de Autoridades**.
+1. [Busca la autoridad](find-authority.md) en **Autoridades**.
 2. Pasa el puntero por su fila y pulsa **Eliminar**, el icono que aparece a la derecha.
 3. Se abre **Eliminación de Autoridad** con sus datos. Comprueba que es la que quieres y pulsa **Eliminar**.
 

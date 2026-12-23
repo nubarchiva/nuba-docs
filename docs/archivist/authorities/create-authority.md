@@ -7,15 +7,15 @@ tags:
 
 # Crear una autoridad
 
-La autoridad que creas queda en la **Relación de Autoridades** como forma autorizada, y ya la puedes usar en
+La autoridad que creas queda en **Autoridades** como forma autorizada, y ya la puedes usar en
 cualquier descripción. Sirve para darla de alta con sus datos antes de describir con ella.
 
-1. En el menú, pulsa **Autoridades** y después **Añadir ...**.
+1. En el menú, pulsa **Autoridades** y, arriba a la derecha, **Añadir autoridad**.
 2. En **Tipo:**, elige el tipo de autoridad. Aparecen los campos de ese tipo.
 3. Escribe el nombre en **Forma autorizada:**.
 4. Pulsa **Guardar**.
 
-Vuelves a la relación, donde la autoridad tiene **sí** en **Forma Autorizada**.
+Vuelves a la lista, donde la autoridad tiene **sí** en **Forma Autorizada**.
 
 Elige bien el tipo: después no se puede cambiar. Los demás campos dependen del tipo. Una persona, por ejemplo, tiene
 **Fecha de nacimiento:** y **Fecha de fallecimiento:**.

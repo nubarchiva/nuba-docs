@@ -7,7 +7,7 @@ tags:
 
 # Aceptar o rechazar un ingreso
 
-El estado que eliges en el ingreso es el que muestra el **Libro de ingresos** en su columna **Estado**. Así se ve qué
+El estado que eliges en el ingreso es el que muestra **Ingresos** en su columna **Estado**. Así se ve qué
 entregas tienes por revisar y cuáles por describir.
 
 1. En el menú, pulsa **Ingresos**. Pasa el puntero por la fila del ingreso y pulsa **Editar**.
