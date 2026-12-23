@@ -69,6 +69,6 @@ Dos avisos, que dejan guardar, dicen si se verá mal:
 | **Carrusel de imágenes**, **Imagen con pie** | **Imagen** | 1140 |
 | **Caja de búsqueda** | **Imagen de fondo** | 1140 |
 | **Galería de imágenes** | **Imagen** | 480 |
-| **Fondos y colecciones** | **Portada** | 380 |
-| **Fondos y colecciones** | **Imagen redonda** | 140 |
-| **Fondos y colecciones** | **Fichero** de cada imagen de la galería | 1080 |
+| **Tarjetas** | **Portada** | 380 |
+| **Tarjetas** | **Imagen redonda** | 140 |
+| **Tarjetas** | **Fichero** de cada imagen de la galería | 1080 |

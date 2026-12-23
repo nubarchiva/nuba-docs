@@ -7,14 +7,14 @@ tags:
 
 # Abrir la galería de una colección
 
-Puedes hacer que, al pulsar la portada de una colección del bloque **Fondos y colecciones**, el visitante recorra su
+Puedes hacer que, al pulsar la portada de una tarjeta del bloque **Tarjetas**, el visitante recorra su
 galería: una serie de imágenes a pantalla completa. Cada colección del bloque elige lo suyo.
 
 ## Elegir qué hace la portada
 
 1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)), selecciona el bloque
-   **Fondos y colecciones** y pasa a la pestaña **Elementos**.
-2. Pulsa la colección en la lista, o pulsa **Añadir colección** para crear una.
+   **Tarjetas** y pasa a la pestaña **Elementos**.
+2. Pulsa la tarjeta en la lista, o pulsa **Añadir tarjeta** para crear una.
 3. En **Al pulsar la portada**, elige **Abrir su galería**.
 
 Las otras opciones son **Abrir una página**, que abre la página de **Enlace**, y **Nada**. El formulario enseña solo lo
@@ -48,8 +48,8 @@ resume en su cabecera; pulsa la línea para ir al campo ([Completar lo que le fa
 
 ## Ajustar cómo se ve la galería
 
-Si alguna colección abre su galería, la pestaña **Opciones** tiene el grupo **Cómo se ve la galería**, que vale para
-todas las colecciones del bloque: **Pie de foto**, **Mostrar «Imagen 1 de 3»**, **Miniaturas**, **Pasar solas**,
+Si alguna tarjeta abre su galería, la pestaña **Opciones** tiene el grupo **Cómo se ve la galería**, que vale para
+todas las tarjetas del bloque: **Pie de foto**, **Mostrar «Imagen 1 de 3»**, **Miniaturas**, **Pasar solas**,
 **Al llegar a la última, volver a la primera** y **El enlace a la ficha** ([Ver y cambiar las demás opciones de un
 bloque](block-options.md)). Un valor preparado por el
 equipo técnico que no está en la lista sale como **Personalizada** y se conserva.
@@ -60,7 +60,7 @@ Mientras editas la galería, pulsa **Ver cómo se abren**: se abre encima del ed
 
 Para verla desde la página:
 
-1. Pulsa **Vista previa** y, en la pestaña que se abre, pulsa la portada de una colección.
+1. Pulsa **Vista previa** y, en la pestaña que se abre, pulsa la portada de una tarjeta.
 2. Se abre la primera imagen de su galería sobre la página. Pasa de una a otra con las flechas o pulsando una
    miniatura. Si la imagen tiene **Enlace a la ficha**, sale **Ver ficha**, que lleva a esa ficha.
 3. Para cerrarla, pulsa el aspa de arriba a la derecha o la tecla Esc.

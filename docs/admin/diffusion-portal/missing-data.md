@@ -12,15 +12,15 @@ pasa sin él. Nada se cierra solo ni se abre por su cuenta: lo completas cuando 
 
 ## Dónde se ve lo que falta
 
-Por ejemplo, si dejas sin **Portada** una colección de **Fondos y colecciones**:
+Por ejemplo, si dejas sin **Portada** una tarjeta de **Tarjetas**:
 
 - El campo lleva la marca de aviso y, debajo, lo que pasa si no lo completas: «Es un dato obligatorio: sin él, la
-  colección no se ve en la página.».
-- En la lista de **Elementos**, la colección dice «Falta: Portada. Sin este dato, la colección no se ve en la página.».
+  tarjeta no se ve en la página.».
+- En la lista de **Elementos**, la tarjeta dice «Falta: Portada. Sin este dato, la tarjeta no se ve en la página.».
   Si le faltan varios, los nombra todos.
 - La pestaña y el grupo plegado que contienen el campo llevan el icono de aviso con el número de datos que faltan.
 - En el lienzo, la ficha del bloque lleva ese mismo número. Al pulsarlo, se abre el bloque en el primer dato que falta.
-- En **Visual**, el sitio de la colección en la página lleva una marca con lo que le falta. Si no tiene portada, se ve
+- En **Visual**, el sitio de la tarjeta en la página lleva una marca con lo que le falta. Si no tiene portada, se ve
   un hueco con borde discontinuo donde iría. Los visitantes no ven esta marca.
 
 ## Ir al dato que falta

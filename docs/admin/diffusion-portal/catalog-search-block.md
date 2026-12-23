@@ -7,7 +7,7 @@ tags:
 
 # Llenar un bloque con una búsqueda del catálogo
 
-Un **Carrusel de imágenes**, una **Galería de imágenes** o **Fondos y colecciones** pueden tomar sus elementos de una
+Un **Carrusel de imágenes**, una **Galería de imágenes** o **Tarjetas** pueden tomar sus elementos de una
 búsqueda del catálogo, en lugar de añadirlos uno a uno. El bloque enseña las fichas de la búsqueda que tienen
 digitalización, como las vería un visitante sin sesión.
 
@@ -35,8 +35,8 @@ tú se guardan: **Lo añado yo** los vuelve a enseñar.
 a la más reciente**, **Fecha, de la más reciente a la más antigua** y **Signatura**. El bloque toma solo la primera
 página de resultados, de 30 fichas.
 
-En **Fondos y colecciones**, lo que hace cada portada al pulsarla se elige para todas en la pestaña **Opciones**, en el
-grupo **Al pulsar una colección**.
+En **Tarjetas**, lo que hace cada portada al pulsarla se elige para todas en la pestaña **Opciones**, en el
+grupo **Al pulsar una tarjeta**.
 
 ## Lo que verá un visitante
 

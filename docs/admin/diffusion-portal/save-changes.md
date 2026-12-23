@@ -29,7 +29,7 @@ Un dato que el bloque necesita y está vacío no impide guardar: el editor te di
 ## Guardar un elemento
 
 En los bloques con una lista de elementos, cada elemento se edita en la pestaña **Elementos**. **Añadir**, con el
-nombre de los elementos del bloque, como **Añadir imagen** o **Añadir colección**, crea uno y lo abre. Pulsa un
+nombre de los elementos del bloque, como **Añadir imagen** o **Añadir tarjeta**, crea uno y lo abre. Pulsa un
 elemento de la lista para cambiarlo, y **← Volver** te lleva a la lista sin perder nada.
 
 Cada dato se guarda al salir del campo. Mover un elemento con **Subir** y **Bajar** se guarda al pulsarlo, y quitarlo,
@@ -57,7 +57,7 @@ Lo que no se ha guardado no llega a los visitantes al publicar
 
 ## Deshacer lo quitado
 
-Quitar algo con contenido, como un bloque, una sección con sus bloques o una colección con datos, pregunta antes. El
+Quitar algo con contenido, como un bloque, una sección con sus bloques o una tarjeta con datos, pregunta antes. El
 diálogo dice cómo se recupera: con **Deshacer** y, si la página está publicada, también descartando los cambios sin
 publicar.
 

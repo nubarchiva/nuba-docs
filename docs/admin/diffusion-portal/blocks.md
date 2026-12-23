@@ -19,7 +19,7 @@ instalación puede tener otros, propios de tu archivo.
 | **Imagen con pie** | Una imagen destacada con su pie de foto, que puede ampliarse o llevar a otra página. | [Ampliar una imagen al hacer clic](image-zoom.md) |
 | **Carrusel de imágenes** | Imágenes que se pasan solas o con flechas, de una en una o varias a la vez. | [Montar un carrusel de imágenes](carousel.md) |
 | **Galería de imágenes** | Imágenes en filas, en cuadrícula o en mosaico, que se amplían al pulsarlas. | [Montar una galería de imágenes](image-gallery.md) |
-| **Fondos y colecciones** | Colecciones destacadas con su portada, que llevan a una página o abren su galería. | [Destacar fondos y colecciones](collections.md) |
+| **Tarjetas** | Tarjetas con su portada, que llevan a una página o abren su galería. | [Destacar fondos y colecciones](collections.md) |
 | **Vídeo** | Un vídeo de YouTube, de Vimeo o de la institución, con su título y su pie. | [Poner un vídeo](video.md) |
 
 Las imágenes del **Carrusel de imágenes** y de la **Galería de imágenes** pueden salir también de una búsqueda del
@@ -38,7 +38,7 @@ colecciones las editan en la pestaña **Elementos**, junto a **Opciones**.
 | **Imagen con pie** | **Imagen**, **Título**, **Pie de foto** | **Imagen**, **Textos**, **Enlace**, **Otros ajustes** | No |
 | **Carrusel de imágenes** | **Título**, **Cuántas se ven a la vez**, **Altura** o **Tamaño de las imágenes** según la forma, **Mostrar el título de cada imagen**, **Pasar las imágenes solas**, **Cada cuánto**, **Mostrar flechas**, **Mostrar un punto por imagen** (solo con **Una, a todo el ancho**) | **Otros ajustes** | Sí |
 | **Galería de imágenes** | **Título**, **Cómo se colocan**, **Tamaño de las imágenes**, **Mostrar el título de cada imagen**, **Al pulsar una imagen**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto** (solo en filas), **Al pulsar una imagen**, **Otros ajustes** | Sí |
-| **Fondos y colecciones** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Cómo se ve la galería**, **Otros ajustes** | Sí |
+| **Tarjetas** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Cómo se ve la galería**, **Otros ajustes** | Sí |
 | **Vídeo** | **De dónde sale**, **Título**, **Pie del vídeo** y, según lo elegido, **Dirección en YouTube**, **Dirección del vídeo en Vimeo** o **Vídeo** | Con YouTube: **Textos**, **Aspecto**, **Al abrir la página**, **Otros ajustes**. Con Vimeo o un vídeo de la institución: **Aspecto**, **Al abrir la página**, **Otros ajustes** | No |
 
 **Otros ajustes** guarda lo que prepara el equipo técnico, como **Estilo personalizado**. Para el uso normal de un
