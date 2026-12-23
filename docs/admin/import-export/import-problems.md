@@ -17,7 +17,7 @@ Cada problema de la hoja sale con su fila, su columna y qué hacer para corregir
 2. Lee cada problema en **Problema y qué hacer**. Los filtros muestran solo los de un tipo.
 3. Corrige la hoja en tu programa de hojas de cálculo y guárdala.
 4. Elige otra vez la hoja con **Elegir fichero…** y vuelve a pulsar **Comprobar hoja**, hasta que diga «La hoja no
-   tiene ningún problema.» o solo queden avisos que das por buenos.
+   tiene ningún problema.» o solo queden avisos que aceptas.
 5. Pulsa **Importar**.
 
 Para trabajar la lista fuera de la aplicación, pulsa **Descargar el informe**.
@@ -29,21 +29,20 @@ Para trabajar la lista fuera de la aplicación, pulsa **Descargar el informe**.
 - **Aviso**: la fila se importa, pero no como dice la hoja, o deja una signatura repetida. Por ejemplo, una descripción
   superior que no existe hace que la descripción se cree bajo el **Cuadro de clasificación** elegido en pantalla, o en
   la raíz si no se eligió. También da un aviso una columna con la definición mal escrita, que no se importa.
-- **Información**: la fila se importa como dice, y el mensaje cuenta algo que conviene saber. Por ejemplo, que se crea
-  una autoridad nueva porque el valor no coincide con ninguna. Si debía coincidir con una que ya existe, escríbelo
-  igual que en ella.
+- **Información**: la fila se importa como dice, y el mensaje cuenta algo útil. Por ejemplo, que se crea una autoridad
+  nueva porque el valor no coincide con ninguna. Si debía coincidir con una que ya existe, escríbelo igual.
 
 ## Signaturas repetidas
 
 Si tu instalación controla las signaturas repetidas, avisa de cada fila cuya signatura ya está en otra descripción o en
-otra fila. Suele pasar al importar otra vez una hoja de altas, que crea las descripciones de nuevo. Para actualizarlas,
-[identifica en la hoja la descripción de cada fila](update-descriptions.md). Con más de diez avisos, la lista los resume
-en una línea; para verlos, pulsa **Mostrar las filas**.
+otra fila. Suele pasar al importar dos veces una hoja. Para actualizar las descripciones,
+[identifícalas en la hoja](update-descriptions.md). Si los avisos son más de diez, pulsa **Mostrar las filas** para
+verlos.
 
 ## Si la importación se detiene
 
-Si importas una hoja con un error, la importación se detiene en esa fila. El resultado dice en qué fila se detuvo y
-qué filas se guardaron.
+Si importas una hoja con un error, la importación se detiene en esa fila. El resultado dice cuál es y qué filas se
+guardaron.
 
 ![«Resultado de la importación» con «La importación se detuvo en la fila 5.» y «No se guardó ninguna fila.».](../../assets/screenshots/es/admin/import-export/import-problems/stopped.png){ width="652" }
 
