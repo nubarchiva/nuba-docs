@@ -26,7 +26,8 @@ La subida empieza en cuanto eliges los ficheros, y la ventana dice por cuál va.
 digitalizaciones se han subido y aparecen en la carpeta con su miniatura. La de un PDF o un vídeo puede tardar: mientras
 tanto, la fila dice «Generando miniatura…».
 
-Si cierras la ventana durante la subida, te pregunta si la cancelas. Los ficheros que ya se han subido se quedan.
+Para cancelar una subida en marcha, cierra la ventana y pulsa **Cancelar la subida**. Los ficheros que ya habían
+llegado enteros se quedan; el que iba a medias y los que faltaban no se guardan. Con **Mantener la subida**, sigue.
 
 ## Si ya hay un fichero con ese nombre
 
