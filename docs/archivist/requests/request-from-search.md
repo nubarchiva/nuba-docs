@@ -20,6 +20,8 @@ pedir las cajas, los expedientes y los documentos.
    aviso «Ha seleccionado 1 descripción para incluirla en su solicitud».
 3. Revisa la solicitud y pulsa **Guardar**.
 
+Si en los resultados habías marcado otras descripciones, la solicitud las incluye también, junto a la de la ficha.
+
 ## Desde los resultados
 
 1. En los resultados, marca la casilla de cada descripción que quieres pedir.
