@@ -13,15 +13,14 @@ También se suben imágenes y vídeos desde la administración.
 ## Subir una imagen desde el diálogo
 
 Las pestañas **Imágenes y vídeos del portal** y **Digitalizaciones** del diálogo **Elegir imagen** permiten subir
-imágenes. Si tu instalación no permite añadir digitalizaciones desde el portal, la pestaña **Digitalizaciones** no
-ofrece subir.
+imágenes. **Digitalizaciones** solo lo ofrece si tu instalación permite añadirlas desde el portal.
 
 1. Abre el diálogo desde el campo de imagen ([Elegir las imágenes de un bloque](choose-images.md)).
 2. Pulsa la pestaña y entra en la carpeta donde quieres guardar la imagen.
 3. Pulsa **Subir**. Aparece la zona «Arrastra aquí los ficheros o las carpetas, o selecciónalos abajo.».
 4. Pulsa **Subir ficheros** y elige una imagen, o arrástrala a esa zona.
 
-La imagen se guarda en la carpeta en que estás y queda elegida: el diálogo se cierra y el campo la muestra. Si la
+La imagen se guarda en esa carpeta y queda elegida: el diálogo se cierra y el campo la muestra. Si la
 arrastras sobre una carpeta de la lista, se guarda en esa carpeta.
 
 Desde el diálogo se sube una sola imagen cada vez. Si subes varias sueltas a la vez, no se guarda ninguna y la pestaña
@@ -61,11 +60,10 @@ La pestaña o la ventana dicen qué fichero no se ha guardado y por qué:
 La pantalla **Imágenes y vídeos del portal** de la administración enseña cuánto ocupa tu institución y su cuota. Si lo
 que falta es espacio en el servidor, el aviso lo dice y te pide que avises a quien administra la instalación.
 
-Los ficheros que crea el propio sistema operativo, como `Thumbs.db`, `desktop.ini` o `.DS_Store`, no se suben. La
-ventana solo dice cuántos se han omitido, sin nombrarlos.
+Los ficheros del sistema operativo, como `Thumbs.db`, `desktop.ini` o `.DS_Store`, no se suben. La ventana solo dice
+cuántos se han omitido, sin nombrarlos.
 
 ## Qué se guarda en el campo
 
-Al elegir una imagen de **Digitalizaciones** o de **Imágenes y vídeos del portal**, el campo guarda una referencia a esa
-imagen, por ejemplo `media://escudo.png`. No se copia nada: la página usa la imagen del almacén. Esa referencia solo
-la entiende el portal: no sirve para abrirla en el navegador ni para compartirla.
+De una imagen de **Digitalizaciones** o de **Imágenes y vídeos del portal**, el campo guarda una referencia, por ejemplo
+`media://escudo.png`, y no una copia. Esa referencia no sirve para abrirla en el navegador ni para compartirla.
