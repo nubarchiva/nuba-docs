@@ -14,6 +14,13 @@ users.list: admin/users/find-user.md
 users.create: admin/users/create-user.md
 users.edit: admin/users/give-user-access.md
 
+# Administración: Configuración de la descripción
+archives: admin/description-setup/index.md
+archives.create: admin/description-setup/add-archive.md
+archives.edit: admin/description-setup/change-archive.md
+forms: admin/description-setup/index.md
+forms.edit: admin/description-setup/change-form-field.md
+
 # Consultar el catálogo: el catálogo público
 catalog: visitor/index.md
 catalog.simple: visitor/search-catalog.md
