@@ -7,14 +7,14 @@ tags:
 
 # Los bloques del editor
 
-Estos son los tipos de bloque que ofrece **Añadir bloque**, con la página que explica cómo montar cada uno. Tu
-instalación puede tener otros, propios de tu archivo.
+Estos son los tipos de bloque que ofrece **Añadir bloque**. Tu instalación puede tener otros.
 
 ![El catálogo de Añadir bloque, con sus categorías arriba y una tarjeta por tipo de bloque.](../../assets/screenshots/es/diffusion-portal/index/block-catalog.png){ width="420" }
 
 | Bloque | Qué pone en la página | Cómo se monta |
 |---|---|---|
 | **Caja de búsqueda** | Un buscador del catálogo del archivo, con filtros y un enlace a la búsqueda avanzada. | [Configurar la caja de búsqueda](search-box.md) |
+| **Aviso** | Un mensaje que puede verse solo unos días. | Con sus opciones |
 | **Texto enriquecido** | Un texto con títulos, listas, enlaces, citas e imágenes. | [Escribir un texto enriquecido](rich-text.md) |
 | **Imagen con pie** | Una imagen destacada con su pie de foto, que puede ampliarse o llevar a otra página. | [Ampliar una imagen al hacer clic](image-zoom.md) |
 | **Carrusel de imágenes** | Imágenes que se pasan solas o con flechas, de una en una o varias a la vez. | [Montar un carrusel de imágenes](carousel.md) |
@@ -34,6 +34,7 @@ colecciones las editan en la pestaña **Elementos**, junto a **Opciones**.
 | Bloque | Arriba | Grupos plegados | Pestaña **Elementos** |
 |---|---|---|---|
 | **Caja de búsqueda** | **Título**, **Subtítulo**, **Imagen de fondo** | **Textos**, **Fondo**, **Filtros**, **Búsqueda avanzada**, **Colocación**, **Al buscar**, **Otros ajustes** | No |
+| **Aviso** | **Título**, **Texto**, **Tipo de aviso** | **Cuándo se muestra**, **Otros ajustes** | No |
 | **Texto enriquecido** | **Título**, **Texto** | **Otros ajustes** | No |
 | **Imagen con pie** | **Imagen**, **Título**, **Pie de foto** | **Imagen**, **Textos**, **Enlace**, **Otros ajustes** | No |
 | **Carrusel de imágenes** | **Título**, **Cuántas se ven a la vez**, **Altura** o **Tamaño de las imágenes** según la forma, **Mostrar el título de cada imagen**, **Pasar las imágenes solas**, **Cada cuánto**, **Mostrar flechas**, **Mostrar un punto por imagen** (solo con **Una, a todo el ancho**) | **Otros ajustes** | Sí |
@@ -41,5 +42,5 @@ colecciones las editan en la pestaña **Elementos**, junto a **Opciones**.
 | **Tarjetas** | **Título**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto**, **Cómo se ve la galería**, **Otros ajustes** | Sí |
 | **Vídeo** | **De dónde sale**, **Título**, **Pie del vídeo** y, según lo elegido, **Dirección en YouTube**, **Dirección del vídeo en Vimeo** o **Vídeo** | Con YouTube: **Textos**, **Aspecto**, **Al abrir la página**, **Otros ajustes**. Con Vimeo o un vídeo de la institución: **Aspecto**, **Al abrir la página**, **Otros ajustes** | No |
 
-**Otros ajustes** guarda lo que prepara el equipo técnico, como **Estilo personalizado**. Para el uso normal de un
-bloque puedes dejarlo como está.
+**Otros ajustes** guarda lo que prepara el equipo técnico, como **Estilo personalizado**. Puedes
+dejarlo como está.
