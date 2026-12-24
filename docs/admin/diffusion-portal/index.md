@@ -34,9 +34,9 @@ Para editar el portal necesitas una cuenta con permiso de administración del po
 
     ![La lista Páginas del portal.](../../assets/screenshots/es/diffusion-portal/index/pages-list.png){ width="638" }
 
-2. Pulsa el título de una página para abrir su editor. Arriba, **Páginas** te devuelve a la lista.
+2. Pulsa el título de una página para abrir su editor. Arriba, **Páginas del portal** te devuelve a la lista.
 
-    ![El editor de una página sin bloques, con Páginas y el nombre de la página arriba.](../../assets/screenshots/es/diffusion-portal/index/page-editor.png){ width="738" }
+    ![El editor de una página sin bloques, con la ruta y el nombre de la página arriba.](../../assets/screenshots/es/diffusion-portal/index/page-editor.png){ width="738" }
 
 ## Cómo funciona el editor
 
