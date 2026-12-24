@@ -36,16 +36,14 @@ Una fila sin ninguno de los dos crea siempre una descripción nueva.
 
 ## Qué cambia y qué se conserva
 
-Con la columna `idItem`, la fila cambia solo los campos que tienen columna en la hoja. Los demás se conservan. Cada
-campo se sustituye entero, con todos sus subcampos: si la hoja trae la fecha desde (`592$a`) y no la fecha hasta
+La fila cambia solo los campos que tienen columna en la hoja. Los demás se conservan, también las digitalizaciones si
+la hoja no trae la columna `attachment`. Da igual de cuál de las dos formas identifique la descripción.
+
+Cada campo se sustituye entero, con todos sus subcampos: si la hoja trae la fecha desde (`592$a`) y no la fecha hasta
 (`592$b`), la descripción pierde la fecha hasta. Incluye todas las columnas de cada campo que cambias.
 
-Con el origen y su identificador, en cambio, la descripción queda como dice la fila. Los campos sin columna en la
-hoja se borran, y también sus digitalizaciones si la hoja no trae la columna `attachment`. La comprobación no lo
-avisa. Si solo quieres cambiar algunos campos, usa la columna `idItem`.
-
-En los dos casos, una celda vacía borra ese dato de la descripción. Se conservan, aunque su celda esté vacía, el
-formulario, el nivel, el archivo, el estado, la visibilidad y la descripción superior.
+Una celda vacía borra ese dato de la descripción. Se conservan, aunque su celda esté vacía, el formulario, el nivel, el
+archivo, el estado, la visibilidad y la descripción superior.
 
 Los valores por defecto de la pantalla y de la pestaña «Configuración» solo cuentan para las descripciones nuevas.
 
