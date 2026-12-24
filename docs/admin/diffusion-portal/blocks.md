@@ -15,7 +15,7 @@ Estos son los tipos de bloque que ofrece **Añadir bloque**. Tu instalación pue
 |---|---|---|
 | **Caja de búsqueda** | Un buscador del catálogo del archivo, con filtros y un enlace a la búsqueda avanzada. | [Configurar la caja de búsqueda](search-box.md) |
 | **Aviso** | Un mensaje que puede verse solo unos días. | Con sus opciones |
-| **Texto enriquecido** | Un texto con títulos, listas, enlaces, citas e imágenes. | [Escribir un texto enriquecido](rich-text.md) |
+| **Texto enriquecido** | Un texto con títulos, listas, enlaces, botones, citas e imágenes. | [Escribir un texto enriquecido](rich-text.md) |
 | **Imagen con pie** | Una imagen destacada con su pie de foto, que puede ampliarse o llevar a otra página. | [Ampliar una imagen al hacer clic](image-zoom.md) |
 | **Carrusel de imágenes** | Imágenes que se pasan solas o con flechas, de una en una o varias a la vez. | [Montar un carrusel de imágenes](carousel.md) |
 | **Galería de imágenes** | Imágenes en filas, en cuadrícula o en mosaico, que se amplían al pulsarlas. | [Montar una galería de imágenes](image-gallery.md) |
@@ -35,7 +35,7 @@ colecciones las editan en la pestaña **Elementos**, junto a **Opciones**.
 |---|---|---|---|
 | **Caja de búsqueda** | **Título**, **Subtítulo**, **Imagen de fondo** | **Textos**, **Fondo**, **Filtros**, **Búsqueda avanzada**, **Colocación**, **Al buscar**, **Otros ajustes** | No |
 | **Aviso** | **Título**, **Texto**, **Tipo de aviso** | **Cuándo se muestra**, **Otros ajustes** | No |
-| **Texto enriquecido** | **Título**, **Texto** | **Otros ajustes** | No |
+| **Texto enriquecido** | **Título**, **Texto**, **Alineación** | **Otros ajustes** | No |
 | **Imagen con pie** | **Imagen**, **Título**, **Pie de foto** | **Imagen**, **Textos**, **Enlace**, **Otros ajustes** | No |
 | **Carrusel de imágenes** | **Título**, **Cuántas se ven a la vez**, **Altura** o **Tamaño de las imágenes** según la forma, **Mostrar el título de cada imagen**, **Pasar las imágenes solas**, **Cada cuánto**, **Mostrar flechas**, **Mostrar un punto por imagen** (solo con **Una, a todo el ancho**) | **Otros ajustes** | Sí |
 | **Galería de imágenes** | **Título**, **Cómo se colocan**, **Tamaño de las imágenes**, **Mostrar el título de cada imagen**, **Al pulsar una imagen**, **Enlace «Ver más»**, **Texto del enlace «Ver más»** | **Aspecto** (solo en filas), **Al pulsar una imagen**, **Otros ajustes** | Sí |
