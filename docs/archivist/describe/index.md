@@ -16,6 +16,7 @@ búsqueda.
 - [Crear una descripción](create-description.md)
 - [Crear varias descripciones parecidas](create-similar-descriptions.md)
 - [Editar una descripción](edit-description.md)
+- [Ver y recuperar versiones de una descripción](recover-version.md)
 - [Mover una descripción a otra serie o fondo](move-description.md)
 - [Añadir personas, lugares y materias](add-access-points.md)
 - [Eliminar una descripción](delete-description.md)

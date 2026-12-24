@@ -26,6 +26,11 @@ cambios no se han guardado. Vuelva a abrirla para ver la versión actual y apliq
 Sus cambios no se guardan. Vuelve a abrir la descripción desde los resultados, mira lo que cambió la otra persona y
 repite los tuyos.
 
+## Deshacer un cambio ya guardado
+
+Desde el historial de la descripción ves qué se cambió y recuperas los datos que tenía antes ([Ver y recuperar versiones
+de una descripción](recover-version.md)).
+
 ## Cambiar dónde está
 
 Para llevar la descripción a otra serie o a otro fondo, cambia su **Nivel Superior:**
