@@ -27,7 +27,8 @@ Por ejemplo, si dejas sin **Portada** una tarjeta de **Tarjetas** que lleva el t
 
 Encima de las pestañas del bloque, un resumen dice cuántos datos faltan, por ejemplo «Faltan 2 datos en este
 bloque:», y los nombra en el orden del formulario, con su elemento delante: «Planos y mapas»: **Portada**. Si faltan
-más de tres, **Ver todos** enseña el resto.
+más de tres, **Ver todos** enseña el resto. Cuenta también las tarjetas que los visitantes no ven porque no pueden ver
+su página o su ficha: entonces dice «Hay 2 datos por corregir en este bloque:».
 
 1. Selecciona el bloque ([Seleccionar un bloque](select-block.md)), o pulsa el número de su ficha en el lienzo o su
    marca en **Visual**.
