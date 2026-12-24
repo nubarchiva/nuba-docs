@@ -64,5 +64,5 @@ condiciones de uso y reproducción, aparecen ahí: léelas antes de usar el docu
 En **Más** están **Imprimir esta página** e **Imprimir el documento completo**. Un documento largo tarda en prepararse.
 Si el documento tiene una sola página, solo puedes descargarlo o imprimirlo entero.
 
-Si no ves **Descargar** ni las opciones de imprimir, el archivo no las ofrece o el propio PDF las impide. Pregunta al
-archivo cómo pedir una copia.
+Si falta alguna de estas opciones, el archivo no la ofrece o el propio PDF la impide. Pregunta al archivo cómo pedir una
+copia.
