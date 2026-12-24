@@ -58,7 +58,7 @@ La descripción sale en el OPAC en cuanto la guardas. Para retirarla, cambia su 
 
 ## Comprobar en la ficha si una descripción es pública
 
-Abre la ficha de la descripción con tu cuenta. Debajo de su cabecera ves si la encuentra quien consulta el OPAC sin
+Abre la ficha de la descripción con tu cuenta. Junto a su signatura ves si la encuentra quien consulta el OPAC sin
 cuenta: «En el catálogo público» o «No está en el catálogo público». Si la instalación está configurada para ello, ves
 también si se ofrece por OAI-PMH: «En el servidor OAI» o «No está en el servidor OAI».
 
