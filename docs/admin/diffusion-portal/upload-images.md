@@ -49,8 +49,9 @@ de los vídeos MP4 ([Un vídeo de la institución](video.md#un-video-de-la-insti
 
 La pestaña o la ventana dicen qué fichero no se ha guardado y por qué:
 
-- Solo se admiten imágenes en formato jpg, jpeg, png, webp o gif. Con otro fichero, el aviso es por ejemplo
-  «documento.txt: extensión no permitida (permitidas: jpg, jpeg, png, webp, gif).».
+- Una imagen ha de ser jpg, jpeg, png, webp o gif. En **Ficheros del portal**, el aviso de otro fichero empieza por
+  «No se ha subido «documento.txt» porque solo se admiten estos formatos:» y dice cuáles.
+- El contenido no es el que dice el nombre: «No se ha subido «escudo.png» porque no es una imagen».
 - Una imagen nueva no sustituye a otra con el mismo nombre en la carpeta: «Ya hay un fichero llamado «escudo.png» en la
   carpeta. Elígelo en la lista o cámbiale el nombre y vuelve a subirlo.».
 - Si tu institución tiene una cuota de espacio y la imagen no cabe en lo que queda, no se sube: «escudo.png: no cabe
