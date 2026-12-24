@@ -48,6 +48,7 @@ Se aplica a todos los visores del catálogo: vídeo, audio, imagen y documento. 
 «No se ha podido cargar este vídeo. Inténtalo de nuevo más tarde y, si sigue sin cargarse, comunícalo a la
 institución.»
 
-En los demás visores el aviso es el mismo, con «este audio», «esta imagen» o «este documento».
+En los demás visores el aviso es el mismo, con «este audio», «esta imagen» o «este documento». El visor que lee
+los PDF [por páginas](../../visitor/view-digitized-material.md) dice «No se ha encontrado el documento».
 
 Si un visitante te comunica que un adjunto no carga, comprueba que el archivo sigue en el almacén.

@@ -40,5 +40,9 @@ nubarchiva se puede configurar para que el gestor lo usen otros roles, o para qu
 entonces no ofrece subir, mover ni borrar ficheros. También para limitar los formatos y el tamaño de los ficheros, y
 para poner una cuota de espacio al almacén.
 
+El catálogo público se puede configurar para que los PDF se abran con un visor que permite leerlos por páginas, buscar
+en su texto y citar una página, y para que no ofrezca alguna de sus funciones, como descargar. Qué ve el visitante se
+explica en [Consultar el material digitalizado](../../visitor/view-digitized-material.md).
+
 Una hoja de cálculo puede asociar a cada descripción ficheros que ya están en el gestor
 ([Columnas de la hoja de importación](../../admin/import-export/spreadsheet-columns.md)).
