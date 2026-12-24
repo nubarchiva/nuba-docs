@@ -24,8 +24,17 @@ en una cuadrícula. Al pulsar una portada, el visitante abre una página o recor
     - Con **Nada**, la portada se muestra sin enlace.
 6. Pulsa **← Volver** y repite con cada tarjeta.
 
-Para añadir una, pulsa **Añadir tarjeta**; para quitar una del ejemplo, **Quitar**. Con **Subir** y **Bajar** cambias
-el orden.
+Para quitar una del ejemplo, pulsa **Quitar**. Con **Subir** y **Bajar** cambias el orden.
+
+Para añadir una, pulsa **Añadir tarjeta** y elige a qué lleva ([Elegir un enlace](choose-link.md)):
+
+- **Una página del portal o una ficha del catálogo.** La tarjeta toma de ella el título, el resumen, la imagen y la
+  fecha, y cambia cuando cambian allí. Puedes cambiar o vaciar cada dato solo en esta tarjeta; debajo ves el del
+  original y cómo volver a él. Si los visitantes no pueden ver la página o la ficha, no ven la tarjeta, y el editor te lo
+  dice.
+- **Una dirección web.** De ella no se toman datos: escríbelos tú.
+
+Para una que abre su galería o que no abre nada, pulsa **Añadir tarjeta sin enlace**.
 
 Una tarjeta sin **Portada** se guarda, pero no se ve en la página, salvo que el texto vaya debajo de la imagen y la
 tarjeta tenga título. Tampoco funciona la portada que abre una página sin **Enlace** ni la que abre su galería sin
