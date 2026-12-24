@@ -23,10 +23,10 @@ Las páginas van seguidas: baja para leer la siguiente. Para ir a una, escribe s
 **Miniaturas** enseña todas a la vez, y al pulsar una la abres. **Índice** aparece solo si el PDF tiene sus apartados
 marcados, y lleva a cada uno.
 
-Abajo, a la izquierda, están **Ampliar**, **Reducir** y **Girar**, que gira solo la página que lees. **Ficha** enseña los datos de la
+Abajo están **Ampliar**, **Reducir** y **Girar**, que gira solo la página que lees. **Ficha** enseña los datos de la
 descripción a la que pertenece el documento y, con **Ver la ficha completa**, te lleva a ella.
 
-En el móvil amplías con dos dedos, y los botones que no caben están en **Más**.
+En el móvil amplías con dos dedos, y los botones que no caben, como **Girar**, están en **Más**.
 
 ## Buscar en el texto
 
@@ -62,6 +62,7 @@ ficha, con el aviso «Este documento no está disponible en esta ficha.».
 condiciones de uso y reproducción, aparecen ahí: léelas antes de usar el documento.
 
 En **Más** están **Imprimir esta página** e **Imprimir el documento completo**. Un documento largo tarda en prepararse.
+Si el documento tiene una sola página, solo puedes descargarlo o imprimirlo entero.
 
-Si no ves alguno de estos botones, el archivo no ofrece esa función o el propio PDF la impide. Pregunta al archivo cómo
-pedir una copia.
+Si no ves **Descargar** ni las opciones de imprimir, el archivo no las ofrece o el propio PDF las impide. Pregunta al
+archivo cómo pedir una copia.
