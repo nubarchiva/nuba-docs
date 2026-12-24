@@ -14,11 +14,11 @@ galería: una serie de imágenes a pantalla completa. Cada colección del bloque
 
 1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)), selecciona el bloque
    **Tarjetas** y pasa a la pestaña **Elementos**.
-2. Pulsa la tarjeta en la lista, o pulsa **Añadir tarjeta sin enlace** para crear una.
+2. Pulsa la tarjeta en la lista o **Añadir tarjeta sin enlace**.
 3. En **Al pulsar la portada**, elige **Abrir su galería**.
 
 Las otras opciones son **Abrir una página**, que abre la página de **Enlace**, y **Nada**. El formulario enseña solo lo
-que usa la opción elegida: **Enlace** o **Galería**. En una tarjeta que toma sus datos de una página o de una ficha, **Enlace** se ve siempre. Si cambias de opción, lo que deja de verse se conserva y vuelve
+que usa la opción elegida: **Enlace** o **Galería**. **Enlace** se ve también si la tarjeta toma de él sus datos. Si cambias de opción, lo que deja de verse se conserva y vuelve
 al elegirla otra vez.
 
 Una colección que no ha elegido hace lo que el bloque tenía antes para todas.

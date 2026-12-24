@@ -30,7 +30,7 @@ Un dato que el bloque necesita y está vacío no impide guardar: el editor te di
 
 En los bloques con una lista de elementos, cada elemento se edita en la pestaña **Elementos**. **Añadir**, con el
 nombre de los elementos del bloque, como **Añadir imagen** o **Añadir tarjeta**, crea uno y lo abre; en **Tarjetas**, antes
-eliges a qué lleva. Pulsa un elemento de la lista para cambiarlo, y **← Volver** te lleva a la lista sin perder nada.
+eliges a qué lleva. Pulsa un elemento para cambiarlo, y **← Volver** te lleva a la lista.
 
 Cada dato se guarda al salir del campo. Mover un elemento con **Subir** y **Bajar** se guarda al pulsarlo, y quitarlo,
 al confirmarlo.

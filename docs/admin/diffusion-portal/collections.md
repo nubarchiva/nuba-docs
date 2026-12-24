@@ -28,19 +28,17 @@ Para quitar una del ejemplo, pulsa **Quitar**. Con **Subir** y **Bajar** cambias
 
 Para añadir una, pulsa **Añadir tarjeta** y elige a qué lleva ([Elegir un enlace](choose-link.md)):
 
-- **Una página del portal o una ficha del catálogo.** La tarjeta toma de ella el título, el resumen, la imagen y la
-  fecha, y cambia cuando cambian allí. Puedes cambiar o vaciar cada dato solo en esta tarjeta; debajo ves el del
-  original y cómo volver a él. Si los visitantes no pueden ver la página o la ficha, no ven la tarjeta, y el editor te lo
-  dice.
-- **Una dirección web.** De ella no se toman datos: escríbelos tú.
+- De una página o una ficha, la tarjeta toma el título, el resumen, la imagen y la fecha, y cambia con ella. Puedes
+  cambiar o vaciar cada dato solo en la tarjeta. Si los visitantes no ven la página o la ficha, no ven la tarjeta.
+- De una dirección web no toma nada: escribe tú los datos.
 
-Para una que abre su galería o que no abre nada, pulsa **Añadir tarjeta sin enlace**.
+Si abre su galería o no abre nada, pulsa **Añadir tarjeta sin enlace**.
 
 Una tarjeta sin **Portada** se guarda, pero no se ve en la página, salvo que el texto vaya debajo de la imagen y la
 tarjeta tenga título. Tampoco funciona la portada que abre una página sin **Enlace** ni la que abre su galería sin
 imágenes. El editor te lo señala ([Completar lo que le falta a un bloque](missing-data.md)).
 
-**Imagen redonda** es opcional: una imagen pequeña que se ve sobre la portada al pasar el ratón.
+**Imagen redonda**, opcional, se ve sobre la portada al pasar el ratón.
 
 Las tarjetas también pueden salir de una búsqueda del catálogo
 ([Llenar un bloque con una búsqueda del catálogo](catalog-search-block.md)).
@@ -58,10 +56,9 @@ En la pestaña **Opciones**, el grupo **Aspecto** tiene:
 | **Título siempre visible** | Sin la capa, el título se ve siempre en la franja. |
 | **Texto del enlace de cada tarjeta** | El texto del enlace que sale sobre la portada con la capa. Vacío, no sale enlace. |
 
-Con el texto debajo de la imagen no salen las tres últimas: la portada no lleva franja ni capa.
+Con el texto debajo de la imagen no salen las tres últimas.
 
-Arriba, **Enlace «Ver más»** pone al pie del bloque un enlace a otra página, por ejemplo con todos tus fondos, con el
-**Texto del enlace «Ver más»**. Si lo dejas vacío, no sale.
+Arriba, **Enlace «Ver más»** pone al pie del bloque un enlace a otra página, con el **Texto del enlace «Ver más»**.
 
 ## Comprobar el resultado
 
