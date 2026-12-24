@@ -49,6 +49,8 @@ En la pestaña **Opciones**, el grupo **Aspecto** tiene:
 | **Título siempre visible** | Sin la capa, el título se ve siempre en la franja. |
 | **Texto del enlace de cada tarjeta** | El texto del enlace que sale sobre la portada con la capa. Vacío, no sale enlace. |
 
+Con el texto debajo de la imagen no salen las tres últimas: la portada no lleva franja ni capa.
+
 Arriba, **Enlace «Ver más»** pone al pie del bloque un enlace a otra página, por ejemplo con todos tus fondos, con el
 **Texto del enlace «Ver más»**. Si lo dejas vacío, no sale.
 
