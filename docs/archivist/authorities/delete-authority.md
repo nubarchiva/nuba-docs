@@ -11,10 +11,10 @@ tags:
 
 1. [Busca la autoridad](find-authority.md) en **Autoridades**.
 2. Pasa el puntero por su fila y pulsa **Eliminar**, el icono que aparece a la derecha.
-3. Se abre **Eliminación de Autoridad** con sus datos. Comprueba que es la que quieres y pulsa **Eliminar**.
+3. Se abre la autoridad con sus datos. Comprueba que es la que quieres y pulsa **Eliminar**.
 
 Una ventana pide que lo confirmes: «Por favor, confirme la eliminación». Al pulsar en ella **Eliminar**, vuelves a
-la relación, ya sin la autoridad. **Volver** sale sin eliminar nada.
+la lista, ya sin la autoridad. **Cancelar** sale sin eliminar nada.
 
 ## Las descripciones que la usaban
 

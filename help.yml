@@ -30,3 +30,14 @@ catalog.classification: visitor/browse-fonds.md
 catalog.results: visitor/refine-results.md
 catalog.item: visitor/view-description.md
 catalog.history: visitor/recent-searches.md
+
+# Trabajar en el archivo: descripciones y autoridades
+descriptions: archivist/describe/index.md
+descriptions.create: archivist/describe/create-description.md
+descriptions.edit: archivist/describe/edit-description.md
+descriptions.delete: archivist/describe/delete-description.md
+descriptions.modify: archivist/describe/modify-many-descriptions.md
+authorities: archivist/authorities/index.md
+authorities.create: archivist/authorities/create-authority.md
+authorities.edit: archivist/authorities/rename-authority.md
+authorities.delete: archivist/authorities/delete-authority.md
