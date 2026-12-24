@@ -27,9 +27,9 @@ en una cuadrícula. Al pulsar una portada, el visitante abre una página o recor
 Para añadir una, pulsa **Añadir tarjeta**; para quitar una del ejemplo, **Quitar**. Con **Subir** y **Bajar** cambias
 el orden.
 
-Una tarjeta sin **Portada** se guarda, pero no se ve en la página. Tampoco funciona la portada que abre una página
-sin **Enlace** ni la que abre su galería sin imágenes. El editor te lo señala
-([Completar lo que le falta a un bloque](missing-data.md)).
+Una tarjeta sin **Portada** se guarda, pero no se ve en la página, salvo que el texto vaya debajo de la imagen y la
+tarjeta tenga título. Tampoco funciona la portada que abre una página sin **Enlace** ni la que abre su galería sin
+imágenes. El editor te lo señala ([Completar lo que le falta a un bloque](missing-data.md)).
 
 **Imagen redonda** es opcional: una imagen pequeña que se ve sobre la portada al pasar el ratón.
 
@@ -42,6 +42,7 @@ En la pestaña **Opciones**, el grupo **Aspecto** tiene:
 
 | Opción | Qué hace |
 |---|---|
+| **Dónde va el texto** | **Sobre la imagen** enseña solo el título. **Debajo de la imagen** caben también la fecha y un resumen, que se quitan con **Mostrar la fecha** y **Mostrar el resumen**. |
 | **Tarjetas por fila** | Cuántas se ven en cada fila, en un ordenador y en un móvil, por ejemplo **Tres, una en el móvil**. |
 | **Forma de las portadas** | Recorta cada portada a una forma: **Todas de la misma altura**, **Apaisadas**, **Cuadradas** o **Verticales**. |
 | **Título y capa al pasar el ratón** | El título va en una franja al pie de la portada. Al pasar el ratón o llegar con el teclado, la portada se oscurece y enseña el título y, si abre una página, su enlace. |

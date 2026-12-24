@@ -12,7 +12,7 @@ pasa sin él. Nada se cierra solo ni se abre por su cuenta: lo completas cuando 
 
 ## Dónde se ve lo que falta
 
-Por ejemplo, si dejas sin **Portada** una tarjeta de **Tarjetas**:
+Por ejemplo, si dejas sin **Portada** una tarjeta de **Tarjetas** que lleva el texto sobre la imagen:
 
 - El campo lleva la marca de aviso y, debajo, lo que pasa si no lo completas: «Es un dato obligatorio: sin él, la
   tarjeta no se ve en la página.».
