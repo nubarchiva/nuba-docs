@@ -21,18 +21,18 @@ fichero anterior o al siguiente de la lista sin cerrarla. Se hace desde el gesto
     ![La ventana de nombramiento-con-sello.png, con la imagen a la izquierda y, a la derecha, Ubicación, Tipo, Tamaño, Modificado, Descargar y Más acciones; en la cabecera, los botones para pasar al fichero anterior y al siguiente.](../../assets/screenshots/es/previsualizar-un-fichero/ventana.png){ width="736" }
 
 A la izquierda está el fichero. Una imagen o un vídeo se ajustan a la ventana sin recortarse, y un PDF se abre con el
-visor del navegador. A la derecha están sus datos: **Ubicación**, **Tipo**, **Tamaño**, **Modificado** y, si el
-fichero está en un lote, **Lote**. La ubicación es un enlace: al pulsarlo, la ventana se cierra y el gestor abre esa
-carpeta.
+visor del navegador. Un audio se escucha allí mismo. A la derecha están sus datos: **Ubicación**, **Tipo**, **Tamaño**,
+**Modificado** y, si el fichero está en un lote, **Lote**. La ubicación es un enlace: al pulsarlo, la ventana se cierra
+y el gestor abre esa carpeta.
 
-Un fichero que el navegador no puede mostrar, como un documento de texto o una hoja de cálculo, muestra el icono de su
-tipo o su extensión y el aviso «Este tipo de fichero no admite vista previa.». En ese caso, **Descargar** es la acción
-destacada.
+Un fichero que el navegador no puede mostrar, como un documento de texto, una hoja de cálculo o un audio en un formato
+que no reproduce, muestra el icono de su tipo o su extensión y el aviso «Este tipo de fichero no admite vista previa.».
+En ese caso, **Descargar** es la acción destacada.
 
 ## Pasar al fichero anterior o al siguiente
 
 Pulsa **‹** (**Fichero anterior**) o **›** (**Fichero siguiente**) en la cabecera de la ventana. También sirven las
-teclas de flecha izquierda y derecha, salvo cuando el foco está en un campo o en un vídeo.
+teclas de flecha izquierda y derecha, salvo cuando el foco está en un campo, un vídeo o un audio.
 
 La ventana sigue el orden de la lista y su filtro, y salta las carpetas. Llega hasta el último fichero de la lista,
 aunque todavía no esté cargado. **‹** se desactiva en el primer fichero y **›**, en el último.

@@ -26,7 +26,12 @@ La subida empieza en cuanto eliges los ficheros, y la ventana dice por cuál va.
 digitalizaciones se han subido y aparecen en la carpeta con su miniatura. La de un PDF o un vídeo puede tardar: mientras
 tanto, la fila dice «Generando miniatura…».
 
-Si cierras la ventana durante la subida, te pregunta si la cancelas. Los ficheros que ya se han subido se quedan.
+Para cancelar una subida en marcha, pulsa **Cancelar la subida**, debajo del progreso. Los ficheros que ya habían
+llegado enteros se quedan; el que iba a medias y los que faltaban no se guardan. La ventana dice cuántos se han subido
+y puedes volver a subir en ella.
+
+Si cierras la ventana durante la subida, nubarchiva te pregunta antes. **Mantener la subida** la deja seguir;
+**Cancelar la subida** la detiene y cierra la ventana.
 
 ## Si ya hay un fichero con ese nombre
 

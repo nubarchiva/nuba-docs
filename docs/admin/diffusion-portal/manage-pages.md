@@ -70,5 +70,5 @@ En **Más acciones** de la fila están también estas acciones:
 
 - Abrir la página en otra pestaña, sin abrir su editor, con **Vista previa**.
 - Ver sus versiones publicadas con **Historial de versiones** ([Volver a una versión anterior](versions.md)).
-- Dejarla como borrador con **Retirar de público** ([Retirar una página de público](publish.md#retirar-una-pagina-de-publico)).
+- Quitarla del portal sin eliminarla con **Dejar de publicar** ([Dejar de publicar una página](publish.md#dejar-de-publicar-una-pagina)).
 - Guardarla en un fichero con **Descargar** ([Descargar páginas](download-pages.md)).

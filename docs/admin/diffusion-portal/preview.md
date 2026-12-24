@@ -31,10 +31,11 @@ Para ver una página sin abrir su editor, en la lista **Páginas del portal** pu
 ## Probar lo que hace un clic
 
 En la vista previa, una imagen configurada para ampliarse se abre ampliada sobre la página, y la portada de una
-colección abre su galería. Un carrusel pasa sus imágenes y un vídeo se reproduce.
+colección abre su galería. Un carrusel pasa sus imágenes y un vídeo se reproduce. Un enlace a otra página del portal
+abre la vista previa de esa página.
 
-Para seguir los enlaces o buscar como lo haría un visitante, publica la página y abre su dirección pública en una
-ventana privada del navegador ([Copiar la dirección pública](publish.md#copiar-la-direccion-publica)).
+Para seguir los demás enlaces o buscar como lo haría un visitante, publica la página y abre su dirección pública en
+una ventana privada del navegador ([Copiar la dirección pública](publish.md#copiar-la-direccion-publica)).
 
 !!! warning "La vista previa no sirve para compartir"
     **Vista previa** muestra tus cambios sin publicar y solo se ve con sesión iniciada. Quien la abra sin sesión

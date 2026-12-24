@@ -59,8 +59,10 @@ Si el bloque necesita la imagen, al quitarla el cambio se guarda y el campo qued
 
 Bajo la miniatura, el campo muestra el nombre del fichero y su tamaño en píxeles, por ejemplo «640 × 300 píxeles».
 
-Si la imagen es más estrecha de lo que el bloque necesita para verse nítida, un aviso lo dice, por ejemplo «Es más
-estrecha de lo que necesita el bloque (1140 píxeles de ancho) y puede verse borrosa.». El aviso no impide guardar.
+Dos avisos, que dejan guardar, dicen si se verá mal:
+
+- «Es más estrecha de lo que necesita el bloque (1140 píxeles de ancho) y puede verse borrosa.».
+- «Los visitantes no verán esta imagen: la ficha no tiene ninguna o no es pública. Puedes elegir otra.».
 
 | Bloque | Campo | Ancho |
 |---|---|---|

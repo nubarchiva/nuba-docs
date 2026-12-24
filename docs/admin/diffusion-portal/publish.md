@@ -22,11 +22,11 @@ previa** ([Ver la página como la verá un visitante](preview.md)).
 El estado de la página pasa a **Publicada** y el botón **Publicar** desaparece hasta que hagas otro cambio.
 
 Si te has equivocado, pulsa **Deshacer la publicación** en el mismo aviso. Los visitantes vuelven a ver la versión
-anterior, y tus cambios siguen como borrador.
+anterior, y tus cambios siguen como borrador. Solo sale si los visitantes ya veían la página, no en la primera
+publicación ni tras **Dejar de publicar**.
 
-Lo que no se ha guardado, como un valor que no es válido, no se publica. Tras el aviso de éxito sale otro que lo dice,
-por ejemplo «Lo que queda sin guardar en «Pieza destacada» no se ha publicado: corrige los valores que no son válidos y
-vuelve a publicar.».
+Lo que no se ha guardado, como un valor que no es válido, no se publica. Otro aviso lo dice y pide corregirlo y volver
+a publicar.
 
 ## Si hay que revisar la página antes de publicarla
 
@@ -68,10 +68,10 @@ Al hacer un cambio en el editor, el estado de la página pasa a **Cambios sin pu
 **Publicar**. Mientras no publiques, los visitantes siguen viendo la versión anterior. Para dejar la página como está
 publicada, pulsa **Más acciones** y **Descartar cambios sin publicar** ([Volver a una versión anterior](versions.md)).
 
-## Retirar una página de público
+## Dejar de publicar una página
 
-Para que los visitantes dejen de verla sin eliminarla, pulsa **Más acciones** y **Retirar de público**. La página
-queda como borrador: puedes seguir editándola y publicarla de nuevo. Lo mismo está en **Más acciones** de su fila, en
+Para que los visitantes dejen de verla sin eliminarla, pulsa **Más acciones** y **Dejar de publicar**. La página pasa
+a **Sin publicar**: puedes seguir editándola y volver a publicarla. Lo mismo está en **Más acciones** de su fila, en
 la lista **Páginas del portal**.
 
 **Comprobar páginas** encuentra los enlaces de otras páginas que llevan a ella
