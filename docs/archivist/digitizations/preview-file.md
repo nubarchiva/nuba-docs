@@ -7,9 +7,8 @@ tags:
 
 # Previsualizar un fichero
 
-La previsualización abre un fichero en una ventana grande, con sus datos y sus acciones al lado. Desde ella pasas al
-fichero anterior o al siguiente de la lista sin cerrarla. Se hace desde el gestor de digitalizaciones, desde
-«Imágenes y vídeos del portal» y desde «Imágenes y vídeos de las plantillas».
+La previsualización abre un fichero en una ventana grande, con sus datos y sus acciones al lado. Se hace desde
+el gestor de digitalizaciones, desde «Imágenes y vídeos del portal» y desde «Imágenes y vídeos de las plantillas».
 
 ## Abrir la previsualización
 
@@ -27,7 +26,6 @@ y el gestor abre esa carpeta.
 
 Un fichero que el navegador no puede mostrar, como un documento de texto, una hoja de cálculo o un audio en un formato
 que no reproduce, muestra el icono de su tipo o su extensión y el aviso «Este tipo de fichero no admite vista previa.».
-En ese caso, **Descargar** es la acción destacada.
 
 Si no se ha podido generar la miniatura, debajo de los botones se lee por qué ([Saber por qué un fichero no
 tiene miniatura](know-why-no-thumbnail.md)).
@@ -44,8 +42,7 @@ aunque todavía no esté cargado. **‹** se desactiva en el primer fichero y **
 
 Debajo de los datos están **Descargar** y **Más acciones**. **Más acciones** ofrece lo mismo que el menú ⋮ de la fila,
 salvo **Previsualizar**: por ejemplo **Cambiar miniatura…**, **Renombrar**, **Mover a…** o **Eliminar**. Solo aparecen
-las que permiten tu perfil y el almacén. La aplicación se puede configurar para añadir otras acciones, que también
-aparecen en ese menú.
+las que permiten tu perfil y el almacén. La aplicación se puede configurar para añadir otras acciones a ese menú.
 
 La ventana de cada acción se abre encima de la previsualización. Al terminar, la previsualización sigue abierta:
 
@@ -55,8 +52,8 @@ La ventana de cada acción se abre encima de la previsualización. Al terminar, 
 
 ## Cerrar la previsualización
 
-Pulsa **Cerrar** (×) o la tecla Esc. La lista muestra marcado el último fichero que has visto, aunque hayas pasado de
-un fichero a otro, y lo carga si aún no estaba a la vista.
+Pulsa **Cerrar** (×) o la tecla Esc. La lista muestra marcado el último fichero que has visto, y lo carga
+si aún no estaba a la vista.
 
 ## Al elegir un fichero
 
