@@ -15,7 +15,7 @@ una institución; sus series, y dentro de ellas los expedientes y los documentos
 descripción, y la búsqueda las encuentra todas.
 
 Las páginas te mandan a menudo al menú de arriba del catálogo. En el móvil, sus opciones están dentro de
-**Menú**. En los resultados y en la ficha de una descripción no tienes las búsquedas a mano: pulsa antes **Nueva
+**Formas de buscar**. En los resultados y en la ficha de una descripción no tienes las búsquedas a mano: pulsa antes **Nueva
 búsqueda**.
 
 ## Tareas
