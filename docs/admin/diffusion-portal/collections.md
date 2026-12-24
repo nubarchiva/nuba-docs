@@ -34,9 +34,9 @@ Para añadir una, pulsa **Añadir tarjeta** y elige a qué lleva ([Elegir un enl
 
 Si abre su galería o no abre nada, pulsa **Añadir tarjeta sin enlace**.
 
-Una tarjeta sin **Portada** se guarda, pero no se ve en la página, salvo que el texto vaya debajo de la imagen y la
-tarjeta tenga título. Tampoco funciona la portada que abre una página sin **Enlace** ni la que abre su galería sin
-imágenes. El editor te lo señala ([Completar lo que le falta a un bloque](missing-data.md)).
+Una tarjeta sin **Portada** solo se ve en la página si tiene título y el texto va debajo o al lado de la imagen.
+Tampoco funciona la portada que abre una página sin **Enlace** ni la que abre su galería sin imágenes. El editor
+te lo señala ([Completar lo que le falta a un bloque](missing-data.md)).
 
 **Imagen redonda**, opcional, se ve sobre la portada al pasar el ratón.
 
@@ -49,14 +49,14 @@ En la pestaña **Opciones**, el grupo **Aspecto** tiene:
 
 | Opción | Qué hace |
 |---|---|
-| **Dónde va el texto** | **Sobre la imagen** enseña solo el título. **Debajo de la imagen** caben también la fecha y un resumen, que se quitan con **Mostrar la fecha** y **Mostrar el resumen**. |
+| **Dónde va el texto** | **Sobre la imagen** enseña solo el título. **Debajo de la imagen** y **Al lado de la imagen** añaden la fecha y un resumen, que quitas con **Mostrar la fecha** y **Mostrar el resumen**. |
 | **Tarjetas por fila** | Cuántas se ven en cada fila, en un ordenador y en un móvil, por ejemplo **Tres, una en el móvil**. |
 | **Forma de las portadas** | Recorta cada portada a una forma: **Todas de la misma altura**, **Apaisadas**, **Cuadradas** o **Verticales**. |
 | **Título y capa al pasar el ratón** | El título va en una franja al pie de la portada. Al pasar el ratón o llegar con el teclado, la portada se oscurece y enseña el título y, si abre una página, su enlace. |
 | **Título siempre visible** | Sin la capa, el título se ve siempre en la franja. |
 | **Texto del enlace de cada tarjeta** | El texto del enlace que sale sobre la portada con la capa. Vacío, no sale enlace. |
 
-Con el texto debajo de la imagen no salen las tres últimas.
+Las tres últimas solo salen con el texto sobre la imagen.
 
 Arriba, **Enlace «Ver más»** pone al pie del bloque un enlace a otra página, con el **Texto del enlace «Ver más»**.
 
