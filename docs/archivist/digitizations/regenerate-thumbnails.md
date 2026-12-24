@@ -32,12 +32,13 @@ Quien administra la instalación puede elegir otra página de los PDF u otro mom
 no tengan miniatura. El cambio vale para las miniaturas que se generen desde entonces.
 
 En las digitalizaciones, los ficheros de la misma carpeta que se llaman igual salvo la extensión comparten miniatura;
-en el portal, cada uno tiene la suya. Si la comparten y uno es una imagen, se genera desde ella. Si ninguno lo es, como
-un PDF y un vídeo, se queda la del que subiste primero, salvo que de ese no se haya podido generar.
+en el portal, cada uno tiene la suya. Si la comparten y uno es una imagen, se genera desde ella, salvo que no
+se haya podido. Si ninguno lo es, como un PDF y un vídeo, se queda la del que subiste primero, salvo que de ese no se haya podido
+generar.
 
 Un fichero del que no se puede generar la miniatura, como un PDF dañado, un MP4 sin `ffmpeg` o un DjVu sin DjVuLibre,
-sigue con el icono de su tipo. Cada regeneración lo vuelve a intentar, y su informe dice el problema
-([Ver los ficheros sin miniatura nueva](thumbnail-regeneration-report.md)).
+sigue con el icono de su tipo. Su previsualización dice el problema y qué hacer ([Saber por qué un fichero no tiene
+miniatura](know-why-no-thumbnail.md)). Cada regeneración lo vuelve a intentar.
 
 ## Qué miniaturas cambian al regenerarlas
 

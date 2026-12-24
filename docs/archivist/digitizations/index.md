@@ -18,6 +18,7 @@ Qué ficheros tienen miniatura y cuáles cambian al regenerarlas se explica en
 - [Añadir digitalizaciones a una descripción](add-to-description.md)
 - [Subir digitalizaciones al gestor](upload-to-manager.md)
 - [Previsualizar un fichero](preview-file.md)
+- [Saber por qué un fichero no tiene miniatura](know-why-no-thumbnail.md)
 - [Regenerar la miniatura de un fichero](regenerate-file-thumbnail.md)
 - [Cambiar la miniatura de un fichero](change-file-thumbnail.md)
 - [Ver las estadísticas de una carpeta](folder-statistics.md)
@@ -31,8 +32,8 @@ Añadir digitalizaciones a una descripción se hace en su formulario, con el rol
 
 Las demás tareas se hacen desde el gestor de digitalizaciones. En **Administración**, apartado **Imágenes y
 digitalizaciones**, pulsa **Gestión de digitalizaciones**. De serie lo usa el rol **Administrador**. Las imágenes del
-portal tienen sus propios gestores, con las mismas acciones: en el apartado **Difusión**, **Imágenes y vídeos del
-portal** e **Imágenes y vídeos de las plantillas**.
+portal tienen sus propios gestores, con las mismas acciones: en el apartado **Difusión**, **Ficheros del portal**
+e **Imágenes y vídeos de las plantillas**.
 
 ## Lo que se puede personalizar
 
