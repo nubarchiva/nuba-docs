@@ -24,8 +24,7 @@ Para trabajar la lista fuera de la aplicación, pulsa **Descargar el informe**.
 
 ## Los tres tipos de problema
 
-- **Error**: la fila no se puede importar, por ejemplo porque cita un formulario de edición que no existe. Un error
-  detiene la importación.
+- **Error**: la fila no se puede importar, por ejemplo porque cita un formulario de edición que no existe.
 - **Aviso**: la fila se importa, pero no como dice la hoja, o deja una signatura repetida. Por ejemplo, una descripción
   superior que no existe hace que la descripción se cree bajo el **Cuadro de clasificación** elegido en pantalla, o en
   la raíz si no se eligió. También da un aviso una columna con la definición mal escrita, que no se importa.
@@ -46,17 +45,15 @@ guardaron.
 
 ![«Resultado de la importación» con «La importación se detuvo en la fila 5.» y «No se guardó ninguna fila.».](../../assets/screenshots/es/admin/import-export/import-problems/stopped.png){ width="652" }
 
-La importación guarda las filas por bloques grandes. En una hoja de menos de unos pocos miles de filas, un error hace
-que no se guarde ninguna, ni siquiera las que estaban bien. Las filas con avisos que no se guardaron lo dicen en su tipo,
-«Aviso (fila no guardada)».
+En una hoja de menos de unos pocos miles de filas, un error hace que no se guarde ninguna. Las filas con avisos que no se
+guardaron lo dicen en su tipo, «Aviso (fila no guardada)».
 
 Corrige el error y vuelve a importar la hoja entera.
 
 En una hoja muy larga, el resultado puede decir que se guardaron las filas hasta una dada. Quita de la hoja esas filas
-antes de importarla otra vez. Si la hoja da a cada fila su origen y su identificador en el origen, puedes importarla
-entera con **Si la descripción ya existe** en **No importar**
-([Cambiar con una hoja descripciones que ya existen](update-descriptions.md)). Sin ellos, las filas ya guardadas se
-crearían otra vez.
+antes de importarla otra vez, para no crearlas de nuevo. Si la hoja da a cada fila
+[su origen y su identificador en el origen](update-descriptions.md#como-reconoce-una-descripcion-que-ya-existe), puedes
+importarla entera con **Si la descripción ya existe** en **No importar**.
 
 ## Deshacer una importación
 
