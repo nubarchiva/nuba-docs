@@ -43,4 +43,4 @@ colecciones las editan en la pestaña **Elementos**, junto a **Opciones**.
 | **Vídeo** | **De dónde sale**, **Título**, **Pie del vídeo** y, según lo elegido, **Dirección en YouTube**, **Dirección del vídeo en Vimeo** o **Vídeo** | Con YouTube: **Textos**, **Aspecto**, **Al abrir la página**, **Otros ajustes**. Con Vimeo o un vídeo de la institución: **Aspecto**, **Al abrir la página**, **Otros ajustes** | No |
 
 **Otros ajustes** guarda lo que prepara el equipo técnico, como **Estilo personalizado**. Puedes
-dejarlo como está.
+dejarlo así.
