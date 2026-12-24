@@ -16,7 +16,7 @@ Puedes verlo si puedes editar la descripción.
 
 En la ficha de la descripción, pulsa **Ver historial**. Las versiones van de la más reciente a la más antigua, y cada
 una dice qué datos cambiaron. Al pulsar una, ves cada uno de ellos antes y después, con las palabras distintas
-señaladas.
+señaladas. La más antigua no tiene un antes: enseña todos los datos con que empieza el historial.
 
 ![El historial de un expediente con dos versiones. En la actual cambió el título, que ha perdido las palabras «del Pósito», y se añadió una nota.](../../assets/screenshots/es/archivist/describe/versions.png){ width="654" }
 
@@ -45,13 +45,14 @@ varios valores, como las personas, vuelve entero, con los valores que tenía ent
 Al recuperar no cambian la visibilidad, el nivel de descripción, el archivo, el estado, el formulario ni las
 digitalizaciones. Para devolverlos a como estaban, [edita la descripción](edit-description.md).
 
-Un cambio del nivel de descripción o de las digitalizaciones tampoco sale en la lista de versiones.
+Cambiar cualquiera de ellos tampoco crea una versión, así que el historial no dice quién lo hizo.
 
 ## Desde cuándo hay versiones
 
 Una descripción puede ser anterior al día en que la aplicación empezó a guardar los cambios. Su versión más antigua es
-entonces la «Primera versión guardada», con los datos que tenía antes de su primer cambio guardado. Encima de la lista,
-un aviso dice desde cuándo hay versiones.
+entonces la «Primera versión guardada», con los datos que tenía antes de su primer cambio guardado o, si no ha cambiado
+desde ese día, con los de ahora. En cuanto hay un cambio guardado, un aviso encima de la lista dice desde cuándo hay
+versiones.
 
 Dos versiones se distinguen de las demás:
 
