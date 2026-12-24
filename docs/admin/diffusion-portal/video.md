@@ -34,14 +34,14 @@ Con **Vimeo**, copia la dirección del vídeo en **Dirección del vídeo en Vime
 ## Un vídeo de la institución
 
 Con **Un vídeo de la institución**, el campo **Vídeo** muestra el botón **Elegir vídeo…**. El diálogo **Elegir
-vídeo** tiene las pestañas **Digitalizaciones** e **Imágenes y vídeos del portal**. El vídeo ha de ser un MP4. Mientras
+vídeo** tiene las pestañas **Digitalizaciones** y **Ficheros del portal**. El vídeo ha de ser un MP4. Mientras
 el campo está vacío, avisa «Es un dato obligatorio: sin él, el bloque no se ve en la página.».
 
-![El diálogo Elegir vídeo, con la pestaña Imágenes y vídeos del portal activa.](../../assets/screenshots/es/diffusion-portal/video/choose-video.png){ width="739" }
+![El diálogo Elegir vídeo, con la pestaña Ficheros del portal activa.](../../assets/screenshots/es/diffusion-portal/video/choose-video.png){ width="739" }
 
 Para subir un vídeo de tu equipo:
 
-1. En el diálogo, abre la pestaña **Imágenes y vídeos del portal** y entra en la carpeta donde quieres guardarlo.
+1. En el diálogo, abre la pestaña **Ficheros del portal** y entra en la carpeta donde quieres guardarlo.
 2. Pulsa **Subir**. Si la instalación fija un tamaño máximo, la ayuda de la subida lo dice, por ejemplo: «Vídeo MP4 de
    hasta 100 MB.».
 

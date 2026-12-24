@@ -35,7 +35,7 @@ sustituirlos se muestran las diferencias. **Sustituir mis cambios** los pierde.
 antes:», la lista dice qué queda por arreglar en la página. Puedes importarla y arreglarlo después en el editor. Por
 ejemplo:
 
-- Una imagen del fichero no está en **Imágenes y vídeos del portal**: «En «Imagen con pie», lo elegido en «Imagen» ya no
+- Una imagen del fichero no está en **Ficheros del portal**: «En «Imagen con pie», lo elegido en «Imagen» ya no
   está disponible. Vuelve a seleccionarlo.». También puedes subir antes la imagen, en la misma carpeta y con el mismo
   nombre que en el fichero ([Elegir imágenes](choose-images.md)).
 - Falta un dato obligatorio: «En «Imagen con pie», falta «Pie de foto». Complétalo.».

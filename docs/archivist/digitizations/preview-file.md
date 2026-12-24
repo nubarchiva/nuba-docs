@@ -9,7 +9,7 @@ tags:
 
 La previsualización abre un fichero en una ventana grande, con sus datos y sus acciones al lado. Desde ella pasas al
 fichero anterior o al siguiente de la lista sin cerrarla. Se hace desde el gestor de digitalizaciones, desde
-«Imágenes y vídeos del portal» y desde «Imágenes y vídeos de las plantillas».
+«Ficheros del portal» y desde «Imágenes y vídeos de las plantillas».
 
 ## Abrir la previsualización
 

@@ -9,7 +9,7 @@ tags:
 
 Las estadísticas de una carpeta dicen cuántos ficheros y subcarpetas tiene, cuánto ocupan y cuántos ficheros hay de cada
 tipo. Cuentan todo lo que hay dentro, también lo que está en sus subcarpetas. Se ven en el gestor de digitalizaciones,
-en «Imágenes y vídeos del portal» y en «Imágenes y vídeos de las plantillas».
+en «Ficheros del portal» y en «Imágenes y vídeos de las plantillas».
 
 ## Ver las estadísticas
 

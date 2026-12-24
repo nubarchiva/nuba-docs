@@ -9,7 +9,7 @@ tags:
 
 Una regeneración de miniaturas en marcha se puede parar y seguir más tarde sin repetir lo que ya hizo.
 
-1. Pulsa **Detener** en la franja del gestor: el de digitalizaciones, el de «Imágenes y vídeos del portal» o el de
+1. Pulsa **Detener** en la franja del gestor: el de digitalizaciones, el de «Ficheros del portal» o el de
    «Imágenes y vídeos de las plantillas».
 2. Cuando quieras seguirla, vuelve a lanzarla como la primera vez [desde el
    gestor](regenerate-thumbnails-from-manager.md).

@@ -32,7 +32,8 @@ Si pegas un texto de un documento, se conservan sus títulos, listas, negritas y
 
 1. Selecciona las palabras que llevarán el enlace.
 2. Pulsa **Enlace** en la barra. Se abre el diálogo **Elegir enlace**, el mismo de los demás campos de enlace.
-3. Elige una página del portal, algo del catálogo o una dirección web ([Elegir un enlace](choose-link.md)).
+3. Elige una página o un PDF del portal, algo del catálogo o una dirección web
+   ([Elegir un enlace](choose-link.md)).
 
 Para quitarlo, pon el cursor en el enlace y pulsa **Quitar enlace**.
 

@@ -7,7 +7,7 @@ tags:
 
 # Regenerar la miniatura de un fichero
 
-Desde el gestor de digitalizaciones, «Imágenes y vídeos del portal» o «Imágenes y vídeos de las plantillas» puedes
+Desde el gestor de digitalizaciones, «Ficheros del portal» o «Imágenes y vídeos de las plantillas» puedes
 rehacer la miniatura de un fichero con la configuración que tiene la
 aplicación en ese momento, o generar la que le falta. La miniatura nueva aparece en la lista y en la vista de mosaico
 sin que tengas que recargar la página. Lo mismo pasa cuando cambia porque subes un fichero con el mismo nombre y

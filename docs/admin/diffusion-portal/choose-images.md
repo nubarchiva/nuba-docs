@@ -9,21 +9,21 @@ tags:
 
 Cada campo de imagen de un bloque, como **Imagen** o **Imagen de fondo**, se rellena desde el diálogo **Elegir
 imagen**. Sus pestañas son **Del catálogo**, con lo que has copiado en el catálogo
-([Elegir contenido del catálogo](catalog-content.md)), **Digitalizaciones**, **Imágenes y vídeos del portal** y
+([Elegir contenido del catálogo](catalog-content.md)), **Digitalizaciones**, **Ficheros del portal** y
 **Dirección web**.
 
-Lo que preparas solo para el portal, como un recorte, va mejor en **Imágenes y vídeos del portal**, para no mezclarlo
-con los originales del archivo. Una imagen nueva se sube desde el mismo diálogo
+Lo que preparas solo para el portal, como un recorte, va mejor en **Ficheros del portal**, para no mezclarlo con los
+originales del archivo. Una imagen nueva se sube desde el mismo diálogo
 ([Subir imágenes y vídeos al portal](upload-images.md)).
 
 ## Elegir una imagen
 
 1. En las opciones del bloque, busca el campo de imagen. Si está vacío, muestra el botón **Elegir imagen…**.
 2. Pulsa **Elegir imagen…**. Se abre el diálogo **Elegir imagen**.
-3. Pulsa la pestaña del origen, por ejemplo **Imágenes y vídeos del portal**. La pestaña muestra sus carpetas a la
-   izquierda y su contenido a la derecha.
+3. Pulsa la pestaña del origen, por ejemplo **Ficheros del portal**. La pestaña muestra sus carpetas a la izquierda
+   y su contenido a la derecha.
 
-    ![El diálogo Elegir imagen con la pestaña Imágenes y vídeos del portal activa y sus imágenes.](../../assets/screenshots/es/diffusion-portal/choose-images/select-resource.png){ width="739" }
+    ![El diálogo Elegir imagen con la pestaña Ficheros del portal activa y sus imágenes.](../../assets/screenshots/es/diffusion-portal/choose-images/select-resource.png){ width="739" }
 
 4. Entra en la carpeta de la imagen y marca su botón redondo. Abajo aparece «Seleccionado:» con su nombre.
 5. Pulsa **Vincular**. El diálogo se cierra y el campo muestra la imagen en miniatura.
