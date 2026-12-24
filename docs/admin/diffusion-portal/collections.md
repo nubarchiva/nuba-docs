@@ -63,4 +63,4 @@ Arriba, **Enlace «Ver más»** pone al pie del bloque un enlace a otra página,
 ## Comprobar el resultado
 
 Pulsa **Vista previa** y pulsa la portada de cada tarjeta ([Ver la página como la verá un visitante](preview.md)).
-Cuando esté a tu gusto, vuelve al editor y pulsa **Publicar**.
+Después, pulsa **Publicar** en el editor.
