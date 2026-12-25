@@ -48,7 +48,9 @@ aviso dice por qué. No las reconoce todas, y la que no reconoce se rehace como 
 
 Si el fichero está dañado y ya tenía miniatura, se conserva la anterior. Si no la tenía, sigue con el icono de su
 tipo. En los dos casos el aviso dice el problema y qué hacer. Si por ejemplo un PDF no se puede leer, te pide que lo
-abras para comprobarlo y, si está dañado, que lo sustituyas por una copia correcta.
+abras para comprobarlo y, si está dañado, que lo sustituyas por una copia correcta. Si el fichero se queda sin
+miniatura, puedes volver a leerlo en su previsualización ([Saber por qué un fichero no tiene
+miniatura](know-why-no-thumbnail.md)). Si la generas desde ahí, el aviso no lo repite.
 
 ## En el catálogo público
 
