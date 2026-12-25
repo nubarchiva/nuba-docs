@@ -57,11 +57,14 @@ entonces la «Primera versión guardada», con los datos que tenía antes de su 
 desde ese día, con los de ahora. En cuanto hay un cambio guardado, un aviso encima de la lista dice desde cuándo hay
 versiones.
 
-Dos versiones se distinguen de las demás:
+Tres versiones se distinguen de las demás:
 
 - La que lleva la marca «Importación» la guardó una importación.
 - «Cambio sin autor ni fecha» es un cambio que la aplicación no registró cuando se hizo. El historial sabe qué cambió,
   pero no quién ni cuándo.
+- «No consta qué cambió» es un cambio antiguo cuyos datos la aplicación guardó incompletos. El historial sabe quién lo
+  hizo y cuándo. Si el cambio siguiente se guardó entero, enseña también cómo quedó la descripción, y puedes
+  recuperar esos datos.
 
 nubarchiva se puede configurar para no guardar los cambios de las descripciones. En ese caso, la ficha no tiene **Ver
 historial**.
