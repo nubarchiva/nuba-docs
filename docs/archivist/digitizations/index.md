@@ -18,6 +18,7 @@ Qué ficheros tienen miniatura y cuáles cambian al regenerarlas se explica en
 - [Añadir digitalizaciones a una descripción](add-to-description.md)
 - [Subir digitalizaciones al gestor](upload-to-manager.md)
 - [Previsualizar un fichero](preview-file.md)
+- [Saber por qué un fichero no tiene miniatura](know-why-no-thumbnail.md)
 - [Regenerar la miniatura de un fichero](regenerate-file-thumbnail.md)
 - [Cambiar la miniatura de un fichero](change-file-thumbnail.md)
 - [Ver las estadísticas de una carpeta](folder-statistics.md)
