@@ -40,5 +40,4 @@ lo siguen mostrando en su ficha. Si vuelves a marcarlo, el campo sale otra vez c
 
 No cambies **Tipo**, **Valor por defecto** ni **Configuración**. Definen cómo funciona el campo por dentro. Si el
 **Tipo** o la **Configuración** quedan mal, al describir sale «Este campo no se puede mostrar.» en el sitio del campo.
-Los demás campos se rellenan y se guardan, y lo que ese campo ya tenía se conserva. Para corregirlo, pulsa **Editar el
-formulario** en ese aviso.
+Los demás campos se rellenan y se guardan, y lo que ese campo ya tenía se conserva.

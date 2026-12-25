@@ -26,6 +26,9 @@ Antes de guardar, elige otro en **Tipo:**. El nombre y los campos que tienen los
 nuevo tipo no tiene queda al final, debajo de los demás campos, y también se guarda. Si no lo quieres, bórralo ahí
 antes de guardar, porque al editar la autoridad ya no se muestra.
 
+Las autoridades elegidas en **Otras formas del nombre:** son de un solo tipo. No se guardan con otro, pero vuelven si
+eliges otra vez el tipo anterior.
+
 Una vez guardada la autoridad, su tipo no se puede cambiar.
 
 ## Si el nombre ya existe
