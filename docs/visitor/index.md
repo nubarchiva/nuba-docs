@@ -24,6 +24,7 @@ búsqueda**.
 - [Hacer una búsqueda avanzada](advanced-search.md)
 - [Afinar y ordenar los resultados](refine-results.md)
 - [Ver una descripción](view-description.md)
+- [Consultar el material digitalizado](view-digitized-material.md)
 - [Recorrer el cuadro de fondos](browse-fonds.md)
 - [Repetir una búsqueda reciente](recent-searches.md)
 
