@@ -14,14 +14,17 @@ Puedes verlo si puedes editar la descripción.
 
 ## Ver qué cambió
 
-En la ficha de la descripción, pulsa **Ver historial**. Las versiones van de la más reciente a la más antigua, y cada
-una dice qué datos cambiaron. Al pulsar una, ves cada uno de ellos antes y después, con las palabras distintas
+En la ficha de la descripción, baja hasta **Fechas** y pulsa **Ver historial**, debajo de las fechas de creación y de
+última modificación. Las versiones van de la más reciente a la más antigua, y cada una dice qué datos cambiaron. Al pulsar una, ves cada uno de ellos antes y después, con las palabras distintas
 señaladas. La más antigua no tiene un antes: enseña todos los datos con que empieza el historial.
 
 ![El historial de un expediente con dos versiones. En la actual cambió el título, que ha perdido las palabras «del Pósito», y se añadió una nota.](../../assets/screenshots/es/archivist/describe/versions.png){ width="654" }
 
 También salen los datos que el formulario de la descripción no muestra. El que no tiene nombre en ningún formulario
 figura como «Otro dato».
+
+Para salir del historial, pulsa **Volver a la descripción**, arriba. La ficha conserva la búsqueda desde la que la
+abriste.
 
 ## Recuperar datos de una versión
 
