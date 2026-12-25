@@ -26,8 +26,12 @@ Puedes crear, editar y eliminar descripciones con el rol **Archivero** o **Admin
 
 Arriba del formulario, **Archivo:** dice a qué archivo pertenece la descripción y **Formulario:** qué campos tiene.
 Hay un formulario para cada tipo de descripción, como «Descripción de una Serie» o «Descripción de un Expediente».
-Si cambias de formulario con algo escrito, se conserva. Lo que el nuevo formulario no muestra queda al final de la
-ficha, y se guarda con lo demás.
+Si cambias de formulario con algo escrito, se conserva. Lo que el nuevo formulario no muestra queda al final,
+debajo de los demás campos, donde puedes corregirlo o borrarlo, y se guarda con lo demás. Una vez guardado, para
+cambiarlo elige otra vez el formulario que tiene ese campo.
+
+Algunos campos admiten varios valores, que pasan a su lista con **Añadir**. Si guardas sin pulsarlo, lo escrito se
+añade solo.
 
 **Nivel de Descripción:** y **Nivel Superior:** dicen dónde va la descripción en el cuadro de clasificación: qué es
 y dentro de qué está.
