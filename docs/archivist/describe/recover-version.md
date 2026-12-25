@@ -62,8 +62,8 @@ Tres versiones se distinguen de las demás:
 - La que lleva la marca «Importación» la guardó una importación.
 - «Cambio sin autor ni fecha» es un cambio que la aplicación no registró cuando se hizo. El historial sabe qué cambió,
   pero no quién ni cuándo.
-- «No consta qué cambió» es un cambio antiguo que la aplicación guardó incompleto. El historial sabe quién lo hizo y
-  cuándo y, a veces, algún dato que cambió o el contenido que había antes del cambio siguiente.
+- «No consta qué cambió» es un cambio antiguo que la aplicación guardó incompleto. Si consta alguno de los datos que
+  cambiaron, dice «Cambió: Título y quizá otros datos».
 
 nubarchiva se puede configurar para no guardar los cambios de las descripciones. En ese caso, la ficha no tiene **Ver
 historial**.
