@@ -39,6 +39,9 @@ Escribe el principio del periodo en **Fecha entre:** y el final en **y**. Encuen
 coinciden con el periodo en algún momento: entre 1850 y 1860 encuentra un expediente de 1857 y también una serie de
 1612 a 1985. Si dejas vacía una de las dos, el periodo queda abierto por ese lado.
 
+Una fecha aproximada, como «c. 1928» o «hacia 1928», se encuentra también buscando unos años antes o después. Si la
+descripción tiene varios periodos, como «1923-1932, 1936-1945», no sale al buscar solo los años que quedan entre ellos.
+
 Las fechas se pueden escribir así:
 
 | Formato | Ejemplo |
