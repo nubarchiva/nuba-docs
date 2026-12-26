@@ -44,8 +44,7 @@ el documento, pulsa **Más** y **Abrir en otra ventana**.
 ![El panel «Buscar en el documento» con los resultados de «boda»: la página de cada uno y las palabras de alrededor.](../assets/screenshots/es/visitor/document/search.png){ width="368" }
 
 No importan las mayúsculas ni las tildes. Si las páginas son fotografías del original, sin texto reconocido, el visor
-avisa: «No se puede buscar en este documento.». El texto reconocido puede tener errores: prueba con una parte de la
-palabra.
+avisa: «No se puede buscar en este documento.». Puede tener errores: prueba con una parte de la palabra.
 
 Esta búsqueda es solo de este documento, no del catálogo ([Buscar en el catálogo](search-catalog.md)).
 
@@ -60,8 +59,7 @@ un vídeo o un audio, lleva al minuto en que lo has parado.
 
 El número es el de la página del fichero, no el que lleva escrito el original.
 
-El enlace sirve mientras el archivo conserve la descripción y el documento. Si retira el
-documento, lleva a la ficha, con «Este documento no está disponible en esta ficha.».
+El enlace sirve mientras el archivo conserve la descripción y el documento. Si lo retira, lleva a la ficha, con «Este documento no está disponible en esta ficha.».
 
 ## Descargar o imprimir
 
