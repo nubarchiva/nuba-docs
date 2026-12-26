@@ -36,8 +36,8 @@ Si la descripción tiene imágenes, sus miniaturas aparecen junto a los datos. P
 acercarla con la rueda del ratón o con los botones del visor, y moverla arrastrando. Si hay más miniaturas de las que
 caben, las flechas de sus lados enseñan las demás.
 
-Un documento en PDF se abre en otra ventana al pulsar su miniatura. Cómo leerlo, buscar en su texto y citar una página
-se explica en [Consultar el material digitalizado](view-digitized-material.md).
+Un documento, un vídeo o un audio se abre al pulsar su miniatura, sobre la ficha o en otra ventana, según el archivo.
+Cómo leerlo, buscar en su texto y citar una página se explica en [Consultar el material digitalizado](view-digitized-material.md).
 
 Algunos vídeos no se pueden ver en el navegador. En su lugar, la ficha lo avisa y ofrece **Descargar el vídeo**, para
 verlo con un programa de tu equipo.
