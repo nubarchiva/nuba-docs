@@ -25,6 +25,7 @@ búsqueda**.
 - [Afinar y ordenar los resultados](refine-results.md)
 - [Ver una descripción](view-description.md)
 - [Consultar el material digitalizado](view-digitized-material.md)
+- [Ver las fotografías](view-photographs.md)
 - [Recorrer el cuadro de fondos](browse-fonds.md)
 - [Repetir una búsqueda reciente](recent-searches.md)
 
