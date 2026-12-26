@@ -49,7 +49,7 @@ Al recuperar no cambian la visibilidad, el nivel de descripción, el archivo, el
 digitalizaciones. Para devolverlos a como estaban, [edita la descripción](edit-description.md).
 
 El historial sí dice quién cambió los cinco primeros. Añadir o quitar digitalizaciones no crea una versión, y prestar
-la descripción o devolverla, tampoco.
+la descripción, tampoco.
 
 ## Desde cuándo hay versiones
 
