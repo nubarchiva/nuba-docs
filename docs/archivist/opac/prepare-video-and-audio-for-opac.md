@@ -18,16 +18,16 @@ Para que el visitante vea la descripción, tiene que estar publicada en el catá
 1. Si el vídeo está en AVI o MPEG, conviértelo a MP4 con un programa de edición de vídeo de tu equipo antes de
    adjuntarlo. El formato más compatible es MP4 con vídeo H.264 y audio AAC.
 2. Adjunta el archivo a la descripción.
-3. Abre la ficha de la descripción en el catálogo público y pulsa la miniatura del adjunto. Su visor se abre en otra
-   ventana, como lo verá el visitante.
+3. Abre la ficha de la descripción en el catálogo público y pulsa la miniatura del adjunto. Se abre como lo verá el
+   visitante: en otra ventana o, si el catálogo está configurado así, encima de la ficha.
 
 ## Qué ve el visitante
 
-Un vídeo MP4 se reproduce con el reproductor del propio navegador. Ocupa el ancho de la página sin pasar del alto de
-la ventana, con el nombre del archivo encima. Antes de empezar muestra la miniatura del adjunto. El visitante puede
+Un vídeo MP4 se reproduce con el reproductor del propio navegador. En su ventana ocupa el ancho de la página sin pasar
+del alto, con el nombre del archivo encima. Encima de la ficha, el nombre del archivo no se ve. Antes de empezar muestra la miniatura del adjunto. El visitante puede
 saltar a cualquier punto del vídeo sin esperar a que se descargue entero.
 
-Un audio se reproduce también con el reproductor del navegador, bajo el nombre del archivo.
+Un audio se reproduce también con el reproductor del navegador.
 
 El aspecto de los controles depende del navegador del visitante. No es el mismo en Chrome, Firefox o Safari.
 
