@@ -10,17 +10,19 @@ tags:
 El historial enseña quién cambió una autoridad, cuándo y qué datos. Si un cambio fue un error, desde él recuperas los
 datos que tenía antes, todos o solo los que elijas.
 
-Puedes verlo si puedes editar las autoridades. Se abre desde la ficha de la autoridad, a la que llegas por una
-descripción que la contenga.
+Puedes verlo si puedes editar las autoridades. Se abre desde la **Relación de Autoridades** o desde la ficha de la
+autoridad.
 
 ## Ver qué cambió
 
-1. En los resultados de una búsqueda o en la ficha de una descripción, pulsa el nombre de la persona, el lugar o la
-   materia. Se abre la **Ficha descripción autoridad**.
-2. Al final de la ficha, debajo de **Ver descripciones asociadas**, pulsa **Ver historial**.
+1. En el menú, pulsa **Autoridades** y [busca la autoridad](find-authority.md).
+2. Pasa el puntero por su fila y pulsa **Ver historial**, el último icono de la derecha.
 3. Pulsa una versión para ver cada dato que cambió, antes y después, con las palabras distintas señaladas.
 
 ![El historial de una persona con dos versiones. En la actual cambió la forma autorizada, que ha perdido el apellido «Ortega», y se añadió la actividad.](../../assets/screenshots/es/archivist/authorities/versions.png){ width="654" }
+
+Si estás viendo una descripción, pulsa el nombre de la persona, el lugar o la materia. **Ver historial** está al final
+de su ficha.
 
 Las versiones van de la más reciente a la más antigua. La más antigua no tiene un antes: enseña todos los datos con que
 empieza el historial.
@@ -71,5 +73,5 @@ Dos versiones se distinguen de las demás:
 - «No consta qué cambió» es un cambio antiguo que la aplicación guardó incompleto. Si consta que cambió el nombre, dice
   «Cambió: Nombre y quizá otros datos».
 
-nubarchiva se puede configurar para no guardar los cambios de las autoridades. En ese caso, la ficha no tiene **Ver
-historial**.
+nubarchiva se puede configurar para no guardar los cambios de las autoridades. En ese caso, no aparece
+**Ver historial**.
