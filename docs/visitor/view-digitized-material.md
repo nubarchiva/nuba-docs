@@ -7,7 +7,7 @@ tags:
 
 # Consultar el material digitalizado
 
-Los documentos, los vídeos y los audios de una descripción se consultan en el propio catálogo, sin descargarlos antes. En
+Los documentos, los vídeos y los audios de una descripción se consultan en el propio catálogo, sin descargarlos. En
 un PDF o un DjVu puedes buscar en su texto y copiar el enlace de una página, para volver a ella o citarla.
 
 El archivo decide si usa este visor, qué funciones ofrece y si se abre sobre la ficha o en otra ventana.
@@ -43,8 +43,9 @@ el documento, pulsa **Más** y **Abrir en otra ventana**.
 
 ![El panel «Buscar en el documento» con los resultados de «boda»: la página de cada uno y las palabras de alrededor.](../assets/screenshots/es/visitor/document/search.png){ width="368" }
 
-No importan las mayúsculas ni las tildes. Si las páginas son fotografías del original, sin texto reconocido, el visor
-avisa: «No se puede buscar en este documento.». Puede tener errores: prueba con una parte de la palabra.
+No importan las mayúsculas ni las tildes. Si las páginas no tienen texto reconocido, el visor
+avisa: «No se puede buscar en este documento.». El texto reconocido puede tener errores:
+prueba con una parte de la palabra.
 
 Esta búsqueda es solo de este documento, no del catálogo ([Buscar en el catálogo](search-catalog.md)).
 
@@ -59,7 +60,8 @@ un vídeo o un audio, lleva al minuto en que lo has parado.
 
 El número es el de la página del fichero, no el que lleva escrito el original.
 
-El enlace sirve mientras el archivo conserve la descripción y el documento. Si lo retira, lleva a la ficha, con «Este documento no está disponible en esta ficha.».
+El enlace sirve mientras el archivo conserve la descripción y el documento. Si lo retira,
+lleva a la ficha, con «Este documento no está disponible en esta ficha.».
 
 ## Descargar o imprimir
 
