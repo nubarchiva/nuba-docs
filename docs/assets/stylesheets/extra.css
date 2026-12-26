@@ -15,6 +15,11 @@
   background-color: var(--md-primary-fg-color--dark);
 }
 
+/* Zensical pinta el selector de colores aunque solo haya uno: no se ve, pero el tabulador se para en él */
+[data-md-component="palette"] {
+  display: none;
+}
+
 /* Logo size adjustment */
 .md-header__button.md-logo img,
 .md-header__button.md-logo svg {

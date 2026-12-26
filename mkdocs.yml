@@ -3,10 +3,8 @@ site_url: https://docs.nubarchiva.es
 site_description: Guías de uso de nubarchiva
 site_author: Equipo nubarchiva
 
-# Construcción estricta: una página fuera de la navegación o un enlace a un ancla que no existe es un aviso
+# Construcción estricta: un enlace a un ancla que no existe es un aviso. El menú lo comprueba tools/check_nav.py
 validation:
-  nav:
-    omitted_files: warn
   anchors: warn
 
 # Copyright
@@ -16,7 +14,10 @@ copyright: >-
 
 # Configuration
 theme:
-  name: material
+  # El aspecto de siempre de la guía. Sin esta línea, Zensical pone el suyo nuevo
+  variant: classic
+  # Las dos plantillas propias. tools/check_theme.py dice qué cambian y qué se mira al subir de versión
+  custom_dir: theme
   language: es
   # Navegación por lector: una pestaña por lector y, en la barra lateral, solo las áreas de la pestaña abierta
   features:
@@ -25,9 +26,7 @@ theme:
     - navigation.indexes
     - navigation.path
     - navigation.top
-    - search.suggest
     - search.highlight
-    - search.share
     - content.code.copy
     - content.code.annotate
   logo: assets/images/brand/logo-white.svg
@@ -42,6 +41,9 @@ theme:
 plugins:
   - search:
       lang: es
+      # Además de los signos, separan las palabras que no dicen qué se busca: Zensical exige todas las que se escriben, y
+      # sin esto «cómo crear un usuario» no encuentra «Crear un usuario»
+      separator: '[\s\-_,:!=\[\]()\\"`/]+|\.(?!\d)|(?<![a-záéíóúüñ0-9])(?:[aA]|[aA]l|[cC]omo|[cC]ómo|[cC]on|[cC]ual|[cC]uál|[dD]e|[dD]el|[dD]ónde|[dD]onde|[eE]l|[eE]n|[eE]ntre|[eE]s|[eE]sta|[eE]stá|[eE]ste|[lL]a|[lL]as|[lL]o|[lL]os|[mM]e|[mM]i|[mM]is|[nN]o|[oO]|[pP]ara|[pP]or|[pP]uedo|[qQ]ue|[qQ]ué|[qQ]uiero|[sS]e|[sS]i|[sS]in|[sS]u|[sS]us|[uU]n|[uU]na|[uU]no|[uU]nos|[uU]nas|[yY]|[hH]e|[hH]ay|[hH]ago)(?![a-záéíóúüñ0-9])'
   # La etiqueta de cada página dice de qué lector es, arriba de la página y en los resultados de la búsqueda
   - tags
   - minify:
@@ -64,8 +66,8 @@ markdown_extensions:
   - pymdownx.caret
   - pymdownx.details
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
   - pymdownx.highlight:
       anchor_linenums: true
       line_spans: __span
@@ -242,6 +244,8 @@ extra:
 extra_css:
   - assets/stylesheets/extra.css
 
-# La página de «no encontrada» lleva un identificador de ayuda que help.yml no conoce a la página de su área
+# help-fallback.js lleva, en la página de «no encontrada», un identificador de ayuda que help.yml no conoce a la página de
+# su área. search-es.js traduce el buscador
 extra_javascript:
   - assets/javascripts/help-fallback.js
+  - assets/javascripts/search-es.js

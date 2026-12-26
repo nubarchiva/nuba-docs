@@ -193,7 +193,7 @@ HEADING = re.compile(r"^(#{1,2}) (.+?)(?:\s*\{\s*#([^\s}]+)[^}]*\})?[ \t]*$", re
 
 
 def _anchor(heading):
-    """The anchor MkDocs gives a heading without its own: in lower case, without accents and with hyphens."""
+    """The anchor Zensical gives a heading without its own: in lower case, without accents and with hyphens."""
     plain = "".join(c for c in unicodedata.normalize("NFD", heading.lower()) if unicodedata.category(c) != "Mn")
     return re.sub(r"[\s-]+", "-", re.sub(r"[^\w\s-]", "", plain)).strip("-")
 
