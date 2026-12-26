@@ -12,8 +12,7 @@ un PDF o un DjVu puedes buscar en su texto y copiar el enlace de una página, pa
 
 El archivo decide si usa este visor, qué funciones ofrece y si se abre sobre la ficha o en otra ventana.
 
-Un TIFF se ve como una fotografía ([Ver las fotografías](view-photographs.md)) o, si tiene varias páginas, como un
-documento sin búsqueda.
+Un TIFF de varias páginas se lee igual, pero sin buscar. Si tiene una, se ve como una fotografía.
 
 ## Leer el documento
 
@@ -59,7 +58,7 @@ La cita reúne los datos de la descripción, el número de página, el enlace y 
 documento por esa página. Si la has ampliado, **Enlazar a la zona ampliada** hace que el enlace abra esa misma zona. En
 un vídeo o un audio, lleva al minuto en que lo has parado.
 
-El número es el de la página del fichero, que puede no coincidir con el que lleva escrito el original.
+El número es el de la página del fichero, no el que lleva escrito el original.
 
 El enlace sirve mientras el archivo conserve la descripción y el documento. Si retira el
 documento, lleva a la ficha, con «Este documento no está disponible en esta ficha.».
