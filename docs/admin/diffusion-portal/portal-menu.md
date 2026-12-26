@@ -31,12 +31,13 @@ Los visitantes lo ven al momento. En el menú no hay nada que publicar: cada cam
 **Catálogo**, **Autoridades** y la portada se ordenan, se renombran y se quitan igual que las demás.
 
 Una página también se añade desde sus **Más acciones**, en la lista o en su editor, con **Añadir al menú del portal**.
+Si aún no hay menú, la acción es **Crear el menú del portal…**.
 Al publicar por primera vez una página que va directamente en el portal, el aviso ofrece lo mismo. Ninguna página nueva
 entra sola en el menú.
 
 ## Páginas dentro de otras
 
-El menú tiene dos niveles y sigue el orden de las páginas del portal. Una página que está dentro de otra se muestra bajo
+El menú tiene dos niveles, según qué páginas están dentro de otras. Una página que está dentro de otra se muestra bajo
 ella si las dos están en el menú. Si la de encima no está, se muestra en el primer nivel.
 
 Para cambiar una página de nivel, muévela en el portal
@@ -44,7 +45,8 @@ Para cambiar una página de nivel, muévela en el portal
 
 ## Cuándo no se ve una opción
 
-- Una página sin publicar no se muestra a los visitantes. Aparece en su sitio cuando la publicas.
+- Una página sin publicar no se muestra a los visitantes. Aparece en su sitio cuando la publicas. Tampoco se
+  muestran las que tiene debajo en el menú.
 - Si dejas de publicar una página del menú, conserva su sitio y su texto, y vuelve a verse al publicarla otra vez.
 - Si eliminas una página, sale también del menú.
 

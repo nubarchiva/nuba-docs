@@ -28,7 +28,8 @@ archivo. Sus textos y sus imágenes son de un archivo inventado. Los colores pri
 | **Fotos e historias** | Un archivo con fotografías que quiere darlas a conocer con su historia. | 5, con menú |
 
 Tus páginas, tu portada y tu menú no se modifican. Si ya tienes una página en la dirección de una del ejemplo, la nueva
-se crea en otra y los enlaces del ejemplo llevan a ella. El menú del ejemplo solo se crea si el portal no tiene páginas.
+se crea en otra y los enlaces del ejemplo llevan a ella. El menú del ejemplo solo se crea si el portal no tiene
+páginas ni menú.
 
 ## Adaptarlas a tu archivo
 

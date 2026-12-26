@@ -42,8 +42,8 @@ el mismo nombre, dentro de la actual. No se elige ninguna: entra en la carpeta n
 
     ![La ventana Subir ficheros de la pantalla Ficheros del portal.](../../assets/screenshots/es/diffusion-portal/choose-images/upload-window.png){ width="739" }
 
-Los ficheros aparecen en la lista. Los de una carpeta, en una carpeta con su nombre. Arriba, la ventana lleva la ayuda
-de los vídeos MP4 ([Un vídeo de la institución](video.md#un-video-de-la-institucion)).
+Los ficheros aparecen en la lista; los de una carpeta, en otra con su nombre. También se admiten
+[vídeos MP4](video.md#un-video-de-la-institucion) y [PDF](link-pdf.md).
 
 ## Si un fichero no se sube
 

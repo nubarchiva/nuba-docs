@@ -21,7 +21,7 @@ portal, como una lista de noticias ([Mostrar páginas del portal en un bloque](s
 
 Todos son opcionales:
 
-- El **Resumen** es el primer párrafo de la página y cambia con él. Si escribes otro, se muestra el tuyo. **Usar el
+- El **Resumen** es el primer párrafo de la página, abreviado si es largo, y cambia con él. Si escribes otro, se muestra el tuyo. **Usar el
   primer párrafo de la página** lo devuelve.
 - La **Imagen** es la primera de la página. Con **Otra imagen** eliges la que quieras y con **Ninguna** se muestra sin
   imagen. No cuentan como primera imagen el fondo de una **Caja de búsqueda**, un vídeo ni lo que sale de una búsqueda
@@ -30,6 +30,8 @@ Todos son opcionales:
   un día.
 - Las **Etiquetas** agrupan páginas de un mismo tema. Marca las que quieras. Para crear una, escríbela en el buscador y
   pulsa **Usar**.
+
+Lo que contiene un **Aviso** que solo se muestra unos días no cuenta para el resumen ni para la imagen.
 
 ## Qué fecha tiene una página
 

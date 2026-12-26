@@ -59,5 +59,5 @@ Su entrada sale como «Ficha E901: ya no está en el catálogo», con su signatu
 tiene elegida dice lo mismo y ofrece **Cambiar** y **Quitar**. Si el campo es obligatorio, como la **Imagen** de una
 **Imagen con pie**, pulsa **Cambiar** y elige otra.
 
-Una búsqueda copiada también sirve para llenar un carrusel o una galería con sus fichas
+Una búsqueda copiada también sirve para llenar un carrusel, una galería o unas tarjetas con sus fichas
 ([Llenar un bloque con una búsqueda del catálogo](catalog-search-block.md)).

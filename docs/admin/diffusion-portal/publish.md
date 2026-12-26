@@ -71,8 +71,8 @@ publicada, pulsa **Más acciones** y **Descartar cambios sin publicar** ([Volver
 ## Dejar de publicar una página
 
 Para que los visitantes dejen de verla sin eliminarla, pulsa **Más acciones** y **Dejar de publicar**. La página pasa
-a **Sin publicar**: puedes seguir editándola y volver a publicarla. Lo mismo está en **Más acciones** de su fila, en
-la lista **Páginas del portal**.
+a **Sin publicar**: puedes seguir editándola y volver a publicarla. Si está en el menú, antes pide confirmación. Lo
+mismo está en **Más acciones** de su fila, en la lista.
 
 **Comprobar páginas** encuentra los enlaces de otras páginas que llevan a ella
 ([Comprobar las páginas publicadas](manage-pages.md#comprobar-las-paginas-publicadas)).

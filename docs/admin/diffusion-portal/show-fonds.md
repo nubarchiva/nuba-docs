@@ -45,7 +45,8 @@ En la pestaña **Opciones**, el grupo **Aspecto** tiene estas opciones:
 
 - **Mostrar la imagen** está desactivada con este origen, y cada tarjeta es solo texto. Si la activas, puedes elegir la
   imagen de cada tarjeta en **Elementos**.
-- **Mostrar un índice de los grupos al principio** añade un enlace a cada grupo, con su número de tarjetas.
+- **Mostrar un índice de los grupos al principio** aparece si eliges **Agrupar**. Con más de un grupo, añade un enlace a
+  cada uno, con su número de tarjetas.
 - **Tarjetas por fila** con **Una** forma una lista, con el nombre de cada grupo a la izquierda.
 
 ## Qué ve el visitante

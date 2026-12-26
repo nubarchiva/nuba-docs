@@ -17,7 +17,7 @@ Un documento descrito en el catálogo no necesita subirse: enlaza su ficha
 
 1. Abre **Elegir enlace** desde el campo, el texto o el botón que llevará al PDF ([Elegir un enlace](choose-link.md)).
 2. Pulsa la pestaña **Ficheros del portal**.
-3. Elige el PDF en la lista. Si aún no está, pulsa **Subir** y elígelo en tu equipo.
+3. Elige el PDF en la lista. Si aún no está, pulsa **Subir PDF** y elígelo en tu equipo.
 4. Publica la página. Los visitantes solo pueden abrir los PDF enlazados en páginas publicadas.
 
 El nombre del fichero se ve en su dirección: ponle uno claro antes de subirlo, sin `#` ni `?`.

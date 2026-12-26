@@ -32,7 +32,7 @@ El panel dice cuántas páginas verá un visitante, y cuáles no se muestran y p
 las que están justo dentro de la elegida.
 
 El **Carrusel de imágenes** y la **Galería de imágenes** también ofrecen este origen. En ellos solo aparecen las páginas
-que tienen imagen.
+que tienen imagen, igual que en unas **Tarjetas** con el texto **Sobre la imagen**.
 
 ## Mostrar una lista de noticias
 

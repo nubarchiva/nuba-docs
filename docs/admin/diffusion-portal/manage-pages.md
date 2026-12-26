@@ -64,8 +64,8 @@ público una página a la que enlaza.
    enlaces a páginas que los visitantes no pueden ver.
 3. Pulsa una línea para abrir la página en su bloque.
 
-En la lista, **Le falta contenido** señala esas páginas y abre el mismo diálogo. **Comprobar de nuevo** repite la
-comprobación.
+En la lista, **Le falta contenido** señala solo las primeras y abre el mismo diálogo. **Comprobar de nuevo** repite
+la comprobación.
 
 ## Otras acciones de una página
 

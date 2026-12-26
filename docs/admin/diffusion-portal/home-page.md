@@ -26,8 +26,8 @@ Para volver a ella más adelante, elige **Usar como portada…** en sus acciones
 
 ## Si el portal no tiene portada
 
-Quien entra en un portal sin portada lee que la página no existe. Ocurre si eliminas la portada. El diálogo de
-eliminarla lo advierte antes.
+Quien entra en un portal sin portada lee que la página no existe. Ocurre si eliminas la portada, y
+el diálogo de eliminarla lo advierte antes. También ocurre mientras la portada no está publicada.
 
 Para evitarlo, usa otra página como portada antes de eliminar la anterior. La nueva ocupa su sitio, y la anterior ya se
 puede eliminar como cualquier página ([Organizar las páginas del portal](manage-pages.md#eliminar-una-pagina)).
