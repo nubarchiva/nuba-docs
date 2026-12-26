@@ -34,14 +34,13 @@ Para añadir una, pulsa **Añadir tarjeta** y elige a qué lleva ([Elegir un enl
 
 Si abre su galería o no abre nada, pulsa **Añadir tarjeta sin enlace**.
 
-Una tarjeta sin **Portada** solo se ve en la página si tiene título y el texto va debajo o al lado de la imagen.
-Tampoco funciona la portada que abre una página sin **Enlace** ni la que abre su galería sin imágenes. El editor
-te lo señala ([Completar lo que le falta a un bloque](missing-data.md)).
+Una tarjeta sin **Portada** solo se ve si tiene título y el texto va debajo o al lado de la imagen. El editor señala lo
+que le falta a cada una ([Completar lo que le falta a un bloque](missing-data.md)).
 
 **Imagen redonda**, opcional, se ve sobre la portada al pasar el ratón.
 
-Las tarjetas también pueden salir de una búsqueda del catálogo
-([Llenar un bloque con una búsqueda del catálogo](catalog-search-block.md)).
+Las tarjetas también pueden salir solas de [una búsqueda del catálogo](catalog-search-block.md), de
+[las páginas del portal](show-pages.md) o de [los fondos del archivo](show-fonds.md).
 
 ## Elegir cómo se ven
 

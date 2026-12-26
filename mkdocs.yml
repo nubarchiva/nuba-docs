@@ -179,24 +179,37 @@ nav:
       - El índice de búsqueda: admin/check-search-index.md
       - Portal de difusión:
           - admin/diffusion-portal/index.md
+          - Empezar con un portal de ejemplo: admin/diffusion-portal/start-from-example.md
           - Crear una página: admin/diffusion-portal/create-page.md
           - Organizar las páginas: admin/diffusion-portal/manage-pages.md
+          - Publicar o eliminar varias páginas: admin/diffusion-portal/several-pages.md
+          - Crear el menú del portal: admin/diffusion-portal/portal-menu.md
+          - Cambiar la portada: admin/diffusion-portal/home-page.md
+          - Completar los datos de una página: admin/diffusion-portal/page-details.md
           - Organizar secciones, filas y columnas: admin/diffusion-portal/page-structure.md
+          - Cambiar el aspecto de una sección: admin/diffusion-portal/section-look.md
           - Seleccionar un bloque: admin/diffusion-portal/select-block.md
           - Ver las demás opciones: admin/diffusion-portal/block-options.md
           - Los bloques del editor: admin/diffusion-portal/blocks.md
           - Escribir un texto: admin/diffusion-portal/rich-text.md
+          - Poner una tabla: admin/diffusion-portal/text-table.md
+          - Mostrar un enlace como botón: admin/diffusion-portal/link-button.md
+          - Plegar un texto por apartados: admin/diffusion-portal/foldable-text.md
+          - Poner un aviso: admin/diffusion-portal/notice.md
           - Ampliar una imagen: admin/diffusion-portal/image-zoom.md
           - Montar un carrusel: admin/diffusion-portal/carousel.md
           - Montar una galería: admin/diffusion-portal/image-gallery.md
           - Destacar fondos y colecciones: admin/diffusion-portal/collections.md
           - Abrir la galería de una colección: admin/diffusion-portal/collection-gallery.md
+          - Mostrar páginas del portal: admin/diffusion-portal/show-pages.md
+          - Mostrar los fondos del archivo: admin/diffusion-portal/show-fonds.md
           - Configurar la caja de búsqueda: admin/diffusion-portal/search-box.md
           - Añadir filtros a la caja de búsqueda: admin/diffusion-portal/search-box-filters.md
           - Poner un vídeo: admin/diffusion-portal/video.md
           - Elegir imágenes: admin/diffusion-portal/choose-images.md
           - Subir imágenes y vídeos: admin/diffusion-portal/upload-images.md
           - Elegir un enlace: admin/diffusion-portal/choose-link.md
+          - Enlazar un PDF: admin/diffusion-portal/link-pdf.md
           - Elegir contenido del catálogo: admin/diffusion-portal/catalog-content.md
           - Llenar un bloque con una búsqueda: admin/diffusion-portal/catalog-search-block.md
           - Guardar los cambios: admin/diffusion-portal/save-changes.md

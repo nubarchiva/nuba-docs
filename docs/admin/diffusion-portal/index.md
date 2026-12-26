@@ -12,14 +12,14 @@ escribir código. Esta sección explica, tarea a tarea, cómo hacerlo.
 
 ## Tareas
 
+- [Empezar con un portal de ejemplo](start-from-example.md)
 - [Crear una página](create-page.md)
 - [Organizar las páginas del portal](manage-pages.md)
+- [Crear el menú del portal](portal-menu.md)
 - [Organizar la página en secciones, filas y columnas](page-structure.md)
-- [Seleccionar un bloque](select-block.md)
 - [Elegir las imágenes de un bloque](choose-images.md)
 - [Guardar los cambios y entender sus avisos](save-changes.md)
 - [Publicar una página](publish.md)
-- [Mantener las plantillas de página](maintain-templates.md)
 
 Lo que hace cada tipo de bloque, y la página que explica cómo montarlo, está en
 [Los bloques del editor](blocks.md).
@@ -43,7 +43,7 @@ Para editar el portal necesitas una cuenta con permiso de administración del po
 - Pulsa **Añadir bloque** y elige el tipo en el catálogo. El bloque llega con un ejemplo: textos e imágenes que
   muestran cómo queda en la página. Sus opciones se abren en el panel de la derecha con los valores del ejemplo.
 - Cambia cada texto del ejemplo en su campo y cada imagen con **Cambiar**. En los bloques con varias imágenes o
-  colecciones, cada una se cambia o se quita en la pestaña **Elementos**.
+  tarjetas, cada una se cambia o se quita en la pestaña **Elementos**.
 - Para volver a cambiar un bloque, pulsa en cualquier punto de él.
 - Cada cambio se guarda solo. El aviso «Guardado» lo confirma.
 - **Vista previa** abre en otra pestaña la página con tus cambios, como la verá un visitante.

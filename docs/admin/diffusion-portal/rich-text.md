@@ -37,6 +37,9 @@ Si pegas un texto de un documento, se conservan sus títulos, listas, negritas y
 
 Para quitarlo, pon el cursor en el enlace y pulsa **Quitar enlace**.
 
+Además de enlaces, el texto admite [botones](link-button.md), [tablas](text-table.md) y
+[apartados que se pliegan](foldable-text.md).
+
 ## Poner una imagen en el texto
 
 1. Pon el cursor donde irá la imagen y pulsa **Imagen** en la barra.

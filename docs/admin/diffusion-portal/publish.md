@@ -36,7 +36,7 @@ página que los visitantes no pueden ver. El diálogo nombra cada caso, y cada l
 
 ![El diálogo Revisa la página antes de publicarla.](../../assets/screenshots/es/diffusion-portal/publish/missing-content.png){ width="640" }
 
-**Publicar igualmente** publica la página tal como está. **Cancelar** no publica, y lo que habías guardado sigue en el
+**Publicar igualmente** la publica tal como está. **Cancelar** no publica, y lo que habías guardado sigue en el
 borrador.
 
 Cuentan como ejemplo una imagen del ejemplo, aunque la hayas copiado a otro bloque, y un texto igual al del ejemplo en
