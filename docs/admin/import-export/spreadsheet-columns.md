@@ -32,7 +32,7 @@ como `999$z`, no avisa.
 | `originParent` | **Origen de los datos de la descripción superior**, si no es el de la propia fila. |
 | `idParentNative` | **Descripción superior**, por su identificador en nubarchiva. |
 | `shortDescriptionLevel` | **Nivel de descripción (abreviatura)**: `GF` Grupo de Fondos, `FO` Fondo, `SC` Sección, `SR` Serie, `CA` Caja, `EX` Expediente, `DO` Documento. |
-| `idForm` | **Formulario de edición**, por su identificador. |
+| `idForm` | **Plantilla de descripción**, por su identificador. |
 | `idArchive` | **Archivo**, por su identificador. |
 | `state` | **Estado**: `D` Remitida, `P` Descrita, `B` Prestada, `E` Expurgada, `N` No devuelta, `T` Transferida, `R` Eliminada. |
 | `visibility` | **Visibilidad**: `F` Acceso Libre, `R` Archivo, `P` Privado. |

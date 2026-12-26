@@ -37,7 +37,7 @@ Otra búsqueda fija, «Filtrar descripciones marcadas para borrado», oculta ade
 
 ## Mostrar el campo Visibilidad en el formulario
 
-Lo hace una vez un administrador, y vale para todos los formularios de descripción.
+Lo hace una vez un administrador, y vale para todas las plantillas de descripción.
 
 1. En **Administración**, apartado **Sistema**, pulsa **Variables de configuración**.
 2. Pulsa **Añadir ...** y crea la variable `desar.web.forms.hidevisibility`. Su valor, `false`, se rellena solo.

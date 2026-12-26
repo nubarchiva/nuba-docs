@@ -10,20 +10,20 @@ tags:
 Cada fila de la hoja se guarda como una descripción en el cuadro de clasificación.
 
 1. En **Administración**, apartado **Importación y exportación**, pulsa **Importación desde hoja de cálculo**.
-2. Despliega **Hojas plantilla y cómo rellenarlas** y pulsa **Descargar** en la hoja que corresponde a las
+2. Despliega **Hojas para importar y cómo rellenarlas** y pulsa **Descargar** en la hoja que corresponde a las
    descripciones que vas a cargar.
 
-    ![La parte «Hoja de cálculo» con «Hojas plantilla y cómo rellenarlas (1)» desplegada: la hoja «Descripción de un Expediente» con «Descargar», el enlace «Ver en el catálogo para qué sirve cada una», el aviso de no cambiar la primera fila y, debajo, «Elegir fichero…».](../../assets/screenshots/es/admin/import-export/import-spreadsheet/templates.png){ width="638" }
+    ![La parte «Hoja de cálculo» con «Hojas para importar y cómo rellenarlas (1)» desplegada: la hoja «Descripción de un Expediente» con «Descargar», el enlace «Ver en el catálogo para qué sirve cada una», el aviso de no cambiar la primera fila y, debajo, «Elegir fichero…».](../../assets/screenshots/es/admin/import-export/import-spreadsheet/templates.png){ width="638" }
 
 3. Rellena una fila por descripción. No cambies la primera fila ni sus notas, que indican en qué campo se guarda cada
    columna ([Columnas de la hoja de importación](spreadsheet-columns.md)).
 4. Pulsa **Elegir fichero…** y elige la hoja rellena. La pantalla la lee en ese momento. Si su pestaña «Configuración»
    fija valores, los enumera en un aviso.
 
-    ![Elegido «expedientes.xlsx», el aviso «La pestaña «Configuración» de la hoja fija estos valores, que en las descripciones nuevas prevalecen sobre los elegidos en pantalla:», con el origen de los datos, el archivo, el formulario de edición y el nivel de descripción.](../../assets/screenshots/es/admin/import-export/import-spreadsheet/sheet-values.png){ width="652" }
+    ![Elegido «expedientes.xlsx», el aviso «La pestaña «Configuración» de la hoja fija estos valores, que en las descripciones nuevas prevalecen sobre los elegidos en pantalla:», con el origen de los datos, el archivo, la plantilla de descripción y el nivel de descripción.](../../assets/screenshots/es/admin/import-export/import-spreadsheet/sheet-values.png){ width="652" }
 
 5. En **Valores por defecto**, elige lo que la hoja no dice: **Cuadro de clasificación**, **Archivo**,
-   **Nivel de descripción** y **Formulario de edición**. Solo se aplican a las descripciones nuevas, y solo cuando ni
+   **Nivel de descripción** y **Plantilla de descripción**. Solo se aplican a las descripciones nuevas, y solo cuando ni
    su fila ni la pestaña «Configuración» dan ese valor.
 6. Pulsa **Comprobar hoja**. La pantalla revisa la hoja entera sin guardar nada y resume cuántas filas están bien,
    cuántas tienen problemas y cuántas autoridades se crearían. Si hay problemas, corrígelos antes

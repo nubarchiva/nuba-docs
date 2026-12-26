@@ -12,7 +12,7 @@ de la hoja. Así no describes a mano lo que la oficina ya ha relacionado.
 
 La hoja es como la de cualquier importación de descripciones, en `.xls` o `.xlsx`: una fila por descripción y una
 columna por dato ([Columnas de la hoja de importación](../../admin/import-export/spreadsheet-columns.md)). En el
-ingreso no hay **Valores por defecto**. Por eso, la pestaña «Configuración» de la hoja lleva el formulario, el nivel
+ingreso no hay **Valores por defecto**. Por eso, la pestaña «Configuración» de la hoja lleva la plantilla, el nivel
 de descripción y el archivo de las descripciones
 ([La pestaña «Configuración»](../../admin/import-export/spreadsheet-columns.md#la-pestana-configuracion)).
 

@@ -15,9 +15,9 @@ cada una, como el título de los expedientes de una misma serie.
    **Signatura:**.
 3. Pulsa **Guardar y nuevo**.
 
-El formulario nuevo empieza con el aviso «Guardado de Descripción Archivística. A continuación se presenta un
-formulario con información ya cargada para la creación de Descripción Archivística.». Lleva el archivo, el formulario
-y los campos que tenían la marca. Los demás llegan vacíos, y las casillas vuelven a estar todas marcadas.
+El formulario nuevo empieza con el aviso «Descripción guardada. A continuación se presenta una nueva, con información
+ya cargada.». Lleva el archivo, la plantilla y los campos que tenían la marca. Los demás llegan vacíos, y las casillas
+vuelven a estar todas marcadas.
 
 Repite los pasos con cada descripción. En la última, pulsa **Guardar**. Si copias la signatura y no la cambias, al
 guardar te avisa de que ya existe ([Crear una descripción](create-description.md)).
@@ -25,4 +25,4 @@ guardar te avisa de que ya existe ([Crear una descripción](create-description.m
 ## Marcar o desmarcar todos los campos
 
 **Seleccionar**, arriba a la izquierda del formulario, marca **Todos** o **Ninguno** de una vez. Con **Ninguno**, la
-descripción nueva solo lleva el archivo y el formulario, y marcas después los pocos campos que quieres copiar.
+descripción nueva solo lleva el archivo y la plantilla, y marcas después los pocos campos que quieres copiar.

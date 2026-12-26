@@ -11,9 +11,9 @@ La descripción nueva queda guardada dentro del fondo o la serie que eliges como
 ves en los resultados, sola.
 
 1. En el menú, pulsa **Nueva descripción**.
-2. Arriba, elige el **Archivo:** y el **Formulario:**.
+2. Arriba, elige el **Archivo:** y la **Plantilla:**.
 
-   ![La cabecera del formulario de una descripción nueva, con «Archivo:», «Formulario:» y los primeros campos: «Tipo de documento:», «Nivel de Descripción:» y «Nivel Superior:».](../../assets/screenshots/es/archivist/describe/form-head.png){ width="675" }
+   ![La cabecera del formulario de una descripción nueva, con «Archivo:», «Plantilla:» y los primeros campos: «Tipo de documento:», «Nivel de Descripción:» y «Nivel Superior:».](../../assets/screenshots/es/archivist/describe/form-head.png){ width="675" }
 
 3. En **Nivel de Descripción:**, elige qué es: **Fondo**, **Serie**, **Expediente** u otro nivel.
 4. Si no es un fondo, elige su **Nivel Superior:**, como se explica más abajo.

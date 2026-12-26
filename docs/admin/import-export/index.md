@@ -13,7 +13,7 @@ hoja.
 
 ## Tareas
 
-- [Preparar la hoja plantilla de un formulario](prepare-template.md)
+- [Preparar la hoja para importar con una plantilla](prepare-template.md)
 - [Importar descripciones con una hoja de cálculo](import-spreadsheet.md)
 - [Cambiar con una hoja descripciones que ya existen](update-descriptions.md)
 - [Resolver los problemas de una importación](import-problems.md)
@@ -27,14 +27,14 @@ hoja.
 
 Las pantallas están en **Administración**, apartado **Importación y exportación**.
 
-**Importación desde hoja de cálculo** lee hojas `.xls` y `.xlsx`. Ofrece las hojas plantilla para descargarlas, lee
+**Importación desde hoja de cálculo** lee hojas `.xls` y `.xlsx`. Ofrece las hojas del catálogo para descargarlas, lee
 la hoja en cuanto la eliges y la comprueba entera antes de importarla.
 
 **Importación desde fichero CSV** lee un fichero de texto con las columnas separadas por punto y coma. Tiene los mismos
-valores por defecto y comprueba el fichero con **Comprobar fichero**. No ofrece hojas plantilla ni lee una pestaña
+valores por defecto y comprueba el fichero con **Comprobar fichero**. No ofrece hojas para descargar ni lee una pestaña
 «Configuración» ([Fichero CSV](spreadsheet-columns.md#fichero-csv)).
 
-**Hojas de cálculo plantilla** es el catálogo de las hojas que se descargan para rellenarlas.
+**Hojas de cálculo para importar** es el catálogo de las hojas que se descargan para rellenarlas.
 
 **Exportación de descripciones** deja en una hoja todas las descripciones, o las que encuentra una búsqueda si se
 abre desde sus resultados.

@@ -42,7 +42,7 @@ la hoja no trae la columna `attachment`. Da igual de cuál de las dos formas ide
 Cada campo se sustituye entero, con todos sus subcampos: si la hoja trae la fecha desde (`592$a`) y no la fecha hasta
 (`592$b`), la descripción pierde la fecha hasta. Incluye todas las columnas de cada campo que cambias.
 
-Una celda vacía borra ese dato de la descripción. Se conservan, aunque su celda esté vacía, el formulario, el nivel, el
+Una celda vacía borra ese dato de la descripción. Se conservan, aunque su celda esté vacía, la plantilla, el nivel, el
 archivo, el estado, la visibilidad y la descripción superior.
 
 Los valores por defecto de la pantalla y de la pestaña «Configuración» solo cuentan para las descripciones nuevas.

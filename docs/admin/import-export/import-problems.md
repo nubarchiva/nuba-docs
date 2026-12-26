@@ -24,7 +24,7 @@ Para trabajar la lista fuera de la aplicación, pulsa **Descargar el informe**.
 
 ## Los tres tipos de problema
 
-- **Error**: la fila no se puede importar, por ejemplo porque cita un formulario de edición que no existe.
+- **Error**: la fila no se puede importar, por ejemplo porque cita una plantilla de descripción que no existe.
 - **Aviso**: la fila se importa, pero no como dice la hoja, o deja una signatura repetida. Por ejemplo, una descripción
   superior que no existe hace que la descripción se cree bajo el **Cuadro de clasificación** elegido en pantalla, o en
   la raíz si no se eligió. También da un aviso una columna con la definición mal escrita, que no se importa.
