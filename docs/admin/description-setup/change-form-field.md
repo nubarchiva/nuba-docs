@@ -38,4 +38,6 @@ el campo del 10 y el del 20.
 Para que un campo no salga al describir, desmarca **Visible**. Las descripciones que ya tienen ese dato lo conservan y
 lo siguen mostrando en su ficha. Si vuelves a marcarlo, el campo sale otra vez con su dato.
 
-No cambies **Tipo**, **Valor por defecto** ni **Configuración**. Definen cómo funciona el campo por dentro.
+No cambies **Tipo**, **Valor por defecto** ni **Configuración**. Definen cómo funciona el campo por dentro. Si el
+**Tipo** o la **Configuración** quedan mal, al describir sale «Este campo no se puede mostrar.» en el sitio del campo.
+Los demás campos se rellenan y se guardan, y lo que ese campo ya tenía se conserva.
