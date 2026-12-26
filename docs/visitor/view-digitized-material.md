@@ -7,8 +7,8 @@ tags:
 
 # Consultar el material digitalizado
 
-Los documentos, los vídeos y los audios de una descripción se consultan en el propio catálogo, sin descargarlos antes. Un
-PDF se lee página a página: puedes buscar en su texto y copiar el enlace de una página, para volver a ella o citarla.
+Los documentos, los vídeos y los audios de una descripción se consultan en el propio catálogo, sin descargarlos antes. En
+un PDF puedes buscar en su texto y copiar el enlace de una página, para volver a ella o citarla.
 
 El archivo decide si usa este visor, qué funciones ofrece y si se abre sobre la ficha o, solo para los PDF, en otra
 ventana.
@@ -30,9 +30,9 @@ En el móvil amplías con dos dedos, y los botones que no caben, como **Girar**,
 ## Pasar de un documento a otro
 
 Si la descripción tiene varios documentos, abajo a la derecha se lee cuál estás viendo, como **1 de 5**. Púlsalo y elige
-otro por su miniatura. Las fotografías se abren desde la ficha, en su propio visor.
+otro por su miniatura. Las fotografías se abren desde la ficha, en su visor.
 
-**Cerrar**, la tecla Escape o el botón Atrás del navegador te devuelven a donde estabas. Para tener a la vista la ficha y
+**Cerrar**, Escape o el botón Atrás del navegador te devuelven a donde estabas. Para tener a la vista la ficha y
 el documento, pulsa **Más** y **Abrir en otra ventana**.
 
 ## Buscar en el texto
@@ -54,19 +54,19 @@ Esta búsqueda es solo de este documento, no del catálogo ([Buscar en el catál
 2. Pulsa **Copiar la cita** o **Copiar el enlace**.
 
 La cita reúne los datos de la descripción, el número de página, el enlace y el día de la consulta. El enlace abre el
-documento por esa página. Si la has ampliado, **Enlazar a la zona ampliada** hace que el enlace abra esa misma zona. En un
-vídeo o un audio, el enlace lleva al minuto en que lo has parado.
+documento por esa página. Si la has ampliado, **Enlazar a la zona ampliada** hace que el enlace abra esa misma zona. En
+un vídeo o un audio, lleva al minuto en que lo has parado.
 
 El número es el de la página del PDF, que puede no coincidir con el que lleva escrito el original.
 
-El enlace sirve mientras el archivo conserve la descripción y el documento. Si retira el documento, el enlace lleva a la
-ficha, con el aviso «Este documento no está disponible en esta ficha.».
+El enlace sirve mientras el archivo conserve la descripción y el documento. Si retira el
+documento, lleva a la ficha, con «Este documento no está disponible en esta ficha.».
 
 ## Descargar o imprimir
 
 **Descargar** ofrece **Esta página** y **El documento completo**, y dice cuánto ocupa. Si la descripción tiene
-condiciones de uso y reproducción, aparecen ahí: léelas antes de usar el documento.
+condiciones de uso y reproducción, aparecen ahí.
 
 En **Más** están **Imprimir esta página** e **Imprimir el documento completo**. Un documento largo tarda en prepararse.
 
-Si falta alguna opción, el archivo no la ofrece o el propio PDF la impide. Pregunta al archivo cómo pedir una copia.
+Si falta alguna opción, el archivo no la ofrece o el propio PDF la impide. Pregúntale cómo pedir una copia.
