@@ -34,6 +34,15 @@ las que están justo dentro de la elegida.
 El **Carrusel de imágenes** y la **Galería de imágenes** también ofrecen este origen. En ellos solo aparecen las páginas
 que tienen imagen, igual que en unas **Tarjetas** con el texto **Sobre la imagen**.
 
+## Cambiar una de las páginas que se muestran
+
+1. En **Visual**, pulsa la tarjeta. El panel dice de qué página sale.
+2. Pulsa **Editar esa página**. Se abre en otra pestaña, con sus propiedades a la vista.
+3. Haz los cambios y pulsa **Publicar**: hasta entonces, la tarjeta no cambia.
+4. Vuelve a la primera pestaña. La tarjeta ya muestra lo que has publicado, y lo que estabas escribiendo sigue ahí.
+
+Una tarjeta que has añadido tú y que lee sus datos de una página también lo ofrece, debajo de su **Enlace**.
+
 ## Mostrar una lista de noticias
 
 En la pestaña **Opciones**, despliega **Aspecto**. En **Dónde va el texto**, elige **Al lado de la imagen** y, en
