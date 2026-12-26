@@ -11,7 +11,7 @@ Un archivo nuevo aparece al momento donde se elige el archivo de una descripció
 descripción pertenece a un archivo.
 
 1. En **Administración**, apartado **Configuración de la descripción**, pulsa **Archivos**.
-2. Debajo de la lista, pulsa **Añadir ...**.
+2. Junto al título, pulsa **Añadir archivo**.
 3. Escribe el nombre en **Archivo**, que es el único dato obligatorio, y pulsa **Guardar**.
 
 El archivo sale en la lista, por orden alfabético. Desde entonces:

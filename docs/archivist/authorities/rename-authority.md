@@ -10,7 +10,7 @@ tags:
 Al cambiar el nombre de una autoridad, las descripciones enlazadas con ella pasan a mostrar el nombre nuevo en
 cuanto guardas. No tienes que editarlas una a una.
 
-1. [Busca la autoridad](find-authority.md) en la **Relación de Autoridades**.
+1. [Busca la autoridad](find-authority.md) en **Autoridades**.
 2. Pasa el puntero por su fila y pulsa **Editar**, el icono que aparece a la derecha.
 3. Cambia el nombre en **Forma autorizada:**.
 4. Pulsa **Guardar**.

@@ -28,7 +28,7 @@ fila que solo tiene ese identificador cuenta como vacía. Al copiar una fila, es
 4. Pulsa **Crear descripciones**. El ingreso se guarda y se abre la página de la importación.
 5. Espera al **Resultado de la importación**. Si todo ha ido bien, dice, por ejemplo, «La importación ha terminado
    sin incidencias: 2 filas procesadas.».
-6. Pulsa **volver** para regresar al ingreso.
+6. Pulsa **Volver al ingreso**.
 
 Las descripciones quedan en el archivo que dice la hoja, y la búsqueda las encuentra por su título.
 
@@ -44,5 +44,5 @@ Con las descripciones creadas, el ingreso dice cuántas tiene en **Relación de 
 tiene 2 descripciones asociadas.». Pulsa el número, **2 descripciones asociadas**, para verlas en los resultados de la
 búsqueda.
 
-Un ingreso con descripciones no se puede eliminar. Si pulsas **Eliminar** en su fila, el **Libro de ingresos** avisa
+Un ingreso con descripciones no se puede eliminar. Si pulsas **Eliminar** en su fila, la lista de **Ingresos** avisa
 «No se puede eliminar el ingreso porque contiene descripciones asociadas.».

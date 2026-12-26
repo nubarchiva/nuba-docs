@@ -23,7 +23,7 @@ cualquiera de ellas se llega a las demás.
 ## Antes de empezar
 
 Puedes ver y mantener las autoridades con el rol **Archivero** o **Administrador**. En el menú, pulsa
-**Autoridades**: se abre la **Relación de Autoridades**, con la forma, el tipo y si es la forma autorizada de cada
+**Autoridades**: se abre la lista, con la forma, el tipo y si es la forma autorizada de cada
 una.
 
 Hay cinco tipos de autoridad: **Lugar**, **Materia**, **Persona**, **Institución** y **Congreso**. En el apartado

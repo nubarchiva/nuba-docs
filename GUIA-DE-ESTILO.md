@@ -40,7 +40,7 @@ incidencia. Lo demás que dice la página sigue en sus pruebas de siempre. Quien
 etiqueta. La página no nombra la incidencia ni dice que algo falla. Esto vale solo para lo que se encuentra al
 escribir: si deja de cumplirse algo que la página ya contaba, se corrige como dice el párrafo anterior.
 
-Por ejemplo, si el icono **Eliminar** de la **Relación de Autoridades** abriera la ficha de consulta en lugar de pedir
+Por ejemplo, si el icono **Eliminar** de la lista de **Autoridades** abriera la ficha de consulta en lugar de pedir
 confirmación para borrar:
 
 - Correcto: la página de eliminar una autoridad empieza por pulsar ese icono.

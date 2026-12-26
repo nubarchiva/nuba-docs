@@ -7,7 +7,7 @@ tags:
 
 # Buscar una autoridad
 
-La **Relación de Autoridades** encuentra una autoridad por su nombre o por un trozo seguido de él, y puede enseñar
+La lista de **Autoridades** encuentra una autoridad por su nombre o por un trozo seguido de él, y puede enseñar
 solo las de un tipo.
 
 1. En el menú, pulsa **Autoridades**.

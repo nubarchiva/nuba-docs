@@ -13,7 +13,7 @@ tags:
 2. Se abre el formulario con sus datos. Comprueba que es la que quieres y pulsa **Eliminar**.
 
 Una ventana pide que lo confirmes: «Por favor, confirme la eliminación». Al pulsar en ella **Eliminar**, vuelves a
-los resultados, ya sin la descripción. **Volver**, en el formulario, sale sin eliminar nada.
+los resultados, ya sin la descripción. **Cancelar**, en el formulario, sale sin eliminar nada.
 
 ## Lo que impide eliminarla
 

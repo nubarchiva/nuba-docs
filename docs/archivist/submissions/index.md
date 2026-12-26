@@ -19,8 +19,8 @@ descripciones de lo que trae.
 
 ## Antes de empezar
 
-Puedes llevar el libro de ingresos con el rol **Archivero** o **Administrador**. En el menú, **Ingresos** abre el
-**Libro de ingresos**, con una fila por ingreso: su **Nº Ingreso**, las fechas, el **Remitente**, el
+Puedes llevar el libro de ingresos con el rol **Archivero** o **Administrador**. En el menú, **Ingresos** abre la
+lista, con una fila por ingreso: su **Nº Ingreso**, las fechas, el **Remitente**, el
 **Departamento**, el **Área**, el **Tipo documental** y el **Estado**.
 
 En el ingreso, el **Remitente:** es la persona o la oficina que entrega los documentos al archivo, y el

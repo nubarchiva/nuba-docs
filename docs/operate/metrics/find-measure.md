@@ -30,11 +30,11 @@ La tabla muestra 25 medidas por página.
 
 ## Abrir la ficha
 
-Pulsa la descripción de la medida. Se abre la **Ficha de la medida**, con su nombre técnico, su tipo y su grupo, el
-**Valor ahora** y **Qué se hace con ella**. Debajo van su historia ([Ver la historia de una
+Pulsa la descripción de la medida. Se abre su ficha, con la descripción como título, su nombre técnico, su tipo y su
+grupo, el **Valor ahora** y **Qué se hace con ella**. Debajo van su historia ([Ver la historia de una
 medida](read-history.md)) y sus series.
 
 Si puedes cambiar la política, **Cambiar qué se hace con ella** abre **Cambiar la política** con la medida ya elegida
 ([Cambiar la política de almacenamiento](change-policy.md)). **Cancelar** te devuelve a la ficha.
 
-**Volver a las medidas** te lleva al catálogo con la búsqueda y los filtros que tenías.
+Encima del título, **Medidas** te lleva al catálogo con la búsqueda y los filtros que tenías.

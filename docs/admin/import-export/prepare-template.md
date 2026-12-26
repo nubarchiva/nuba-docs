@@ -23,7 +23,7 @@ rellenarla. En la nota de cada celda de su primera fila va el campo en el que se
 La hoja aparece en el catálogo con su nombre, que es el enlace para descargarla. La **Descripción** sale debajo, y
 quien importa llega a ella desde la pantalla de importación. Cuenta en ella qué descripciones se cargan con la hoja.
 
-![La hoja «Descripción de un Expediente» en el catálogo, bajo «Añadir hoja», con su tipo y tamaño, «Sin descripción.», la marca «Importable» y las acciones «Editar», «Ocultar» y «Eliminar».](../../assets/screenshots/es/admin/import-export/prepare-template/catalog.png){ width="638" }
+![La pantalla «Hojas de cálculo plantilla», con «Añadir hoja» a la derecha del título y, debajo, la hoja «Descripción de un Expediente», con su tipo y tamaño, «Sin descripción.», la marca «Importable» y las acciones «Editar», «Ocultar» y «Eliminar».](../../assets/screenshots/es/admin/import-export/prepare-template/catalog.png){ width="652" }
 
 Solo el rol **Administrador** añade y cambia hojas. Quien importa ve el catálogo y descarga sus hojas.
 

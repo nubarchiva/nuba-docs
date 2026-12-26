@@ -14,7 +14,7 @@ problema y qué hacer, y descargar la lista.
    de «Imágenes y vídeos del portal» o el de «Imágenes y vídeos de las plantillas».
 2. Para tenerlos todos en un fichero CSV, que se abre con una hoja de cálculo, pulsa **Descargar el informe**.
 
-![En el gestor, los ficheros sin miniatura nueva, con su carpeta, su nombre, el problema y qué hacer, y el botón Descargar el informe.](../../assets/screenshots/es/regenerar-miniaturas/informe.png){ width="638" }
+![En el gestor, los ficheros sin miniatura nueva, con su carpeta, su nombre, el problema y qué hacer, y el botón Descargar el informe.](../../assets/screenshots/es/regenerar-miniaturas/informe.png){ width="614" }
 
 Con **También las que ya existen** salen además las que no se han podido rehacer y las que no se han tocado, por
 haberse [asignado a mano](change-file-thumbnail.md) o no haberlas generado la aplicación. Si por ejemplo un PDF está dañado, te pide que lo abras y

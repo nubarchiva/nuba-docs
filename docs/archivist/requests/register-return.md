@@ -11,8 +11,8 @@ El documento que registras como devuelto sale de la lista de préstamos sin devo
 la devolución.
 
 1. En el menú, pulsa **Préstamos**.
-2. Pasa el puntero por la fila del documento y pulsa **Editar**. Se abre **Edición de préstamos**, con **Prestado**
-   en **Estado:**.
+2. Pasa el puntero por la fila del documento y pulsa **Editar**. Se abre el préstamo, titulado con la signatura del
+   documento, con **Prestado** en **Estado:**.
 3. En **Estado:**, elige **Devuelto**. En lugar de **Fecha límite de devolución:** sale **Fecha de devolución:**, con
    la de hoy.
 4. Pulsa **Guardar**.
