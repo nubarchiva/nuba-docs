@@ -41,7 +41,7 @@ que tienen imagen, igual que en unas **Tarjetas** con el texto **Sobre la imagen
 3. Haz los cambios y pulsa **Publicar**: hasta entonces, la tarjeta no cambia.
 4. Vuelve a la primera pestaña. La tarjeta ya muestra lo que has publicado, y lo que estabas escribiendo sigue ahí.
 
-Una tarjeta que has añadido tú y que lee sus datos de una página también lo ofrece, debajo de su **Enlace**.
+Una tarjeta que has añadido tú y que lee sus datos de una página también lo ofrece, encima de sus datos.
 
 ## Mostrar una lista de noticias
 
