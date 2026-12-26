@@ -20,6 +20,11 @@
   display: none;
 }
 
+/* Zensical guarda el sitio del enlace al repositorio aunque no lo haya: sin esto, la caja de búsqueda no llega al borde */
+.md-header__source {
+  display: none;
+}
+
 /* Logo size adjustment */
 .md-header__button.md-logo img,
 .md-header__button.md-logo svg {
