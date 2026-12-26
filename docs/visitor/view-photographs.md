@@ -17,7 +17,7 @@ otros botones.
 2. Pulsa sobre la parte que quieres ver de cerca, o usa la rueda del ratón. En el móvil, separa dos dedos.
 
 Ampliada, arrástrala para moverte por ella. Los botones están debajo de la fotografía: al pasar el ratón por uno, se lee lo que
-hace. **Ajustar al ancho** la extiende de lado a lado, y **Pantalla completa** aprovecha también el sitio del navegador.
+hace. En **Vista**, **Ajustar al ancho** la extiende de lado a lado, y **Pantalla completa** aprovecha también el sitio del navegador.
 
 **Girar** la pone derecha, y en **Más** está **Girar a la izquierda**. **Voltear** la muestra como en un espejo, para leer un negativo
 digitalizado del revés. Solo cambia lo que ves, no el original.
