@@ -34,6 +34,10 @@ La mayoría de las autoridades se crean solas. Al guardar una descripción, cada
 que no es todavía una autoridad se da de alta como forma autorizada, y la descripción queda enlazada con ella
 ([Añadir personas, lugares y materias](../describe/add-access-points.md)).
 
+Las materias y los lugares pueden formar un tesauro, en el que unos términos están dentro de otros. Al editar
+un término, **En el tesauro** indica cuál lo contiene, cuáles tiene dentro y con cuáles está relacionado. El tesauro se
+carga con una hoja de cálculo ([Importar un tesauro](../../admin/import-export/import-thesaurus.md)).
+
 Las operaciones sobre todas las autoridades a la vez son de quien administra la aplicación. Están en
 **Administración**, apartado **Operaciones sobre los datos**: **Depuración de autoridades** y **Sincronización de
 autoridades**.

@@ -25,6 +25,22 @@ La pantalla de resultados dice cuántas descripciones ha encontrado y las lista.
 Para buscar una frase exacta, el principio de una palabra o una palabra u otra, consulta
 [Cómo se escribe una búsqueda](search-syntax.md).
 
+## Buscar una materia o un lugar
+
+Si el archivo ha ordenado sus materias o sus lugares en un tesauro, unos dentro de otros, la búsqueda lo aprovecha:
+
+- Un término encuentra también lo que tiene dentro. «Agricultura» encuentra las descripciones sobre préstamos de grano,
+  aunque no contengan esa palabra.
+- Otro nombre de lo mismo también sirve. «Censos de vecinos» encuentra lo que el archivo describe como «Padrones».
+
+Además, en cuanto escribes dos letras, debajo de la caja se proponen las materias y los lugares con palabras que
+empiezan así, también en sus otros nombres. Cada propuesta indica dentro de qué está y cuántas descripciones encuentra. Pulsa una para ver solo las de
+esa materia o ese lugar.
+
+![La caja «Términos de búsqueda:» con «agri» escrito y, debajo, dos propuestas: «Agricultura» y «Préstamos de grano», cada una con su número de descripciones.](../assets/screenshots/es/visitor/suggestions.png){ width="290" }
+
+Si pulsas **Buscar** sin elegir ninguna, se busca lo que has escrito en todos los datos.
+
 ## Limitar la búsqueda
 
 Debajo de la caja tienes dos opciones más. En **Tipo de contenido:**, **Sólo contenido digital** encuentra solo las

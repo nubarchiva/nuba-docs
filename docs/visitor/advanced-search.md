@@ -24,8 +24,8 @@ En cada campo vale lo mismo que en la búsqueda sencilla: frases entre comillas,
 |---|---|
 | **Cualquier término:** | En todos los datos de la descripción, como la búsqueda sencilla |
 | **Título:** | Solo en el título |
-| **Persona:**, **Institución:** y **Lugar:** | En las personas, instituciones y lugares relacionados con la descripción, como quien la produjo o de quien trata |
-| **Materias:** | En los temas con los que el archivo ha clasificado la descripción |
+| **Persona:**, **Institución:** y **Lugar:** | En las personas, instituciones y lugares relacionados con la descripción, como quien la produjo o de quien trata. Un lugar encuentra también [lo que tiene dentro](search-catalog.md#buscar-una-materia-o-un-lugar) |
+| **Materias:** | En los temas con los que el archivo ha clasificado la descripción, también con [los que tiene dentro](search-catalog.md#buscar-una-materia-o-un-lugar) el que buscas |
 | **Soporte:**, **Número de caja o libro:** y **Número de expediente:** | En esos datos, tal como los registró el archivo |
 
 **Cuadro de clasificación:** no se escribe: su lupa abre el cuadro del archivo para elegir un fondo o una serie, y la

@@ -9,7 +9,7 @@ tags:
 
 Con una hoja de cálculo o un fichero CSV creas muchas descripciones de una vez, o cambias las que ya existen. Cada
 fila es una descripción, y cada columna, uno de sus datos. La exportación hace lo contrario: deja descripciones en una
-hoja.
+hoja. También cargas con una hoja las materias y los lugares del archivo, ordenados en un tesauro.
 
 ## Tareas
 
@@ -18,6 +18,7 @@ hoja.
 - [Cambiar con una hoja descripciones que ya existen](update-descriptions.md)
 - [Resolver los problemas de una importación](import-problems.md)
 - [Exportar descripciones a una hoja de cálculo](export-descriptions.md)
+- [Importar un tesauro](import-thesaurus.md)
 
 ## Consulta
 
@@ -38,6 +39,8 @@ valores por defecto y comprueba el fichero con **Comprobar fichero**. No ofrece 
 
 **Exportación de descripciones** deja en una hoja todas las descripciones, o las que encuentra una búsqueda si se
 abre desde sus resultados.
+
+**Importación de un tesauro** carga las materias o los lugares, cada uno dentro del que lo contiene.
 
 De serie, importan los usuarios con el rol **Archivero** o **Administrador**. Solo el rol **Administrador** añade
 hojas al catálogo, ve el resultado de cada importación en **Tareas de larga duración** y exporta descripciones.

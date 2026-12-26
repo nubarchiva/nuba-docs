@@ -216,6 +216,7 @@ nav:
           - Cambiar con una hoja descripciones que ya existen: admin/import-export/update-descriptions.md
           - Resolver los problemas de una importación: admin/import-export/import-problems.md
           - Exportar descripciones a una hoja: admin/import-export/export-descriptions.md
+          - Importar un tesauro: admin/import-export/import-thesaurus.md
           - Columnas de la hoja de importación: admin/import-export/spreadsheet-columns.md
   - Mantener la instalación:
       - operate/index.md

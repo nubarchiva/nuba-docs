@@ -25,6 +25,20 @@ Expediente». Para quitar un filtro o un criterio, pulsa la **×** de su etiquet
 
 En el móvil, los filtros están en **Filtrar**.
 
+## Filtrar por materias y lugares
+
+Si el archivo ha ordenado sus materias o sus lugares, unos dentro de otros, su filtro es un árbol.
+
+![El filtro «Materias» en árbol, con «Actividades económicas» abierta, lo que contiene y el botón «Buscar».](../assets/screenshots/es/visitor/level-filter.png){ width="160" }
+
+- El triángulo muestra lo que hay dentro de un término.
+- El nombre filtra por ese término y por todo lo que tiene dentro. Si lo pulsas otra vez, se quita el filtro.
+- **Buscar**, que aparece cuando hay muchos términos y resultados, encuentra uno sin recorrer el árbol.
+
+Si eliges dos términos y uno está dentro del otro, solo cuenta el último: después de «Agricultura», «Préstamos de grano»
+concreta los resultados y «Actividades económicas» los amplía. Si ninguno está dentro del otro, quedan las descripciones
+que tienen los dos.
+
 ## Cambiar la búsqueda
 
 **Modificar búsqueda** abre una ventana con los criterios de la búsqueda. Cambia lo escrito, quita un criterio con
