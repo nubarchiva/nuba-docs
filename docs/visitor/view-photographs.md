@@ -16,32 +16,33 @@ otros botones.
 1. En la ficha o en los resultados, pulsa la miniatura de la fotografía.
 2. Pulsa sobre la parte que quieres ver de cerca, o usa la rueda del ratón. En el móvil, separa dos dedos.
 
-Ampliada, arrástrala para moverte por ella. **Ajustar al ancho** la extiende de lado a lado, y **Pantalla completa** quita de la
-vista todo lo demás.
+Ampliada, arrástrala para moverte por ella. Los botones están debajo de la fotografía: al pasar el ratón por uno, se lee lo que
+hace. **Ajustar al ancho** la extiende de lado a lado, y **Pantalla completa** aprovecha también el sitio del navegador.
 
-**Girar** y **Girar a la izquierda** la ponen derecha. **Voltear** la muestra como en un espejo, para leer un negativo
+**Girar** la pone derecha, y en **Más** está **Girar a la izquierda**. **Voltear** la muestra como en un espejo, para leer un negativo
 digitalizado del revés. Solo cambia lo que ves, no el original.
-
-En el móvil, estos botones y **Citar y enlazar** están en **Más**, y no hay **Pantalla completa**.
 
 ## Pasar a otra
 
-Pulsa las flechas de los lados o las del teclado. En el móvil, desliza el dedo. Abajo a la derecha se lee cuál estás viendo, como **2 de 9**: púlsalo para
-elegir otra por su miniatura. Si hay muchas, puedes ver solo las imágenes, los documentos, los vídeos o los audios.
+Pulsa las flechas de los lados o las del teclado. En el móvil, desliza el dedo. Abajo se lee cuál estás viendo, como **2 de 9**:
+púlsalo para elegir otra por su miniatura. Si hay muchas, puedes ver solo las imágenes, los documentos, los vídeos o los audios.
 
-En un documento, las flechas del teclado pasan sus páginas. Para salir de él, usa **Anterior** y **Siguiente**, abajo a la derecha.
+En un documento, las flechas del teclado pasan sus páginas. Para salir de él, usa las flechas de los lados o, si no
+las hay, las de abajo a la derecha.
 
 ## Pasar a otra ficha de los resultados
 
-Si has abierto la fotografía desde los resultados, **Ficha siguiente** y **Ficha anterior** te llevan a la de al lado. Con **Ficha**
-ves los datos de la que tienes delante.
+Si has abierto la fotografía desde los resultados, las flechas te llevan de una ficha a otra, hasta la última de la búsqueda, y abajo
+se lee por cuál vas. En **Más**, **Ficha** enseña los datos de la que tienes delante.
 
-Al cerrar, los resultados quedan en la última ficha que has visto. En la vista de lista, el recorrido termina con la página: ciérralo y
-pasa a la siguiente.
+Cuando una ficha tiene más de un fichero, un botón dice cuántos, como **12 ficheros**. Púlsalo y elige uno: las flechas pasan entonces
+los de esa ficha. **Seguir con los resultados** te devuelve a las demás; en el móvil se llama **Resultados**.
+
+Al cerrar, los resultados quedan en la última ficha que has visto.
 
 ## Citar, enlazar o descargar
 
-**Citar y enlazar** y **Descargar** funcionan como en un documento
+**Citar y enlazar**, que está en **Más**, y **Descargar** funcionan como en un documento
 ([Consultar el material digitalizado](view-digitized-material.md#citar-o-enlazar-una-pagina)). Si la has ampliado, puedes enlazar a
 esa zona. De un TIFF, **Descargar** ofrece **Esta imagen**, en JPG, y **El fichero original**.
 
