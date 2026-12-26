@@ -12,8 +12,8 @@ un PDF o un DjVu puedes buscar en su texto y copiar el enlace de una página, pa
 
 El archivo decide si usa este visor, qué funciones ofrece y si se abre sobre la ficha o en otra ventana.
 
-Un TIFF se ve como una fotografía ([Ver las fotografías](view-photographs.md)). Si tiene varias páginas, se lee como un
-documento, pero no se puede buscar en él.
+Un TIFF se ve como una fotografía ([Ver las fotografías](view-photographs.md)) o, si tiene varias páginas, como un
+documento sin búsqueda.
 
 ## Leer el documento
 
@@ -45,8 +45,8 @@ el documento, pulsa **Más** y **Abrir en otra ventana**.
 ![El panel «Buscar en el documento» con los resultados de «boda»: la página de cada uno y las palabras de alrededor.](../assets/screenshots/es/visitor/document/search.png){ width="368" }
 
 No importan las mayúsculas ni las tildes. Si las páginas son fotografías del original, sin texto reconocido, el visor
-avisa: «No se puede buscar en este documento.». El texto reconocido puede tener errores: si no encuentras una palabra,
-prueba con una parte de ella.
+avisa: «No se puede buscar en este documento.». El texto reconocido puede tener errores: prueba con una parte de la
+palabra.
 
 Esta búsqueda es solo de este documento, no del catálogo ([Buscar en el catálogo](search-catalog.md)).
 
