@@ -24,6 +24,8 @@ visor del navegador. Un audio se escucha allí mismo. A la derecha están sus da
 **Modificado** y, si el fichero está en un lote, **Lote**. La ubicación es un enlace: al pulsarlo, la ventana se cierra
 y el gestor abre esa carpeta.
 
+El [visor de documentos](../../visitor/view-digitized-material.md), si se usa, abre PDF, DjVu y TIFF.
+
 Un fichero que el navegador no puede mostrar, como un documento de texto, una hoja de cálculo o un audio en un formato
 que no reproduce, muestra el icono de su tipo o su extensión y el aviso «Este tipo de fichero no admite vista previa.».
 
@@ -33,10 +35,10 @@ tiene miniatura](know-why-no-thumbnail.md)).
 ## Pasar al fichero anterior o al siguiente
 
 Pulsa **‹** (**Fichero anterior**) o **›** (**Fichero siguiente**) en la cabecera de la ventana. También sirven las
-teclas de flecha izquierda y derecha, salvo cuando el foco está en un campo, un vídeo o un audio.
+teclas de flecha izquierda y derecha, salvo con el foco en un campo, un vídeo, un audio, un documento o una foto ampliada.
 
-La ventana sigue el orden de la lista y su filtro, y salta las carpetas. Llega hasta el último fichero de la lista,
-aunque todavía no esté cargado. **‹** se desactiva en el primer fichero y **›**, en el último.
+La ventana sigue el orden de la lista y su filtro, salta las carpetas y llega hasta el último fichero.
+**‹** se desactiva en el primer fichero y **›**, en el último.
 
 ## Las acciones del fichero
 
