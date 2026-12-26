@@ -4,7 +4,7 @@
     python3 tools/write_redirects.py <site> [--redirects redirects.yml] [--docs docs]
 
 redirects.yml maps each old page to its new one, both as file paths inside docs/. For each line, the redirect goes
-where MkDocs wrote the old page with use_directory_urls: a/b.md at a/b/index.html and a/index.md at a/index.html. It
+where Zensical wrote the old page with use_directory_urls: a/b.md at a/b/index.html and a/index.md at a/index.html. It
 leads to the new page with a relative address, because the same site is also published under /preview/, and keeps
 the #anchor of the address. It is not indexed and says in Spanish where the page is now, with the title of the new
 page when it has one.
@@ -65,12 +65,12 @@ def _is_page(path):
 
 
 def old_page_file(page):
-    """The file of the built site where MkDocs writes page with use_directory_urls."""
+    """The file of the built site where Zensical writes page with use_directory_urls."""
     return page_url(page) + "index.html"
 
 
 def page_url(page):
-    """The address of page inside the site, as MkDocs gives it with use_directory_urls: a folder, or "" for the home."""
+    """The address of page inside the site, as Zensical gives it with use_directory_urls: a folder, or "" for the home."""
     stem = page[:-len(".md")]
     if stem == "index":
         return ""

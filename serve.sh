@@ -9,6 +9,7 @@ fi
 source venv/bin/activate
 pip install --quiet -r requirements.txt
 
-python3 tools/check_pages.py
+# zensical serve solo avisa de un enlace roto: lo que tiene que parar se comprueba antes, construyendo el sitio
+tools/build_site.sh site
 
-mkdocs serve --strict
+zensical serve --dev-addr 127.0.0.1:8000

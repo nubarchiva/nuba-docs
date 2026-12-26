@@ -10,7 +10,7 @@ PAGE = "---\naudience: administrator\ntags: [Administrar]\ntype: task\n---\n\n# 
 
 class PathsTest(unittest.TestCase):
 
-    def test_old_page_file_is_where_mkdocs_writes_it_with_directory_urls(self):
+    def test_old_page_file_is_where_zensical_writes_it_with_directory_urls(self):
         self.assertEqual("a/b/index.html", old_page_file("a/b.md"))
         self.assertEqual("a/index.html", old_page_file("a/index.md"))
         self.assertEqual("b/index.html", old_page_file("b.md"))
