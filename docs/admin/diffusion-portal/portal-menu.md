@@ -31,9 +31,8 @@ Los visitantes lo ven al momento. En el menú no hay nada que publicar: cada cam
 **Catálogo**, **Autoridades** y la portada se ordenan, se renombran y se quitan igual que las demás.
 
 Una página también se añade desde sus **Más acciones**, en la lista o en su editor, con **Añadir al menú del portal**.
-Si aún no hay menú, la acción es **Crear el menú del portal…**.
-Al publicar por primera vez una página que va directamente en el portal, el aviso ofrece lo mismo. Ninguna página nueva
-entra sola en el menú.
+Si aún no hay menú, la acción es **Crear el menú del portal…**. Si ya lo hay, al publicar por primera vez una página
+que va directamente en el portal, el aviso ofrece añadirla. Ninguna página nueva entra sola en el menú.
 
 ## Páginas dentro de otras
 
