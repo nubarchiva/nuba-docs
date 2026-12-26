@@ -18,6 +18,8 @@ guardas. Su ficha las enseña en el orden en que las dejas, y en los resultados 
 
 ![El campo «Recursos:» con los botones «Subir ficheros», «Seleccionar del archivo» y «Añadir enlace», y tres digitalizaciones en mosaico, la primera con la marca «Portada».](../../assets/screenshots/es/archivist/digitizations/resources-field.png){ width="675.5" }
 
+Los iconos de cada digitalización y, en mosaico, su casilla aparecen al pasar el puntero.
+
 Si una digitalización ya está en la descripción, no se añade otra vez y un aviso lo dice.
 
 ## Subir ficheros de tu equipo
@@ -55,9 +57,7 @@ icono del lápiz.
 
 ## Ordenar las digitalizaciones
 
-Los iconos y la casilla de cada digitalización aparecen al pasar el puntero por ella.
-
-Arrástrala a su sitio, o pulsa **Mover a otra posición** y escribe el número. **Ordenar por nombre** las ordena todas.
+Arrastra cada una a su sitio, o pulsa **Mover a otra posición** y escribe el número. **Ordenar por nombre** ordena todas.
 
 Para mover varias, marca sus casillas y arrastra una, o pulsa **Mover**. Quedan juntas, en su orden.
 
