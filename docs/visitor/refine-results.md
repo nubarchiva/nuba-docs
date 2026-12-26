@@ -30,7 +30,8 @@ En el móvil, los filtros están en **Filtrar**.
 **Modificar búsqueda** abre una ventana con los criterios de la búsqueda. Cambia lo escrito, quita un criterio con
 **−** o añade otro eligiendo su campo en **Buscar por...**. Después, pulsa **Buscar**.
 
-**Nueva búsqueda** vuelve a la búsqueda vacía. Si no la ves, está en **Más acciones** (⋮).
+**Nueva búsqueda** vuelve a la búsqueda vacía. Si no la ves, está en **Más acciones**
+(⋮), junto a **Modificar búsqueda**.
 
 ## Ordenar los resultados
 
