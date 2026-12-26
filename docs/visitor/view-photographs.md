@@ -43,6 +43,6 @@ pasa a la siguiente.
 
 **Citar y enlazar** y **Descargar** funcionan como en un documento
 ([Consultar el material digitalizado](view-digitized-material.md#citar-o-enlazar-una-pagina)). Si la has ampliado, puedes enlazar a
-esa zona.
+esa zona. De un TIFF, **Descargar** ofrece **Esta imagen**, en JPG, y **El fichero original**.
 
 Si falta alguna opción, el archivo no la ofrece. Pregúntale cómo pedir una copia.

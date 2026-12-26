@@ -8,10 +8,12 @@ tags:
 # Consultar el material digitalizado
 
 Los documentos, los vídeos y los audios de una descripción se consultan en el propio catálogo, sin descargarlos antes. En
-un PDF puedes buscar en su texto y copiar el enlace de una página, para volver a ella o citarla.
+un PDF o un DjVu puedes buscar en su texto y copiar el enlace de una página, para volver a ella o citarla.
 
-El archivo decide si usa este visor, qué funciones ofrece y si se abre sobre la ficha o, solo para los PDF, en otra
-ventana.
+El archivo decide si usa este visor, qué funciones ofrece y si se abre sobre la ficha o en otra ventana.
+
+Un TIFF se ve como una fotografía ([Ver las fotografías](view-photographs.md)). Si tiene varias páginas, se lee como un
+documento, pero no se puede buscar en él.
 
 ## Leer el documento
 
@@ -20,7 +22,7 @@ ventana.
 ![La parte derecha del visor, con un documento abierto por la página 3 de 48: arriba, los botones de «Índice» a «Cerrar»; abajo, el número de página entre «Anterior» y «Siguiente».](../assets/screenshots/es/visitor/document/reader.png){ width="688" }
 
 Baja para leer la página siguiente. Para ir a una, escribe su número en **Página** y pulsa Intro.
-En **Miniaturas** las ves todas y abres la que pulsas. **Índice** aparece solo si el PDF tiene sus apartados marcados.
+En **Miniaturas** las ves todas y abres la que pulsas. **Índice** aparece solo si el documento tiene sus apartados marcados.
 
 Abajo están **Ampliar**, **Reducir** y **Girar**, que gira solo la página que lees. **Ficha** enseña los datos de la
 descripción y, con **Ver la ficha completa**, te lleva a ella.
@@ -57,7 +59,7 @@ La cita reúne los datos de la descripción, el número de página, el enlace y 
 documento por esa página. Si la has ampliado, **Enlazar a la zona ampliada** hace que el enlace abra esa misma zona. En
 un vídeo o un audio, lleva al minuto en que lo has parado.
 
-El número es el de la página del PDF, que puede no coincidir con el que lleva escrito el original.
+El número es el de la página del fichero, que puede no coincidir con el que lleva escrito el original.
 
 El enlace sirve mientras el archivo conserve la descripción y el documento. Si retira el
 documento, lleva a la ficha, con «Este documento no está disponible en esta ficha.».
@@ -69,4 +71,4 @@ condiciones de uso y reproducción, aparecen ahí.
 
 En **Más** están **Imprimir esta página** e **Imprimir el documento completo**. Un documento largo tarda en prepararse.
 
-Si falta alguna opción, el archivo no la ofrece o el propio PDF la impide. Pregúntale cómo pedir una copia.
+Si falta alguna opción, el archivo no la ofrece o el propio documento la impide. Pregúntale cómo pedir una copia.
