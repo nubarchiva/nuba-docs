@@ -19,7 +19,7 @@ la relación, ya sin la autoridad. **Volver** sale sin eliminar nada.
 ## Las descripciones que la usaban
 
 Las descripciones siguen mostrando el nombre de la autoridad eliminada. Si guardas una de ellas, ese nombre se da de
-alta otra vez como autoridad, igual que cualquier nombre nuevo de su apartado **Puntos de acceso:**
+alta otra vez como autoridad, igual que cualquier nombre nuevo de su apartado **Puntos de acceso**
 ([Añadir personas, lugares y materias](../describe/add-access-points.md)).
 
 Antes de eliminarla, puedes [ver qué descripciones la usan](view-authority-descriptions.md). Si la autoridad es el

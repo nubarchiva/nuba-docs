@@ -7,12 +7,12 @@ tags:
 
 # Añadir personas, lugares y materias
 
-En el apartado **Puntos de acceso:**, al final del formulario, añades a una descripción las personas, los lugares y las
+En el apartado **Puntos de acceso**, al final del formulario, añades a una descripción las personas, los lugares y las
 materias que trata. En su ficha, cada nombre lleva a la ficha de la autoridad, y desde ahí **Ver descripciones
 asociadas** encuentra las demás descripciones que lo tienen.
 
 1. Abre la descripción: nueva o para editarla.
-2. En **Puntos de acceso:**, escribe el nombre en su campo: **Materias**, **Lugares**, **Personas**, **Institución** o
+2. En **Puntos de acceso**, escribe el nombre en su campo: **Materias**, **Lugares**, **Personas**, **Institución** o
    **Congresos**.
 3. Pulsa **Añadir**, a su derecha. El nombre aparece debajo del campo. Si guardas sin pulsarlo, se añade solo. En ese
    caso, si el nombre no está en las autoridades, antes te pregunta si quieres crearla. Con **Cancelar** no se
@@ -21,7 +21,7 @@ asociadas** encuentra las demás descripciones que lo tienen.
 
 Para añadir otro del mismo tipo, repite los pasos 2 y 3. Para quitar uno, pulsa la cruz roja que tiene delante.
 
-![El apartado «Puntos de acceso:» del formulario, con «Matías Corbalán Ortega» añadido debajo de «Personas» y su cruz para quitarlo.](../../assets/screenshots/es/archivist/describe/access-points.png){ width="686" }
+![El apartado «Puntos de acceso» del formulario, con «Matías Corbalán Ortega» añadido debajo de «Personas» y su cruz para quitarlo.](../../assets/screenshots/es/archivist/describe/access-points.png){ width="686" }
 
 ## Lo que pasa al guardar
 

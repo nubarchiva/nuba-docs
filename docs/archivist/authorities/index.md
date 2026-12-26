@@ -27,7 +27,7 @@ Puedes ver y mantener las autoridades con el rol **Archivero** o **Administrador
 una.
 
 Hay cinco tipos de autoridad: **Lugar**, **Materia**, **Persona**, **Institución** y **Congreso**. En el apartado
-**Puntos de acceso:** del formulario de descripción son los campos **Lugares**, **Materias**, **Personas**,
+**Puntos de acceso** del formulario de descripción son los campos **Lugares**, **Materias**, **Personas**,
 **Institución** y **Congresos**.
 
 La mayoría de las autoridades se crean solas. Al guardar una descripción, cada nombre de su apartado **Puntos de

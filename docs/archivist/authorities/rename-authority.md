@@ -15,7 +15,7 @@ cuanto guardas. No tienes que editarlas una a una.
 3. Cambia el nombre en **Forma autorizada:**.
 4. Pulsa **Guardar**.
 
-Una descripción queda enlazada con la autoridad cuando la guardas con ese nombre en su apartado **Puntos de acceso:**.
+Una descripción queda enlazada con la autoridad cuando la guardas con ese nombre en su apartado **Puntos de acceso**.
 
 El tipo de la autoridad no se puede cambiar.
 
