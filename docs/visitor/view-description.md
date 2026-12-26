@@ -7,8 +7,8 @@ tags:
 
 # Ver una descripción
 
-La ficha de una descripción reúne lo que el archivo cuenta de un documento, un expediente, una serie o un fondo, y sus
-imágenes si las tiene.
+La ficha de una descripción reúne lo que el archivo cuenta de un documento, un expediente, una serie o un fondo, y su
+material digitalizado si lo tiene.
 
 1. En los resultados, pulsa la descripción, en la lista o en el mosaico.
 
@@ -30,11 +30,14 @@ demás descripciones que los tienen. El archivo puede configurar estos enlaces p
 Si la descripción es una serie o un fondo, al final de la ficha **Consultar descripciones en niveles inferiores**
 busca todo lo que contiene.
 
-## Ver las imágenes
+## Ver las imágenes y los documentos
 
 Si la descripción tiene imágenes, sus miniaturas aparecen junto a los datos. Pulsa una para verla grande: puedes
 acercarla con la rueda del ratón o con los botones del visor, y moverla arrastrando. Si hay más miniaturas de las que
 caben, las flechas de sus lados enseñan las demás.
+
+Un documento en PDF se abre en otra ventana al pulsar su miniatura. Cómo leerlo, buscar en su texto y citar una página
+se explica en [Consultar el material digitalizado](view-digitized-material.md).
 
 Algunos vídeos no se pueden ver en el navegador. En su lugar, la ficha lo avisa y ofrece **Descargar el vídeo**, para
 verlo con un programa de tu equipo.

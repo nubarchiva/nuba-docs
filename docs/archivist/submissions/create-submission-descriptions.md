@@ -18,6 +18,9 @@ de descripción y el archivo de las descripciones
 
 Los tres se escriben por su identificador, que te da quien administra nubarchiva.
 
+Si la hoja tiene la columna del identificador en el origen (`idOriginal`), cada fila con datos necesita uno distinto. Una
+fila que solo tiene ese identificador cuenta como vacía. Al copiar una fila, escribe uno nuevo en la copia.
+
 1. Registra el ingreso o ábrelo desde su fila con **Editar** ([Registrar un ingreso](register-submission.md)).
 2. En **Relación de documentos**, junto a «Adjuntar hoja de cálculo con el inventario de documentos remitidos», elige
    la hoja. Aparece el botón **Crear descripciones ...**.
@@ -32,7 +35,8 @@ Las descripciones quedan en el archivo que dice la hoja, y la búsqueda las encu
 Si el resultado trae problemas, cada uno dice su fila, su columna y qué hacer
 ([Resolver los problemas de una importación](../../admin/import-export/import-problems.md)). Antes de adjuntar la
 hoja, puedes comprobarla con **Comprobar hoja**, que no guarda nada. Está en **Administración**, apartado
-**Importación y exportación**, **Importación desde hoja de cálculo**.
+**Importación y exportación**, **Importación desde hoja de cálculo**. Esa comprobación no avisa del identificador en el
+origen que falta o se repite: lo dice el resultado de la importación del ingreso, que se detiene en esa fila.
 
 ## Ver las descripciones del ingreso
 

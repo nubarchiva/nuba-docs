@@ -50,4 +50,7 @@ institución.»
 
 En los demás visores el aviso es el mismo, con «este audio», «esta imagen» o «este documento».
 
+El visor que lee los PDF [por páginas](../../visitor/view-digitized-material.md) tiene sus propios avisos. Si el archivo
+no está en el almacén, dice «No se ha encontrado el documento» y «Es posible que se haya sustituido o retirado.».
+
 Si un visitante te comunica que un adjunto no carga, comprueba que el archivo sigue en el almacén.
