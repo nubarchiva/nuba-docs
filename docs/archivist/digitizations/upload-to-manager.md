@@ -56,8 +56,4 @@ tiene entre sus digitalizaciones, sale después la ventana **Recurso vinculado**
 los que borras, como «1 de 3». **Continuar** lo borra igualmente, y la descripción sigue apuntando a un fichero que ya
 no está. **Omitir** lo deja donde estaba y sigue con el siguiente, y **Cancelar** deja de borrar.
 
-Si el fichero se subió desde un formulario que no se guardó o que sigue abierto, y ninguna descripción lo usa, la ventana
-se titula **Fichero sin descripción** y lo explica. Puedes borrarlo con **Continuar**. Si el formulario sigue abierto, su
-descripción apuntará a un fichero que ya no está.
-
 Cambiar el nombre de un fichero o moverlo a otra carpeta no lo separa de sus descripciones.
