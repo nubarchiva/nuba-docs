@@ -23,7 +23,7 @@ usuarios.
 ## Antes de empezar
 
 Las tres pantallas están en **Administración**, apartado **Configuración de la descripción**: **Archivos**,
-**Plantillas de descripción** y **Listas de valores**. De serie, solo las ve el rol **Administrador**.
+**Listas de valores** y **Plantillas de descripción**. De serie, solo las ve el rol **Administrador**.
 
 En las tablas de estas pantallas, los iconos **Editar** y **Eliminar** de cada fila aparecen al pasar el ratón por
 ella. **Añadir ...**, debajo de la tabla, crea una fila nueva.
