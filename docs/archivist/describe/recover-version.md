@@ -45,10 +45,12 @@ varios valores, como las personas, vuelve entero, con los valores que tenía ent
 
 ## Lo que no se recupera
 
-Al recuperar no cambian la visibilidad, el nivel de descripción, el archivo, el estado, el formulario ni las
+Al recuperar no cambian la visibilidad, el nivel de descripción, el archivo, el estado, la plantilla ni las
 digitalizaciones. Para devolverlos a como estaban, [edita la descripción](edit-description.md).
 
-Cambiar cualquiera de ellos tampoco crea una versión, así que el historial no dice quién lo hizo.
+El historial sí dice quién cambió los cinco primeros, y cuándo. Si una versión solo se distingue de la actual en ellos,
+no tiene el botón **Recuperar datos de esta versión**. Añadir o quitar digitalizaciones no crea una versión, y prestar la
+descripción o devolverla, tampoco.
 
 ## Desde cuándo hay versiones
 
