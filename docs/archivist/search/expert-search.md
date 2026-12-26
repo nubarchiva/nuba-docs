@@ -9,7 +9,7 @@ tags:
 
 La búsqueda experta encuentra las descripciones que cumplen todos los criterios que eliges.
 
-1. En **Búsqueda**, pulsa **Búsqueda experta** en el menú de arriba, junto a **Búsqueda avanzada**.
+1. En el menú, pulsa **Búsqueda**. Debajo del título, pulsa **Búsqueda experta**, junto a **Búsqueda avanzada**.
 2. Para añadir un criterio, elige su campo en **Buscar por...**. Aparece al momento, debajo de los demás.
 3. Escribe en cada criterio lo que buscas y pulsa **Buscar**.
 

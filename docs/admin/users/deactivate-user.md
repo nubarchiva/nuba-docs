@@ -56,5 +56,5 @@ permiso para modificar usuarios.
 
 Si otro administrador elimina al usuario mientras tienes su ficha abierta, lo que intentes no cambia nada. Un aviso
 dice «El usuario», con su usuario, y sigue con «ya no existe. Vuelve a la lista para ver los usuarios actuales.». La
-ficha pasa a decir «Este usuario ya no existe. Vuelve a la lista para ver los usuarios actuales.» y solo deja
-**Usuarios**, que vuelve a la lista.
+ficha pasa a decir «Este usuario ya no existe. Vuelve a la lista para ver los usuarios actuales.» y se queda
+sin datos ni botones. Para volver a la lista, pulsa **Usuarios**, encima del título.

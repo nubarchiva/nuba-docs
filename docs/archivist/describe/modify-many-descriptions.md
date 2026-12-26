@@ -21,8 +21,10 @@ La aplicación se puede configurar para ofrecerlo. Viene apagado.
 6. Si has marcado algunas, elige entre **Registros seleccionados** y **Todos los resultados**.
 7. Pulsa **Ejecutar**.
 
-La pantalla dice cuántas lleva cambiadas. Puedes salir de ella: el trabajo sigue. **Anterior** vuelve a las acciones
-para corregirlas, y **Descartar** vuelve a los resultados sin cambiar nada.
+La pantalla dice cuántas lleva cambiadas. Puedes salir de ella: el trabajo sigue.
+
+Antes de ejecutar, **Anterior** vuelve a las acciones para corregirlas. Para dejarlo sin cambiar nada, pulsa **Volver a
+los resultados**, encima del título.
 
 ## Qué hace cada operación
 

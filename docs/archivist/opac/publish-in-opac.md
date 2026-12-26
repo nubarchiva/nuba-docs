@@ -62,7 +62,7 @@ Abre la ficha de la descripción con tu cuenta. Junto a su signatura ves si la e
 cuenta: «En el catálogo público» o «No está en el catálogo público». Si la instalación está configurada para ello, ves
 también si se ofrece por OAI-PMH: «En el servidor OAI» o «No está en el servidor OAI».
 
-![La cabecera de la ficha de una descripción, con la marca «En el catálogo público» bajo «Editar descripción».](../../assets/screenshots/es/publicar-en-el-opac/marcas-de-la-ficha.png){ width="636" }
+![La cabecera de la ficha de una descripción, con la marca «En el catálogo público» debajo del nombre y el botón «Editar descripción».](../../assets/screenshots/es/publicar-en-el-opac/marcas-de-la-ficha.png){ width="638" }
 
 Lo ves si puedes editar la descripción. Si el OPAC no está abierto a quien no tiene cuenta, la ficha no dice nada del catálogo
 público.

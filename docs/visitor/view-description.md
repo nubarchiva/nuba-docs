@@ -12,7 +12,7 @@ imágenes si las tiene.
 
 1. En los resultados, pulsa la descripción, en la lista o en el mosaico.
 
-![La ficha del expediente «Nombramiento de escribano del concejo», con la barra «Volver a resultados», «< Anterior», «12 de 15» y «Siguiente >», la ruta del cuadro de clasificación y la imagen del documento.](../assets/screenshots/es/visitor/item.png){ width="638" }
+![La ficha del expediente «Nombramiento de escribano del concejo», con la barra «Volver a resultados», «< Anterior», «12 de 15» y «Siguiente >», la ruta «Ayuntamiento de Oscaria › Libros de actas del pleno ›» encima del nombre, «Generar PDF» y la imagen del documento.](../assets/screenshots/es/visitor/item.png){ width="638" }
 
 ## Lo que dice la ficha
 

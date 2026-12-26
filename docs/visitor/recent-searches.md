@@ -9,7 +9,8 @@ tags:
 
 El catálogo recuerda las últimas búsquedas que has hecho, para que vuelvas a una sin escribirla de nuevo.
 
-1. En el menú de arriba, pulsa **Búsquedas recientes**. Si estás en los resultados, pulsa antes **Nueva búsqueda**.
+1. Debajo del título **Búsqueda**, pulsa **Búsquedas recientes**. Si estás en los resultados, pulsa antes
+   **Nueva búsqueda**.
 2. En la fila de la búsqueda, pulsa la lupa, **Mostrar resultados de la búsqueda**.
 
 Cada fila dice los criterios de una búsqueda y cuántos resultados encontró. La más reciente sale arriba.
