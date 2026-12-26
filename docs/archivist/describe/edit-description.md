@@ -15,6 +15,9 @@ vuelves a la búsqueda de la que venías.
    - En su ficha, pulsa **Editar descripción**.
 2. Cambia lo que necesites y pulsa **Guardar**.
 
+Si habías escrito algo en un campo sin pulsar su **Añadir**, también se guarda. Un aviso dice qué se ha añadido, y
+**Volver a la ficha** abre otra vez el formulario para que lo compruebes.
+
 **Descartar** cierra el formulario sin guardar tus cambios.
 
 ## Si otra persona la cambia a la vez
