@@ -24,8 +24,8 @@ Para que el visitante vea la descripción, tiene que estar publicada en el catá
 ## Qué ve el visitante
 
 Un vídeo MP4 se reproduce con el reproductor del propio navegador. En su ventana ocupa el ancho de la página sin pasar
-del alto, con el nombre del archivo encima. Encima de la ficha, el nombre del archivo no se ve. Antes de empezar muestra la miniatura del adjunto. El visitante puede
-saltar a cualquier punto del vídeo sin esperar a que se descargue entero.
+del alto. Antes de empezar muestra la miniatura del adjunto. El visitante puede saltar a cualquier punto del vídeo sin
+esperar a que se descargue entero.
 
 Un audio se reproduce también con el reproductor del navegador.
 

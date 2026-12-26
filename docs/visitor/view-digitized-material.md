@@ -30,9 +30,9 @@ En el móvil amplías con dos dedos, y los botones que no caben, como **Girar**,
 ## Pasar de un documento a otro
 
 Si la descripción tiene varios documentos, abajo a la derecha se lee cuál estás viendo, como **1 de 5**. Púlsalo y elige
-otro por su miniatura. Las fotografías se abren desde la ficha, en su visor.
+otro. Las fotografías se abren desde la ficha, en su visor.
 
-**Cerrar**, Escape o el botón Atrás del navegador te devuelven a donde estabas. Para tener a la vista la ficha y
+Sobre la ficha, **Cerrar**, Escape o el botón Atrás del navegador te devuelven a donde estabas. Para tener a la vista la ficha y
 el documento, pulsa **Más** y **Abrir en otra ventana**.
 
 ## Buscar en el texto
@@ -50,7 +50,7 @@ Esta búsqueda es solo de este documento, no del catálogo ([Buscar en el catál
 
 ## Citar o enlazar una página
 
-1. Ve a la página y pulsa **Citar y enlazar**. En el móvil, está en **Más**.
+1. Ve a la página y pulsa **Citar y enlazar**. En el móvil está en **Más**.
 2. Pulsa **Copiar la cita** o **Copiar el enlace**.
 
 La cita reúne los datos de la descripción, el número de página, el enlace y el día de la consulta. El enlace abre el
