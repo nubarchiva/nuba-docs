@@ -15,7 +15,8 @@ una institución; sus series, y dentro de ellas los expedientes y los documentos
 descripción, y la búsqueda las encuentra todas.
 
 Las formas de buscar están juntas, debajo del título **Búsqueda**. En el móvil, se abren con **Formas de buscar**. En
-los resultados y en la ficha de una descripción no tienes las búsquedas a mano: pulsa antes **Nueva búsqueda**.
+los resultados y en la ficha de una descripción no tienes las búsquedas a mano: pulsa antes **Nueva búsqueda**. En una
+pantalla estrecha, los botones que no ves están en **Más acciones** (⋮).
 
 ## Tareas
 

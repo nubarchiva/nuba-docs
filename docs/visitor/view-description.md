@@ -50,7 +50,7 @@ sin volver a la lista. El contador, como «1 de 3», dice en cuál estás. **Vol
 
 ## Generar un PDF o descargar la ficha
 
-**Generar PDF**, a la derecha de la signatura, ofrece la ficha en PDF, para imprimirla o guardarla. En el móvil, si no lo
+**Generar PDF**, a la derecha de la signatura, ofrece la ficha en PDF, para imprimirla o guardarla. En una pantalla estrecha, si no lo
 ves, está en **Más acciones** (⋮). Debajo de **Elija un listado:**, pulsa
 **(versión PDF)** junto al que quieras, como **ISAD Completo**.
 
