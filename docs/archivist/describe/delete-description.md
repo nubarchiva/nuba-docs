@@ -17,9 +17,9 @@ asegures de que es la correcta, porque una vez eliminada no se puede recuperar.
 
 ## Eliminar muchas descripciones
 
-Primero hay que marcarlas, poniéndolas en estado **Eliminada**. Puedes hacerlo en el formulario de cada una, si tiene el campo
-**Estado de la descripción**, o con todas a la vez desde los resultados de búsqueda, en **Realizar modificaciones sobre los
-resultados obtenidos ...**, si tu instalación lo tiene activado y permite cambiar el estado.
+Primero hay que marcarlas, poniéndolas en estado **Eliminada**. Se hace en el formulario de cada una, con el campo **Estado de la
+descripción**, si el formulario lo tiene. También se puede configurar para marcarlas todas a la vez desde los resultados de
+búsqueda, en **Realizar modificaciones sobre los resultados obtenidos ...**.
 
 Las descripciones marcadas todavía no se han borrado, aunque dejarás de verlas en tus búsquedas. Por defecto, solo las ven los
 administradores, con la etiqueta «Borrada», y pueden revisarlas y cambiar el estado de las que se hayan marcado por error.

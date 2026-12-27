@@ -5,34 +5,50 @@ comprobación.
 
 ## El principio
 
-Esto es la documentación de nubarchiva, no una ayuda de cada pantalla. Cada área empieza por contar para qué sirve y cómo
-se trabaja con ella, y después van sus tareas.
+La página cuenta lo que su lector no sabe por su oficio ni ve en la pantalla. Lo demás se quita, aunque sea cierto y esté bien
+escrito.
 
-Quien la lee es una persona inteligente que usa aplicaciones a diario: sabe rellenar un formulario, moverse por un menú y
-confirmar una ventana. La página cuenta lo que esa persona no puede saber mirando la pantalla: para qué está cada cosa,
-dónde se hace, qué consecuencias tiene y qué lo impide. Ante un caso que las reglas no cubran, se elige lo que le deje
-hacer su trabajo sabiendo lo que hace.
+El archivero sabe su oficio mejor que quien escribe la página, y todos usan aplicaciones a diario: saben rellenar un
+formulario, moverse por un menú y confirmar una ventana. Han abierto la guía porque algo de nubarchiva no lo sabían: que
+una descripción nueva no se ve en el catálogo, que un estado se pone solo, por qué no se deja borrar una serie.
 
-La página que sirve de modelo es [Eliminar descripciones](docs/archivist/describe/delete-description.md), y la portada,
+Sirven de modelo la página [Eliminar descripciones](docs/archivist/describe/delete-description.md) y la portada
 [Descripción](docs/archivist/describe/index.md).
 
 ## Cómo se escribe un texto
 
 Vale para las páginas, para las líneas de «Novedades» y para las notas de actualización.
 
-### Primero, para qué sirve
+### Primero, quitar
 
-Antes de redactar se escribe en una línea para qué sirve cada función y de dónde se sabe: un rótulo, un manual, lo que
-cuenta quien la usa, la necesidad por la que se hizo. Lo que pasa al usarla es la consecuencia, no el objetivo. Si no se
+Antes de redactar se mira cada frase con los ojos de su lector, y se quita la que cumple una de estas tres:
+
+- **Ya lo sabía**, por su oficio o por sentido común. Aquí entra definir una palabra del oficio, decir para qué sirve algo
+  evidente y contar una consecuencia que cualquiera deduce.
+- **Lo ve en la pantalla** en cuanto llega: qué botones hay, qué hace un botón cuyo nombre ya lo dice, qué sale después.
+- **No le evita nada**: sin ella no se habría equivocado ni habría perdido tiempo.
+
+Lo que queda no se rellena. Una página de tres frases está bien, y no lleva introducción ni resumen.
+
+- Correcto: «Al crearla, solo la ve el personal del archivo. Para que salga en el catálogo público hay que ponerle **Acceso
+  Libre** en **Visibilidad**.».
+- Incorrecto: «Una descripción es la ficha de un fondo, una serie, un expediente o un documento de tu archivo.». Se lo cuenta a
+  un archivero.
+- Incorrecto: «Si un documento no está descrito, no se puede encontrar en las búsquedas.». Lo deduce cualquiera.
+
+### Para qué sirve, solo si no se adivina
+
+Se dice para qué sirve algo cuando su nombre engaña o no lo explica, y solo si se sabe de dónde sale: un rótulo, un manual, lo que
+cuenta quien lo usa, la necesidad por la que se hizo. Lo que pasa al usarlo es la consecuencia, no el objetivo. Si no se
 sabe, el texto cuenta lo que pasa y no dice «si quieres…» ni «para…».
 
 - Correcto: «Primero hay que marcarlas, poniéndolas en estado **Eliminada**.», en el apartado que explica cómo eliminar
-  muchas descripciones después de revisarlas.
+  muchas descripciones después de revisarlas. Por su nombre, parecería que ya están borradas.
 - Incorrecto: «Retirarla sin borrarla». Una descripción marcada no aparece en las búsquedas, pero no se marca para eso.
 
 ### Desde los hechos, no desde la frase que hay
 
-Para corregir un texto se saca la lista de lo que dice, se cierra y se escribe de nuevo. Retocar la frase conserva su
+Para corregir un texto se saca la lista de lo que dice y se tacha lo que sobra. Después se cierra y se escribe de nuevo. Retocar la frase conserva su
 construcción, que suele ser el problema. Al acabar se compara con la lista: las condiciones no se pierden, y lo que se
 quita se quita a propósito. Lo que se activa por configuración, o solo tiene un rol, se dice.
 
@@ -53,11 +69,14 @@ palabra por palabra, se redacta otra vez.
 | una descripción que contiene otras | una descripción que tiene otras por debajo |
 | si el formulario incluye ese campo | si el formulario tiene ese campo |
 
+Tampoco va lo que suena a folleto («la base de todo lo demás»), ni la enumeración o el ritmo que se repite. Una palabra de
+informática que en un archivo significa otra cosa se cambia: «de serie» es, para un archivero, la serie documental.
+
 Si el diccionario de la RAE marca un uso como de América, se escribe el de España: «un móvil», no «un celular».
 
-### Breve, pero no parco
+### Lo que se queda, bien explicado
 
-No se dice lo que el lector ya sabe. Lo que se cuenta, se explica con su porqué, y las frases se enlazan: una causa va con su
+Lo que se cuenta, se explica con su porqué, y las frases se enlazan: una causa va con su
 efecto y una condición con lo que depende de ella, en la misma frase si hace falta.
 
 - Correcto: «Antes verás sus datos, para que te asegures de que es la correcta, porque una vez eliminada no se puede
@@ -158,10 +177,9 @@ importación o cómo se escribe una búsqueda. Se titula con lo que reúne: «Co
 
 Un área tiene pocos conceptos y consultas. La mayoría de sus páginas son tareas.
 
-La portada de un área se titula con el nombre del área. Cuenta para qué sirve y cómo se trabaja con ella: qué es cada cosa,
-en qué orden se hace, qué conviene saber antes y qué consecuencias tiene. Después lista sus tareas. Quien lee solo la portada
-entiende el área, y quien ya la conoce llega a su tarea. Es el `index.md` de la carpeta del área, y su modelo,
-`archivist/describe/index.md`. Una portada lista ocho tareas como mucho. Para añadir otra, se funde con una que ya está o se
+La portada de un área se titula con el nombre del área. Lista sus tareas y cuenta lo que afecta a varias y no se adivina: qué
+hace nubarchiva por su cuenta, qué no se ve y por qué. No presenta el área ni dice qué es cada cosa. Si no hay nada que
+contar, solo lista las tareas. Es el `index.md` de la carpeta del área, y su modelo, `archivist/describe/index.md`. Una portada lista ocho tareas como mucho. Para añadir otra, se funde con una que ya está o se
 explica en el pull request por qué hace falta.
 
 La portada de un lector lista sus áreas, o sus tareas si no tiene áreas, y es el `index.md` de su carpeta. «Novedades»
@@ -351,11 +369,13 @@ lista que ya cumple su tope o que ya no existe: de esa solo avisa, para quitarla
 ## Lista de comprobación
 
 1. La página es de un solo lector y contesta que sí a las tres preguntas de «Qué entra en la guía».
-2. Se sabe para qué sirve cada función que cuenta, y de dónde se sabe. Ninguna consecuencia se cuenta como objetivo.
-3. Una tarea, un concepto o una consulta por página. La portada explica el área antes de listar sus tareas, ocho como mucho.
+2. Ninguna frase cuenta lo que el lector ya sabe por su oficio, ve en la pantalla o deduce. Lo ha juzgado alguien que no la ha
+   escrito.
+3. Una tarea, un concepto o una consulta por página. La portada no presenta el área, y lista ocho
+   tareas como mucho.
 4. 600 palabras o menos, sin la cabecera.
 5. El título de una tarea dice la tarea, en infinitivo y con las palabras del lector.
-6. Empieza por lo que se consigue.
+6. Empieza por lo que se consigue, sin introducción. Si dice para qué sirve algo, no se adivina y se sabe de dónde sale.
 7. Nada explica cómo se maneja una pantalla: ni el puntero, ni un formulario, ni confirmar una ventana.
 8. Ninguna frase se puede pasar al inglés palabra por palabra. Las frases se enlazan, de tú, sin escenas ni pantallas que
    hablan.
@@ -370,5 +390,6 @@ lista que ya cumple su tope o que ya no existe: de esa solo avisa, para quitarla
 15. Si la página se mueve, se funde o se retira, deja su línea en `redirects.yml` y pone al día las suyas de
     `help.yml`.
 16. Lo que dice se ha visto funcionar o, si falla o le falta la configuración que debería venir de serie y está claro cómo
-    debe ir, lo cuenta así, con su incidencia y su caso `known-bug`. Lo que viene apagado a propósito lleva su condición. Es la forma recomendada y, si dice cómo se comporta la aplicación, un caso de
-    `nuba-qa` lo comprueba y nombra la página.
+    debe ir, lo cuenta así, con su incidencia y su caso `known-bug`. Lo que viene apagado a propósito lleva
+    su condición. Es la forma recomendada y, si dice cómo se comporta la aplicación, un caso de `nuba-qa` lo comprueba y
+    nombra la página.
