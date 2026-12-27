@@ -19,16 +19,20 @@ Sirven de modelo la página [Eliminar descripciones](docs/archivist/describe/del
 
 Vale para las páginas, para las líneas de «Novedades» y para las notas de actualización.
 
-### Primero, las preguntas
+### Una explicación seguida
 
-Antes de redactar se escriben las preguntas con las que alguien abriría la página: qué no encuentra, qué no se atreve a hacer
-o qué le ha salido como no esperaba. La página las contesta, en el orden en que es más probable que lleguen. Un dato que no
-contesta ninguna no va, aunque sea útil: va en la página donde alguien lo buscaría.
+Se explica a una archivera, que sabe su oficio y no conoce nubarchiva, cómo funciona cada parte y qué puede hacer con ella. Se lee de
+principio a fin: un párrafo por asunto, en el orden en que se trabaja, y cada uno sigue al anterior. No es una lista de respuestas
+ni de casos: «si quieres esto, haz esto; si quieres esto otro, haz lo otro» cansa, y solo sirve a quien ya sabe qué buscar.
 
-- Correcto: cambiar de formulario se cuenta en «Crear una descripción», donde está quien se ha equivocado al elegirlo.
-- Incorrecto: contarlo en la portada, entre otros datos sueltos.
+- Correcto: «Para describir varios expedientes parecidos, **Guardar y nuevo** guarda la descripción y abre otra con los mismos
+  datos. Las casillas que hay a la izquierda de los campos indican cuáles se copian.».
+- Incorrecto: «Si quieres crear otra parecida, pulsa **Guardar y nuevo**. Si no quieres copiar un campo, quita su marca.».
 
-### Después, quitar
+Lo que se consulta y no se lee, como las columnas de una hoja de importación o la forma de escribir una búsqueda, va en una tabla
+o una lista.
+
+### Se quita lo que sobra
 
 Se mira cada frase con los ojos de su lector, y se quita la que cumple una de estas tres:
 
@@ -101,6 +105,16 @@ Se habla de tú, con verbos corrientes en un programa: pulsar, seleccionar, apar
 qué ser aburrido, pero tampoco cuenta una historia ni imita una conversación. Sin situaciones imaginadas («es
 posible que un compañero te diga…»), sin hacer hablar a la pantalla («la tabla dice», «el formulario no te ofrece») y sin
 coloquialismos. Tampoco de usted ni «el usuario deberá».
+
+El tono es sobrio. Cada cosa se llama por su nombre y hace lo que hace: sin imágenes, sin dar a una serie o a un expediente verbos de
+persona, sin frases que tranquilicen y sin consejos de cuidado. Explicar no es charlar.
+
+| Así no | Así sí |
+|---|---|
+| cada descripción cuelga de otra | eliges su nivel superior entre las que ya existen |
+| sus expedientes se van con ella | sus expedientes siguen dentro de ella |
+| elegir el que no era tiene arreglo | puedes cambiar el formulario, incluso después de guardar |
+| con los nombres hay que tener cuidado | si un nombre no coincide exactamente, se crea una autoridad nueva |
 
 Una palabra tiene un solo sentido en toda la página: si el lector «pulsa» un botón, no lo «presiona» después. Van fuera los
 incisos entre rayas, los paréntesis largos y los juegos de palabras, que además no se dejan traducir.
@@ -189,9 +203,9 @@ importación o cómo se escribe una búsqueda. Se titula con lo que reúne: «Co
 
 Un área tiene pocos conceptos y consultas. La mayoría de sus páginas son tareas.
 
-La portada de un área se titula con el nombre del área. Lista sus tareas, y solo
-cuenta aparte lo que hay que saber antes de cualquiera de ellas, como quién ve una descripción nueva. No presenta el área ni
-reúne los datos que no se sabe dónde poner. Lo normal es que solo liste las tareas. Es el `index.md` de la carpeta del área, y su modelo, `archivist/describe/index.md`. Una portada lista ocho tareas como mucho. Para añadir otra, se funde con una que ya está o se
+La portada de un área se titula con el nombre del área. Explica seguido cómo
+funciona esa parte de nubarchiva y qué se puede hacer en ella, sin decir qué es cada cosa ni para qué sirve lo evidente, y
+enlaza cada asunto con su página. Después lista sus tareas. Es el `index.md` de la carpeta del área, y su modelo, `archivist/describe/index.md`. Una portada lista ocho tareas como mucho. Para añadir otra, se funde con una que ya está o se
 explica en el pull request por qué hace falta.
 
 La portada de un lector lista sus áreas, o sus tareas si no tiene áreas, y es el `index.md` de su carpeta. «Novedades»
@@ -381,16 +395,16 @@ lista que ya cumple su tope o que ya no existe: de esa solo avisa, para quitarla
 ## Lista de comprobación
 
 1. La página es de un solo lector y contesta que sí a las tres preguntas de «Qué entra en la guía».
-2. Contesta las preguntas con las que llega su lector, y nada más. Ninguna frase cuenta lo que el lector ya sabe por su oficio, ve en la pantalla o deduce. Lo ha juzgado alguien que no la ha
+2. Se lee seguida, como una explicación, y no como una lista de casos. Ninguna frase cuenta lo que el lector ya sabe por su oficio, ve en la pantalla o deduce. Lo ha juzgado alguien que no la ha
    escrito.
-3. Una tarea, un concepto o una consulta por página. La portada no presenta el área, y lista ocho
-   tareas como mucho.
+3. Una tarea, un concepto o una consulta por página. La portada explica el área seguida y lista
+   ocho tareas como mucho.
 4. 600 palabras o menos, sin la cabecera.
 5. El título de una tarea dice la tarea, en infinitivo y con las palabras del lector.
 6. Empieza por lo que se consigue, sin introducción. Si dice para qué sirve algo, no se adivina y se sabe de dónde sale.
 7. Nada explica cómo se maneja una pantalla: ni el puntero, ni un formulario, ni confirmar una ventana.
-8. Ninguna frase se puede pasar al inglés palabra por palabra. Las frases se enlazan, de tú, sin escenas ni pantallas que
-   hablan.
+8. Ninguna frase se puede pasar al inglés palabra por palabra. Las frases se enlazan, de tú, sin escenas, imágenes ni
+   pantallas que hablan.
 9. Comparada con el texto anterior, no falta ninguna condición, y lo que se ha quitado se ha quitado a propósito.
 10. Cada rótulo coincide letra a letra con la aplicación, y solo se cita el aviso que el lector busca o no entiende.
 11. No nombra clientes, instituciones reales ni el trabajo con varias instituciones; las personalizaciones, como

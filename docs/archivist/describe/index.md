@@ -7,7 +7,28 @@ tags:
 
 # Descripción
 
+Al crear una descripción eliges su nivel superior entre las que ya existen, por lo que una serie tiene que estar dada de alta
+antes que sus expedientes. El nivel superior [se puede cambiar más adelante](move-description.md). Si cambias el de una serie,
+sus expedientes siguen dentro de ella.
+
+También puedes cambiar el formulario, incluso después de guardar la descripción. Los datos que no tienen campo en el nuevo
+formulario se conservan: los que acabas de escribir se muestran al final, y los que ya estaban guardados dejan de verse en
+él.
+
+Para describir varios expedientes parecidos, **Guardar y nuevo** guarda la descripción y abre otra con los mismos datos, salvo los
+ficheros adjuntos. Las casillas que hay a la izquierda de los campos [indican cuáles se copian](create-similar-descriptions.md). Las descripciones que
+ya tengas en una hoja de cálculo [se pueden importar](../../admin/import-export/import-spreadsheet.md).
+
+Las personas, los lugares y las materias se añaden en el apartado **Autoridades**. Si un nombre no coincide exactamente con el
+de una autoridad, incluidas las tildes, al guardar [se crea una autoridad nueva](add-access-points.md).
+
+Las descripciones nuevas son privadas, excepto las que se crean con **Guardar y nuevo**, que tienen la misma visibilidad que la
+original. Para que aparezcan en el catálogo público, su **Visibilidad** tiene que ser
+[**Acceso Libre**](../opac/publish-in-opac.md). El formulario no muestra ese campo hasta que un administrador lo activa.
+
 ## Tareas
+
+Puedes hacerlas con el rol **Archivero** o **Administrador**.
 
 - [Crear una descripción](create-description.md)
 - [Crear varias descripciones parecidas](create-similar-descriptions.md)
@@ -15,11 +36,3 @@ tags:
 - [Mover una descripción a otra serie o fondo](move-description.md)
 - [Añadir personas, lugares y materias](add-access-points.md)
 - [Eliminar descripciones](delete-description.md)
-
-Para describir hace falta el rol **Archivero** o **Administrador**. Si tienes las descripciones hechas en una hoja de cálculo,
-no hay que volver a escribirlas: [las puedes importar](../../admin/import-export/import-spreadsheet.md).
-
-## Quién ve una descripción
-
-Al crearla, solo la ve el personal del archivo. Para que salga en el catálogo público hay que ponerle **Acceso Libre** en
-**Visibilidad** ([Publicar una descripción en el OPAC](../opac/publish-in-opac.md)).
