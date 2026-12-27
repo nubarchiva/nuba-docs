@@ -5,28 +5,35 @@ tags:
   - Trabajar en el archivo
 ---
 
-# Eliminar una descripción
+# Eliminar descripciones
 
-**Eliminar la descripción** la elimina del todo, después de que lo confirmes. No se puede deshacer.
+Puedes eliminar las descripciones de una en una o, si son muchas, marcarlas primero para revisarlas con calma antes de
+borrarlas definitivamente. En los dos casos, los ficheros de **Recursos** no se borran: siguen en el gestor de digitalizaciones.
 
-1. En los resultados, pasa el puntero por la descripción y pulsa **Eliminar la descripción**, el icono de la papelera.
-2. Se abre el formulario con sus datos. Comprueba que es la que quieres y pulsa **Eliminar**.
+## Eliminar una descripción
 
-Una ventana pide que lo confirmes: «Por favor, confirme la eliminación». Al pulsar en ella **Eliminar**, vuelves a
-los resultados, ya sin la descripción. **Cancelar**, en el formulario, sale sin eliminar nada.
+Se hace desde los resultados de búsqueda, con el icono **Eliminar la descripción**. Antes verás sus datos, para que te
+asegures de que es la correcta, porque una vez eliminada no se puede recuperar.
 
-## Lo que impide eliminarla
+## Eliminar muchas descripciones
 
-Si la descripción contiene otras, el formulario lo dice al abrirse y no ofrece **Eliminar**: «No se puede eliminar
-esta descripción (#…). Contiene otras descripciones de nivel inferior.». Elimina antes las que contiene, o muévelas a
-otra serie o fondo ([Mover una descripción a otra serie o fondo](move-description.md)).
+Primero hay que marcarlas, poniéndolas en estado **Eliminada**. Se hace en el formulario de cada una, con el campo **Estado de la
+descripción**, si el formulario lo tiene. También se puede configurar para [marcarlas todas a la vez desde los
+resultados de búsqueda](modify-many-descriptions.md).
 
-Tampoco se puede eliminar una descripción con solicitudes o préstamos: «La descripción no se puede eliminar porque
-tiene asociadas consultas o préstamos.».
+Las descripciones marcadas todavía no se han borrado, aunque dejarás de verlas en tus búsquedas. Las que eran de **Acceso
+Libre** tampoco aparecen ya en el catálogo público. Por defecto, solo las ven los administradores, con la etiqueta «Borrada», y
+pueden revisarlas y cambiar el estado de las que se hayan marcado por error.
 
-## Retirarla sin borrarla
+Una vez revisadas, un administrador hace el borrado definitivo en **Administración**, apartado **Operaciones sobre los
+datos**, con **Eliminación definitiva de descripciones**. Se borran todas las que estén marcadas, también las que haya marcado
+otra persona, y a partir de ese momento ya no se pueden recuperar.
 
-Si tu formulario muestra **Estado de la descripción:**, elegir **Eliminada** y guardar la retira sin borrarla. Deja
-de salir en las búsquedas, también en las tuyas. Quien administra la aplicación sigue viéndola, marcada «Borrada»,
-y puede devolverle otro estado o eliminarla definitivamente desde **Administración**, apartado **Operaciones sobre
-los datos**, **Eliminación definitiva de descripciones**.
+## Descripciones que no se pueden eliminar
+
+Si una descripción tiene otras por debajo, como una serie con sus expedientes, no podrás eliminarla hasta que no quede
+ninguna. Si las marcas todas, la serie y sus expedientes, el borrado definitivo las elimina a la vez. Las que quieras conservar
+hay que [moverlas antes a otra serie o fondo](move-description.md).
+
+Tampoco se pueden eliminar las descripciones que tengan solicitudes o préstamos, aunque la solicitud esté cerrada o el documento
+ya se haya devuelto. Si las marcas, el borrado definitivo las deja como están.

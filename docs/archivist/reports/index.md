@@ -7,19 +7,16 @@ tags:
 
 # Informes
 
-Los informes ponen en un documento lo que tienes en nubarchiva, para imprimirlo o enviarlo: el cuadro de
-clasificación, las solicitudes y los ingresos que ha recibido el archivo en un periodo, por departamento y por estado,
-y los resultados de una búsqueda.
+En **Informes** se sacan en PDF el [cuadro de clasificación](classification-scheme.md) y, si tu archivo atiende las solicitudes en
+nubarchiva, el [informe de actividades](activity-report.md), con las solicitudes y los ingresos de un periodo.
+
+Los índices y listados de un conjunto de descripciones, como el índice de personas o el listado de signaturas, no están en
+**Informes**: se hace una búsqueda y [se exportan sus resultados](export-results.md).
 
 ## Tareas
+
+Puedes hacerlas con el rol **Archivero** o **Administrador**.
 
 - [Sacar el cuadro de clasificación](classification-scheme.md)
 - [Sacar el informe de actividades](activity-report.md)
 - [Exportar los resultados de una búsqueda](export-results.md)
-
-## Antes de empezar
-
-Puedes sacar los informes con el rol **Archivero** o **Administrador**. En el menú, **Informes** abre la lista de
-los informes del archivo, bajo **Elija un listado:**. Los de una búsqueda salen desde sus resultados.
-
-Todos se descargan como un fichero, que se guarda donde tu navegador guarda las descargas.

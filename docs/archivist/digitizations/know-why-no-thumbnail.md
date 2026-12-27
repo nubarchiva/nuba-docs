@@ -7,60 +7,41 @@ tags:
 
 # Saber por qué un fichero no tiene miniatura
 
-Cuando no se ha podido generar la miniatura de un fichero, su previsualización dice el problema y qué puedes hacer. Si el
-fichero puede estar dañado, el gestor lo señala además en la lista.
+Cuando no se ha podido generar la miniatura de un fichero, su [previsualización](preview-file.md) explica el problema y qué
+hacer, debajo de **Descargar** y **Más acciones**. Los ficheros de un tipo que [nunca tiene
+miniatura](regenerate-thumbnails.md), como un documento de texto, no llevan explicación.
 
-Funciona así en el gestor de digitalizaciones, en «Imágenes y vídeos del portal» y en «Imágenes y vídeos de las
-plantillas». Un fichero de un tipo que nunca tiene miniatura, como un documento de texto, no lleva ninguna explicación
-([Qué miniaturas genera la aplicación](regenerate-thumbnails.md)).
+![Los datos de acta-1612.tif en su previsualización. Debajo de los botones, No se ha podido generar la miniatura, el problema, qué hacer y Mensaje del programa.](../../assets/screenshots/es/archivist/digitizations/no-thumbnail-reason.png){ width="304" }
 
-## Encontrar los ficheros que pueden estar dañados
-
-El icono de un fichero que puede estar dañado lleva un aviso, con el texto «Puede estar dañado», en la lista y en la
-vista de mosaico.
+Los que pueden estar dañados se distinguen además en la lista del gestor y en el mosaico, por el aviso «Puede estar dañado».
 
 ![Tres ficheros de la lista. acta-1612.tif lleva un aviso sobre su icono y, debajo del nombre, Puede estar dañado; libro-de-cuentas.png tiene su miniatura y padron-1970.pdf, el icono de su tipo.](../../assets/screenshots/es/archivist/digitizations/damaged-mark.png){ width="384" }
 
-El aviso sale cuando la aplicación no ha podido leer el fichero, cuando no tiene páginas o imágenes, o cuando ha fallado
-con él el programa que genera la miniatura. Los demás problemas, como que el fichero esté cifrado, solo se explican en la
-previsualización.
+Los demás problemas, como que el fichero esté cifrado, solo se ven en la previsualización. Además, hay ficheros dañados que
+no llevan el aviso, como un JPEG al que le falta el final, que tiene miniatura, con la parte que falta en gris.
 
-Un fichero sin el aviso puede estar dañado. Por ejemplo, un JPEG al que le falta el final recibe su
-miniatura, con la parte que falta en gris.
+## Resolver el problema
 
-## Ver el problema y qué hacer
+Un fichero dañado o cifrado se sustituye subiendo a la misma carpeta una copia correcta, o sin protección, con el mismo
+nombre, y eligiendo **Sobrescribir**. En **Imágenes y vídeos del portal** no se puede sobrescribir, por lo que hay que
+eliminar el fichero antes de subir la copia.
 
-1. Abre el gestor del fichero ([Antes de empezar](index.md#antes-de-empezar)) y ve a su carpeta.
-2. Pulsa el nombre del fichero o, en la vista de mosaico, su icono. Debajo de **Descargar** y **Más acciones** se lee «No
-   se ha podido generar la miniatura», con el problema y qué hacer.
+Si lo descargas y se abre bien, consulta a quien administra el servidor y envíale el **Mensaje del programa**, que aparece
+debajo de la explicación cuando el programa que ha fallado ha dado alguno.
 
-    ![Los datos de acta-1612.tif en su previsualización. Debajo de los botones, No se ha podido generar la miniatura, el problema, qué hacer y Mensaje del programa.](../../assets/screenshots/es/archivist/digitizations/no-thumbnail-reason.png){ width="304" }
+«El problema no está en el fichero.» indica que en el servidor falta un programa. Cuando esté instalado, hay que [regenerar
+la miniatura](regenerate-file-thumbnail.md).
 
-3. Haz lo que indica:
+Si generar la miniatura necesita más memoria o más tiempo del permitido, puedes [poner tú una
+imagen](change-file-thumbnail.md). Cuando la explicación lo indique, también se puede pedir a quien administra el servidor
+que dé más memoria a la aplicación.
 
-    - Si el fichero puede estar dañado, descárgalo y ábrelo para comprobarlo. Si lo está, sube una copia correcta con el
-      mismo nombre y elige **Sobrescribir**. En los gestores del portal un fichero no se sustituye al subir otro: elimina
-      el dañado y sube la copia con el mismo nombre. Si no lo está, avisa a quien administra el servidor.
-    - Si está cifrado, sustitúyelo del mismo modo por una copia sin protección.
-    - Si es el índice de un DjVu, sube su primera página a la misma carpeta.
-    - Si generar la miniatura necesita más memoria o más tiempo, puedes [asignarla a mano](change-file-thumbnail.md). Si la
-      explicación lo indica, pide a quien administra el servidor que dé más memoria a la aplicación.
-    - Si se lee «El problema no está en el fichero.», falta un programa en el servidor. Pide a quien lo administra que lo
-      instale y después [regenera la miniatura](regenerate-file-thumbnail.md).
-
-En cuanto el fichero tiene miniatura, el aviso y la explicación desaparecen sin recargar la página.
-
-## Dar los detalles a quien administra el servidor
-
-Si el programa que ha fallado ha dado algún mensaje, debajo de la explicación está **Mensaje del programa**. Púlsalo para
-verlo y cópialo cuando pidas ayuda a quien administra el servidor.
+El fichero índice de un DjVu usa la miniatura de su primera página, que tiene que estar en la misma carpeta. Si falta,
+súbela.
 
 ## Si no consta el motivo
 
-Los ficheros que fallaron con una versión anterior de nubarchiva pueden no tener guardado el motivo. Su previsualización
-dice «No consta el motivo.». Para saberlo, [regenera la miniatura](regenerate-file-thumbnail.md): si vuelve a fallar, la
-previsualización indica el problema.
-
-Para ver a la vez los de una carpeta o los de todo el almacén, [regenera sus
-miniaturas](regenerate-thumbnails-from-manager.md) y abre la lista de los que han fallado ([Ver los ficheros sin miniatura
-nueva](thumbnail-regeneration-report.md)).
+«No consta el motivo.» aparece en ficheros que fallaron con una versión anterior de nubarchiva. Al [regenerar la
+miniatura](regenerate-file-thumbnail.md), si vuelve a fallar, la previsualización ya indica el problema. Si son muchos,
+puedes [regenerar las de toda la carpeta](regenerate-thumbnails-from-manager.md) y ver los motivos juntos en [la lista de los
+que han fallado](thumbnail-regeneration-report.md).

@@ -7,21 +7,15 @@ tags:
 
 # Valoraciones
 
-En **Valoraciones** se guardan los estudios de tipo de las series documentales de tu archivo. Cada estudio es una
-ficha que reúne qué es la serie, quién la produce, qué valor tiene y qué se ha acordado sobre su transferencia, su
-selección y su acceso.
+En **Valoraciones** están los estudios de tipo de las series. Para [crear uno](create-study.md) solo es obligatoria la
+**1.1. Denominación**, así que puedes guardarlo con los datos que tengas y completarlo más adelante.
+
+Al guardarlo, nubarchiva le da un número, que aparece en la lista como **Identificador**. Los estudios [se
+buscan](find-study.md) por ese número o por su denominación, pero no por el **1.2. Código** que lleven en la ficha.
 
 ## Tareas
 
+Puedes hacerlas con el rol **Archivero** o **Administrador**.
+
 - [Crear un estudio de tipo](create-study.md)
 - [Buscar un estudio de tipo](find-study.md)
-
-## Antes de empezar
-
-Puedes ver y mantener los estudios de tipo con el rol **Archivero** o **Administrador**. En el menú, pulsa
-**Valoraciones**: se abre la lista de estudios, con su **Identificador** y su **Denominación**. El identificador es
-el número que la aplicación da a cada estudio al guardarlo.
-
-La ficha de un estudio tiene siete apartados numerados, de **1. Identificación** a **7. Documentación en el Archivo
-Municipal**. Solo la **1.1. Denominación** es obligatoria, así que puedes guardar el estudio con lo que tengas y
-completarlo después.

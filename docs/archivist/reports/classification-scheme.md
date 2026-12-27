@@ -7,23 +7,12 @@ tags:
 
 # Sacar el cuadro de clasificación
 
-El cuadro de clasificación es un PDF con los fondos que hay en nubarchiva y, debajo de cada uno, sus secciones y sus
-series.
-Sirve para tenerlo impreso o enviarlo a quien necesita saber cómo está organizado el archivo.
+El cuadro de clasificación de **Informes** es un PDF con los fondos que hay en nubarchiva y, debajo de cada uno, sus secciones y
+sus series, sin las cajas, los expedientes ni los documentos. Va siempre por orden alfabético de título, no por código, y no se
+puede sacar el de un solo fondo.
 
-1. En el menú, pulsa **Informes**.
-2. Junto a **Cuadro clasificación**, pulsa **(versión PDF)**.
+El PDF no tiene en cuenta la visibilidad ni el estado. Por eso incluye también los fondos, las secciones y las series que no son
+de **Acceso Libre**, que el público no ve en el catálogo, y los que están marcados como **Eliminada** y todavía no se han
+borrado definitivamente.
 
-Se descarga el fichero «Cuadro clasificación.pdf».
-
-## Qué lleva el cuadro
-
-Cada fondo sale con su título y, debajo y con sangría, sus secciones y sus series, cada nivel más adentro que el
-anterior. Delante de cada título va la abreviatura de su nivel de descripción, como **FO** para un fondo o **SR**
-para una serie. Al final, la **Leyenda** dice qué significa cada abreviatura.
-
-Los fondos y, dentro de cada uno, sus secciones y series salen por orden alfabético de título. Si tienes varios
-archivos, salen juntos los fondos de todos, sin decir de qué archivo es cada uno. Las cajas, los expedientes y los
-documentos no salen.
-
-El cuadro lleva todas las series, también las que no son de **Acceso Libre** y no salen en el catálogo público. Antes de enviarlo fuera del archivo, mira si lleva alguna que no quieres dar a conocer.
+Si en nubarchiva hay varios archivos, los fondos de todos aparecen juntos, sin indicar de qué archivo es cada uno.
