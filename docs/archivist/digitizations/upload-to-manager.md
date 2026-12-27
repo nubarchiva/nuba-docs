@@ -35,3 +35,6 @@ Un fichero se puede renombrar o mover a otra carpeta sin que deje de estar en su
 Si eliminas uno que está en alguna descripción, aparece el aviso **Recurso vinculado**. Con **Continuar** se elimina y la
 descripción sigue apuntando a un fichero que ya no existe. **Omitir** lo conserva y sigue con el siguiente, y **Cancelar**
 detiene la eliminación.
+
+Al eliminar, el aviso **Fichero sin descripción** sale solo con los que se subieron desde un formulario que no se guardó, en
+una versión anterior de nubarchiva. Se pueden eliminar.

@@ -7,8 +7,8 @@ tags:
 
 # Añadir digitalizaciones a una descripción
 
-Se añaden en el campo **Recursos:** del formulario de la descripción, que en tu instalación puede tener otro nombre o no estar
-en todos los formularios.
+Las digitalizaciones de una descripción se añaden en el campo **Recursos:** de su formulario, que en tu instalación puede
+tener otro nombre o no estar en todos los formularios. Con **Añadir enlace** se añade un fichero que está en otra web.
 
 ![El campo «Recursos:» con los botones «Subir ficheros», «Elegir ficheros ya subidos» y «Añadir enlace», y tres digitalizaciones en mosaico, la primera con la marca «Portada».](../../assets/screenshots/es/archivist/digitizations/resources-field.png){ width="675.5" }
 
