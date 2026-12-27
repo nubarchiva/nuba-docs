@@ -34,7 +34,7 @@ sabe, el texto cuenta lo que pasa y no dice «si quieres…» ni «para…».
 
 Para corregir un texto se saca la lista de lo que dice, se cierra y se escribe de nuevo. Retocar la frase conserva su
 construcción, que suele ser el problema. Al acabar se compara con la lista: las condiciones no se pierden, y lo que se
-quita se quita a propósito. Lo que no viene activado de serie, o solo tiene un rol, se dice.
+quita se quita a propósito. Lo que se activa por configuración, o solo tiene un rol, se dice.
 
 - Correcto: «Se quedaba bloqueada, sin llegar a terminar, si en el índice de búsqueda seguía habiendo descripciones que
   ya no existían.».
@@ -92,8 +92,9 @@ una consulta llega con su caso.
 Al escribir una página puede aparecer algo que la aplicación no hace como debe. La página nunca enseña un rodeo:
 
 - Si falla y está claro cómo debe ir, la página cuenta cómo debe ir, y se pide el arreglo en una incidencia.
-- Si falta una configuración de serie, la página da por hecha la más razonable para su lector, y se pide en una
-  incidencia que venga así de serie.
+- Si falta una configuración que debería venir de serie, la página da por hecha la más razonable para su lector, y se pide
+  en una incidencia que venga así. Lo que viene apagado a propósito, porque cada instalación lo elige, se cuenta con esa
+  condición.
 - Si no está claro cómo debe ir, la página dice solo lo que se ha visto funcionar sin rodeos, aunque la tarea se quede
   sin página.
 
@@ -368,6 +369,6 @@ lista que ya cumple su tope o que ya no existe: de esa solo avisa, para quitarla
     está en la carpeta de su área y en `nav` de `mkdocs.yml`.
 15. Si la página se mueve, se funde o se retira, deja su línea en `redirects.yml` y pone al día las suyas de
     `help.yml`.
-16. Lo que dice se ha visto funcionar o, si falla o falta configuración y está claro cómo debe ir, lo cuenta así, con
-    su incidencia y su caso `known-bug`. Es la forma recomendada y, si dice cómo se comporta la aplicación, un caso de
+16. Lo que dice se ha visto funcionar o, si falla o le falta la configuración que debería venir de serie y está claro cómo
+    debe ir, lo cuenta así, con su incidencia y su caso `known-bug`. Lo que viene apagado a propósito lleva su condición. Es la forma recomendada y, si dice cómo se comporta la aplicación, un caso de
     `nuba-qa` lo comprueba y nombra la página.
