@@ -14,9 +14,8 @@ El archivo decide si su catálogo usa este visor. Si no lo usa, los PDF se abren
 
 ## Leer el documento
 
-El visor se abre al pulsar la miniatura del documento, en la ficha o en los resultados. El archivo decide si aparece sobre la
-ficha o en otra ventana. Si está sobre la ficha, el botón Atrás del navegador te devuelve a donde estabas, y **Abrir en otra
-pestaña**, en **Más**, conserva la ficha abierta.
+El visor se abre al pulsar la miniatura del documento, en la ficha o en los resultados. Según el archivo, aparece encima o en
+otra ventana. Si está encima, para seguir viendo la ficha pulsa **Más** y **Abrir en otra pestaña**.
 
 ![La parte derecha del visor, con un documento abierto por la página 3 de 48: arriba, los botones de «Índice» a «Cerrar»; abajo, el número de página entre «Anterior» y «Siguiente».](../assets/screenshots/es/visitor/document/reader.png){ width="688" }
 
@@ -24,8 +23,8 @@ pestaña**, en **Más**, conserva la ficha abierta.
 **Ficha** muestra los datos de la descripción a la que pertenece el documento, y desde ellos se abre con **Ver la ficha
 completa**. En el móvil, los botones que no caben, como **Girar** o **Citar y enlazar**, están en **Más**.
 
-En una pantalla ancha, **Vista** permite leer con **Dos páginas**. Si las parejas no son las del original, quita ahí mismo la
-marca de **Primera página sola**.
+En una pantalla ancha, **Vista** ofrece **Dos páginas**, que las muestra por parejas, como un libro abierto. Si las parejas no
+son las del original, quita ahí mismo la marca de **Primera página sola**.
 
 Para pasar a otro documento de la descripción, pulsa el número de abajo a la derecha, como **1 de 5**.
 
@@ -46,8 +45,8 @@ la otra, púlsala. **Copiar la cita** copia los datos de la descripción, el nú
 El número es el de la página del fichero, que puede no coincidir con el que lleva escrito el original.
 
 **Copiar el enlace** copia una dirección que abre el documento por esa página, también en otro equipo. Si has ampliado la
-página, **Enlazar a la zona ampliada** hace que se abra esa misma zona. En un vídeo o un audio, lleva al minuto en que lo has
-parado. El enlace funciona mientras el archivo conserve la descripción y el documento. Si quita el documento, lleva a la ficha,
+página, **Enlazar a la zona ampliada** hace que se abra esa misma zona. En un vídeo o un audio, el enlace lleva al minuto en que
+lo has parado. Funciona mientras el archivo conserve la descripción y el documento. Si quita el documento, lleva a la ficha,
 con el aviso «Este documento no está disponible en esta ficha.».
 
 ## Descargar o imprimir
