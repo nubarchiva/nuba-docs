@@ -28,6 +28,7 @@ materia o un lugar se puede buscar por sus otros nombres: «Censos de vecinos» 
 
 En esos catálogos, mientras escribes se proponen materias y lugares debajo de la caja, aunque la palabra esté a medias. Si pulsas
 una propuesta, verás solo las descripciones de esa materia o ese lugar, con las de los que tiene dentro. Con **Buscar**, en cambio,
-se busca en todos los datos lo que has escrito, y las palabras tienen que estar enteras.
+se busca en todos los datos lo que has escrito, y las palabras tienen que estar enteras, salvo que [pongas
+`%`](search-syntax.md#palabras-a-medias).
 
 ![La caja de búsqueda con «agri» escrito y, debajo, dos materias: «Agricultura» y «Préstamos de grano», que se usa en lugar de «Préstamos agrícolas». Cada una lleva su número de descripciones y las materias dentro de las que está.](../assets/screenshots/es/visitor/suggestions.png){ width="290" }

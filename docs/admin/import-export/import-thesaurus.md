@@ -45,8 +45,8 @@ cambias en la autoridad o solo en la hoja, la importación crea otro término.
 
 ## Lo que no se puede deshacer
 
-Ninguna importación se puede deshacer. Antes de importar, mira los avisos de **Qué conviene revisar**, porque la columna **Formas no preferentes** puede cambiar de dos maneras
-los términos que ya tenías:
+Ninguna importación se puede deshacer. Antes de importar, mira los avisos de **Qué conviene revisar**, porque la columna **Formas no
+preferentes** puede cambiar de dos maneras los términos que ya tenías:
 
 - Si una de las formas que escribes es una materia o un lugar que ya existe y está sin situar en el tesauro, se une al término de
   esa fila, que recibe sus descripciones.
