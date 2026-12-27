@@ -25,8 +25,8 @@ los datos de antes del último cambio. **Ver cuáles** abre la lista, que se pue
 cálculo.
 
 La misma pantalla muestra, aunque no se haga una comprobación, los cambios sin confirmar. Son los de las descripciones que se
-han guardado sin que el índice haya respondido, por ejemplo porque el motor de búsqueda ha fallado. Hasta que se reparen, la
-búsqueda puede encontrar los datos anteriores.
+han guardado sin que el índice haya confirmado el cambio, por ejemplo porque el motor de búsqueda ha fallado. Hasta que se
+reparen, la búsqueda puede encontrar los datos anteriores.
 
 ## Reparar
 

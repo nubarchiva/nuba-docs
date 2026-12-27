@@ -7,9 +7,11 @@ tags:
 
 # Métricas
 
-Las métricas están en **Administración**, apartado **Sistema**, **Métricas**. La medición viene desactivada. Se activa con
-`nuba.metrics.enabled`, en **Variables de configuración**, o con el botón **Volver a activar la medición** si [se había
-detenido](stop-measurement.md) desde estas páginas.
+Las métricas están en **Administración**, apartado **Sistema**, **Métricas**. La medición viene desactivada. Para activarla,
+pulsa **Volver a activar la medición** en el aviso que muestran todas las páginas de métricas, si tienes [permiso para
+cambiar la política](#tareas), o cambia `nuba.metrics.enabled` a `true` en **Variables de configuración**. Cada nodo empieza
+a medir en menos de un minuto, sin reiniciar. Si la configuración de arranque de la instalación ya establece si se mide o no,
+hay que cambiarla ahí y reiniciar la aplicación.
 
 Cada nodo guarda sus datos en la base de datos, y la historia de una medida reúne los de todos. En cambio, el valor actual es
 solo el del nodo que te ha servido la página, que aparece como **Este nodo** en el [**Estado**](node-status.md). De los demás

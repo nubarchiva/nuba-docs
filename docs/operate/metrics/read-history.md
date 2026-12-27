@@ -32,7 +32,7 @@ Cuando hay una sola línea, la gráfica depende del tipo de la medida, que está
 
 Cuando hay varias, la gráfica y la tabla muestran solo el valor elegido en **Estadístico**.
 
-Para ampliar un tramo, arrastra sobre la gráfica de un extremo a otro. Con un doble clic se vuelve a ver el intervalo entero.
-La ampliación no cambia la tabla ni [lo que se descarga](download-csv.md).
+Para ampliar un tramo, arrastra sobre la gráfica de un extremo a otro. Con **Ver todo el intervalo**, o con un doble clic, se
+vuelve a ver entero. La ampliación no cambia la tabla ni [lo que se descarga](download-csv.md).
 
 Un hueco en la línea es un periodo sin datos, y [su motivo está en la tabla](read-gap.md).

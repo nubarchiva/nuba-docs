@@ -15,13 +15,13 @@ horas. Un nodo que empieza a medir aparece al minuto siguiente. La página no se
 
 ## Si el nodo mide
 
-Cuando **Este nodo** no mide, el motivo está en la columna **Medición**:
+Si **Este nodo** ha dejado de medir en las últimas 24 horas, el motivo está en la columna **Medición**:
 
 | Medición | Por qué no mide |
 |---|---|
 | «En pausa» | Se ha detenido solo en este nodo, hasta el próximo reinicio |
 | «Desactivada» | Se ha detenido en toda la instalación |
-| «Apagada» | La medición no está activa en la configuración, o se acaba de [volver a activar](stop-measurement.md#reanudar-la-medicion) y el nodo todavía no ha empezado |
+| «Apagada» | La configuración de arranque desactiva la medición, o se acaba de [volver a activar](stop-measurement.md#reanudar-la-medicion) y el nodo todavía no ha empezado |
 
 Los demás nodos aparecen con «Mide» si en los últimos cinco minutos han dejado constancia en la base de datos de que miden,
 aunque no guarden lo medido. Por eso, cuando uno deja de medir, sigue con «Mide» entre cinco y seis minutos más. Después pasa
