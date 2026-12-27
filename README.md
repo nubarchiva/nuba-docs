@@ -35,14 +35,17 @@ Toda página nueva o modificada sigue la [guía de estilo](GUIA-DE-ESTILO.md) y 
 
 ## Previsualizar
 
-Requiere Python 3.11 o posterior.
+Requiere Python 3.11.5 o posterior.
 
 ```bash
 ./serve.sh
 ```
 
-Crea un entorno virtual en `venv/`, instala `requirements.txt`, comprueba las cabeceras de las páginas y sirve el
-sitio en <http://127.0.0.1:8000>, en modo estricto. Para comprobar la construcción completa, como en GitHub Actions:
+Crea un entorno virtual en `venv/`, instala `requirements.txt`, construye el sitio en `site/` con todas sus
+comprobaciones, como GitHub Actions, y lo sirve en <http://127.0.0.1:8000>. Si algo falla, lo dice y no lo sirve. Mientras
+lo sirve, cada página que se guarda se ve al momento, pero un enlace roto es solo un aviso en la terminal, y una página
+que falta en el menú no avisa. Tampoco responden ahí las direcciones antiguas de `redirects.yml` ni las de `help.yml`, que
+escribe `tools/build_site.sh`: para probarlas, sirve la carpeta que construye. Para repetir las comprobaciones, con las pruebas de las herramientas:
 
 ```bash
 source venv/bin/activate
@@ -50,6 +53,8 @@ python -m unittest discover -s tools
 tools/build_site.sh site                # el sitio, con sus saltos de redirección y de ayuda
 tools/build_site.sh --preview site/preview   # la vista previa
 ```
+
+`tools/build_site.sh` vacía la carpeta de salida antes de escribir en ella. Dentro del repositorio solo admite `site/`.
 
 ## Estructura
 
@@ -61,9 +66,10 @@ nuba-docs/
 │   ├── admin/                 Administrar
 │   ├── operate/               Mantener la instalación
 │   ├── news/                  Novedades: lo que cambia en cada versión del producto y del portal de difusión
-│   ├── assets/                Logos y hoja de estilos
+│   ├── assets/                Logos, hojas de estilos y scripts, como el que traduce el buscador
 │   └── CNAME                  Dominio del sitio
 ├── GUIA-DE-ESTILO.md          Cómo se escribe una página
+├── theme/                     Las dos plantillas del tema que la guía cambia
 ├── mkdocs.yml                 Configuración del sitio y navegación
 ├── mkdocs-preview.yml         Lo que cambia en la vista previa de develop
 ├── redirects.yml              Adónde lleva cada dirección que ya no tiene página
@@ -79,14 +85,18 @@ Una página nueva va en la carpeta de su lector y su área, y se añade también
 
 ## Dependencias
 
-El sitio se construye con MkDocs y el tema Material, con los complementos `search`, `tags` y `minify`. La comprobación de
-las cabeceras usa PyYAML. `requirements.txt`
-fija la versión exacta de cada paquete. Para actualizarlas:
+El sitio se construye con [Zensical](https://zensical.org), que lee su configuración de `mkdocs.yml`, con los
+complementos `search`, `tags` y `minify`. Las comprobaciones usan PyYAML. `requirements.txt` fija la versión exacta de
+cada paquete. Para actualizarlas:
 
 ```bash
-printf 'mkdocs\nmkdocs-material\nmkdocs-minify-plugin\npymdown-extensions\npyyaml\n' \
-  | uv pip compile - --python-version 3.11 --no-header --no-annotate -o requirements.txt
+printf 'zensical\npyyaml\n' \
+  | uv pip compile - --upgrade --python-version 3.11.5 --no-header --no-annotate -o requirements.txt
 ```
+
+Si cambia la versión de `zensical-ui`, que es el tema, la construcción falla hasta que se revisan las piezas propias que
+dependen de ella: la traducción del buscador (`docs/assets/javascripts/search-es.js`) y las plantillas de `theme/`. Los
+pasos están al principio de `tools/check_theme.py`.
 
 ## Licencia
 
