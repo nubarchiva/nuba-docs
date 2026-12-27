@@ -8,10 +8,10 @@ tags:
 # Usuarios y auditoría
 
 En **Administración**, apartado **Usuarios y auditoría**, está la lista de **Usuarios**. Al pulsar un nombre se abre su
-ficha, desde la que se cambian sus roles, su contraseña y si puede entrar.
+ficha, donde se cambian sus roles y su contraseña, y se puede desactivar.
 
-Los roles se dan [archivo por archivo](give-user-access.md), pero lo que permite un rol no se limita al archivo en el que se
-ha dado: quien es **Archivero** en uno puede trabajar con las descripciones de todos.
+Aunque los roles se dan [archivo por archivo](give-user-access.md), cada rol vale para todos: quien es **Archivero** en un
+archivo puede trabajar también con las descripciones de los demás.
 
 Al [crear un usuario](create-user.md) no eliges su contraseña. La genera nubarchiva, se muestra una sola vez para que se la
 comuniques, y él la sustituye por una suya al entrar. A quien la olvida [se le asigna otra](assign-temporary-password.md) del

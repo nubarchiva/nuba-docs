@@ -21,7 +21,7 @@ volver a seleccionarla con **Elegir fichero…**.
   ninguno, en la raíz. También son avisos una signatura repetida y una columna con la definición mal escrita, que no se
   importa.
 - **Información**: la fila se importa como indica la hoja. Aquí aparecen las autoridades nuevas, que se crean porque el
-  nombre no coincide con ninguna. Si esa autoridad ya existía, escribe el nombre en la hoja igual que está en ella.
+  nombre no coincide con ninguna. Si esa autoridad ya existía, escribe su nombre exactamente igual en la hoja.
 
 ## Signaturas repetidas
 
@@ -31,7 +31,7 @@ hoja](update-descriptions.md#como-reconoce-una-descripcion-que-ya-existe).
 
 ## Si la importación se detiene
 
-Si la hoja no pasa de 2000 filas, no se guarda ninguna. Corrige el error y vuelve a importarla entera.
+Cuando la hoja tiene 2000 filas o menos, no se guarda ninguna. Corrige el error y vuelve a importarla entera.
 
 ![«Resultado de la importación» con «La importación se detuvo en la fila 5.» y «No se guardó ninguna fila.».](../../assets/screenshots/es/admin/import-export/import-problems/stopped.png){ width="652" }
 
@@ -41,7 +41,7 @@ origen](update-descriptions.md#como-reconoce-una-descripcion-que-ya-existe). Si 
 vez la hoja entera, con **Aplicar cambios**. Si no los llevan, quita antes de la hoja las filas guardadas, porque se crearían
 otra vez.
 
-No quites filas si vas a importar con **Marcar como eliminadas descripciones no importadas**, porque [quedarían
+Si quitas filas, desmarca **Marcar como eliminadas descripciones no importadas** antes de importar. Si no, [quedarían
 marcadas](update-descriptions.md#marcar-como-eliminadas-las-que-faltan) las descripciones que ya se habían guardado.
 
 ## Deshacer una importación

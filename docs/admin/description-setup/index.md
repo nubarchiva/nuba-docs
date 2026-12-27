@@ -10,13 +10,13 @@ tags:
 Los cambios que se hacen en **Administración**, apartado **Configuración de la descripción**, valen al momento para todos los
 usuarios.
 
-Al [añadir un archivo](add-archive.md) en **Archivos**, ya se puede elegir al describir y al buscar. [Su imagen, su web y sus
-notas](change-archive.md) aparecen en la ficha de cada una de sus descripciones. Un archivo que tiene descripciones [no se
-puede eliminar](delete-archive.md).
+Los archivos que [se añaden](add-archive.md) en **Archivos** se pueden elegir desde ese momento al describir y al buscar. [La
+imagen, la web y las notas](change-archive.md) de un archivo aparecen en la ficha de cada descripción que le pertenece, y
+mientras tenga alguna [no se puede eliminar](delete-archive.md).
 
 Los [campos de cada formulario](change-form-field.md) se cambian en **Formularios de descripción**, y el cambio afecta
-también a las descripciones que ya existen. Ocultar un campo no borra lo que tienen escrito en él. Al crear una descripción
-se abre el formulario que tiene [el **Orden** más bajo](default-form.md).
+también a las descripciones que ya existen. Ocultar un campo no borra lo que ya se había escrito en él. Al crear una
+descripción se abre el formulario que tiene [el **Orden** más bajo](default-form.md).
 
 Algunos campos se rellenan eligiendo un valor de una lista, como la prioridad de una solicitud. [Esos valores se
 añaden](add-list-value.md) en **Listas de valores**.

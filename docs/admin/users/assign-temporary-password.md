@@ -13,13 +13,14 @@ puede exigir que la cambie, y mientras tanto conserva la que tiene. Las dos cosa
 ## Asignar una contraseña temporal
 
 **Asignar contraseña temporal** genera una contraseña y la muestra una sola vez, para que la copies y se la comuniques. No
-caduca. Si generas otra, la anterior deja de valer.
+caduca, pero deja de valer si generas otra.
 
 Si la cuenta estaba [bloqueada](unlock-account.md), al asignarle la contraseña temporal también se desbloquea.
 
 ## Exigir un cambio de contraseña
 
-**Exigir cambio de contraseña** no le sirve a quien la ha olvidado, porque para entrar y cambiarla necesita la actual.
+Con **Exigir cambio de contraseña**, el usuario entra con la que tiene y la cambia en ese momento. Por eso no le sirve a
+quien la ha olvidado.
 
 ## Cuándo la cambia el usuario
 

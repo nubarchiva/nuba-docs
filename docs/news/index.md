@@ -113,7 +113,7 @@ Ir a una versión:
 - Contraseña temporal: quien administra la genera en la ficha del usuario con «Asignar contraseña temporal» y la ve
   una sola vez, con un botón para copiarla, para comunicársela. Quien entra con ella tiene que sustituirla por una suya
   en «Cambia tu contraseña» antes de ir a ninguna otra página. La ficha dice si la contraseña es temporal.
-  En la guía: [Pedir a un usuario una contraseña nueva: asignar una contraseña temporal](../admin/users/assign-temporary-password.md#asignar-una-contrasena-temporal).
+  En la guía: [Cambiar la contraseña de un usuario: asignar una contraseña temporal](../admin/users/assign-temporary-password.md#asignar-una-contrasena-temporal).
 - Bloqueo de la cuenta, encendido de serie: 5 fallos de contraseña en una hora la bloquean una hora. Sigue entrando
   desde un navegador donde ya entró. Quien administra la ve con el filtro «Bloqueados» y la desbloquea en su ficha.
   Cada instalación puede cambiar el tope y el tiempo, o apagarlo.
@@ -122,7 +122,7 @@ Ir a una versión:
 - «Exigir cambio de contraseña», en la ficha del usuario, junto a «Asignar contraseña temporal»: la próxima vez que
   entre, el usuario tendrá que sustituir su contraseña en «Cambia tu contraseña», que le dice que se lo pide quien
   administra los usuarios. Hasta entonces conserva la actual.
-  En la guía: [Pedir a un usuario una contraseña nueva: exigir un cambio de contraseña](../admin/users/assign-temporary-password.md#exigir-un-cambio-de-contrasena).
+  En la guía: [Cambiar la contraseña de un usuario: exigir un cambio de contraseña](../admin/users/assign-temporary-password.md#exigir-un-cambio-de-contrasena).
 - Quien entra con su cuenta bloqueada desde un navegador donde ya entró ve un aviso que se queda hasta cerrarlo: le
   dice hasta cuándo no podrá entrar desde otros navegadores y que, si lo necesita antes, lo pida a quien administra
   los usuarios. Si puede desbloquear cuentas en la ficha de usuario, el aviso lleva «Desbloquear mi cuenta».

@@ -12,9 +12,9 @@ series. Cada nodo lo aplica en menos de 30 segundos, sin reiniciar.
 
 ## Añadir un cambio
 
-Se hace en **Política**, con **Añadir un cambio**, o en la [ficha de una medida](find-measure.md), con **Cambiar qué se hace
-con ella**, que abre el mismo formulario con la medida ya elegida. En las listas solo están los grupos, las medidas y las
-series que está midiendo **Este nodo**.
+Hace falta el [permiso para cambiar la política](index.md#tareas). Se hace en **Política**, con **Añadir un cambio**, o en la
+[ficha de una medida](find-measure.md), con **Cambiar qué se hace con ella**, que abre el mismo formulario con la medida ya
+elegida. En las listas solo están los grupos, las medidas y las series que está midiendo **Este nodo**.
 
 Lo que dejes en «sin cambio», o vacío en los días que se conservan, sigue dependiendo de las reglas que ya había. **Medir** y
 **Volcar al log** no se pueden cambiar para toda la instalación a la vez, porque eso lo decide la configuración general.
@@ -25,8 +25,8 @@ Antes de guardar, **3. Resultado** calcula a cuántas series de este nodo se apl
 y después. También puedes escribir tú la regla, como `nuba.process. period=5`, en **Escribir la regla**, y entonces se guarda
 esa en lugar de lo que hayas elegido arriba.
 
-Cada grupo, medida o serie solo puede tener un cambio, y toda la instalación, otro. Si ya lo tiene, **Guardar el cambio**
-sigue desactivado hasta que lo quites.
+No puede haber dos cambios para el mismo grupo, medida o serie, ni dos para toda la instalación. Si ya hay uno, **Guardar el
+cambio** sigue desactivado hasta que lo quites.
 
 ## Quitar un cambio
 

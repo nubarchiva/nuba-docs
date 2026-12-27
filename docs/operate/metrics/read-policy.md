@@ -16,8 +16,8 @@ se aplica la más concreta. El origen solo cuenta entre dos reglas igual de conc
 sobre un ajuste del cliente, y un ajuste del cliente, sobre un valor del producto. Esto se decide valor a valor, así que una
 medida puede tomar de una regla el detalle con que se guarda y de otra los días que se conserva.
 
-El resultado para una medida concreta está [en **Medidas**](find-measure.md): al pulsar la frase de **Qué se hace** aparece
-cada valor con la regla de la que sale.
+Para saber qué regla se aplica a una medida concreta, búscala [en **Medidas**](find-measure.md) y pulsa el texto de **Qué se
+hace**.
 
 El filtro **Capa** sirve para ver solo las reglas de uno de los orígenes. La regla general está en el grupo **Toda la
 instalación** de los valores del producto.

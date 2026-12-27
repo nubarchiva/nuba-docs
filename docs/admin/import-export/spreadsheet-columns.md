@@ -55,9 +55,11 @@ descripciones por `idOriginal`.
 - `#` separa los valores de un campo que se repite: `Nota A#Nota B` crea dos notas.
 - `|` separa los valores de un subcampo que se repite.
 - `\` se escribe delante de uno de esos signos cuando forma parte del valor.
-- Las rutas de `attachment` se separan con punto y coma. Si la pestaña «Configuración» tiene las filas
-  `repeatedValueSeparator`, con `#`, y `repeatedSubfieldSeparator`, con `|`, se separan con `#`. Las hojas generadas desde un
-  formulario ya las tienen.
+- Las rutas de `attachment` se separan con punto y coma.
+
+La pestaña «Configuración» puede cambiar los dos primeros signos con las filas `repeatedValueSeparator` y
+`repeatedSubfieldSeparator`. Si tiene alguna de las dos, como las hojas generadas desde un formulario, las rutas también se
+separan con el primero.
 
 ## Fichero CSV
 

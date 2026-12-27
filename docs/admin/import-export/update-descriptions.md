@@ -53,10 +53,10 @@ identificador en el origen es un número y está libre en nubarchiva, la descrip
 ## Marcar como eliminadas las que faltan
 
 Con **Marcar como eliminadas descripciones no importadas**, todas las descripciones del mismo origen que no estén en la hoja
-quedan marcadas como eliminadas. Úsala solo si la hoja tiene la lista completa de ese origen, y con **Aplicar cambios**: con
-**No importar** pueden quedar marcadas también descripciones que sí están en la hoja. No se borran: quedan igual que [las que
-se marcan a mano](../../archivist/describe/delete-description.md#eliminar-muchas-descripciones), a la espera del borrado
-definitivo.
+quedan marcadas como eliminadas. Úsala solo si la hoja tiene la lista completa de ese origen. Elige además **Aplicar
+cambios**, porque con **No importar** pueden quedar marcadas también descripciones que sí están en la hoja. No se borran:
+quedan igual que [las que se marcan a mano](../../archivist/describe/delete-description.md#eliminar-muchas-descripciones), a
+la espera del borrado definitivo.
 
 El origen tiene que estar en la pestaña «Configuración». Si solo está en una columna, no se marca ninguna.
 

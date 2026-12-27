@@ -21,5 +21,5 @@ Las pantallas de esta guía están en **Administración**, donde cada usuario ve
 Si la búsqueda no encuentra una descripción recién guardada, o sigue encontrando una que ya se ha eliminado, puedes comprobar
 y reparar [el índice de búsqueda](check-search-index.md).
 
-El trabajo diario con las digitalizaciones y el OPAC está en [Trabajar en el archivo](../archivist/index.md), y la medición
-de la actividad del servidor, en [Mantener la instalación](../operate/index.md).
+Las digitalizaciones y la publicación en el OPAC están en [Trabajar en el archivo](../archivist/index.md), y la medición de
+la actividad del servidor, en [Mantener la instalación](../operate/index.md).

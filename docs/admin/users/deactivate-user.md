@@ -13,13 +13,12 @@ recuperar.
 ## Desactivarlo
 
 Se hace en la [ficha del usuario](find-user.md), con **Desactivar usuario**, y no se pide confirmación. A partir de entonces,
-aunque el usuario escriba bien su contraseña, verá el mismo aviso que si fuera incorrecta. En la lista pasa a estar entre los
-**Inactivos**.
+aunque el usuario escriba bien su contraseña, verá el mismo aviso que si fuera incorrecta.
 
 Para volver a activarlo, búscalo con **Inactivos** en el filtro **Estado** y pulsa **Activar usuario** en su ficha. Si además
 la cuenta está bloqueada, también hay que [desbloquearla](unlock-account.md).
 
 ## Eliminarlo
 
-**Eliminar usuario** está al final de su ficha y solo aparece si tu rol tiene permiso para borrar usuarios. Para
-desactivarlos basta con tener permiso para modificarlos.
+**Eliminar usuario** está al final de su ficha y solo aparece si tu rol tiene permiso para borrar usuarios, que es distinto
+del que hace falta para modificarlos y desactivarlos.

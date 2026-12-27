@@ -14,7 +14,7 @@ formulario y, en **Contenidos del formulario**, el campo. Al pulsar **Guardar** 
 todavía no se guarda: hay que pulsar también el **Guardar** que está debajo de la lista de campos. Si sales antes, el cambio
 se pierde.
 
-| Dato | Qué hace al describir |
+| Dato | Efecto en el formulario |
 |---|---|
 | **Título** | Es el nombre del campo en el formulario |
 | **Orden** | Los campos van de menor a mayor. Para poner uno entre el 10 y el 20, dale un número intermedio, como el 15 |

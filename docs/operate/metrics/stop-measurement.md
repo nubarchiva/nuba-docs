@@ -12,7 +12,8 @@ Lo que no se mide mientras tanto no se puede recuperar después.
 
 ## Detener la medición
 
-Se hace en el **Estado**, con el botón **Detener la medición** de la fila **Este nodo**.
+Se hace en el **Estado**, con el botón **Detener la medición** de la fila **Este nodo**, que solo aparece si tienes [permiso
+para cambiar la política](index.md#tareas).
 
 **Hasta el próximo reinicio de la aplicación** la detiene en el momento, y solo en el nodo que te sirve la página. **Hasta
 que se vuelva a activar** la detiene en toda la instalación, y los nodos siguen sin medir aunque se reinicien. En este caso,
@@ -22,8 +23,8 @@ En el **Estado**, los demás nodos siguen con «Mide» [entre cinco y seis minut
 ya no estén midiendo.
 
 Si la configuración de arranque de la instalación ya establece si se mide o no, **Hasta que se vuelva a activar** no está
-disponible. Para detener la medición en todos los nodos hay que cambiar esa configuración y reiniciar la aplicación, pero la
-de un solo nodo se puede detener igual.
+disponible. Para detener la medición en todos los nodos hay que cambiar esa configuración y reiniciar la aplicación, aunque
+en un solo nodo se puede detener como siempre.
 
 ## Reanudar la medición
 

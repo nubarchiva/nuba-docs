@@ -29,13 +29,13 @@ se usa el de la pestaña «Configuración» de la hoja, y el de la pantalla solo
 
 Los **Valores por defecto** y las opciones de **Configuración avanzada** se guardan al importar, y en tu siguiente
 importación desde el mismo navegador aparecen ya elegidos. Revísalos siempre, porque algunas de esas opciones [cambian
-descripciones que ya existen](update-descriptions.md). **Restablecer** solo los cambia para la importación que estás
-haciendo: si sales sin importar, la próxima vez volverán a aparecer los guardados.
+descripciones que ya existen](update-descriptions.md). **Restablecer** vuelve a poner los que trae nubarchiva, pero tampoco
+se guardan hasta que importas: si sales antes, la próxima vez volverán a aparecer los anteriores.
 
 ## Comprobar e importar
 
-**Comprobar hoja** no guarda nada. Los [problemas que encuentra](import-problems.md) se corrigen en la hoja, y después se
-pulsa **Importar**.
+**Comprobar hoja** no guarda nada. Si [encuentra problemas](import-problems.md), corrígelos en la hoja y vuelve a
+seleccionarla antes de importar.
 
 La importación continúa aunque salgas de la pantalla. Para ver después el resultado, busca «Importación de descripciones» en
 **Tareas de larga duración**, en **Administración**, y pulsa **Ver informe**. Hace falta el rol **Administrador**.

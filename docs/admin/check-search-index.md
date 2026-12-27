@@ -24,13 +24,13 @@ están en el índice, las que siguen en él después de eliminarlas y las anticu
 los datos de antes del último cambio. **Ver cuáles** abre la lista, que se puede descargar para abrirla con una hoja de
 cálculo.
 
-Si al guardar una descripción no se ha podido confirmar que el índice se ha actualizado, por ejemplo porque el motor de
-búsqueda ha fallado, aparece como un cambio sin confirmar, aunque no se haga una comprobación. Mientras tanto, la búsqueda
-puede encontrar todavía sus datos anteriores.
+La misma pantalla muestra, aunque no se haga una comprobación, los cambios sin confirmar. Son los de las descripciones que se
+han guardado sin que el índice haya respondido, por ejemplo porque el motor de búsqueda ha fallado. Hasta que se reparen, la
+búsqueda puede encontrar los datos anteriores.
 
 ## Reparar
 
-**Reparar** corrige solo las descripciones que tienen diferencias o cambios sin confirmar: añade al índice las que faltan,
+La reparación corrige solo las descripciones que tienen diferencias o cambios sin confirmar: añade al índice las que faltan,
 actualiza las anticuadas y quita las eliminadas. Tampoco cambia la base de datos.
 
 ## Reindexar todo
@@ -40,4 +40,4 @@ actualización del programa; para corregir unas pocas descripciones basta con co
 tienes permiso para reindexar.
 
 En un archivo grande puede tardar horas. Mientras tanto la búsqueda sigue funcionando. Reindexar no quita del índice las
-descripciones eliminadas: para eso hay que comprobarlo y repararlo.
+descripciones eliminadas: para eso hay que comprobar el índice y repararlo.

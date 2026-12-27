@@ -16,9 +16,9 @@ Si eliges varios nodos, sus datos se pueden ver **Sumados** o **Por separado**, 
 
 ![Los controles de la historia: Cuándo, con Última hora elegida, Nodo, Nodos, Resolución y Estadístico.](../../assets/screenshots/es/metrics/read-history/controls.png){ width="638" }
 
-Una medida con etiquetas tiene varias series, como `class=identified` y `class=preferred`, y cada una es una línea. La
-historia muestra 5 líneas como mucho, y avisa si alguna se queda fuera. Para elegir las series, marca **En la historia** en
-la tabla **Series**, al final de la ficha.
+Una medida con etiquetas tiene varias series, como `class=identified` y `class=preferred`, y cada una es una línea, o una por
+nodo si los ves **Por separado**. La historia muestra 5 líneas como mucho, y avisa si alguna se queda fuera. Para elegir las
+series, marca **En la historia** en la tabla **Series**, al final de la ficha.
 
 ## Leer la gráfica
 
@@ -32,7 +32,7 @@ Cuando hay una sola línea, la gráfica depende del tipo de la medida, que está
 
 Cuando hay varias, la gráfica y la tabla muestran solo el valor elegido en **Estadístico**.
 
-Para ampliar un tramo, arrastra sobre la gráfica de un extremo a otro. **Ver todo el intervalo**, o un doble clic, la
-devuelve a su tamaño. La ampliación no cambia la tabla ni [lo que se descarga](download-csv.md).
+Para ampliar un tramo, arrastra sobre la gráfica de un extremo a otro. Con un doble clic se vuelve a ver el intervalo entero.
+La ampliación no cambia la tabla ni [lo que se descarga](download-csv.md).
 
 Un hueco en la línea es un periodo sin datos, y [su motivo está en la tabla](read-gap.md).

@@ -8,12 +8,13 @@ tags:
 # Importación y exportación
 
 En la hoja de cálculo con la que se importan descripciones hay una fila por descripción. La primera celda de cada columna
-tiene una nota que indica en qué campo se guarda el dato. Para no tener que escribir esas notas, un administrador puede
-[preparar hojas plantilla](prepare-template.md), y quien importa las descarga y las rellena. En una hoja hecha a mano hay que
-poner [la definición de cada columna](spreadsheet-columns.md).
+lleva una nota, de las que se añaden a una celda en el programa de hojas de cálculo, que indica en qué campo se guarda el
+dato. Para no tener que escribir esas notas, un administrador puede [preparar hojas plantilla](prepare-template.md), y quien
+importa las descarga y las rellena. En una hoja hecha a mano hay que poner [la definición de cada
+columna](spreadsheet-columns.md).
 
-La misma hoja puede [cambiar descripciones que ya existen](update-descriptions.md) si sus filas llevan un identificador con
-el que reconocerlas. Las filas sin identificador crean siempre una descripción nueva.
+La misma hoja puede [cambiar descripciones que ya existen](update-descriptions.md) si cada fila lleva el identificador de la
+suya. Las filas sin identificador crean siempre una descripción nueva.
 
 Una importación no se puede deshacer desde la aplicación. Antes de [importar la hoja](import-spreadsheet.md) se puede
 comprobar entera sin guardar nada, y de cada problema se indica la fila, la columna y [cómo corregirlo](import-problems.md).

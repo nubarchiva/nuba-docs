@@ -7,17 +7,21 @@ tags:
 
 # Métricas
 
-Las métricas están en **Administración**, apartado **Sistema**, **Métricas**. La historia de una medida reúne los datos de
-todos los nodos, porque cada uno guarda los suyos en la base de datos. En cambio, el valor actual es solo el del nodo que te
-ha servido la página, que aparece como **Este nodo** en el [**Estado**](node-status.md). De los demás solo se conoce lo que
-ya han guardado.
+Las métricas están en **Administración**, apartado **Sistema**, **Métricas**. La medición viene desactivada. Se activa con
+`nuba.metrics.enabled`, en **Variables de configuración**, o con el botón **Volver a activar la medición** si [se había
+detenido](stop-measurement.md) desde estas páginas.
+
+Cada nodo guarda sus datos en la base de datos, y la historia de una medida reúne los de todos. En cambio, el valor actual es
+solo el del nodo que te ha servido la página, que aparece como **Este nodo** en el [**Estado**](node-status.md). De los demás
+solo se conoce lo que ya han guardado.
 
 Por defecto se guarda un resumen por minuto, que se conserva 7 días, y otro por horas, que se conserva 90, aunque algunas
-medidas tienen sus propias reglas. Todas forman la [política de almacenamiento](read-policy.md). La política se puede
-[cambiar desde la aplicación](change-policy.md), sin reiniciar, para toda la instalación o solo para algunas medidas.
+medidas tienen sus propias reglas. El conjunto de esas reglas es la [política de almacenamiento](read-policy.md). La política
+se puede [cambiar desde la aplicación](change-policy.md), sin reiniciar, para toda la instalación o solo para algunas
+medidas.
 
-Desde **Medidas** se llega a [la ficha de cada una](find-measure.md), con [su historia](read-history.md), que se puede
-[descargar](download-csv.md). Si falta un periodo, en ella está [el motivo](read-gap.md).
+La [ficha de cada medida](find-measure.md) contiene [su historia](read-history.md), que se puede
+[descargar](download-csv.md), y [el motivo](read-gap.md) por el que falta algún periodo.
 
 La medición se puede [detener](stop-measurement.md) en un nodo o en toda la instalación. Lo que no se mide mientras tanto no
 se puede recuperar después.
