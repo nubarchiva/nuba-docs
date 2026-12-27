@@ -24,9 +24,9 @@ formulario se llaman «Otro dato».
 
 ## Recuperar datos de una versión
 
-En la lista tienes que elegir el cambio que quieres deshacer, no la versión a la que quieres volver. Después, con **Recuperar
-datos de esta versión**, marcas los datos que quieres recuperar. Volverán a estar como antes de ese cambio, aunque se hayan
-corregido más tarde, y los demás no se modificarán.
+Elige en la lista el cambio que quieres deshacer, pulsa el botón **Recuperar datos de esta versión** que está debajo de
+**Antes** y marca los datos que quieres recuperar. Volverán a estar como antes de ese cambio, aunque se hayan corregido más
+tarde, y los demás no se modificarán. El mismo botón debajo de **Después** recupera los datos tal como quedaron con el cambio.
 
 ![Los datos de la primera versión junto a los de ahora, con la forma autorizada marcada, el aviso de que el nombre también cambiará en la descripción y el botón Recuperar 1 dato.](../../assets/screenshots/es/archivist/authorities/recover-data.png){ width="654" }
 
@@ -38,7 +38,8 @@ los datos que has sustituido.
 El nombre que recuperes cambia también en todas las descripciones enlazadas con la autoridad, igual que cuando [lo cambias a
 mano](rename-authority.md).
 
-No se puede recuperar si ya lo tiene otra autoridad del mismo tipo, sea como nombre o como otra de sus formas.
+No se puede recuperar un nombre que ya tiene otra autoridad del mismo tipo, ni uno que ahora es otra forma del nombre de
+alguna autoridad, aunque sea de la misma.
 
 ## Lo que no se puede recuperar
 
@@ -51,7 +52,8 @@ recuperar nada.
 ## Versiones incompletas o sin autor
 
 Si la autoridad ya existía cuando la aplicación empezó a guardar los cambios, la versión más antigua se llama «Primera versión
-guardada». Los datos que contiene son los que había antes del primer cambio guardado, que pueden no ser los originales.
+guardada». Contiene los datos que había antes del primer cambio guardado o, si no ha habido ninguno, los de ahora, que
+pueden no ser los originales.
 
 Un «Cambio sin autor ni fecha» no quedó registrado cuando se hizo, y por eso solo se sabe qué datos cambiaron. «No consta qué
 cambió» aparece en cambios antiguos que se guardaron incompletos.

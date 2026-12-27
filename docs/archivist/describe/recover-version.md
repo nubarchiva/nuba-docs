@@ -23,13 +23,13 @@ formulario se llaman «Otro dato».
 
 ## Recuperar datos de una versión
 
-En la lista tienes que elegir el cambio que quieres deshacer, no la versión a la que quieres volver. Después, con **Recuperar
-datos de esta versión**, marcas los datos que quieres recuperar. Volverán a estar como antes de ese cambio, aunque se hayan
-corregido más tarde, y los demás no se modificarán.
+Elige en la lista el cambio que quieres deshacer, pulsa el botón **Recuperar datos de esta versión** que está debajo de
+**Antes** y marca los datos que quieres recuperar. Volverán a estar como antes de ese cambio, aunque se hayan corregido más
+tarde, y los demás no se modificarán. El mismo botón debajo de **Después** recupera los datos tal como quedaron con el cambio.
 
 ![Los datos de la primera versión junto a los de ahora, con el título marcado y el botón Recuperar 1 dato.](../../assets/screenshots/es/archivist/describe/recover-data.png){ width="654" }
 
-Si un dato tiene varios valores, como las personas, se recuperan todos los que tenía, y desaparecen los que se hayan añadido
+Si un dato tiene varios valores, como las autoridades, se recuperan todos los que tenía, y desaparecen los que se hayan añadido
 después.
 
 Al recuperar se guarda una versión nueva, a tu nombre, y se conservan las anteriores, así que después puedes volver a
@@ -46,8 +46,8 @@ el estado y la plantilla, sí.
 ## Versiones incompletas o sin autor
 
 Si la descripción ya existía cuando la aplicación empezó a guardar los cambios, la versión más antigua se llama «Primera
-versión guardada». Los datos que contiene son los que había antes del primer cambio guardado, que pueden no ser los
-originales.
+versión guardada». Contiene los datos que había antes del primer cambio guardado o, si no ha habido ninguno, los de ahora, que
+pueden no ser los originales.
 
 Un «Cambio sin autor ni fecha» no quedó registrado cuando se hizo, y por eso solo se sabe qué datos cambiaron. «No consta qué
 cambió» aparece en cambios antiguos que se guardaron incompletos.
