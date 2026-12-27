@@ -26,8 +26,8 @@ las que están junto a **2 de 9**.
 ## Recorrer los resultados de una búsqueda
 
 Si abres la fotografía desde los resultados, las flechas no pasan a otra de la misma ficha, sino a la ficha siguiente, hasta la
-última de la búsqueda. Cuando una ficha tiene más fotografías o documentos, un botón dice cuántos ficheros son, como **12
-ficheros**. Al elegir uno, las flechas recorren los de esa ficha hasta que pulsas **Seguir con los resultados**, que en el móvil se
+última de la búsqueda. Cuando una ficha tiene más fotografías o documentos, un botón dice cuántos hay, como **12
+digitalizaciones**. Al elegir una, las flechas recorren las de esa ficha hasta que pulsas **Seguir con los resultados**, que en el móvil se
 llama **Resultados**.
 
 Al cerrar el visor vuelves a los resultados, a la altura de la última ficha que has visto.
