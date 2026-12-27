@@ -21,13 +21,13 @@ otra ventana. Si está encima, para seguir viendo la ficha pulsa **Más** y **Ab
 
 **Índice** solo aparece si el documento tiene marcados sus apartados, y **Girar** gira solo la página que estás leyendo.
 **Ficha** muestra los datos de la descripción a la que pertenece el documento, y desde ellos se abre con **Ver la ficha
-completa**. Si no ves alguno de estos botones, o **Citar y enlazar**, está en **Más**.
+completa**. Si no ves **Girar**, **Ficha** o **Citar y enlazar**, están en **Más**.
 
 En una pantalla ancha, **Vista** ofrece **Dos páginas**, que las muestra por parejas, como un libro abierto. Si las parejas no
 son las del original, quita ahí mismo la marca de **Primera página sola**.
 
-Para pasar a otro documento de la descripción, pulsa el número del que estás viendo, como **1 de 5**. Si has llegado desde los
-resultados, pulsa **5 ficheros**, el botón que dice cuántos hay.
+Para pasar a otro documento de la descripción, pulsa el número del que estás viendo, como **1 de 5**. Desde los resultados, pulsa
+el botón que dice cuántos hay, como **5 ficheros**.
 
 ## Buscar en el texto
 
@@ -45,7 +45,7 @@ no se encuentra entera a veces aparece al buscar una parte de ella. En los TIFF 
 la otra, púlsala. **Copiar la cita** copia los datos de la descripción, el número de página, el enlace y el día de la consulta.
 El número es el de la página del fichero, que puede no coincidir con el que lleva escrito el original.
 
-**Copiar el enlace** copia una dirección que abre el documento por esa página, también en otro equipo. Si has ampliado la
+**Copiar el enlace** copia una dirección que abre el documento por esa página. Si has ampliado la
 página, **Enlazar a la zona ampliada** hace que se abra esa misma zona. En un vídeo o un audio, el enlace lleva al minuto en que
 lo has parado. Funciona mientras el archivo conserve la descripción y el documento. Si quita el documento, lleva a la ficha,
 con el aviso «Este documento no está disponible en esta ficha.».
