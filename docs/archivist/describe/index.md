@@ -15,8 +15,8 @@ Los campos que aparecen, y cuáles son obligatorios, dependen de la plantilla qu
 puede cambiar los campos de cada una](../../admin/description-setup/change-form-field.md). Algunos campos tienen junto a su nombre un icono de información
 que explica qué se espera en ellos. Con el cursor en el campo, esa ayuda se abre también con F1 y se cierra con Escape.
 
-También puedes cambiar de plantilla, incluso después de guardar la descripción. Si la nueva no tiene
-algún campo, sus datos se conservan. Lo que acabas de escribir en él se muestra al final y se guarda con lo demás, salvo que lo
+También puedes cambiar de plantilla, incluso después de guardar la descripción. Si a la nueva le
+falta algún campo de la anterior, los datos de ese campo se conservan. Lo que acabas de escribir en él se muestra al final y se guarda con lo demás, salvo que lo
 borres ahí. Lo que ya estaba guardado deja de verse al describir, y para corregirlo hay que volver a elegir una plantilla que
 tenga ese campo.
 

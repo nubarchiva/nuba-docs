@@ -42,7 +42,7 @@ La descripción usa el mismo fichero del gestor, sin copiarlo, y un fichero pued
 ## Enlazar un fichero de otra web
 
 Con **Añadir enlace**, la descripción enlaza un fichero que sigue en la otra web. La **Dirección** tiene que ser
-completa. El **Texto del enlace** es opcional y aparece en la ficha, debajo de la miniatura. Los dos se pueden cambiar después
+completa, con su `https://`. El **Texto del enlace** es opcional y aparece en la ficha, debajo de la miniatura. Los dos se pueden cambiar después
 con **Corregir el enlace**.
 
 ## Ordenar las digitalizaciones

@@ -15,11 +15,13 @@ descripciones que llevan ese nombre.
 
 Al guardar la descripción, los nombres que no estén en la [**Relación de Autoridades**](../authorities/find-authority.md) se dan
 de alta como autoridades nuevas. «Matias Corbalan Ortega», sin tildes, sería una autoridad distinta de «Matías Corbalán Ortega».
-Si un nombre ya está repetido, [se pueden unir las dos formas](../authorities/merge-name-forms.md). nubarchiva solo pregunta
-antes de crear la autoridad si guardas con el nombre escrito y sin haber pulsado **Añadir**.
+Si ya hay dos autoridades para un mismo nombre, [se pueden unir](../authorities/merge-name-forms.md).
 
-Para quitar un nombre, pasa el puntero por él y pulsa la papelera que aparece al final. El nombre vuelve a la caja, por si querías
+Lo que hayas escrito en un campo sin pulsar **Añadir** también se guarda. Solo en ese caso, si el nombre no tiene autoridad,
+nubarchiva pregunta antes de crearla. Con **Cancelar** no se guarda nada y puedes corregir el nombre.
+
+Para quitar un nombre, pasa el puntero por él y pulsa la papelera que aparece al final. El nombre vuelve a su campo, por si querías
 corregirlo, pero solo se guarda si lo cambias o vuelves a pulsar **Añadir**.
 
-Se puede configurar para que, mientras escribes, sugiera los nombres que ya se han usado, o para elegirlos en una lista que se
-abre con una lupa junto al campo.
+nubarchiva se puede configurar para que sugiera, mientras escribes, los nombres que ya se han usado, y para que se puedan elegir
+en una lista que se abre con una lupa junto al campo.
