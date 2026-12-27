@@ -7,42 +7,54 @@ tags:
 
 # Crear las descripciones de un ingreso
 
-Con la hoja de cálculo que relaciona los documentos de un ingreso, la aplicación crea una descripción por cada fila
-de la hoja. Así no describes a mano lo que la oficina ya ha relacionado.
+Si la oficina ha entregado una hoja de cálculo con la relación de los documentos, nubarchiva puede crear con ella una
+descripción por cada fila.
 
-La hoja es como la de cualquier importación de descripciones, en `.xls` o `.xlsx`: una fila por descripción y una
-columna por dato ([Columnas de la hoja de importación](../../admin/import-export/spreadsheet-columns.md)). En el
-ingreso no hay **Valores por defecto**. Por eso, la pestaña «Configuración» de la hoja lleva el formulario, el nivel
-de descripción y el archivo de las descripciones
-([La pestaña «Configuración»](../../admin/import-export/spreadsheet-columns.md#la-pestana-configuracion)).
+## Preparar la hoja
 
-Los tres se escriben por su identificador, que te da quien administra nubarchiva.
+La hoja tiene que estar en `.xls` o `.xlsx` y llevar [las mismas
+columnas](../../admin/import-export/spreadsheet-columns.md) que cualquier importación de descripciones. En un ingreso no se
+pueden elegir valores por defecto, así que el formulario, el nivel de descripción y el archivo se indican en la [pestaña
+«Configuración»](../../admin/import-export/spreadsheet-columns.md#la-pestana-configuracion) de la hoja. El nivel se escribe
+con su abreviatura, como `EX` para los expedientes, y el formulario y el archivo, con su identificador, que te puede dar
+quien administra nubarchiva. Las descripciones quedan por debajo de la que indique la hoja como superior o, si no indica
+ninguna, en la raíz del cuadro.
 
-Si la hoja tiene la columna del identificador en el origen (`idOriginal`), cada fila con datos necesita uno distinto. Una
-fila que solo tiene ese identificador cuenta como vacía. Al copiar una fila, escribe uno nuevo en la copia.
+La hoja puede llevar o no la columna del identificador en el origen (`idOriginal`). Si la lleva, el identificador tiene que
+ser distinto en cada fila con datos. Las filas que solo tienen ese identificador se saltan.
 
-1. Registra el ingreso o ábrelo desde su fila con **Editar** ([Registrar un ingreso](register-submission.md)).
-2. En **Relación de documentos**, junto a «Adjuntar hoja de cálculo con el inventario de documentos remitidos», elige
-   la hoja. Aparece el botón **Crear descripciones ...**.
-3. Pulsa **Crear descripciones ...**. Se abre la ventana **Crear descripciones de archivo**.
-4. Pulsa **Crear descripciones**. El ingreso se guarda y se abre la página de la importación.
-5. Espera al **Resultado de la importación**. Si todo ha ido bien, dice, por ejemplo, «La importación ha terminado
-   sin incidencias: 2 filas procesadas.».
-6. Pulsa **volver** para regresar al ingreso.
+Antes de adjuntar la hoja puedes revisarla con **Comprobar hoja**, que no guarda nada, en [**Importación desde hoja de
+cálculo**](../../admin/import-export/import-spreadsheet.md). Esa comprobación no avisa de los identificadores en el origen
+que faltan o se repiten.
 
-Las descripciones quedan en el archivo que dice la hoja, y la búsqueda las encuentra por su título.
+## Crear las descripciones
 
-Si el resultado trae problemas, cada uno dice su fila, su columna y qué hacer
-([Resolver los problemas de una importación](../../admin/import-export/import-problems.md)). Antes de adjuntar la
-hoja, puedes comprobarla con **Comprobar hoja**, que no guarda nada. Está en **Administración**, apartado
-**Importación y exportación**, **Importación desde hoja de cálculo**. Esa comprobación no avisa del identificador en el
-origen que falta o se repite: lo dice el resultado de la importación del ingreso, que se detiene en esa fila.
+La hoja se elige en **Relación de documentos**, al [registrar el ingreso](register-submission.md) o al editarlo. Aparece
+entonces el botón **Crear descripciones ...** que, cuando lo confirmas, guarda el ingreso y empieza la importación.
+
+El **Resultado de la importación** indica en qué fila y en qué columna está cada problema y [cómo
+resolverlo](../../admin/import-export/import-problems.md). Algunos errores detienen la importación, como un identificador en
+el origen que falta en una hoja con esa columna, o que está repetido. En ese caso el ingreso queda guardado con la hoja, pero
+no se crea ninguna descripción, salvo que la hoja tenga más de 2.000 filas. Corrígela, edita el ingreso, quita la hoja
+anterior y adjunta la nueva, con todas sus filas, también las que ya se hubieran guardado.
 
 ## Ver las descripciones del ingreso
 
-Con las descripciones creadas, el ingreso dice cuántas tiene en **Relación de documentos**, por ejemplo «Este ingreso
-tiene 2 descripciones asociadas.». Pulsa el número, **2 descripciones asociadas**, para verlas en los resultados de la
-búsqueda.
+Una vez creadas, en **Relación de documentos** aparece cuántas descripciones tiene el ingreso, y al pulsar el número se
+abren en los resultados de la búsqueda. A partir de ese momento, el ingreso no se puede eliminar.
 
-Un ingreso con descripciones no se puede eliminar. Si pulsas **Eliminar** en su fila, el **Libro de ingresos** avisa
-«No se puede eliminar el ingreso porque contiene descripciones asociadas.».
+## Repetir el proceso con otra hoja
+
+En un ingreso con descripciones, «Haga clic aquí para repetir el proceso» permite adjuntar otra hoja, que sustituye a la primera.
+Tiene que llevar todos los documentos del ingreso, no solo los que cambian o los nuevos, porque las descripciones que no están en
+ella quedan en estado **Eliminada**. Si falta una fila por error, no basta con volver a importar la hoja completa: después hay que
+cambiar el estado de esa descripción en su formulario.
+
+Si la hoja lleva el identificador en el origen, cada fila cambia la descripción que tiene su mismo identificador, y solo en los
+campos que trae la hoja. Las digitalizaciones y los demás datos se conservan.
+
+Si no lo lleva, cada fila cambia la descripción que se creó con su mismo número de fila, que pierde las digitalizaciones y los datos
+añadidos después que no estén en la hoja. Las filas tienen que seguir además en el mismo orden, y las nuevas, ir al final: si se quita
+o se inserta una en medio, las siguientes se guardan en las descripciones de otros documentos.
+
+Las filas que no han cambiado dejan su descripción como está.
