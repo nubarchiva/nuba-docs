@@ -7,16 +7,28 @@ tags:
 
 # Consultar el catálogo
 
-Para quien consulta el catálogo público de un archivo, desde casa o en la sala de consulta. En el catálogo buscas
-documentos y ves lo que el archivo cuenta de cada uno, con sus imágenes si las tiene. Si el archivo ha abierto su catálogo al público, no necesitas una cuenta.
+El catálogo público reúne las descripciones que el archivo ha hecho de sus documentos, con sus imágenes cuando las tienen. Una
+descripción es una ficha, y puede tratar de un solo documento o de muchos a la vez. La más general es la del fondo, que reúne todo
+lo que produjo una persona o una institución. Un fondo se divide en series, y en ellas están los expedientes y los documentos.
 
-El archivo describe sus documentos de lo general a lo particular: el fondo, que reúne todo lo que produjo una persona o
-una institución; sus series, y dentro de ellas los expedientes y los documentos. Cada una de esas fichas es una
-descripción, y la búsqueda las encuentra todas.
+La [búsqueda sencilla](search-catalog.md) encuentra las palabras que escribes en cualquiera de esas descripciones, y la [búsqueda
+avanzada](advanced-search.md) combina datos concretos, como el título, una persona y un periodo. En las dos se puede buscar [una
+frase exacta o solo una parte de una palabra](search-syntax.md). El [cuadro de fondos](browse-fonds.md) muestra cómo están
+ordenados los documentos, y permite ver qué guarda el archivo sin saber qué buscar.
 
-Las páginas te mandan a menudo al menú de arriba del catálogo. En el móvil, sus opciones están dentro de
-**Menú**. En los resultados y en la ficha de una descripción no tienes las búsquedas a mano: pulsa antes **Nueva
-búsqueda**.
+Los resultados [se pueden filtrar, ordenar y exportar](refine-results.md), y desde ellos se abre [la ficha de cada
+descripción](view-description.md), con sus imágenes. Los documentos en PDF se abren en otra ventana. Si el archivo ha activado
+[su visor](view-digitized-material.md), en ella puedes buscar en su texto y copiar la cita de una página. En [**Búsquedas
+recientes**](recent-searches.md) puedes repetir las últimas que has hecho.
+
+Las búsquedas y el cuadro de fondos están juntos, debajo del título **Búsqueda**. En el móvil se abren con **Formas de
+buscar**, que no tiene el cuadro de fondos. En los resultados y en las fichas no aparecen, y hay que pulsar antes **Nueva
+búsqueda** o, si vienes del cuadro de fondos, **Volver al cuadro de clasificación**. En una pantalla estrecha, los botones que
+no se ven están en **Más acciones** (⋮).
+
+No necesitas una cuenta si el archivo ha abierto su catálogo al público. Cada archivo configura el suyo, por lo que puede tener
+otro aspecto, otros campos de búsqueda u otros filtros, o abrirse con una página de presentación que tiene su propia caja de
+búsqueda.
 
 ## Tareas
 
@@ -31,13 +43,4 @@ búsqueda**.
 
 ## Consultas
 
-- [Cómo se escribe una búsqueda](search-syntax.md): frases exactas, palabras a medias y varias palabras a la vez.
-
-## Si tu catálogo es distinto
-
-Cada archivo configura su catálogo. El tuyo puede tener otro aspecto, otros campos de búsqueda u otros filtros, o
-abrirse con una página de presentación con su propia caja de búsqueda. Lo que explican estas páginas vale igual. Si
-algo no coincide, pregunta al archivo.
-
-Si trabajas en el archivo y quieres saber qué descripciones ve el público, consulta
-[Publicar una descripción en el OPAC](../archivist/opac/publish-in-opac.md).
+- [Cómo se escribe una búsqueda](search-syntax.md)

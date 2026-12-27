@@ -7,18 +7,14 @@ tags:
 
 # Cambiar el nombre de una autoridad
 
-Al cambiar el nombre de una autoridad, las descripciones enlazadas con ella pasan a mostrar el nombre nuevo en
-cuanto guardas. No tienes que editarlas una a una.
+Al cambiar el nombre de una autoridad, todas las descripciones enlazadas con ella pasan a mostrar el nuevo, sin que
+tengas que editarlas. Una descripción queda enlazada cuando se guarda con ese nombre en su apartado **Autoridades**.
 
-1. [Busca la autoridad](find-authority.md) en la **Relación de Autoridades**.
-2. Pasa el puntero por su fila y pulsa **Editar**, el icono que aparece a la derecha.
-3. Cambia el nombre en **Forma autorizada:**.
-4. Pulsa **Guardar**.
+[Busca la autoridad](find-authority.md) en la lista de **Autoridades**, pulsa **Editar** en su fila y cambia el nombre en
+**Forma autorizada**. Si en esa columna de la lista pone **no**, lo que se abre es la autoridad a la que está unida. Las
+descripciones cambian en cuanto pulsas **Guardar**. El nombre anterior no se conserva entre las otras formas del nombre.
 
-Una descripción queda enlazada con la autoridad cuando la guardas con ese nombre en su apartado **Autoridades:**.
+El tipo no se puede cambiar. Tampoco puedes ponerle el nombre de otra autoridad del mismo tipo: en ese caso, lo que hay
+que hacer es [unir las dos](merge-name-forms.md).
 
-El tipo de la autoridad no se puede cambiar.
-
-Si el nombre que quieres ya es otra autoridad del mismo tipo, al guardar se abre la ventana **Validación** con el aviso
-«La autoridad no puede crearse porque ya existe una con el mismo nombre y mismo tipo.». En ese caso, [une las dos
-formas](merge-name-forms.md).
+Si guardas un nombre equivocado, puedes recuperar el anterior [desde el historial de la autoridad](recover-authority-version.md).

@@ -7,71 +7,59 @@ tags:
 
 # Consultar el material digitalizado
 
-Los documentos, los vídeos y los audios de una descripción se consultan en el catálogo, sin descargarlos. En
-un PDF o DjVu puedes buscar en su texto y citar una página.
+Los documentos digitalizados en PDF, DjVu o TIFF se leen en el propio catálogo, página a página y sin descargarlos antes. En el
+visor puedes buscar en su texto, copiar la cita o el enlace de una página, descargarlos e imprimirlos.
 
-El archivo decide si usa este visor, qué funciones ofrece y si se abre sobre la ficha o en otra ventana.
-
-Un TIFF de varias páginas se lee igual, pero sin buscar. Con una sola, se ve como una fotografía.
+El archivo decide si su catálogo usa este visor y qué opciones tiene. Si no lo usa, los PDF se abren con el lector de tu
+navegador.
 
 ## Leer el documento
 
-1. En la ficha de la descripción o en los resultados, pulsa la miniatura del documento.
+El visor se abre al pulsar la miniatura del documento, en la ficha de su descripción o en los resultados. Según lo haya decidido
+el archivo, aparece sobre la ficha o en otra ventana.
 
 ![La parte derecha del visor, con un documento abierto por la página 3 de 48: arriba, los botones de «Índice» a «Cerrar»; abajo, el número de página entre «Anterior» y «Siguiente».](../assets/screenshots/es/visitor/document/reader.png){ width="688" }
 
-Baja para leer la página siguiente. Para ir a una, escribe su número en **Página** y pulsa Intro, o púlsala en
-**Miniaturas**. **Índice** aparece solo si el documento tiene apartados marcados.
+Las páginas se leen una debajo de otra. **Índice** solo aparece si el documento tiene marcados sus apartados, y **Girar** gira
+solo la página que estás leyendo. **Ficha** muestra los datos de la descripción a la que pertenece el documento, y desde ellos
+se abre con **Ver la ficha completa**. En el móvil, los botones que no caben, como **Girar** o **Citar y enlazar**, están en
+**Más**.
 
-Abajo están **Ampliar**, **Reducir** y **Girar**, que gira solo la página que lees. **Vista** ofrece
-**Ajustar al ancho**, **Página entera** o, en una pantalla ancha, **Dos páginas**. De las dos, se cita la del borde marcado: pulsa la otra para cambiar.
+En una pantalla ancha, **Vista** permite leer con **Dos páginas**. La cita se refiere a la que tiene el borde marcado, y al
+pulsar la otra se cambia. Si las parejas no son las del original, quita en **Vista** la marca de **Primera página sola**.
 
-Si las parejas no son las del original, quita en **Vista** la marca de **Primera página sola**.
+Cuando el visor está sobre la ficha, **Maximizar** lo extiende a toda la ventana. **Cerrar**, la tecla Escape o el botón Atrás
+del navegador te devuelven a donde estabas. Para conservar la ficha a la vista, usa **Abrir en otra pestaña**, que está en
+**Más**.
 
-Sobre la ficha, **Maximizar** extiende el visor a toda la ventana, también al abrir otro. **Ficha** enseña los datos de la
-descripción y te lleva a ella.
-
-En el móvil amplías con dos dedos, y otros botones están en **Más**.
-
-## Pasar de un documento a otro
-
-Si la descripción tiene varios documentos, abajo a la derecha se lee cuál ves, como **1 de 5**. Púlsalo y elige
-otro. Para las fotos, mira [Ver las fotografías](view-photographs.md).
-
-Sobre la ficha, **Cerrar**, Escape o Atrás en el navegador te devuelven a donde estabas. Para conservar
-la ficha a la vista, pulsa **Más** y **Abrir en otra pestaña**.
+Si la descripción tiene varios documentos, abajo a la derecha se lee cuál estás viendo, como **1 de 5**, y al pulsarlo eliges
+otro.
 
 ## Buscar en el texto
 
-1. Pulsa **Buscar**, escribe una palabra o una frase y pulsa Intro.
-2. Pulsa un resultado. El visor va a su página y lo marca.
+**Buscar** encuentra una palabra o una frase dentro del documento, sin distinguir mayúsculas ni tildes, y al pulsar un resultado
+se abre su página con lo encontrado marcado. La [búsqueda del catálogo](search-catalog.md), en cambio, solo busca en las
+descripciones.
 
-![El panel «Buscar en el documento» con los resultados de «boda»: la página de cada uno y las palabras de alrededor.](../assets/screenshots/es/visitor/document/search.png){ width="368" }
-
-No importan las mayúsculas ni las tildes. Si no hay texto reconocido, el visor
-avisa: «No se puede buscar en este documento.». El texto reconocido puede tener errores:
-prueba con una parte de la palabra.
-
-Solo busca en este documento, no en [el catálogo](search-catalog.md).
+Si las páginas son fotografías del original, solo se puede buscar en ellas cuando se ha reconocido su texto. Si no se ha hecho,
+aparece el aviso «No se puede buscar en este documento.». En los TIFF no se puede buscar. El texto reconocido puede tener
+errores, de modo que una palabra que no se encuentra entera a veces aparece al buscar una parte de ella.
 
 ## Citar o enlazar una página
 
-1. Ve a la página y pulsa **Citar y enlazar**.
-2. Pulsa **Copiar la cita** o **Copiar el enlace**.
+**Citar y enlazar** se refiere a la página que tienes abierta. **Copiar la cita** copia los datos de la descripción, el número
+de página, el enlace y el día de la consulta. El número es el de la página del fichero, que puede no coincidir con el que lleva
+escrito el original.
 
-La cita reúne los datos de la descripción, el número de página, el enlace y el día de la consulta. El enlace abre el
-documento por esa página. Si la has ampliado, **Enlazar a la zona ampliada** hace que el enlace abra esa misma zona. En
-un vídeo o un audio, lleva al minuto en que lo has parado.
-
-El número es el de la página del fichero, no el que lleva escrito el original.
-
-Si el archivo retira el documento, el enlace lleva a la ficha, con «Este documento no está disponible en esta ficha.».
+**Copiar el enlace** copia una dirección que abre el documento por esa página, también en otro equipo. Si has ampliado la
+página, **Enlazar a la zona ampliada** hace que se abra esa misma zona. En un vídeo o un audio, el enlace lleva al minuto en que
+lo has parado. El enlace funciona mientras el archivo conserve la descripción y el documento. Si el archivo quita el documento,
+lleva a la ficha, con el aviso «Este documento no está disponible en esta ficha.».
 
 ## Descargar o imprimir
 
-**Descargar** ofrece **Esta página** y **El documento completo**. Si la descripción tiene
-condiciones de uso y reproducción, aparecen ahí.
+Si el documento tiene varias páginas, **Descargar** permite elegir entre la página que estás leyendo y el documento completo. Al
+hacerlo se muestran las condiciones de uso y reproducción, si la descripción las tiene. Para imprimir, las mismas opciones están
+en **Más**, y un documento largo tarda en prepararse.
 
-En **Más** están **Imprimir esta página** e **Imprimir el documento completo**.
-
-Si falta alguna opción, no cabe en tu pantalla, el archivo no la ofrece o el documento la impide. Pregunta cómo pedir una copia.
+Si falta alguna de estas opciones, el archivo ha decidido no ofrecerla o el propio documento la impide.

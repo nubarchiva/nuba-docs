@@ -107,15 +107,18 @@ nav:
           - Crear una descripción: archivist/describe/create-description.md
           - Crear varias parecidas: archivist/describe/create-similar-descriptions.md
           - Editar una descripción: archivist/describe/edit-description.md
+          - Ver y recuperar versiones: archivist/describe/recover-version.md
+          - Cambiar varias a la vez: archivist/describe/modify-many-descriptions.md
           - Mover a otra serie o fondo: archivist/describe/move-description.md
           - Añadir personas, lugares y materias: archivist/describe/add-access-points.md
-          - Eliminar una descripción: archivist/describe/delete-description.md
+          - Eliminar descripciones: archivist/describe/delete-description.md
       - Autoridades:
           - archivist/authorities/index.md
           - Buscar una autoridad: archivist/authorities/find-authority.md
           - Crear una autoridad: archivist/authorities/create-authority.md
           - Cambiar el nombre: archivist/authorities/rename-authority.md
           - Unir dos formas de un nombre: archivist/authorities/merge-name-forms.md
+          - Ver y recuperar versiones: archivist/authorities/recover-authority-version.md
           - Ver sus descripciones: archivist/authorities/view-authority-descriptions.md
           - Eliminar una autoridad: archivist/authorities/delete-authority.md
       - Solicitudes y préstamos:
@@ -166,10 +169,10 @@ nav:
           - Encontrar un usuario: admin/users/find-user.md
           - Encontrar las cuentas que no se usan: admin/users/find-unused-accounts.md
           - Crear un usuario: admin/users/create-user.md
-          - Dar acceso a varios archivos: admin/users/give-user-access.md
+          - Cambiar los roles: admin/users/give-user-access.md
           - Dar un rol de «Otros roles»: admin/users/other-roles.md
           - Desactivar o eliminar: admin/users/deactivate-user.md
-          - Pedir una contraseña nueva: admin/users/assign-temporary-password.md
+          - Cambiar la contraseña: admin/users/assign-temporary-password.md
           - Desbloquear una cuenta: admin/users/unlock-account.md
       - Configuración de la descripción:
           - admin/description-setup/index.md
