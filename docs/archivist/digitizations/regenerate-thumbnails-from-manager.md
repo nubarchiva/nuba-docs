@@ -7,37 +7,26 @@ tags:
 
 # Regenerar las miniaturas desde el gestor
 
-Desde el gestor de digitalizaciones, «Ficheros del portal» o «Imágenes y vídeos de las plantillas» regeneras
-las miniaturas de una carpeta, de los ficheros y carpetas que seleccionas o de todo el almacén. Mientras se regeneran, puedes seguir trabajando. Qué ficheros tienen miniatura y cuáles cambian se
-explica en [Qué miniaturas genera la aplicación](regenerate-thumbnails.md).
+En el [gestor](index.md#el-gestor-de-digitalizaciones) se pueden regenerar a la vez las miniaturas de una carpeta con sus
+subcarpetas, las de los ficheros y carpetas que selecciones o las de todo el almacén. La opción es siempre
+**Regenerar miniaturas**, y está en un sitio distinto en cada caso:
 
-1. Abre el gestor: en **Administración**, apartado **Imágenes y digitalizaciones**, **Gestión de digitalizaciones**; o, en el
-   apartado **Difusión**, **Ficheros del portal** o **Imágenes y vídeos de las plantillas**.
-2. Elige qué regeneras:
-    - una carpeta, con sus subcarpetas: pulsa **Más acciones** (⋮) en su fila y, en el menú, **Regenerar miniaturas**;
-    - los ficheros y carpetas que has seleccionado: pulsa **Regenerar miniaturas** en la barra de la selección;
-    - todo el almacén: en el árbol de carpetas, pulsa **Más acciones** (⋮) junto a **Inicio** y, en el menú,
-      **Regenerar miniaturas**. Si no ves el árbol, pulsa **Carpetas** en la barra del gestor.
-3. En **Qué miniaturas se generan**, deja **Solo las que faltan** o elige **También las que ya existen**, y pulsa
-   **Regenerar**.
+| Qué se regenera | Dónde está **Regenerar miniaturas** |
+|---|---|
+| Una carpeta | En **Más acciones** (⋮) de la carpeta |
+| Lo que has seleccionado | En la barra de la selección |
+| Todo el almacén | En **Más acciones** (⋮) de **Inicio**, en el árbol de carpetas. Si el árbol no se ve, pulsa **Carpetas** |
 
-Una franja encima de las carpetas dice cuántos ficheros lleva revisados, por ejemplo «Regenerando miniaturas. Ficheros
-revisados: 100.». Puedes salir del gestor y volver: la franja sigue ahí. Al terminar, da el resultado y las miniaturas a
-la vista se ven nuevas sin recargar la página. Si algo no se ha podido generar, la franja ofrece **Ver los ficheros sin
-miniatura nueva** ([Ver los ficheros sin miniatura nueva](thumbnail-regeneration-report.md)). Cierra el resultado con la
-X.
+Antes de empezar se elige entre **Solo las que faltan** y **También las que ya existen**, que rehace además [las que generó
+nubarchiva](regenerate-thumbnails.md#que-miniaturas-cambian-al-regenerarlas).
 
-Si la regeneración se corta por un fallo del servidor, la franja lo dice, por ejemplo «La regeneración de miniaturas no
-ha terminado por un error del servidor. Ficheros revisados: 250. Lo ya hecho se conserva. Vuelve a lanzarla y, si se
-repite, avisa a quien administra el servidor.».
+Mientras se regeneran puedes seguir trabajando, e incluso salir del gestor. Al volver, una franja encima de las carpetas
+muestra cuántos ficheros se han revisado o, si ha terminado, el resultado. Desde ella se puede [detener la
+regeneración](stop-thumbnail-regeneration.md) y, cuando acaba, ver [los ficheros que han
+fallado](thumbnail-regeneration-report.md).
 
-Para pararla antes de que termine, pulsa **Detener** en la franja ([Detener una regeneración y seguirla
-después](stop-thumbnail-regeneration.md)).
+En cada gestor solo puede haber una regeneración en marcha. Si se interrumpe por un error del servidor, se conserva lo que ya
+estaba hecho y puedes volver a lanzarla.
 
-Si ya hay una regeneración en marcha en ese almacén, el gestor avisa «Ya se están regenerando miniaturas. Espera a que
-terminen o detenlas.» y no lanza otra.
-
-La instalación se puede configurar para que solo algunos usuarios regeneren varias miniaturas a la vez. Si no ves
-**Regenerar miniaturas**, pide a quien administra la instalación que la lance o que te dé ese permiso.
-
-Si el almacén es de solo lectura, el gestor no ofrece **Regenerar miniaturas**.
+Se puede configurar que solo algunos usuarios regeneren varias miniaturas a la vez. Si no ves **Regenerar miniaturas**, puede
+ser por eso o porque el almacén sea de solo lectura.

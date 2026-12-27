@@ -7,20 +7,21 @@ tags:
 
 # Crear una autoridad
 
-Una autoridad se puede dar de alta antes de usarla en una descripción, en **Autoridades**, con **Añadir autoridad**.
+En **Autoridades**, **Añadir autoridad** abre el formulario de una autoridad nueva. Primero se elige el **Tipo**, porque de él
+dependen los demás campos: una persona, por ejemplo, tiene **Fecha de nacimiento** y **Fecha de fallecimiento**.
 
-## Si te equivocas de tipo
+Hasta que guardas la autoridad puedes cambiar su tipo, y lo que hayas escrito se conserva. Los datos que no tienen campo
+en el nuevo tipo pasan al final del formulario. Si no los quieres, bórralos antes de guardar, porque se guardan con los
+demás y al editar la autoridad ya no se muestran. En cambio, las autoridades que hayas elegido en **Otras formas del
+nombre** no se guardan si el nuevo tipo no es el suyo.
 
-El tipo solo se puede cambiar antes de guardar la autoridad. Los datos que solo tenía el tipo
-anterior quedan al final, debajo de los demás campos, y se guardan con la autoridad. Si no los quieres, bórralos antes de guardar,
-porque después ya no aparecen al editarla.
+El tipo de una autoridad ya guardada no se puede cambiar: hay que crear otra con el tipo correcto.
 
-Lo que hayas añadido en **Otras formas del nombre** no se guarda con el tipo nuevo. Si vuelves a elegir el anterior antes de guardar,
-lo recuperas.
+## Nombres repetidos
 
-## Si el nombre ya existe
+No puede haber dos autoridades con el mismo nombre y el mismo tipo, pero un mismo nombre sí puede ser, por ejemplo, una
+persona y una materia.
 
-No puede haber dos autoridades del mismo tipo con el mismo nombre. Si son de tipos distintos, sí.
-
-Basta con que cambie una tilde o una mayúscula para que sea otra autoridad: «Matias Corbalan Ortega» y «Matías Corbalán
-Ortega» son dos. Si tienes las dos en la lista, [únelas](merge-name-forms.md).
+Basta con que cambien las tildes o las mayúsculas para que nubarchiva considere que son nombres distintos: puede haber
+una autoridad «Matias Corbalan Ortega» y otra «Matías Corbalán Ortega». Cuando ya existen las dos, [se pueden
+unir](merge-name-forms.md).

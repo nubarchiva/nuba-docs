@@ -7,22 +7,16 @@ tags:
 
 # Repetir una búsqueda reciente
 
-El catálogo recuerda las últimas búsquedas que has hecho, para que vuelvas a una sin escribirla de nuevo.
+Para repetir una de las últimas búsquedas sin volver a escribirla, elígela en **Búsquedas recientes**, debajo del título
+**Búsqueda**. Si estás en los resultados o en una ficha, pulsa antes **Nueva búsqueda**, que en una pantalla estrecha puede estar en
+**Más acciones** (⋮).
 
-1. Debajo del título **Búsqueda**, pulsa **Búsquedas recientes**. Si estás en los resultados, pulsa antes
-   **Nueva búsqueda**; si no la ves, está en **Más acciones** (⋮), junto a
-   **Modificar búsqueda**.
-2. En la fila de la búsqueda, pulsa la lupa, **Mostrar resultados de la búsqueda**.
+La lista guarda diez búsquedas, salvo que el archivo haya configurado otro número, y cuando está llena, cada búsqueda nueva
+sustituye a la más antigua. Los resultados a los que añades un filtro se guardan como otra búsqueda. Si repites una que ya está en
+la lista, no se duplica y sigue en su sitio, aunque sea la última que has hecho.
 
-Cada fila dice los criterios de una búsqueda y cuántos resultados encontró. La más reciente sale arriba.
+La lista es la del navegador que estás usando. Se borra al cerrar el navegador o cuando pasa un rato sin que uses el catálogo,
+normalmente una hora. Hasta entonces, en un ordenador compartido la puede ver quien lo use después.
 
-![La lista de búsquedas recientes, con dos búsquedas y los resultados de cada una: 1 y 15.](../assets/screenshots/es/visitor/recent-searches.png){ width="638" }
-
-## Cuánto tiempo las recuerda
-
-El catálogo guarda las diez últimas búsquedas, salvo que el archivo lo haya configurado de otro modo. Si repites una
-búsqueda, no se duplica: se queda en su fila.
-
-Las recuerda mientras tienes el catálogo abierto. Si cierras el navegador o pasa un rato sin que lo uses, normalmente una
-hora, la lista empieza de nuevo. Para guardar una búsqueda más tiempo, copia su dirección con **Compartir**, en
-[los resultados](refine-results.md#compartir-o-guardar-los-resultados).
+Para conservar una búsqueda más tiempo, copia su dirección con
+[**Compartir**](refine-results.md#compartir-o-guardar-los-resultados), en los resultados.

@@ -7,46 +7,31 @@ tags:
 
 # Búsqueda
 
-Buscas con las mismas pantallas que quien consulta el catálogo público. Con tu cuenta encuentras además las
-descripciones que no son públicas, y desde cada resultado puedes abrirlas para editarlas o borrarlas.
+Las búsquedas del catálogo público funcionan igual con tu cuenta, pero por defecto encuentras también las descripciones con
+visibilidad **Archivo** y **Privado**, que [el público no ve](../opac/publish-in-opac.md). Las que están en estado
+**Eliminada** no aparecen en los resultados, salvo a los administradores, que las ven con la etiqueta «Borrada».
+
+Con el rol **Archivero** tienes además la [búsqueda experta](expert-search.md), en la que eliges los criterios y puedes repetir
+el mismo campo.
+
+Desde los resultados se puede [editar](../describe/edit-description.md) o [eliminar](../describe/delete-description.md) cada
+descripción. Para trabajar con varias a la vez, se marcan sus casillas y en **Más acciones** (⋮) se [piden en préstamo o
+consulta](../requests/request-from-search.md) o se [exportan](../reports/export-results.md), con más tipos de listado que los
+que tiene el público.
+
+Si puedes editar una descripción, su ficha indica si está en el catálogo público, siempre que el archivo lo tenga abierto a quien
+no tiene cuenta.
 
 ## Tareas
 
 - [Hacer una búsqueda experta](expert-search.md)
 
-## Lo que se hace igual que en el catálogo público
+## Igual que en el catálogo público
 
-Estas páginas valen tal cual para ti:
-
-- [Buscar en el catálogo](../../visitor/search-catalog.md), con la búsqueda sencilla.
-- [Hacer una búsqueda avanzada](../../visitor/advanced-search.md).
-- [Cómo se escribe una búsqueda](../../visitor/search-syntax.md): frases exactas, palabras a medias y varias palabras
-  a la vez.
-- [Afinar y ordenar los resultados](../../visitor/refine-results.md), también exportarlos a PDF. Con tu cuenta,
-  [exportas además índices y listados de signaturas](../reports/export-results.md).
-- [Ver una descripción](../../visitor/view-description.md).
-- [Recorrer el cuadro de fondos](../../visitor/browse-fonds.md).
-- [Repetir una búsqueda reciente](../../visitor/recent-searches.md).
-
-## Lo que cambia con tu cuenta
-
-Encuentras también las descripciones con visibilidad **Archivo** y **Privado**, no solo las de **Acceso Libre**. Lo
-que ve cada usuario lo deciden las búsquedas fijas, como explica
-[Publicar una descripción en el OPAC](../opac/publish-in-opac.md).
-
-Un resultado marca el estado de la descripción al principio de su primera línea cuando no es el corriente, como «Expurgo» o «En
-préstamo». Las descripciones en estado **Eliminada** no salen en tus búsquedas. Quien administra la aplicación sí las
-ve, marcadas «Borrada».
-
-Al pasar el puntero por un resultado aparecen tres iconos: **Ver detalles de la descripción**, **Editar la
-descripción** y **Eliminar la descripción**.
-
-![Un resultado con sus tres iconos: ver los detalles, editar y eliminar la descripción.](../../assets/screenshots/es/archivist/search/result-row.png){ width="485" }
-
-En la ficha de una descripción, **Editar descripción** abre su formulario. Si la aplicación tiene abierto el
-catálogo a quien no tiene cuenta, la ficha dice además si la descripción sale en él ([Publicar una descripción en el
-OPAC](../opac/publish-in-opac.md)).
-
-Con el rol **Archivero** tienes además **Búsqueda experta**, junto a **Búsqueda avanzada**.
-
-Para crear, editar o borrar descripciones, consulta [Descripción](../describe/index.md).
+- [Buscar en el catálogo](../../visitor/search-catalog.md)
+- [Hacer una búsqueda avanzada](../../visitor/advanced-search.md)
+- [Cómo se escribe una búsqueda](../../visitor/search-syntax.md)
+- [Afinar y ordenar los resultados](../../visitor/refine-results.md)
+- [Ver una descripción](../../visitor/view-description.md)
+- [Recorrer el cuadro de fondos](../../visitor/browse-fonds.md)
+- [Repetir una búsqueda reciente](../../visitor/recent-searches.md)
