@@ -19,15 +19,15 @@ otra ventana. Si está encima, para seguir viendo la ficha pulsa **Más** y **Ab
 
 ![La parte derecha del visor, con un documento abierto por la página 3 de 48: arriba, los botones de «Índice» a «Cerrar»; abajo, el número de página entre «Anterior» y «Siguiente».](../assets/screenshots/es/visitor/document/reader.png){ width="688" }
 
-**Índice** solo aparece si el documento tiene marcados sus apartados, y **Girar** gira solo la página que estás leyendo.
-**Ficha** muestra los datos de la descripción a la que pertenece el documento, y desde ellos se abre con **Ver la ficha
-completa**. Si no ves **Girar**, **Ficha** o **Citar y enlazar**, están en **Más**.
+**Girar** gira solo la página que estás leyendo. **Ficha** muestra los datos de la descripción a la que pertenece el documento, y
+desde ellos se abre con **Ver la ficha completa**. Si no ves alguno de estos botones, **Citar y enlazar** o **Índice**, mira en
+**Más**. **Índice** solo aparece si el documento tiene marcados sus apartados.
 
 En una pantalla ancha, **Vista** ofrece **Dos páginas**, que las muestra por parejas, como un libro abierto. Si las parejas no
 son las del original, quita ahí mismo la marca de **Primera página sola**.
 
-Para pasar a otro documento de la descripción, pulsa el número del que estás viendo, como **1 de 5**. Desde los resultados, pulsa
-el botón que dice cuántos hay, como **5 ficheros**.
+Para pasar a otro documento de la descripción, pulsa el número del que estás viendo, como **1 de 5**, o el botón que dice cuántos
+hay, como **5 ficheros**.
 
 ## Buscar en el texto
 
