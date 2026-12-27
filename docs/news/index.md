@@ -110,9 +110,9 @@ Ir a una versión:
 
 - Para que los DjVu tengan miniatura hay que instalar DjVuLibre en el servidor. Si falta, se indica en «Regenerar
   miniaturas».
-- El bloqueo de cuentas viene activado y se desactiva con `auth.lockout.enabled=false`. El número de fallos se cambia
-  con `auth.lockout.maxFailures`, que no baja de 3, y los minutos en que se cuentan y que dura el bloqueo, con
-  `auth.lockout.periodMinutes`.
+- El bloqueo de cuentas viene activado y se desactiva con `auth.lockout.enabled=false`. Con `auth.lockout.maxFailures`
+  se cambia el número de fallos, que no baja de 3. Con `auth.lockout.periodMinutes` se cambia cuántos minutos dura el
+  bloqueo, que es también el tiempo en que se cuentan los fallos.
 - Con un componente propio, que se instala junto a la aplicación web o al importador, se puede generar la miniatura de
   un tipo de fichero para el que nubarchiva no la genera. Sus variables de configuración están en la documentación del
   componente. El importador DESAR no las lee: usa los valores que el componente trae por defecto.
@@ -379,7 +379,8 @@ Ir a una versión:
 - «Regenerar miniaturas» la puede lanzar cualquiera que entre en el gestor de digitalizaciones. Para limitarlo está el
   permiso `thumbnailBatchRegeneration` de `adminAuthorizations`.
 - El catálogo público, que se consulta sin identificarse, se abre con la variable `opac.namespace.enabled`, que viene
-  desactivada. Si ya lo tenías abierto, hay que activarla antes de actualizar, porque si no se cierra.
+  desactivada. En una instalación que ya lo tenía abierto hay que activarla antes de actualizar. De lo contrario, el
+  catálogo queda cerrado.
 - Para abrir el catálogo público hay que indicar también el usuario con el que se consulta, en
   `opac.namespace.user.login`, y los roles que puede tener, en `opac.namespace.user.allowedRoles`. Su dirección es
   `/app/opac/`, y `opac` se puede cambiar con `opac.namespace.prefix`.

@@ -49,10 +49,10 @@ Ir a una versión:
 
 #### [Mantener la instalación](../operate/index.md)
 
-- Con `nubarchiva.diffusion.portal.breadcrumb.ancestors=false`, la ruta de navegación sigue como antes, sin las páginas
-  que contienen a la actual.
+- La ruta de navegación puede seguir como antes, sin las páginas que contienen a la actual, si se pone
+  `nubarchiva.diffusion.portal.breadcrumb.ancestors=false`.
 - Si la plantilla de la aplicación no tiene ruta de navegación, el portal añade la suya, que empieza por la portada, en
-  todas las páginas menos en esta. Con esa misma propiedad a `false` no la añade.
+  todas las páginas menos en esta. Con esa propiedad a `false`, el portal no la añade.
 
 ### Cambiado
 
@@ -66,8 +66,8 @@ Ir a una versión:
 
 - «Páginas del portal», que antes se titulaba «Administración del Portal de Difusión», es ahora una lista con una fila
   por página, en lugar de tarjetas. «Descargar todo como ZIP» está en el menú de arriba.
-- Al eliminar una página que tiene otras dentro se eliminan todas. Antes se muestra cuáles son y qué enlaces dejarán de
-  funcionar, y hay que marcar una casilla para confirmarlo.
+- Al eliminar una página que tiene otras dentro se eliminan todas. La ventana de confirmación muestra cuáles son y qué
+  enlaces dejarán de funcionar, y hay que marcar una casilla para seguir.
 - «Nueva página» tiene ahora dos pasos. En el primero, que no aparece si no hay plantillas, se elige entre una página en
   blanco y una plantilla. En el segundo se rellenan el título y dónde va, y la dirección se propone a partir de esos
   datos.
@@ -227,13 +227,12 @@ Ir a una versión:
   imagen de fondo». Para que no haya imagen de fondo, se quita.
 - En «Imagen con pie» se elige qué pasa «Al pulsar la imagen»: «Nada», «Ampliarla en la misma página» o «Ir a una
   página». En un bloque nuevo está puesto «Nada».
-- Para poner un «Vídeo» de YouTube basta con pegar su dirección, sin copiar códigos. Si la dirección no es válida, se
-  avisa junto al campo. Un vídeo que empieza solo va siempre sin sonido, porque los navegadores no lo permiten de otra
-  forma.
+- Para poner un «Vídeo» de YouTube basta con pegar su dirección, sin copiar códigos. Si la dirección no es de YouTube, o
+  de Vimeo en los suyos, se avisa junto al campo. Los vídeos que se reproducen solos van siempre sin sonido, porque los
+  navegadores no lo permiten de otra forma.
   En la guía: [Poner un vídeo](../admin/diffusion-portal/video.md).
-- Si a un bloque le falta un dato, se marca sin impedir que lo guardes. Pasa también con una «Imagen con pie» sin la
-  página a la que va y con un «Vídeo» sin dirección. Si a una colección le falta un dato sin el que no se ve en el
-  portal, se indica junto al campo y en «Visual».
+- Si a un bloque le falta un dato, se marca sin impedir que lo guardes, también en una «Imagen con pie» sin página o en
+  un «Vídeo» sin dirección. En las colecciones se indica además si, sin ese dato, no se ven en el portal.
 - En «Visual», al pulsar una parte de una galería, un carrusel, una caja de búsqueda o una colección, como el título,
   una imagen o «Ver más», se abre su opción en el panel.
 - Los ajustes de «Estilo personalizado» se eligen en una lista por su nombre, como «Proporción de las portadas
@@ -241,9 +240,9 @@ Ir a una versión:
 
 #### Imágenes y vídeos
 
-- Si un vídeo o una imagen no tiene miniatura, también se le puede poner subiendo una imagen con el nombre que le
-  corresponde, como `clip.mp4.thumbnail.jpg` para `clip.mp4`. Ahora esa imagen se reduce si es mayor que las demás
-  miniaturas, y un aviso te lo indica.
+- A un vídeo o una imagen sin miniatura se le puede poner una subiendo una imagen con el nombre que le corresponde, como
+  `clip.mp4.thumbnail.jpg` para `clip.mp4`. Ahora esa imagen se reduce si es mayor que las demás miniaturas, y un aviso
+  te lo indica.
 
 #### Plantillas
 
