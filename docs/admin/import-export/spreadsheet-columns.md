@@ -7,19 +7,18 @@ tags:
 
 # Columnas de la hoja de importación
 
-En la primera fila, cada celda lleva el título libre de la columna y una nota con su definición, que dice dónde se
-guarda.
+En la primera fila, cada celda lleva un título libre y una nota con la definición de la columna, que indica dónde se guarda el
+dato.
 
 ## Campos de la descripción
 
-La definición de una columna es la etiqueta MARC de su campo y el subcampo, como `245$a` para el título o `600$a` para
-las personas.
+La definición es la etiqueta MARC y el subcampo, como `245$a` para el título o `600$a` para las personas.
 
-Un campo con varios subcampos puede ocupar columnas seguidas. La nota de la primera los enumera, como `592$a,$b` para
-las fechas desde y hasta, y las siguientes van sin nota.
+Los subcampos de un campo pueden ocupar columnas seguidas. La nota de la primera los enumera, como `592$a,$b` para las fechas
+desde y hasta, y las demás van sin ella.
 
-La comprobación avisa de una definición mal escrita, y esa columna no se importa. De una etiqueta que no existe,
-como `999$z`, no avisa.
+Si una definición está mal escrita, la columna no se importa y la comprobación lo avisa. En cambio, no avisa de una etiqueta que no
+existe, como `999$z`.
 
 ## Datos que no son campos
 
@@ -38,33 +37,33 @@ como `999$z`, no avisa.
 | `visibility` | **Visibilidad**: `F` Acceso Libre, `R` Archivo, `P` Privado. |
 | `attachment` | **Digitalización asociada**: la ruta de un fichero que ya está en el almacén de digitalizaciones. |
 
-Sube antes al almacén las digitalizaciones. La comprobación avisa de las que faltan.
+Sube antes al almacén los ficheros de `attachment`. La comprobación avisa de los que faltan.
 
 ## La pestaña «Configuración»
 
-Una segunda pestaña, «Configuración», da valores comunes a toda la hoja: una fila por valor, con la definición en la
-primera columna y el valor en la segunda. Por ejemplo, `origin` con el origen de los datos.
+La segunda pestaña, «Configuración», da valores comunes a toda la hoja. Cada fila lleva una definición, como `origin`, en la primera
+columna y su valor en la segunda.
 
-En las descripciones nuevas, estos valores mandan sobre los **Valores por defecto** de la pantalla, y la columna de la
-fila manda sobre los dos.
+Estos valores solo se aplican a las descripciones nuevas. Tienen preferencia sobre los **Valores por defecto** de la pantalla, y el valor de la
+fila la tiene sobre los dos.
 
-Sin origen en la hoja, la importación usa su fecha y hora, y esas descripciones no se reconocen en otra.
+Si la hoja no indica el origen, se usa la fecha y la hora de la importación, y otra importación no podrá reconocer esas
+descripciones por `idOriginal`.
 
 ## Varios valores en una celda
 
-Separa con `#` los valores de un campo que se repite: `Nota A#Nota B` crea dos notas.
-
-Separa con `|` los valores repetidos de un subcampo. Si un valor lleva uno de estos signos, escribe antes `\`.
-
-La pestaña «Configuración» puede declarar los dos signos, y las hojas generadas ya lo hacen. Las rutas de `attachment`
-se separan con `#` si los declara, y con punto y coma si no.
+- `#` separa los valores de un campo que se repite: `Nota A#Nota B` crea dos notas.
+- `|` separa los valores repetidos de un subcampo.
+- `\` se escribe delante de uno de esos signos cuando forma parte del valor.
+- Las rutas de `attachment` se separan con `#` si la pestaña «Configuración» declara los dos signos, y con punto y coma si no.
+  Las hojas generadas desde un formulario ya los declaran.
 
 ## Fichero CSV
 
-El fichero CSV sigue las mismas definiciones, con estas diferencias:
+Las definiciones son las mismas, pero:
 
-- La primera fila lleva las definiciones, no títulos ni notas. Una definición de varias columnas, como `592$a,$b`,
-  ocupa una sola celda, así que la cabecera tiene menos celdas que las filas.
-- Las columnas se separan con punto y coma, y un valor con punto y coma va entre comillas dobles.
-- El fichero se guarda con la codificación de Windows para Europa occidental (Windows-1252), no en UTF-8.
-- No hay pestaña «Configuración». Los valores comunes se eligen en **Valores por defecto**.
+- La primera fila lleva las definiciones, no títulos ni notas. Una definición de varias columnas, como `592$a,$b`, ocupa una sola
+  celda, así que esa fila tiene menos celdas que las demás.
+- Las columnas se separan con punto y coma, y un valor que lo lleve va entre comillas dobles.
+- Se guarda con la codificación Windows-1252 (Europa occidental), no en UTF-8.
+- Los valores comunes se eligen en **Valores por defecto**, porque no hay pestaña «Configuración».

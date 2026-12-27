@@ -7,55 +7,44 @@ tags:
 
 # Importar descripciones con una hoja de cálculo
 
-Cada fila de la hoja se guarda como una descripción en el cuadro de clasificación.
+Se hace en **Administración**, apartado **Importación y exportación**, con **Importación desde hoja de cálculo**.
 
-1. En **Administración**, apartado **Importación y exportación**, pulsa **Importación desde hoja de cálculo**.
-2. Despliega **Hojas plantilla y cómo rellenarlas** y pulsa **Descargar** en la hoja que corresponde a las
-   descripciones que vas a cargar.
+## Preparar la hoja
 
-    ![La parte «Hoja de cálculo» con «Hojas plantilla y cómo rellenarlas (1)» desplegada: la hoja «Descripción de un Expediente» con «Descargar», el enlace «Ver en el catálogo para qué sirve cada una», el aviso de no cambiar la primera fila y, debajo, «Elegir fichero…».](../../assets/screenshots/es/admin/import-export/import-spreadsheet/templates.png){ width="638" }
+En **Hojas plantilla y cómo rellenarlas** puedes descargar la que corresponda a las descripciones que vas a cargar. Rellena una
+fila por descripción y no cambies la primera fila ni sus notas, que indican en qué campo se guarda [cada
+columna](spreadsheet-columns.md).
 
-3. Rellena una fila por descripción. No cambies la primera fila ni sus notas, que indican en qué campo se guarda cada
-   columna ([Columnas de la hoja de importación](spreadsheet-columns.md)).
-4. Pulsa **Elegir fichero…** y elige la hoja rellena. La pantalla la lee en ese momento. Si su pestaña «Configuración»
-   fija valores, los enumera en un aviso.
+![La parte «Hoja de cálculo» con «Hojas plantilla y cómo rellenarlas (1)» desplegada: la hoja «Descripción de un Expediente» con «Descargar», el enlace «Ver en el catálogo para qué sirve cada una», el aviso de no cambiar la primera fila y, debajo, «Elegir fichero…».](../../assets/screenshots/es/admin/import-export/import-spreadsheet/templates.png){ width="638" }
 
-    ![Elegido «expedientes.xlsx», el aviso «La pestaña «Configuración» de la hoja fija estos valores, que en las descripciones nuevas prevalecen sobre los elegidos en pantalla:», con el origen de los datos, el archivo, el formulario de edición y el nivel de descripción.](../../assets/screenshots/es/admin/import-export/import-spreadsheet/sheet-values.png){ width="652" }
+Cada descripción se crea por debajo de la descripción superior que indica su fila. Si la fila no indica ninguna, o la que indica
+no existe, se crea por debajo del **Cuadro de clasificación** que elijas en la pantalla y, si no eliges ninguno, en la raíz del
+cuadro.
 
-5. En **Valores por defecto**, elige lo que la hoja no dice: **Cuadro de clasificación**, **Archivo**,
-   **Nivel de descripción** y **Formulario de edición**. Solo se aplican a las descripciones nuevas, y solo cuando ni
-   su fila ni la pestaña «Configuración» dan ese valor.
-6. Pulsa **Comprobar hoja**. La pantalla revisa la hoja entera sin guardar nada y resume cuántas filas están bien,
-   cuántas tienen problemas y cuántas autoridades se crearían. Si hay problemas, corrígelos antes
-   ([Resolver los problemas de una importación](import-problems.md)).
-7. Pulsa **Importar**.
+## Elegir los valores por defecto
 
-La aplicación pasa a la pantalla de seguimiento, que al acabar muestra el **Resultado de la importación**.
+El **Cuadro de clasificación**, el **Archivo**, el **Nivel de descripción** y el **Formulario de edición** que no estén en la hoja
+se eligen en **Valores por defecto**, y solo se aplican a las descripciones nuevas. Si la fila tiene un valor propio, se usa ese.
+Si no lo tiene, se usa el de la pestaña «Configuración» de la hoja, y el de la pantalla solo cuando tampoco está ahí. Al elegir la
+hoja, un aviso indica qué valores fija esa pestaña.
 
-![«Resultado de la importación» con «La importación ha terminado sin incidencias: 4 filas procesadas.».](../../assets/screenshots/es/admin/import-export/import-spreadsheet/result.png){ width="668" }
+![Elegido «expedientes.xlsx», el aviso «La pestaña «Configuración» de la hoja fija estos valores, que en las descripciones nuevas prevalecen sobre los elegidos en pantalla:», con el origen de los datos, el archivo, el formulario de edición y el nivel de descripción.](../../assets/screenshots/es/admin/import-export/import-spreadsheet/sheet-values.png){ width="652" }
 
-## Dónde quedan las descripciones
+Los **Valores por defecto** y las opciones de **Configuración avanzada** se guardan al importar, y en tu siguiente importación
+desde el mismo navegador aparecen ya elegidos. Revísalos siempre, porque algunas de esas opciones [cambian descripciones que ya
+existen](update-descriptions.md). **Restablecer** vuelve a poner los originales, pero si sales sin importar, la próxima vez
+aparecerán otra vez los guardados.
 
-Cada descripción cuelga de la descripción superior que indica su fila. Para las filas que no la indican, elige en
-**Valores por defecto** el **Cuadro de clasificación** del que van a colgar. Si la fila cita una superior que no
-existe, la descripción se crea bajo ese **Cuadro de clasificación**, o en la raíz del cuadro si no elegiste ninguno.
+## Comprobar e importar
 
-## Si sales de la pantalla
+**Comprobar hoja** revisa la hoja entera sin guardar nada, y cuenta las filas correctas, las que tienen problemas y las
+autoridades que se crearían. [Corrige los problemas](import-problems.md) en la hoja antes de pulsar **Importar**.
 
-La importación sigue aunque salgas. Para ver luego su resultado, abre **Tareas de larga duración** en **Administración**.
-La importación aparece como «Importación de descripciones», y **Ver informe** muestra el mismo resultado. Esta pantalla
-solo la tiene el rol **Administrador**.
-
-## Las opciones que recuerda la pantalla
-
-La pantalla guarda al importar los **Valores por defecto** y las opciones de **Configuración avanzada**, y los trae
-en tu siguiente importación desde el mismo navegador. En otro navegador o en otro equipo empiezas con los de por
-defecto. **Restablecer** los devuelve a los de por defecto en la pantalla, pero no los guarda hasta
-que importas. Antes de cada importación, revisa que siguen siendo los que quieres
-([Cambiar con una hoja descripciones que ya existen](update-descriptions.md)).
+La importación continúa aunque salgas de la pantalla. Para ver después el resultado, busca «Importación de descripciones» en
+**Tareas de larga duración**, en **Administración**, y pulsa **Ver informe**. Hace falta el rol **Administrador**.
 
 ## Importar un fichero CSV
 
-En **Importación desde fichero CSV** los pasos son los mismos, salvo el 2, porque no hay plantillas, y el 4, porque el
-fichero no tiene pestaña «Configuración». La comprobación se hace con **Comprobar fichero**
-([Fichero CSV](spreadsheet-columns.md#fichero-csv)).
+En **Importación desde fichero CSV** se hace igual, pero no hay hojas plantilla ni pestaña «Configuración», y el botón para
+revisarlo es **Comprobar fichero**. La primera fila y los datos [se escriben de otra
+forma](spreadsheet-columns.md#fichero-csv).
