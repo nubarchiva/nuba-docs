@@ -7,51 +7,51 @@ tags:
 
 # Qué miniaturas genera la aplicación
 
-La aplicación genera la miniatura de un fichero al subirlo. Si falta o quieres rehacerla, la regeneras: la de un
-fichero ([Regenerar la miniatura de un fichero](regenerate-file-thumbnail.md)) o las de muchos a la vez
-([Regenerar las miniaturas desde el gestor](regenerate-thumbnails-from-manager.md)). Esta página explica qué ficheros
-tienen miniatura y cuáles cambian al regenerarlas.
+nubarchiva genera la miniatura de un fichero al subirlo, si es de un tipo que la admite. Después se puede regenerar, [la de
+un fichero](regenerate-file-thumbnail.md) o [las de muchos a la vez](regenerate-thumbnails-from-manager.md), pero no todas
+las miniaturas cambian al hacerlo.
 
 ## Qué ficheros tienen miniatura
 
-La aplicación genera la miniatura de las imágenes que sabe leer, como JPEG y PNG, la de los PDF y los DjVu, a partir de
-su primera página, y la de los vídeos MP4, a partir de uno de sus fotogramas. Para los MP4 hace falta que la instalación
-tenga el programa `ffmpeg`, y para los DjVu, el programa DjVuLibre, de los que se encarga quien administra el servidor.
-Los demás ficheros se muestran con el icono de su tipo.
+Tienen miniatura las imágenes que nubarchiva puede leer, como los JPEG, los PNG y los TIFF, y también los PDF, los DjVu y los
+vídeos MP4. La de un PDF o un DjVu es su primera página, y la de un vídeo, uno de sus fotogramas. Los demás ficheros aparecen
+con el icono de su tipo.
 
-Un DjVu con sus páginas en ficheros aparte tiene un fichero índice, como `_index.djvu`, que recibe la miniatura de la
-primera página si esa página está en su misma carpeta. Da igual el orden en que subas los ficheros: si el índice llega
-antes que su primera página, recibe la miniatura cuando llega la página.
+Los vídeos y los DjVu necesitan un programa que instala quien administra el servidor: `ffmpeg` para los MP4 y DjVuLibre para
+los DjVu. Con un tercero, Poppler, se generan las de algunos PDF que sin él se quedan sin miniatura o con una incompleta,
+como los que tienen una imagen muy grande o imágenes JPEG 2000. Si las miniaturas se han configurado grandes, a un PDF
+escaneado puede faltarle la suya por falta de memoria.
 
-Algunos PDF no tienen miniatura, o les falta parte de ella, salvo que la instalación tenga también el programa Poppler.
-Son, por ejemplo, los que llevan una imagen muy grande o imágenes JPEG 2000. Con miniaturas grandes, un PDF escaneado
-también puede quedarse sin ella por falta de memoria. Los PDF cifrados, por ejemplo los que piden contraseña o
-restringen la copia o la impresión, nunca la tienen.
+Los PDF cifrados no tienen miniatura en ningún caso. Lo están los que piden contraseña y también los que restringen la copia
+o la impresión.
 
-Quien administra la instalación puede elegir otra página de los PDF u otro momento de los vídeos, o que los de un tipo
-no tengan miniatura. El cambio vale para las miniaturas que se generen desde entonces.
+Cuando un DjVu tiene cada página en un fichero, su fichero índice, como `_index.djvu`, recibe la miniatura de la primera
+página si está en la misma carpeta. No importa cuál se suba antes.
 
-En las digitalizaciones, los ficheros de la misma carpeta que se llaman igual salvo la extensión comparten miniatura;
-en el portal, cada uno tiene la suya. Si la comparten y uno es una imagen, se genera desde ella, salvo que no
-se haya podido. Si ninguno lo es, como un PDF y un vídeo, se queda la del que subiste primero, salvo que de ese no se haya podido
-generar.
+Se puede configurar que la miniatura salga de otra página de los PDF o de otro momento de los vídeos, o que los ficheros de
+un tipo no la tengan. El cambio solo afecta a las miniaturas que se generen a partir de entonces.
 
-Un fichero del que no se puede generar la miniatura, como un PDF dañado, un MP4 sin `ffmpeg` o un DjVu sin DjVuLibre,
-sigue con el icono de su tipo. Su previsualización dice el problema y qué hacer ([Saber por qué un fichero no tiene
-miniatura](know-why-no-thumbnail.md)). Cada regeneración lo vuelve a intentar.
+## Los ficheros que comparten miniatura
+
+Entre las digitalizaciones, los ficheros de una misma carpeta que se llaman igual salvo la extensión comparten miniatura. Si
+uno es una imagen, se genera a partir de ella. Si no hay ninguna imagen, como con un PDF y un vídeo, al subirlos se genera a
+partir del primero, y al regenerar la de uno de ellos, a partir de ese. Si con ese fichero no se puede, se genera a partir de
+otro de ellos.
+
+En **Imágenes y vídeos del portal**, cada fichero tiene la suya.
 
 ## Qué miniaturas cambian al regenerarlas
 
-Con **Solo las que faltan**, la opción que viene marcada, la regeneración no cambia ninguna miniatura que ya existe.
+Al regenerar las de muchos ficheros, **Solo las que faltan** no cambia ninguna de las que ya existen, y vuelve a intentar las
+que no se pudieron generar.
 
-Con **También las que ya existen**, rehace las que generó la aplicación con la configuración que tiene en ese momento,
-por ejemplo con el tamaño o la calidad que ha configurado quien administra la instalación. Si no puede rehacer una, se
-queda la que había. Nunca cambia estas dos:
+**También las que ya existen** hace lo mismo y, además, rehace las que generó nubarchiva con la configuración actual, por
+ejemplo con otro tamaño u otra calidad. Si alguna no se puede rehacer, se conserva la que había.
 
-- La que se asignó a mano. Si quieres que siga la configuración actual, [asígnala otra vez a
-  mano](change-file-thumbnail.md).
-- La que reconoce como hecha con otro programa, por ejemplo una copiada al almacén. No las reconoce todas: la que no
-  reconoce se rehace como las demás. Si quieres sustituirla, [asígnala a mano](change-file-thumbnail.md).
+Las que se asignaron a mano no cambian con ninguna de las dos opciones. Las que se hicieron con otro programa, por ejemplo una
+que se copió al almacén, tampoco, salvo que no se puedan distinguir de las que genera nubarchiva. Para sustituir una de estas
+hay que [asignar otra a mano](change-file-thumbnail.md). Una asignada a mano se cambia por la que genera nubarchiva al
+[regenerar solo la de ese fichero](regenerate-file-thumbnail.md).
 
-Si sigues viendo la miniatura anterior, el navegador guarda la que ya había descargado: recarga la página sin su caché,
-con Ctrl+F5 o, en un Mac, Cmd+Mayús+R.
+Si después de regenerarlas sigues viendo las anteriores, es porque el navegador las tiene guardadas. Recarga la página con
+Ctrl+F5 o, en un Mac, con Cmd+Mayús+R.
