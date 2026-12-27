@@ -14,10 +14,10 @@ contiene. Desde entonces, quien busca un término encuentra también lo descrito
 2. En **Tesauro**, elige **Materias** o **Lugares**. Cada hoja contiene solo uno de los dos.
 3. Prepara la hoja, con un término en cada fila. En **Descargar una hoja de ejemplo:** tienes una de cada tipo, con
    todas las columnas.
-4. Pulsa **Elegir hoja** y elige la tuya. **Qué va a cambiar** cuenta los términos nuevos y los que cambian, y **Cómo
-   quedará** los muestra en su lugar. Todavía no se ha importado nada.
+4. Pulsa **Elegir hoja** y elige la tuya. **Qué va a cambiar** cuenta los términos nuevos y los que cambian. Para verlos
+   en su lugar, despliega **Cómo quedará el tesauro**. Todavía no se ha importado nada.
 
-    ![«Cómo quedará», con las materias de la hoja en árbol, cada una dentro de la que la contiene y con la marca «Nuevo».](../../assets/screenshots/es/admin/import-export/import-thesaurus/preview.png){ width="652.5" }
+    ![«Qué va a cambiar», con el número de términos nuevos, y «Cómo quedará el tesauro», con las materias de la hoja en árbol. Debajo, «Importar hoja».](../../assets/screenshots/es/admin/import-export/import-thesaurus/preview.png){ width="652.5" }
 
 5. Lee **Qué conviene revisar**, si aparece, y pulsa **Importar hoja**.
 
@@ -32,7 +32,7 @@ vertical, `|`.
 | Columna | Qué contiene |
 |---|---|
 | **Término** | El nombre con el que se describe. Es la única obligatoria |
-| **Término general** | El término que lo contiene, como «Agricultura» para «Préstamos de grano». Tiene que estar en la hoja o en el tesauro. Vacía, un término nuevo queda en el primer nivel |
+| **Término general** | El término que lo contiene, como «Agricultura» para «Préstamos de grano». Tiene que estar en la hoja o en el tesauro. Vacía, un término que aún no está en el tesauro queda en el primer nivel |
 | **Formas no preferentes** | Otros nombres de lo mismo, que también sirven para buscarlo |
 | **Términos relacionados** | Otros términos con los que tiene relación, sin que uno contenga al otro |
 | **Nota de alcance** | Qué abarca el término y qué no |
@@ -50,8 +50,7 @@ Corrige la hoja y elígela de nuevo con **Elegir otra hoja**.
 La importación los reconoce por su nombre y conservan sus descripciones. Puedes completar la hoja e importarla otra vez:
 
 - Lo que contiene una celda sustituye a lo que hay en el tesauro.
-- Una celda vacía no elimina nada. Un término que ya está dentro de otro no vuelve al primer nivel por dejar vacía la
-  celda.
+- Una celda vacía no elimina nada. Un término que ya está dentro de otro sigue ahí.
 - Un término que no está en la hoja se queda en su lugar.
 
 Para corregir un nombre, [cambia primero el de la autoridad](../../archivist/authorities/rename-authority.md) y después
