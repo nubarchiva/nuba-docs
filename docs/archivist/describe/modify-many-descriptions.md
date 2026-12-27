@@ -7,41 +7,21 @@ tags:
 
 # Cambiar varias descripciones a la vez
 
-Cambias un mismo campo en todas las descripciones que encuentra una búsqueda, o solo en las que marques. No se puede
-deshacer.
+Esta opción viene desactivada. La activa un administrador en **Variables de configuración**, con
+`opac.web.massMods.enabled`.
 
-La aplicación se puede configurar para ofrecerlo. Viene apagado.
+Las descripciones se cambian desde los resultados de búsqueda, en **Más acciones** (⋮), con **Realizar modificaciones sobre
+los resultados obtenidos ...**. Se cambian todas las de la búsqueda. Si solo quieres cambiar algunas, márcalas antes de entrar.
 
-1. Haz la búsqueda. Para cambiar solo algunas descripciones, marca sus casillas en los resultados.
-2. Encima de los resultados, abre **Más acciones** (⋮) y pulsa
-   **Realizar modificaciones sobre los resultados obtenidos ...**.
-3. En **Campo**, elige qué cambias y, en **Operación**, cómo. Si la operación necesita un valor, escríbelo.
-4. Si quieres hacer otro cambio en las mismas descripciones, pulsa **Añadir acción** y repite el paso anterior.
-5. Pulsa **Siguiente**. Lee las acciones y a cuántas descripciones se aplican.
-6. Si has marcado algunas, elige entre **Registros seleccionados** y **Todos los resultados**.
-7. Pulsa **Ejecutar**.
+Si añades varias acciones, se aplican en el orden en que las pongas, cada una sobre el resultado de la anterior.
 
-La pantalla dice cuántas lleva cambiadas. Puedes salir de ella: el trabajo sigue.
+Los cambios no se pueden deshacer. Una vez en marcha, siguen aunque salgas de la pantalla.
 
-Antes de ejecutar, **Anterior** vuelve a las acciones para corregirlas. Para dejarlo sin cambiar nada, pulsa **Volver a
-los resultados**, encima del título.
+## Operaciones
 
-## Qué hace cada operación
-
-Cada campo ofrece solo las que le sirven.
-
-| Operación | Qué hace |
-|---|---|
-| **Asignar valor** | Pone el valor que escribes |
-| **Sustituir** | Cambia el valor que eliges por otro |
-| **Sustituir Texto** | Busca un texto dentro del campo y lo cambia por otro |
-| **Insertar un texto por la izquierda** | Añade un texto al principio |
-| **Añadir un texto por la derecha** | Añade un texto al final |
-| **Cambiar a mayúsculas**, **Cambiar a minúsculas** | Pasa todo el campo a mayúsculas o a minúsculas |
-| **Cambiar a mayúsculas la primera palabra** | Pasa a mayúsculas la primera palabra |
-| **Cambiar a mayúsculas la primera letra de cada palabra** | Pone en mayúscula la primera letra de cada palabra |
-| **Añadir ceros por la izquierda** | Completa el campo con ceros delante |
-| **Convertir rango abierto de fechas en fecha única** | Una fecha con solo principio o solo final pasa a ser única |
-| **Eliminar contenido** | Vacía el campo |
-
-Las acciones se hacen en el orden de la pantalla: cada una parte de lo que ha dejado la anterior.
+- **Sustituir** cambia un valor por otro. Para cambiar solo una parte de lo escrito en el campo, usa **Sustituir Texto**, que
+  distingue mayúsculas y tildes.
+- **Convertir rango abierto de fechas en fecha única** deja como única la fecha que haya, sea la de principio o la de final.
+- **Cambiar a mayúsculas la primera palabra** no la pone entera en mayúsculas, solo su letra inicial.
+- **Añadir ceros por la izquierda** pide la longitud total, no cuántos ceros se añaden: con un 5, `12` y `0012` pasan a ser
+  `00012`.
