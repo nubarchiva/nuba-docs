@@ -29,8 +29,9 @@ En la ficha de una serie o de un fondo, **Consultar descripciones en niveles inf
 
 ## Ver las imágenes y los documentos
 
-Las imágenes se ven en la propia ficha. Los documentos en PDF se abren en otra ventana y, si el archivo ha activado su visor,
-en ella se puede también [buscar en su texto y copiar la cita de una página](view-digitized-material.md). Los vídeos que no se
+Al pulsar la miniatura de una imagen se ve grande, y se puede [ampliar y mover](view-photographs.md). Los documentos, los vídeos y los
+audios se abren sobre la ficha o en otra ventana, según lo haya decidido el archivo. Si el archivo ha activado su visor, en los
+documentos se puede también [buscar en su texto y copiar la cita de una página](view-digitized-material.md). Los vídeos que no se
 pueden ver en el navegador tienen el botón **Descargar el vídeo**, para verlos con un programa de tu equipo.
 
 ## Moverte entre los resultados
