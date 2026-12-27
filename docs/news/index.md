@@ -45,8 +45,8 @@ Ir a una versión:
 #### Otros cambios
 
 - Para eliminar algo definitivamente, la aplicación decía «Borrar» en unos sitios y «Eliminar» en otros. Ahora dice
-  siempre «Eliminar», también en los resultados de búsqueda, al eliminar varias digitalizaciones a la vez y en el
-  historial de cambios.
+  «Eliminar» también en los resultados de búsqueda, al eliminar varias digitalizaciones a la vez, en los avisos de que
+  algo no se puede eliminar y en el historial de cambios.
 
 ### Corregido
 
@@ -110,8 +110,9 @@ Ir a una versión:
 
 - Para que los DjVu tengan miniatura hay que instalar DjVuLibre en el servidor. Si falta, se indica en «Regenerar
   miniaturas».
-- El bloqueo de cuentas viene activado. Se desactiva con `auth.lockout.enabled=false`, y el número de fallos se cambia
-  con `auth.lockout.maxFailures`.
+- El bloqueo de cuentas viene activado y se desactiva con `auth.lockout.enabled=false`. El número de fallos se cambia
+  con `auth.lockout.maxFailures`, que no baja de 3, y los minutos en que se cuentan y que dura el bloqueo, con
+  `auth.lockout.periodMinutes`.
 - Con un componente propio, que se instala junto a la aplicación web o al importador, se puede generar la miniatura de
   un tipo de fichero para el que nubarchiva no la genera. Sus variables de configuración están en la documentación del
   componente. El importador DESAR no las lee: usa los valores que el componente trae por defecto.
@@ -228,9 +229,10 @@ Ir a una versión:
   el orden en que se habían subido. Ahora se conserva.
 - Si añadías varios ficheros uno tras otro, no podías bajar ninguno en la lista hasta guardar la descripción. Ahora se
   pueden ordenar antes de guardarla.
-- Un fichero recién vinculado o subido no se podía ver ni descargar en el visor hasta guardar la descripción, y en la
-  lista salía el icono de su tipo en lugar de su miniatura. Ahora se ve desde que lo añades. La miniatura de uno recién
-  subido solo aparece si ya está generada.
+- Una imagen recién vinculada o subida no se podía ver ni descargar en el visor hasta guardar la descripción. Ahora se
+  puede desde que la añades.
+- En la lista de ficheros del formulario, los recién añadidos salían con el icono de su tipo hasta guardar la
+  descripción. Ahora sale su miniatura, si ya está generada.
 - Después de cambiar de sitio un fichero de la lista, sus miniaturas no abrían el visor hasta recargar la página, y para
   seguir moviéndolo con el teclado había que volver a llegar al botón. Ya no hace falta ninguna de las dos cosas.
 
@@ -270,7 +272,7 @@ Ir a una versión:
   no tenían `idItem` o tenían vacía la celda de la fecha. Ahora se conservan, pero las que ya se perdieron no se
   recuperan.
 - La importación desde Archivo 3000 se detenía al encontrar un campo sin etiqueta. Ahora solo se queda sin importar ese
-  campo, y el seguimiento avisa de cada uno, con el número del registro y su contenido.
+  campo, y el informe indica cada uno, con el número del registro y su contenido.
 
 #### [Mantener la instalación](../operate/index.md)
 
@@ -290,8 +292,8 @@ Ir a una versión:
 
 #### Otros cambios
 
-- En los desplegables con buscador, en la lista de usuarios y en la tabla de roles de su ficha había que escribir cada
-  tilde y la «ñ» para encontrar un nombre. Ahora no hace falta: con «altorricon» se encuentra «Altorricón».
+- En los desplegables con buscador y en la lista de usuarios había que escribir cada tilde y la «ñ» para encontrar un
+  nombre. Ahora no hace falta: con «altorricon» se encuentra «Altorricón».
 - Al recorrer la aplicación con el teclado apenas se distinguía dónde estabas. Ahora los enlaces, los botones, las
   pestañas y las casillas tienen un contorno bien visible, que cada instalación puede ajustar en su tema.
 - En los formularios que se abren en una ventana, el tabulador no recorría los botones en el orden en que se ven. Ahora
@@ -322,9 +324,10 @@ Ir a una versión:
   la calidad que estén configurados. Las que se pusieron a mano y las que reconoce como hechas con otra herramienta no
   cambian, y si una no se puede rehacer, se conserva la anterior.
 - «Regenerar miniaturas» se puede detener sin perder lo que ya ha hecho. Para seguir después sin repetirlo, basta con
-  dejar la fecha que propone la página. También se detiene, y lo indica, si al servidor le queda poco espacio libre.
-- Cuando «Regenerar miniaturas» termina, aparece la lista de los ficheros que se han quedado sin miniatura, con su
-  carpeta, el motivo y qué hacer. Se puede descargar en CSV.
+  dejar la fecha que se propone al volver a lanzarla. También se detiene, y lo indica, si al servidor le queda poco
+  espacio libre.
+- Cuando «Regenerar miniaturas» termina, se puede consultar la lista de los ficheros que se han quedado sin miniatura,
+  con su carpeta, el motivo y qué hacer, y descargarla en CSV.
 - Con «Regenerar miniatura», en el menú «⋮» de un fichero, se rehace solo la suya, con las mismas condiciones.
 - Los vídeos MP4 tienen como miniatura uno de sus fotogramas, si el servidor tiene instalado `ffmpeg`. Para los que ya
   estaban subidos hay que lanzar «Regenerar miniaturas». Los que necesitan más de 2 GB de memoria siguen con el icono de
@@ -376,9 +379,10 @@ Ir a una versión:
 - «Regenerar miniaturas» la puede lanzar cualquiera que entre en el gestor de digitalizaciones. Para limitarlo está el
   permiso `thumbnailBatchRegeneration` de `adminAuthorizations`.
 - El catálogo público, que se consulta sin identificarse, se abre con la variable `opac.namespace.enabled`, que viene
-  desactivada. Hay que indicar también el usuario con el que se consulta, en `opac.namespace.user.login`, y los roles
-  que puede tener, en `opac.namespace.user.allowedRoles`. Su dirección es `/app/opac/`, y `opac` se puede cambiar con
-  `opac.namespace.prefix`.
+  desactivada. Si ya lo tenías abierto, hay que activarla antes de actualizar, porque si no se cierra.
+- Para abrir el catálogo público hay que indicar también el usuario con el que se consulta, en
+  `opac.namespace.user.login`, y los roles que puede tener, en `opac.namespace.user.allowedRoles`. Su dirección es
+  `/app/opac/`, y `opac` se puede cambiar con `opac.namespace.prefix`.
 - Los caracteres que separan varios valores en una celda, al importar hojas de cálculo y CSV, se pueden cambiar con
   `import.cell.repeatedValueSeparator` e `import.cell.repeatedSubfieldSeparator`. Por defecto son `#` y `|`.
 - Con `import.cell.hiddenWarnings` se elige qué avisos no se muestran al importar una hoja de cálculo o un CSV. Los
@@ -415,7 +419,7 @@ Ir a una versión:
 - La hoja generada desde un formulario y la exportación de una búsqueda se descargan como .xlsx, y no como .xls. Las
   hojas que ya estaban generadas siguen en .xls hasta que se vuelven a generar desde «Editar».
 - Si un valor contiene uno de los caracteres que separan valores, se escribe una barra invertida delante para que no se
-  parta. Antes solo servía con «#», y ahora sirve también con «|» y en las columnas que declaran su propio separador.
+  parta. Ahora sirve también en los atributos y en las columnas que declaran su propio separador.
 - El resumen de una importación dice «con problemas» en vez de «con avisos» e indica cuántas filas no se han importado,
   si se ha rechazado alguna.
 
@@ -462,8 +466,9 @@ Ir a una versión:
   puesta a mano. Ya no las sustituye.
 - Al subir un fichero con el mismo nombre que otro y distinta extensión, o al poner una miniatura a mano, había que
   recargar la página para ver la miniatura nueva. Ahora se ve enseguida.
-- Los PDF y las fotos JPEG incompletos, como los que se cortan al copiarlos, podían quedarse con una miniatura gris o en
-  blanco. Ahora se ven con el icono de su tipo y, si ya tenían miniatura, la conservan al regenerarlas.
+- Un PDF o una foto JPEG a los que les falta el contenido, porque se cortaron al copiarlos, podían quedarse con una
+  miniatura gris o en blanco. Si no queda nada que mostrar, ahora se ven con el icono de su tipo y, si ya tenían
+  miniatura, la conservan al regenerarlas.
 
 #### [Usuarios y auditoría](../admin/users/index.md)
 

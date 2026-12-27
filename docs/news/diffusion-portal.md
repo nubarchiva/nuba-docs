@@ -37,8 +37,9 @@ Ir a una versión:
   página». Las que tiene dentro se mueven con ella, los enlaces que llevan a ellas se corrigen solos y la dirección
   anterior sigue llevando a la nueva. La portada no se puede mover.
 - «Comprobar páginas», en el menú de arriba de «Páginas del portal», busca las páginas publicadas con enlaces a páginas
-  que los visitantes no pueden ver o con contenido que ya no está, como una imagen eliminada. Estas últimas llevan
-  además en la lista la marca «Le falta contenido».
+  que los visitantes no pueden ver o con contenido que ya no está, como una imagen eliminada. Al pulsar un resultado se
+  abre el editor en el bloque afectado. Las páginas a las que les falta contenido llevan además en la lista la marca «Le
+  falta contenido».
 - También se avisa, ahí y al publicar, si una página usa una ficha que el catálogo no publica, porque los visitantes no
   la ven. Hay que publicar la ficha o elegir otra.
 - En «Páginas del portal» se puede buscar por título o dirección, sin distinguir tildes ni mayúsculas, y filtrar por
@@ -48,9 +49,10 @@ Ir a una versión:
 
 #### [Mantener la instalación](../operate/index.md)
 
+- Con `nubarchiva.diffusion.portal.breadcrumb.ancestors=false`, la ruta de navegación sigue como antes, sin las páginas
+  que contienen a la actual.
 - Si la plantilla de la aplicación no tiene ruta de navegación, el portal añade la suya, que empieza por la portada, en
-  todas las páginas menos en esta. Para que siga como antes, sin las páginas que contienen a la actual, hay que poner
-  `nubarchiva.diffusion.portal.breadcrumb.ancestors=false`.
+  todas las páginas menos en esta. Con esa misma propiedad a `false` no la añade.
 
 ### Cambiado
 
@@ -64,10 +66,11 @@ Ir a una versión:
 
 - «Páginas del portal», que antes se titulaba «Administración del Portal de Difusión», es ahora una lista con una fila
   por página, en lugar de tarjetas. «Descargar todo como ZIP» está en el menú de arriba.
-- Al eliminar una página que tiene otras dentro se eliminan todas. Antes de confirmarlo se muestra cuáles son y qué
-  enlaces dejarán de funcionar.
-- «Nueva página» tiene ahora dos pasos. En el primero se elige entre una página en blanco y una plantilla, y en el
-  segundo se rellenan el título y dónde va. La dirección se propone a partir de esos datos.
+- Al eliminar una página que tiene otras dentro se eliminan todas. Antes se muestra cuáles son y qué enlaces dejarán de
+  funcionar, y hay que marcar una casilla para confirmarlo.
+- «Nueva página» tiene ahora dos pasos. En el primero, que no aparece si no hay plantillas, se elige entre una página en
+  blanco y una plantilla. En el segundo se rellenan el título y dónde va, y la dirección se propone a partir de esos
+  datos.
 
 #### Plantillas
 
@@ -135,8 +138,8 @@ Ir a una versión:
 - En «Fondos y colecciones» puedes elegir cuántas colecciones van en cada fila y qué forma tienen las portadas, con
   «Colecciones por fila» y «Forma de las portadas», en «Aspecto». Si ya las habías escrito a mano, se conservan como
   «Personalizada» hasta que elijas otra opción.
-- En la «Caja de búsqueda», el «Valor» de cada filtro se elige de una lista o se busca en el catálogo, según lo que
-  pongas en «Buscar por».
+- En la «Caja de búsqueda», el «Valor» de cada filtro depende de lo que pongas en «Buscar por»: unos se eligen de una
+  lista, otros se buscan en el catálogo y los demás se escriben. Si escribes una fecha que no existe, se marca.
   En la guía: [Configurar la caja de búsqueda](../admin/diffusion-portal/search-box.md).
 
 #### Imágenes y vídeos
@@ -224,12 +227,13 @@ Ir a una versión:
   imagen de fondo». Para que no haya imagen de fondo, se quita.
 - En «Imagen con pie» se elige qué pasa «Al pulsar la imagen»: «Nada», «Ampliarla en la misma página» o «Ir a una
   página». En un bloque nuevo está puesto «Nada».
-- Para poner un «Vídeo» de YouTube basta con pegar su dirección, sin copiar códigos. Un vídeo que empieza solo va
-  siempre sin sonido, porque los navegadores no lo permiten de otra forma.
+- Para poner un «Vídeo» de YouTube basta con pegar su dirección, sin copiar códigos. Si la dirección no es válida, se
+  avisa junto al campo. Un vídeo que empieza solo va siempre sin sonido, porque los navegadores no lo permiten de otra
+  forma.
   En la guía: [Poner un vídeo](../admin/diffusion-portal/video.md).
-- Ya se puede guardar un bloque de texto, de imagen, de vídeo, de caja de búsqueda o de colecciones aunque le falte
-  algún dato. El dato queda marcado. Si a una colección le falta uno sin el que no se ve en el portal, se indica junto
-  al campo y en «Visual».
+- Si a un bloque le falta un dato, se marca sin impedir que lo guardes. Pasa también con una «Imagen con pie» sin la
+  página a la que va y con un «Vídeo» sin dirección. Si a una colección le falta un dato sin el que no se ve en el
+  portal, se indica junto al campo y en «Visual».
 - En «Visual», al pulsar una parte de una galería, un carrusel, una caja de búsqueda o una colección, como el título,
   una imagen o «Ver más», se abre su opción en el panel.
 - Los ajustes de «Estilo personalizado» se eligen en una lista por su nombre, como «Proporción de las portadas
@@ -237,9 +241,9 @@ Ir a una versión:
 
 #### Imágenes y vídeos
 
-- Para poner a mano la miniatura de un fichero también se puede subir una imagen con el nombre que le corresponde, como
-  `clip.mp4.thumbnail.jpg` para `clip.mp4`. Ahora esa imagen se reduce si es mayor que las demás miniaturas, y un aviso
-  te lo indica.
+- Si un vídeo o una imagen no tiene miniatura, también se le puede poner subiendo una imagen con el nombre que le
+  corresponde, como `clip.mp4.thumbnail.jpg` para `clip.mp4`. Ahora esa imagen se reduce si es mayor que las demás
+  miniaturas, y un aviso te lo indica.
 
 #### Plantillas
 
