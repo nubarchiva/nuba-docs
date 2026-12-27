@@ -17,7 +17,7 @@ tags:
 - [Eliminar descripciones](delete-description.md)
 
 Para describir hace falta el rol **Archivero** o **Administrador**. Si tienes las descripciones hechas en una hoja de cálculo,
-no hay que volver a escribirlas: un administrador [las puede importar](../../admin/import-export/import-spreadsheet.md).
+no hay que volver a escribirlas: [las puedes importar](../../admin/import-export/import-spreadsheet.md).
 
 ## Quién ve una descripción
 
@@ -26,8 +26,9 @@ Al crearla, solo la ve el personal del archivo. Para que salga en el catálogo p
 
 ## Si has elegido un formulario que no era
 
-Puedes cambiarlo en **Formulario**, incluso después de guardar. Los datos que no tienen campo en el nuevo no se pierden:
-aparecen al final. Ahí puedes borrarlos, pero para corregirlos tienes que volver al formulario anterior.
+Puedes cambiarlo en **Formulario**, incluso después de guardar. No se pierde nada. Lo que acabas de escribir y no
+tiene campo en el nuevo aparece al final. Lo que ya estaba guardado se conserva, aunque no lo verás si el nuevo no tiene ese
+campo.
 
 ## El estado de la descripción
 
@@ -40,5 +41,5 @@ Si en el formulario no están **Visibilidad** ni **Estado de la descripción**, 
 
 ## Cambiar un campo en muchas descripciones
 
-No hace falta ir una por una: se puede cambiar un campo en todas las que salen en una búsqueda. Viene desactivado, y lo activa
-quien mantiene la instalación.
+No hace falta ir una por una: se puede cambiar un campo en todas las que salen en una búsqueda. Viene desactivado, y un
+administrador lo activa en **Variables de configuración**, con `opac.web.massMods.enabled`.

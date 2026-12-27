@@ -28,6 +28,9 @@ Antes de redactar se mira cada frase con los ojos de su lector, y se quita la qu
 - **Lo ve en la pantalla** en cuanto llega: qué botones hay, qué hace un botón cuyo nombre ya lo dice, qué sale después.
 - **No le evita nada**: sin ella no se habría equivocado ni habría perdido tiempo.
 
+Se queda, aunque cumpla alguna, lo que es condición de otra frase y lo que evita perder datos. En una novedad se queda también
+qué pasa ahora, porque es la noticia.
+
 Lo que queda no se rellena. Una página de tres frases está bien, y no lleva introducción ni resumen.
 
 - Correcto: «Al crearla, solo la ve el personal del archivo. Para que salga en el catálogo público hay que ponerle **Acceso
@@ -112,7 +115,7 @@ Al escribir una página puede aparecer algo que la aplicación no hace como debe
 
 - Si falla y está claro cómo debe ir, la página cuenta cómo debe ir, y se pide el arreglo en una incidencia.
 - Si falta una configuración que debería venir de serie, la página da por hecha la más razonable para su lector, y se pide
-  en una incidencia que venga así. Lo que viene apagado a propósito, porque cada instalación lo elige, se cuenta con esa
+  en una incidencia que venga así. Lo que viene desactivado a propósito, porque cada instalación lo elige, se cuenta con esa
   condición.
 - Si no está claro cómo debe ir, la página dice solo lo que se ha visto funcionar sin rodeos, aunque la tarea se quede
   sin página.
@@ -390,6 +393,6 @@ lista que ya cumple su tope o que ya no existe: de esa solo avisa, para quitarla
 15. Si la página se mueve, se funde o se retira, deja su línea en `redirects.yml` y pone al día las suyas de
     `help.yml`.
 16. Lo que dice se ha visto funcionar o, si falla o le falta la configuración que debería venir de serie y está claro cómo
-    debe ir, lo cuenta así, con su incidencia y su caso `known-bug`. Lo que viene apagado a propósito lleva
+    debe ir, lo cuenta así, con su incidencia y su caso `known-bug`. Lo que viene desactivado a propósito lleva
     su condición. Es la forma recomendada y, si dice cómo se comporta la aplicación, un caso de `nuba-qa` lo comprueba y
     nombra la página.
