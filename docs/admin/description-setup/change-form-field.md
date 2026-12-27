@@ -4,40 +4,24 @@ type: task
 tags:
   - Administrar
 ---
-
 # Cambiar un campo de un formulario
 
-Puedes cambiar cómo se llama un campo al describir, dónde sale, si es obligatorio y si se puede escribir en él o
-verlo. El cambio vale para todas las descripciones que usan ese formulario, las nuevas y las que ya existen.
+Puedes cambiar el nombre de un campo, su orden, si es obligatorio y si se puede rellenar o ver. El cambio vale para todas las
+descripciones que usan ese formulario, también las que ya existen.
 
-1. En **Administración**, apartado **Configuración de la descripción**, pulsa **Formularios de descripción**.
-2. Pasa el ratón por la fila del formulario y pulsa el icono **Editar**.
-3. En **Contenidos del formulario**, pasa el ratón por la fila del campo y pulsa el icono **Editar**. Se abre la
-   ventana **Edición de Campo de formulario**.
-4. Cambia lo que necesites y pulsa **Guardar** en la ventana. La lista de campos cambia, pero el formulario aún no
-   está guardado.
-5. Pulsa **Guardar**, debajo de la lista de campos.
-
-Si sales sin el último **Guardar**, o pulsas **Descartar**, el formulario se queda como estaba.
-
-## Qué hace cada dato
+En **Administración**, apartado **Configuración de la descripción**, pulsa **Formularios de descripción** y edita el
+formulario. Sus campos están en **Contenidos del formulario**, y el icono **Editar** de cada uno abre una ventana con sus
+datos. El **Guardar** de esa ventana cambia la lista de campos, pero no guarda el formulario. Hasta que no pulsas también el
+**Guardar** que hay debajo de la lista, el cambio no queda guardado, y si sales antes se pierde.
 
 | Dato | Qué hace al describir |
 |---|---|
 | **Título** | Es el nombre del campo en el formulario |
-| **Orden** | El campo sale después de los que tienen un número menor |
-| **Obligatorio** | La descripción no se guarda sin ese dato, y la pantalla avisa con «El campo '…' es obligatorio.» |
+| **Orden** | El campo aparece después de los que tienen un número menor: con un 15, entre el del 10 y el del 20 |
+| **Obligatorio** | No se puede guardar la descripción sin ese dato |
 | **Editable** | Si lo desmarcas, el campo se ve con su dato, pero no se puede cambiar |
-| **Visible** | Si lo desmarcas, el campo deja de salir en el formulario |
+| **Visible** | Si lo desmarcas, el campo no aparece en el formulario. Las descripciones que ya tienen ese dato lo conservan y lo siguen mostrando en su ficha |
 
-Para poner un campo entre otros dos sin cambiar los demás, dale un **Orden** entre los de ellos: con 15, sale entre
-el campo del 10 y el del 20.
-
-## Ocultar un campo que no usas
-
-Para que un campo no salga al describir, desmarca **Visible**. Las descripciones que ya tienen ese dato lo conservan y
-lo siguen mostrando en su ficha. Si vuelves a marcarlo, el campo sale otra vez con su dato.
-
-No cambies **Tipo**, **Valor por defecto** ni **Configuración**. Definen cómo funciona el campo por dentro. Si el
-**Tipo** o la **Configuración** quedan mal, al describir sale «Este campo no se puede mostrar.» en el sitio del campo.
-Los demás campos se rellenan y se guardan, y lo que ese campo ya tenía se conserva.
+No cambies **Tipo**, **Valor por defecto** ni **Configuración**, que definen cómo funciona el campo por dentro. Si el
+**Tipo** o la **Configuración** no son correctos, al describir aparece «Este campo no se puede mostrar.» en el lugar del
+campo. Lo que ya tenía escrito se conserva, y los demás campos se pueden seguir rellenando y guardando.
