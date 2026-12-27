@@ -7,61 +7,51 @@ tags:
 
 # Ver y recuperar versiones de una autoridad
 
-En el historial de una autoridad puedes ver cómo estaba antes de cada cambio, quién lo hizo y cuándo. Si alguien borró o
-estropeó algún dato, desde ahí lo recuperas sin tener que rehacerlo a mano.
+Si puedes editar las autoridades, también puedes ver quién ha cambiado cada una y cuándo, y recuperar los datos que tenía
+antes de un cambio, todos o solo algunos.
 
-Lo puede ver quien puede editar las autoridades, salvo que nubarchiva esté configurada para no guardar sus cambios. En ese
-caso no aparece **Ver historial**.
+nubarchiva se puede configurar para no guardar los cambios de las autoridades. En ese caso no aparece **Ver historial**.
 
 ## Ver qué cambió
 
-**Ver historial** está entre los iconos de cada autoridad en la **Relación de Autoridades**, donde puedes
-[buscarla](find-authority.md), y al final de su ficha, que también se abre pulsando su nombre en una descripción.
-
-Las versiones van de la más reciente a la más antigua. Al pulsar una aparecen los datos que cambiaron, antes y después,
-con las palabras distintas señaladas. En la más antigua, como no hay otra anterior, aparecen todos los datos.
+**Ver historial** es uno de los iconos de cada autoridad en la **Relación de Autoridades**, donde puedes
+[buscarla](find-authority.md). También está al final de su ficha, que se abre pulsando su nombre en una descripción.
 
 ![El historial de una persona con dos versiones. En la actual cambió la forma autorizada, que ha perdido el apellido «Ortega», y se añadió la actividad.](../../assets/screenshots/es/archivist/authorities/versions.png){ width="654" }
 
-También aparecen los datos que no están en el formulario. Si alguno no tiene nombre en ninguno, se llama «Otro dato».
+En el historial pueden aparecer datos que no están en el formulario de la autoridad. Los que no tienen nombre en ningún
+formulario se llaman «Otro dato».
 
 ## Recuperar datos de una versión
 
-Pulsa en la lista el cambio que quieres deshacer y, debajo de **Antes**, **Recuperar datos de esta versión**. Aparecen
-solo los datos que entonces eran distintos de los de ahora, para que marques todos o algunos. Si conviene que sepas algo
-antes de recuperar un dato, lo tienes en un aviso debajo de él.
+En la lista tienes que elegir el cambio que quieres deshacer, no la versión a la que quieres volver. Después, con **Recuperar
+datos de esta versión**, marcas los datos que quieres recuperar. Volverán a estar como antes de ese cambio, aunque se hayan
+corregido más tarde, y los demás no se modificarán.
 
 ![Los datos de la primera versión junto a los de ahora, con la forma autorizada marcada, el aviso de que el nombre también cambiará en la descripción y el botón Recuperar 1 dato.](../../assets/screenshots/es/archivist/authorities/recover-data.png){ width="654" }
 
-Los datos que no marques se quedan como están, aunque se hayan corregido después de aquella versión.
-
-Al recuperar se guarda una versión nueva, a tu nombre, y se conservan las anteriores, así que también puedes deshacerlo.
+Al recuperar se guarda una versión nueva, a tu nombre, y se conservan las anteriores, así que después puedes volver a
+los datos que has sustituido.
 
 ## Recuperar el nombre
 
-Si recuperas el nombre, cambia también en todas las descripciones enlazadas con la autoridad, igual que cuando [lo cambias a
-mano](rename-authority.md). En el aviso tienes cuántas son.
+El nombre que recuperes cambia también en todas las descripciones enlazadas con la autoridad, igual que cuando [lo cambias a
+mano](rename-authority.md).
 
-No podrás marcarlo si ya se llama así otra autoridad del mismo tipo, o si ese nombre está ahora en **Otras formas del
-nombre:** de alguna autoridad.
+No se puede recuperar si ya lo tiene otra autoridad del mismo tipo, sea como nombre o como otra de sus formas.
 
 ## Lo que no se puede recuperar
 
 Las [otras formas del nombre](merge-name-forms.md) de una autoridad no cambian al recuperar una versión. Tampoco se guarda
 una versión cuando se añaden o se quitan, así que en el historial no consta quién lo hizo.
 
-Si una autoridad es ahora otra forma del nombre de otra, puedes ver su historial, pero no recuperar sus datos, porque solo
-se recuperan los de las formas autorizadas. En el historial se indica de qué autoridad es otra forma y, en lugar de **Volver
-a la autoridad**, está **Ir a la forma autorizada**, que abre la ficha de esa autoridad.
+Solo se recuperan datos de las formas autorizadas. De una autoridad que se ha unido a otra puedes ver el historial, pero no
+recuperar nada.
 
-## Cambios de los que no consta todo
+## Versiones incompletas o sin autor
 
-Si la autoridad ya existía cuando la aplicación empezó a guardar los cambios, su versión más antigua se llama «Primera
-versión guardada». Cuando ha cambiado desde entonces, encima de la lista se indica a partir de qué fecha hay versiones.
+Si la autoridad ya existía cuando la aplicación empezó a guardar los cambios, la versión más antigua se llama «Primera versión
+guardada». Los datos que contiene son los que había antes del primer cambio guardado, que pueden no ser los originales.
 
-De algunos cambios no se conserva todo:
-
-- «Cambio sin autor ni fecha»: la aplicación no lo registró cuando se hizo. Se sabe qué cambió, pero no quién lo cambió ni
-  cuándo.
-- «No consta qué cambió»: es un cambio antiguo que se guardó incompleto. Si al menos se sabe que cambió el nombre, aparece
-  como «Cambió: Nombre y quizá otros datos».
+Un «Cambio sin autor ni fecha» no quedó registrado cuando se hizo, y por eso solo se sabe qué datos cambiaron. «No consta qué
+cambió» aparece en cambios antiguos que se guardaron incompletos.
