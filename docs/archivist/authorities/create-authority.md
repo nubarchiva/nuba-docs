@@ -7,37 +7,23 @@ tags:
 
 # Crear una autoridad
 
-La autoridad que creas queda en **Autoridades** como forma autorizada, y ya la puedes usar en
-cualquier descripción. Sirve para darla de alta con sus datos antes de describir con ella.
-
-1. En el menú, pulsa **Autoridades** y, arriba a la derecha, **Añadir autoridad**.
-2. En **Tipo:**, elige el tipo de autoridad. Aparecen los campos de ese tipo.
-3. Escribe el nombre en **Forma autorizada:**.
-4. Pulsa **Guardar**.
-
-Vuelves a la lista, donde la autoridad tiene **sí** en **Forma Autorizada**.
-
-Los demás campos dependen del tipo. Una persona, por ejemplo, tiene **Fecha de nacimiento:** y **Fecha de
-fallecimiento:**.
+Puedes dar de alta una autoridad, con sus datos, antes de usarla en una descripción. Se hace en **Autoridades**, con
+**Añadir autoridad**.
 
 ## Si te equivocas de tipo
 
-Antes de guardar, elige otro en **Tipo:**. El nombre y los campos que tienen los dos tipos se conservan. Lo que el
-nuevo tipo no tiene queda al final, debajo de los demás campos, y también se guarda. Si no lo quieres, bórralo ahí
-antes de guardar, porque al editar la autoridad ya no se muestra.
+El **Tipo:** solo se puede cambiar antes de guardar la autoridad. Al cambiarlo no se borra lo que ya hayas escrito, pero puede haber
+datos que el tipo nuevo no tenga, como la fecha de nacimiento si pasas de **Persona** a **Lugar**. Esos datos quedan al final,
+debajo de los demás campos, y se guardan con la autoridad. Si no los quieres, bórralos antes de guardar, porque después ya no
+aparecen al editarla.
 
-Las autoridades elegidas en **Otras formas del nombre:** son de un solo tipo. No se guardan con otro, pero vuelven si
-eliges otra vez el tipo anterior.
-
-Una vez guardada la autoridad, su tipo no se puede cambiar.
+Las autoridades que hayas añadido en **Otras formas del nombre:** no se guardan con el tipo nuevo, porque tienen que ser del
+mismo tipo que la autoridad que estás creando. Si vuelves a elegir el tipo anterior antes de guardar, las recuperas.
 
 ## Si el nombre ya existe
 
-No puede haber dos autoridades con el mismo nombre y el mismo tipo. Si la hay, al guardar se abre la ventana
-**Validación** con el aviso «La autoridad no puede crearse porque ya existe una con el mismo nombre y mismo tipo.».
-[Busca la que ya existe](find-authority.md) y usa esa.
+No puede haber dos autoridades del mismo tipo con el mismo nombre, pero sí, por ejemplo, una persona y una materia que se llamen
+igual.
 
-El mismo nombre sí puede ser autoridad de dos tipos distintos, como una persona y una materia.
-
-Un nombre escrito de otra forma es otra autoridad, aunque solo cambien las tildes o las mayúsculas. «Matias Corbalan
-Ortega», sin tildes, sería distinta de «Matías Corbalán Ortega». Si ya las tienes las dos, [únelas](merge-name-forms.md).
+Basta con que cambie una tilde o una mayúscula para que sea otra autoridad. Por eso puedes acabar con «Matias Corbalan Ortega» y
+«Matías Corbalán Ortega» en la lista. Si te pasa, [únelas](merge-name-forms.md).
