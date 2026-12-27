@@ -8,41 +8,51 @@ tags:
 # Añadir digitalizaciones a una descripción
 
 Las digitalizaciones de una descripción se añaden en el campo **Recursos:** de su formulario, que en tu instalación puede
-tener otro nombre o no estar en todos los formularios. Primero se elige de dónde sale el fichero y se pulsa **Añadir**,
-tantas veces como haga falta. Los ficheros añadidos no quedan asociados a la descripción hasta que pulsas **Guardar**.
+tener otro nombre o no estar en todos los formularios. Los ficheros se pueden subir desde tu equipo, elegir entre los que ya
+están subidos o enlazar desde otra web, y no quedan asociados a la descripción hasta que pulsas **Guardar**.
 
-![El campo «Recursos:» con «Seleccionar del archivo» elegido y el botón «Añadir». Debajo, la primera digitalización de la lista, con sus flechas para ordenarla, su aspa para quitarla y su miniatura, y las flechas y el aspa de la segunda.](../../assets/screenshots/es/archivist/digitizations/resources-field.png){ width="675.5" }
+![El campo «Recursos:» con los botones «Subir ficheros», «Elegir ficheros ya subidos» y «Añadir enlace», y tres digitalizaciones en mosaico, la primera con la marca «Portada».](../../assets/screenshots/es/archivist/digitizations/resources-field.png){ width="675.5" }
 
-La ficha muestra las digitalizaciones en el orden de esta lista. Para cambiarlo, usa las flechas de cada una y pulsa
-**Guardar**.
+La ficha muestra las digitalizaciones en el orden de este campo, y en los resultados de búsqueda aparece la primera. Una misma
+digitalización no se puede añadir dos veces a la descripción.
 
 ## Subir ficheros de tu equipo
 
-Con **Subir ficheros** puedes elegir varios a la vez. Si uno supera el tamaño máximo de subida, no se añade ninguno, y hay
-que volver a elegirlos sin él. Tu instalación puede tener además límites de formato, o de tamaño para cada tipo de fichero, y
-en ese caso solo se queda fuera el que no los cumple.
+Con **Subir ficheros** eliges la **Carpeta de destino** del [gestor de
+digitalizaciones](index.md#el-gestor-de-digitalizaciones) y subes a ella varios ficheros a la vez o carpetas enteras. Se
+guardan en el gestor en ese momento, así que, si sales del formulario sin guardar, siguen allí, aunque no estén en ninguna
+descripción.
 
-Los ficheros se guardan en el [gestor de digitalizaciones](index.md#el-gestor-de-digitalizaciones) al pulsar **Añadir**,
-antes de guardar la descripción, en carpetas que crea nubarchiva y que llevan por nombre letras y números. Por eso, si sales
-del formulario sin guardar, siguen en el gestor, aunque no estén en ninguna descripción.
+Si en la carpeta ya está el mismo fichero, no se guarda otra vez y la descripción usa el que había. Cuando es otro distinto con
+el mismo nombre, **Cambiar el nombre** lo sube con un número detrás, como «acta (2).pdf», y **Cancelar la subida** la detiene
+sin quitar lo que ya se había subido. Si un fichero no se admite por su tamaño o su formato, los demás se suben igualmente.
+
+Donde el almacén de digitalizaciones es de solo lectura, **Subir ficheros** no aparece, y el botón **Elegir ficheros ya
+subidos** se llama **Elegir ficheros**.
 
 ## Elegir ficheros que ya están subidos
 
-**Seleccionar del archivo** sirve para los ficheros que ya están en el gestor, por ejemplo porque [se han subido todos
-juntos](upload-to-manager.md). Con **Seleccionar recursos…** se abren sus carpetas, donde marcas los que quieras. Después de
-pulsar **Vincular**, pulsa **Añadir** en el formulario para verlos en la lista. Si no lo haces, se añaden al guardar la
-descripción.
+**Elegir ficheros ya subidos** abre las carpetas del gestor, donde están también los ficheros que [se han subido todos
+juntos](upload-to-manager.md). Puedes marcar ficheros de varias carpetas antes de pulsar **Vincular**.
 
-![La ventana «Seleccionar recursos» dentro de la carpeta capturas-visitante, con libro-de-cuentas.png marcado, «Seleccionados (1)» y el botón «Vincular (1)».](../../assets/screenshots/es/archivist/digitizations/select-resources.png){ width="739" }
+![La ventana «Elegir ficheros ya subidos» dentro de la carpeta capturas-visitante, con libro-de-cuentas.png marcado, «Seleccionados (1)» y el botón «Vincular (1)».](../../assets/screenshots/es/archivist/digitizations/select-resources.png){ width="739" }
 
 La descripción usa el mismo fichero del gestor, sin copiarlo, y un fichero puede estar en varias descripciones.
 
-## Escribir la dirección de un fichero en otra web
+## Enlazar un fichero de otra web
 
-Con **Escribir dirección URL**, la descripción enlaza un fichero que sigue en la otra web.
+Con **Añadir enlace**, la descripción enlaza un fichero que sigue en la otra web. El **Texto del enlace** es opcional y aparece
+en la ficha, debajo de la miniatura. La dirección y el texto se cambian después con **Corregir el enlace**.
+
+## Ordenar las digitalizaciones
+
+Cada digitalización se arrastra a su sitio o, si hay muchas, se lleva a un número con **Mover a otra posición**. **Ordenar por
+nombre** las ordena todas. Para mover varias a la vez, marca sus casillas y arrastra una de ellas o pulsa **Mover**: quedan
+seguidas, en el orden que tenían.
+
+![Dos digitalizaciones marcadas en la vista de lista. Arriba, «2 seleccionados» y los botones «Deseleccionar», «Mover» y «Quitar».](../../assets/screenshots/es/archivist/digitizations/resources-selection.png){ width="675.5" }
 
 ## Quitar una digitalización
 
-El aspa roja quita la digitalización de la descripción cuando guardas, pero no elimina el fichero, que sigue en el gestor. La
-excepción son los ficheros que acabas de subir con **Subir ficheros**: si los quitas antes de guardar la descripción, se
-eliminan también del gestor.
+**Quitar de la descripción** no elimina el fichero, que sigue en el gestor, aunque lo acabes de subir. Hasta que guardas,
+**Deshacer** devuelve a su sitio lo que has quitado, y también deshace los cambios de orden.
