@@ -26,7 +26,8 @@ En algunos catálogos, unas materias o unos lugares están dentro de otros, como
 buscar «Agricultura» se encuentran también las descripciones sobre préstamos de grano, aunque no digan «agricultura». Además, una
 materia o un lugar se puede buscar por sus otros nombres: «Censos de vecinos» encuentra lo que el archivo describe como «Padrones».
 
-En esos catálogos, mientras escribes se proponen materias y lugares debajo de la caja. Si pulsas una propuesta, verás solo las
-descripciones de esa materia o ese lugar, con las de los que tiene dentro. Con **Buscar** se encuentran además las que tienen esas palabras en cualquier otro dato, como el título.
+En esos catálogos, mientras escribes se proponen materias y lugares debajo de la caja, aunque la palabra esté a medias. Si pulsas
+una propuesta, verás solo las descripciones de esa materia o ese lugar, con las de los que tiene dentro. Con **Buscar**, en cambio,
+se busca en todos los datos lo que has escrito, y las palabras tienen que estar enteras.
 
 ![La caja de búsqueda con «agri» escrito y, debajo, dos materias: «Agricultura» y «Préstamos de grano», que se usa en lugar de «Préstamos agrícolas». Cada una lleva su número de descripciones y las materias dentro de las que está.](../assets/screenshots/es/visitor/suggestions.png){ width="290" }

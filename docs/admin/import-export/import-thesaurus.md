@@ -16,7 +16,8 @@ lugares se importan por separado, con una hoja para cada uno.
 ## Preparar la hoja
 
 La hoja puede ser `.xls` o `.xlsx`. Cada término ocupa una fila, y los títulos de las columnas van en la primera fila de la primera
-pestaña. En la pantalla de importar se explica qué se escribe en cada columna y se puede descargar una hoja de ejemplo.
+pestaña. En la pantalla de importar se explica qué se escribe en cada columna y se puede descargar una hoja de ejemplo. Los nombres
+que pongas en **Formas no preferentes** también sirven para buscar las descripciones de su término.
 
 ## Revisar los cambios e importar
 
@@ -29,8 +30,8 @@ Basta un error en una fila para que no se pueda importar la hoja. Cuando la haya
 
 ![La lista de errores de una hoja, con la fila y el término de cada uno, «Qué ocurre» y «Cómo se corrige».](../../assets/screenshots/es/admin/import-export/import-thesaurus/problems.png){ width="636" }
 
-Al terminar la importación, las descripciones afectadas se vuelven a indexar solas, y hasta que acaba la indexación puede que las
-búsquedas no las encuentren por los términos nuevos.
+Al terminar la importación, las descripciones afectadas se vuelven a indexar solas, y hasta que acaba la indexación las búsquedas
+pueden no encontrar lo que has cambiado.
 
 ## Importar la hoja otra vez
 
@@ -44,7 +45,7 @@ cambias en la autoridad o solo en la hoja, la importación crea otro término.
 
 ## Lo que no se puede deshacer
 
-Antes de importar, mira los avisos de **Qué conviene revisar**. La columna **Formas no preferentes** puede cambiar de dos maneras
+Ninguna importación se puede deshacer. Antes de importar, mira los avisos de **Qué conviene revisar**, porque la columna **Formas no preferentes** puede cambiar de dos maneras
 los términos que ya tenías:
 
 - Si una de las formas que escribes es una materia o un lugar que ya existe y está sin situar en el tesauro, se une al término de
