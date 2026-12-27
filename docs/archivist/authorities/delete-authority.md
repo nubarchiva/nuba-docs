@@ -23,5 +23,8 @@ Cuando dos autoridades están unidas, no se puede eliminar ninguna de las dos si
 antes](merge-name-forms.md#separar-las-dos-formas). Si pulsas **Eliminar** en la que tiene **no** en **Forma
 Autorizada**, los datos que se muestran son los de la autoridad a la que está unida.
 
-Tampoco se puede eliminar una materia o un lugar que en el [tesauro](index.md) contiene a otro, está dentro de otro o tiene
-términos relacionados.
+## Materias y lugares del tesauro
+
+Desde **Autoridades** no se puede eliminar una materia o un lugar que en el [tesauro](index.md) tiene un término general, términos
+específicos o términos relacionados. Se hace en **Tesauros**, en el menú, y sus términos específicos pasan a depender de su término
+general o, si no lo tiene, al primer nivel.

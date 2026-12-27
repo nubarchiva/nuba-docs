@@ -20,16 +20,14 @@ elige los de su catálogo. En el móvil, los filtros están en **Filtrar**.
 
 ## Filtrar por materias y lugares
 
-En algunos catálogos, las materias o los lugares están ordenados unos dentro de otros, y su filtro es un árbol. Al elegir uno
-quedan sus descripciones y las de todos los que tiene dentro.
+Hay catálogos en los que una materia puede tener otras dentro, y lo mismo los lugares. Al elegir una en el filtro se ven sus
+descripciones y también las de las materias que tiene dentro.
 
 ![El filtro «Materias» en árbol, con «Actividades económicas» y «Administración municipal» abiertas, el número de descripciones de cada materia y el botón «Buscar».](../assets/screenshots/es/visitor/level-filter.png){ width="160" }
 
-Si eliges dos, quedan las descripciones que tienen los dos. Pero cuando uno está dentro del otro solo cuenta el último que has
-elegido: después de «Agricultura», «Préstamos de grano» reduce los resultados y «Actividades económicas» los amplía.
-
-Cuando hay muchos resultados y muchas materias o lugares, el filtro tiene su propio **Buscar**, con el que se encuentra uno sin
-recorrer el árbol.
+Si eliges dos materias, quedan las descripciones que tienen las dos. Pero cuando una está dentro de la otra, solo cuenta la última
+que has elegido. Por ejemplo, «Préstamos de grano» está dentro de «Agricultura». Si eliges primero «Agricultura» y después
+«Préstamos de grano», quedan solo las descripciones de «Préstamos de grano».
 
 ## Cambiar la búsqueda
 

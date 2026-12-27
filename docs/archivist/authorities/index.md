@@ -25,8 +25,7 @@ Si en lugar de unirla [eliminas una autoridad](delete-authority.md), las descrip
 autoridad se crea otra vez al guardar cualquiera de ellas.
 
 Las materias y los lugares pueden formar un tesauro, en el que unos términos están dentro de otros. Se carga [con una hoja de
-cálculo](../../admin/import-export/import-thesaurus.md), y al editar un término, **En el tesauro** indica cuál lo contiene,
-cuáles tiene dentro y con cuáles está relacionado.
+cálculo](../../admin/import-export/import-thesaurus.md), y sus términos se ven y se ordenan en **Tesauros**, en el menú.
 
 ## Tareas
 

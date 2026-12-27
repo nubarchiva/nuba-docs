@@ -22,13 +22,11 @@ Para buscar solo en un dato, como el título o las fechas, está la [búsqueda a
 
 ## Buscar una materia o un lugar
 
-En algunos catálogos, las materias o los lugares están ordenados unos dentro de otros, como «Préstamos de grano» dentro de
-«Agricultura». Al buscar uno se encuentran también las descripciones de los que tiene dentro: con «Agricultura» aparecen las de
-préstamos de grano, aunque no contengan esa palabra. También se puede buscar por otro nombre de lo mismo, y así «Censos de
-vecinos» encuentra lo que el archivo describe como «Padrones».
+En algunos catálogos, unas materias o unos lugares están dentro de otros, como «Préstamos de grano» dentro de «Agricultura». Al
+buscar «Agricultura» se encuentran también las descripciones sobre préstamos de grano, aunque no digan «agricultura». Además, una
+materia o un lugar se puede buscar por sus otros nombres: «Censos de vecinos» encuentra lo que el archivo describe como «Padrones».
 
-En esos catálogos, mientras escribes aparecen debajo de la caja las materias y los lugares que tienen alguna palabra que empieza
-así, en su nombre o en uno de los otros. Si pulsas uno, verás solo las descripciones de esa materia o ese lugar. Con **Buscar**,
-en cambio, se busca lo que has escrito en todos los datos.
+En esos catálogos, mientras escribes se proponen materias y lugares debajo de la caja. Si pulsas una propuesta, verás solo las
+descripciones de esa materia o ese lugar, con las de los que tiene dentro. Con **Buscar** se encuentran además las que tienen esas palabras en cualquier otro dato, como el título.
 
 ![La caja de búsqueda con «agri» escrito y, debajo, dos materias: «Agricultura» y «Préstamos de grano», que se usa en lugar de «Préstamos agrícolas». Cada una lleva su número de descripciones y las materias dentro de las que está.](../assets/screenshots/es/visitor/suggestions.png){ width="290" }
