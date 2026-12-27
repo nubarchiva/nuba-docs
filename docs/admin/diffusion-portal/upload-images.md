@@ -58,7 +58,7 @@ La pestaña o la ventana dicen qué fichero no se ha guardado y por qué:
   ampliar la cuota.».
 
 La pantalla **Imágenes y vídeos del portal** enseña cuánto ocupa tu institución y su cuota. Si lo que falta es espacio
-en el servidor, el aviso lo dice y te pide que avises a quien administra la instalación.
+en el servidor, el aviso lo dice y te pide que avises al equipo técnico.
 
 Los ficheros del sistema operativo, como `Thumbs.db`, `desktop.ini` o `.DS_Store`, no se suben. La ventana solo dice
 cuántos se han omitido, sin nombrarlos.
