@@ -35,5 +35,5 @@ Al cerrar el visor vuelves a los resultados, a la altura de la última ficha que
 ## Citar o enlazar una fotografía
 
 **Citar y enlazar** está en **Más** y funciona
-[como en los documentos](view-digitized-material.md#citar-o-enlazar-una-pagina). Si has ampliado la fotografía, el enlace muestra
-solo la zona que estás viendo. Para que la muestre entera, quita la marca de **Enlazar a la zona ampliada**.
+[como en los documentos](view-digitized-material.md#citar-o-enlazar-una-pagina). Si has ampliado la fotografía, el enlace la abre
+ampliada por la zona que estás viendo. Para que se vea entera, quita la marca de **Enlazar a la zona ampliada**.
