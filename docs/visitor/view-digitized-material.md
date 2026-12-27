@@ -8,14 +8,14 @@ tags:
 # Consultar el material digitalizado
 
 Los documentos en PDF, DjVu o TIFF de varias páginas se leen en el catálogo, página a página y sin descargarlos. En el visor
-puedes buscar en su texto, copiar la cita o el enlace de una página, descargarlos e imprimirlos.
+puedes buscar en el texto de los PDF y los DjVu, copiar la cita o el enlace de una página, descargarlos e imprimirlos.
 
 El archivo decide si su catálogo usa este visor. Si no lo usa, los PDF se abren con el lector de tu navegador.
 
 ## Leer el documento
 
-El visor se abre al pulsar la miniatura del documento, en la ficha o en los resultados. Según el archivo, aparece encima o en
-otra ventana. Si está encima, para seguir viendo la ficha pulsa **Más** y **Abrir en otra pestaña**.
+El visor se abre al pulsar la miniatura del documento, en la ficha o en los resultados. Según el archivo, se abre encima de la
+página en la que estás o en otra ventana. Si está encima, para seguir viendo la ficha pulsa **Más** y **Abrir en otra pestaña**.
 
 ![La parte derecha del visor, con un documento abierto por la página 3 de 48: arriba, los botones de «Índice» a «Cerrar»; abajo, los de ampliar y girar, y el número de página.](../assets/screenshots/es/visitor/document/reader.png){ width="688" }
 
@@ -46,8 +46,8 @@ la otra, púlsala. **Copiar la cita** copia los datos de la descripción, el nú
 El número es el de la página del fichero, que puede no coincidir con el que lleva escrito el original.
 
 **Copiar el enlace** copia una dirección que abre el documento por esa página. Si has ampliado la
-página, **Enlazar a la zona ampliada** hace que se abra esa misma zona. En un vídeo o un audio, el enlace lleva al minuto en que
-lo has parado. Funciona mientras el archivo conserve la descripción y el documento. Si quita el documento, lleva a la ficha,
+página con **Ampliar**, **Enlazar a la zona ampliada** hace que se abra esa misma zona. En un vídeo o un audio, el enlace lleva al minuto en que
+lo has parado. El enlace funciona mientras el archivo conserve la descripción y el documento. Si quita el documento, lleva a la ficha,
 con el aviso «Este documento no está disponible en esta ficha.».
 
 ## Descargar o imprimir

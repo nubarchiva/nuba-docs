@@ -7,21 +7,21 @@ tags:
 
 # Ver las fotografías
 
-Cada archivo decide si las fotografías se abren en el mismo visor que los documentos o en otro, con otros botones. Aquí se explica
-el primero, en el que el archivo puede quitar botones, como **Voltear**, **Girar** o **Descargar**. El nombre de cada uno aparece al
+Cada archivo decide si las fotografías se abren en el mismo visor que los documentos o en otro, con otros botones. Esta página
+explica el visor de los documentos. El archivo puede quitarle botones, como **Voltear**, **Girar** o **Descargar**. El nombre de cada uno aparece al
 pasar el ratón.
 
 Para ver de cerca una parte, pulsa sobre ella con el ratón o, en el móvil, tócala dos veces.
 
 ## Pasar de una a otra
 
-Sirven las flechas de la pantalla, las del teclado y, en el móvil, deslizar el dedo. Pero si has ampliado la fotografía y no cabe a
-lo ancho, el teclado y el dedo la mueven, y solo pasan a otra cuando la reduces. Para ir directamente a una, pulsa el número de la
+Sirven las flechas de la pantalla, las del teclado y, en el móvil, deslizar el dedo. Con la fotografía ampliada, las flechas del teclado y
+el dedo la mueven. Para pasar a otra, usa las flechas de la pantalla o redúcela. Para ir directamente a una, pulsa el número de la
 que estás viendo, como **2 de 9**, y elígela por su miniatura.
 
 Si el archivo abre también los documentos en este visor, aparecen entre las fotografías. En un documento, las flechas del teclado y
-las que hay junto al número de página pasan sus páginas. Para ir a lo siguiente de la ficha, usa las de los lados o, si no las hay,
-las que están junto a **2 de 9**.
+las que hay junto al número de página pasan sus páginas. Para pasar a otra fotografía o documento de la ficha, usa las flechas de los lados. En el
+móvil no están a los lados, sino junto a **2 de 9**.
 
 ## Recorrer los resultados de una búsqueda
 
