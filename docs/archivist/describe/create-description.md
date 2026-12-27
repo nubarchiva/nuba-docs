@@ -13,20 +13,20 @@ ves en los resultados, sola.
 1. En el menú, pulsa **Nueva descripción**.
 2. Arriba, elige el **Archivo:** y la **Plantilla:**.
 
-   ![La cabecera del formulario de una descripción nueva, con «Archivo:», «Plantilla:» y los primeros campos: «Tipo de documento:», «Nivel de Descripción:» y «Nivel Superior:».](../../assets/screenshots/es/archivist/describe/form-head.png){ width="675" }
+   ![La parte de arriba de una descripción nueva, con «Archivo:», «Plantilla:» y los primeros campos: «Tipo de documento», «Nivel de Descripción» y «Nivel Superior».](../../assets/screenshots/es/archivist/describe/form-head.png){ width="675" }
 
-3. En **Nivel de Descripción:**, elige qué es: **Fondo**, **Serie**, **Expediente** u otro nivel.
-4. Si no es un fondo, elige su **Nivel Superior:**, como se explica más abajo.
+3. En **Nivel de Descripción**, elige qué es: **Fondo**, **Serie**, **Expediente** u otro nivel.
+4. Si no es un fondo, elige su **Nivel Superior**, como se explica más abajo.
 5. Rellena los demás campos y pulsa **Guardar**.
 
-**Descartar** cierra el formulario sin guardar nada.
+**Descartar** sale sin guardar nada.
 
 ## Elegir el nivel superior
 
 El nivel superior es la descripción que contiene a la nueva: la serie de un expediente o el fondo de una serie. No
 se escribe.
 
-1. Junto a **Nivel Superior:**, pulsa la lupa. Se abre la ventana **Cuadro de clasificación**, con los fondos del
+1. Junto a **Nivel Superior**, pulsa la lupa. Se abre la ventana **Cuadro de clasificación**, con los fondos del
    archivo.
 2. Pulsa el nombre de un fondo para ver sus series, y así hasta llegar al nivel que buscas. **Raíz**, arriba, vuelve
    a los fondos.

@@ -28,7 +28,7 @@ Qué ficheros tienen miniatura y cuáles cambian al regenerarlas se explica en
 
 ## Antes de empezar
 
-Añadir digitalizaciones a una descripción se hace en su formulario, con el rol **Archivero** o **Administrador**.
+Añadir digitalizaciones a una descripción se hace al crearla o editarla, con el rol **Archivero** o **Administrador**.
 
 Las demás tareas se hacen desde el gestor de digitalizaciones. En **Administración**, apartado **Imágenes y
 digitalizaciones**, pulsa **Gestión de digitalizaciones**. De serie lo usa el rol **Administrador**. Las imágenes del

@@ -27,11 +27,11 @@ Puedes ver y mantener las autoridades con el rol **Archivero** o **Administrador
 una.
 
 Hay cinco tipos de autoridad: **Lugar**, **Materia**, **Persona**, **Institución** y **Congreso**. En el apartado
-**Puntos de acceso** del formulario de descripción son los campos **Lugares**, **Materias**, **Personas**,
+**Puntos de acceso** de una descripción son los campos **Lugares**, **Materias**, **Personas**,
 **Institución** y **Congresos**.
 
 La mayoría de las autoridades se crean solas. Al guardar una descripción, cada nombre de su apartado **Puntos de
-acceso:** que no es todavía una autoridad se da de alta como forma autorizada, y la descripción queda enlazada con
+acceso** que no es todavía una autoridad se da de alta como forma autorizada, y la descripción queda enlazada con
 ella ([Añadir personas, lugares y materias](../describe/add-access-points.md)).
 
 Las operaciones sobre todas las autoridades a la vez son de quien administra la aplicación. Están en

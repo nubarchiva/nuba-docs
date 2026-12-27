@@ -43,7 +43,7 @@ descripción** y **Eliminar la descripción**.
 
 ![Un resultado con sus tres iconos: ver los detalles, editar y eliminar la descripción.](../../assets/screenshots/es/archivist/search/result-row.png){ width="485" }
 
-En la ficha de una descripción, **Editar descripción** abre su formulario. Si la aplicación tiene abierto el
+En la ficha de una descripción, **Editar descripción** la abre para cambiarla. Si la aplicación tiene abierto el
 catálogo a quien no tiene cuenta, la ficha dice además si la descripción sale en él ([Publicar una descripción en el
 OPAC](../opac/publish-in-opac.md)).
 

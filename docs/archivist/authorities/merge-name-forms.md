@@ -15,11 +15,11 @@ Pasa, por ejemplo, cuando una descripción se guardó con «Matias Corbalan Orte
 Corbalán Ortega».
 
 1. [Busca la autoridad](find-authority.md) que quieres conservar, pasa el puntero por su fila y pulsa **Editar**.
-2. En **Otras formas del nombre:**, pulsa la lupa de **Añadir forma**. La ventana lista las demás autoridades del
+2. En **Otras formas del nombre**, pulsa **Añadir forma**. La ventana lista las demás autoridades del
    mismo tipo, y **Buscar...** las filtra.
-3. Pulsa el nombre de la otra forma. Pasa a la lista de **Otras formas del nombre:**.
+3. Pulsa el nombre de la otra forma. Pasa a la lista de **Otras formas del nombre**.
 
-    ![El campo «Otras formas del nombre:» con «Matias Corbalan Ortega» en su lista, la lupa de «Añadir forma» y «Eliminar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="417" }
+    ![El campo «Otras formas del nombre» con «Matias Corbalan Ortega» en su lista y los botones «Añadir forma» y «Eliminar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="417" }
 
 4. Pulsa **Guardar**.
 
@@ -29,7 +29,7 @@ descripción con ella, la descripción se guarda con la forma autorizada.
 ## Separar las dos formas
 
 1. Edita la autoridad autorizada.
-2. En la lista de **Otras formas del nombre:**, selecciona la forma y pulsa **Eliminar forma**.
+2. En la lista de **Otras formas del nombre**, selecciona la forma y pulsa **Eliminar forma**.
 3. Pulsa **Guardar**.
 
 La forma vuelve a ser una autoridad aparte, con **sí** en **Forma Autorizada**. Las descripciones que cambiaron al

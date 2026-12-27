@@ -8,7 +8,7 @@ tags:
 # Subir digitalizaciones al gestor
 
 En el gestor de digitalizaciones subes de una vez muchos ficheros o carpetas enteras. Después los asocias a sus
-descripciones con **Seleccionar del archivo**, en el formulario de cada una
+descripciones con **Seleccionar del archivo**, al editar cada una
 ([Añadir digitalizaciones a una descripción](add-to-description.md#elegir-ficheros-que-ya-estan-subidos)).
 
 De serie, el gestor solo lo tiene el rol **Administrador**. Si no lo ves en **Administración**, pide a quien administra

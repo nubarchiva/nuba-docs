@@ -12,13 +12,13 @@ cualquier descripción. Sirve para darla de alta con sus datos antes de describi
 
 1. En el menú, pulsa **Autoridades** y después **Añadir ...**.
 2. En **Tipo:**, elige el tipo de autoridad. Aparecen los campos de ese tipo.
-3. Escribe el nombre en **Forma autorizada:**.
+3. Escribe el nombre en **Forma autorizada**.
 4. Pulsa **Guardar**.
 
 Vuelves a la relación, donde la autoridad tiene **sí** en **Forma Autorizada**.
 
-Los demás campos dependen del tipo. Una persona, por ejemplo, tiene **Fecha de nacimiento:** y **Fecha de
-fallecimiento:**.
+Los demás campos dependen del tipo. Una persona, por ejemplo, tiene **Fecha de nacimiento** y **Fecha de
+fallecimiento**.
 
 ## Si te equivocas de tipo
 
@@ -26,7 +26,7 @@ Antes de guardar, elige otro en **Tipo:**. El nombre y los campos que tienen los
 nuevo tipo no tiene queda al final, debajo de los demás campos, y también se guarda. Si no lo quieres, bórralo ahí
 antes de guardar, porque al editar la autoridad ya no se muestra.
 
-Las autoridades elegidas en **Otras formas del nombre:** son de un solo tipo. No se guardan con otro, pero vuelven si
+Las autoridades elegidas en **Otras formas del nombre** son de un solo tipo. No se guardan con otro, pero vuelven si
 eliges otra vez el tipo anterior.
 
 Una vez guardada la autoridad, su tipo no se puede cambiar.

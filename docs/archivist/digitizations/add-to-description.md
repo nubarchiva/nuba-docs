@@ -7,16 +7,16 @@ tags:
 
 # Añadir digitalizaciones a una descripción
 
-Las digitalizaciones que añades en el campo **Recursos:** del formulario quedan asociadas a la descripción cuando la
+Las digitalizaciones que añades en el campo **Recursos** quedan asociadas a la descripción cuando la
 guardas. Su ficha las enseña en el orden en que las dejas, y en los resultados se ve la primera.
 
-1. Abre el formulario de la descripción, nueva o una que ya existe
+1. Abre la descripción, nueva o una que ya existe
    ([Editar una descripción](../describe/edit-description.md)).
-2. En **Recursos:**, pulsa **Subir ficheros**, **Seleccionar del archivo** o **Añadir enlace**. Lo que
+2. En **Recursos**, pulsa **Subir ficheros**, **Seleccionar del archivo** o **Añadir enlace**. Lo que
    añades aparece en el campo con su miniatura.
 3. Ordénalas si hace falta y pulsa **Guardar**.
 
-![El campo «Recursos:» con los botones «Subir ficheros», «Seleccionar del archivo» y «Añadir enlace», y tres digitalizaciones en mosaico, la primera con la marca «Portada».](../../assets/screenshots/es/archivist/digitizations/resources-field.png){ width="675.5" }
+![El campo «Recursos» con los botones «Subir ficheros», «Seleccionar del archivo» y «Añadir enlace», y tres digitalizaciones en mosaico, la primera con la marca «Portada».](../../assets/screenshots/es/archivist/digitizations/resources-field.png){ width="675.5" }
 
 Los iconos de cada digitalización y, en mosaico, su casilla aparecen al pasar el puntero.
 
@@ -27,7 +27,7 @@ Si una digitalización ya está en la descripción, no se añade otra vez y un a
 1. Pulsa **Subir ficheros** y elige la **Carpeta de destino**, la del gestor de digitalizaciones donde se guardan.
 2. Arrastra los ficheros o las carpetas a la ventana, o elígelos con sus botones.
 
-Los ficheros se guardan en el gestor en cuanto se suben. Si sales del formulario sin guardar, siguen allí, sin
+Los ficheros se guardan en el gestor en cuanto se suben. Si sales de la descripción sin guardar, siguen allí, sin
 asociar a la descripción.
 
 Si el mismo fichero ya está en esa carpeta, no se guarda otra vez: la descripción usa el que había. Si es otro distinto
@@ -72,6 +72,6 @@ Hasta que guardas, **Deshacer** devuelve a su sitio lo quitado. También se desh
 
 ## Lo que se puede personalizar
 
-Cada formulario decide si tiene el campo **Recursos:**, y su nombre puede ser otro. Si el almacén es de solo lectura,
-**Subir ficheros** no aparece. Los límites de formato, tamaño y espacio se explican en la [portada del
+Cada plantilla de descripción decide si tiene el campo **Recursos**, y su nombre puede ser otro. Si el almacén es de
+solo lectura, **Subir ficheros** no aparece. Los límites de formato, tamaño y espacio se explican en la [portada del
 área](index.md#lo-que-se-puede-personalizar).

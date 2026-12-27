@@ -29,9 +29,16 @@ Si sales sin el último **Guardar**, o pulsas **Descartar**, la plantilla se que
 | **Obligatorio** | La descripción no se guarda sin ese dato, y la pantalla avisa con «El campo '…' es obligatorio.» |
 | **Editable** | Si lo desmarcas, el campo se ve con su dato, pero no se puede cambiar |
 | **Visible** | Si lo desmarcas, el campo deja de salir al describir |
+| **Ayuda** | Es el texto que muestra el icono de información que hay junto al nombre del campo |
 
 Para poner un campo entre otros dos sin cambiar los demás, dale un **Orden** entre los de ellos: con 15, sale entre
 el campo del 10 y el del 20.
+
+## De dónde sale la ayuda de un campo
+
+Los campos más comunes, como **Título** o **Alcance y contenido**, ya tienen una ayuda de nubarchiva, que los reconoce por
+su nombre y por el sitio donde guardan el dato. La conservan aunque después les cambies el nombre. Los demás no tienen icono
+hasta que escribes un texto en **Ayuda**. Lo que escribes ahí sustituye a la ayuda de nubarchiva, solo en esa plantilla.
 
 ## Ocultar un campo que no usas
 

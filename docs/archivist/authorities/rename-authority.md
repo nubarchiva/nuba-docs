@@ -12,7 +12,7 @@ cuanto guardas. No tienes que editarlas una a una.
 
 1. [Busca la autoridad](find-authority.md) en la **Relación de Autoridades**.
 2. Pasa el puntero por su fila y pulsa **Editar**, el icono que aparece a la derecha.
-3. Cambia el nombre en **Forma autorizada:**.
+3. Cambia el nombre en **Forma autorizada**.
 4. Pulsa **Guardar**.
 
 Una descripción queda enlazada con la autoridad cuando la guardas con ese nombre en su apartado **Puntos de acceso**.

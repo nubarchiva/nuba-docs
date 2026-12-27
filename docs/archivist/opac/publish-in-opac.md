@@ -8,7 +8,7 @@ tags:
 # Publicar una descripción en el OPAC
 
 Quien consulta el OPAC sin entrar con una cuenta solo ve las descripciones con visibilidad **Acceso Libre**. Las
-descripciones nuevas se crean como **Privado**. El formulario no muestra la visibilidad hasta que un administrador lo
+descripciones nuevas se crean como **Privado**. La visibilidad no sale al describir hasta que un administrador la
 activa.
 
 ## Qué ve el público
@@ -35,14 +35,14 @@ Otra búsqueda fija, «Filtrar descripciones marcadas para borrado», oculta ade
     Si quitas la marca de **Activa** de «Mostrar a usuario PUBLIC solo visibilidad FREE», o si eliminas la búsqueda
     fija, el público ve todas las descripciones, también las de **Privado**.
 
-## Mostrar el campo Visibilidad en el formulario
+## Mostrar el campo Visibilidad al describir
 
 Lo hace una vez un administrador, y vale para todas las plantillas de descripción.
 
 1. En **Administración**, apartado **Sistema**, pulsa **Variables de configuración**.
 2. Pulsa **Añadir ...** y crea la variable `desar.web.forms.hidevisibility`. Su valor, `false`, se rellena solo.
 
-El formulario muestra **Visibilidad** desde ese momento, sin reiniciar la aplicación. La variable
+**Visibilidad** sale al describir desde ese momento, sin reiniciar la aplicación. La variable
 `desar.web.forms.hidedescriptionstate` hace lo mismo con el campo **Estado de la descripción**.
 
 Para volver a ocultar el campo, elimina la variable.
@@ -71,7 +71,7 @@ público.
 
 nubarchiva se puede configurar para:
 
-- Publicar según un campo del formulario, como una casilla. Una búsqueda fija sobre ese campo deja ver al público solo
+- Publicar según un campo de la descripción, como una casilla. Una búsqueda fija sobre ese campo deja ver al público solo
   las descripciones que lo tienen marcado.
 - Filtrar según el canal por el que llega la consulta, como el OPAC o la recolección de metadatos por OAI-PMH. Cada
   canal tiene entonces su búsqueda fija, con una condición **CHANNEL**.

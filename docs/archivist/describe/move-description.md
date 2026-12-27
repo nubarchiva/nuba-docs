@@ -7,11 +7,11 @@ tags:
 
 # Mover una descripción a otra serie o fondo
 
-Una descripción está donde dice su **Nivel Superior:**. Al cambiarlo, la descripción pasa a esa otra serie o fondo, y
+Una descripción está donde dice su **Nivel Superior**. Al cambiarlo, la descripción pasa a esa otra serie o fondo, y
 las descripciones que contiene van con ella.
 
 1. Abre la descripción para editarla ([Editar una descripción](edit-description.md)).
-2. Junto a **Nivel Superior:**, pulsa la lupa. La ventana **Cuadro de clasificación** se abre donde está el nivel
+2. Junto a **Nivel Superior**, pulsa la lupa. La ventana **Cuadro de clasificación** se abre donde está el nivel
    superior actual.
 3. Llega al nuevo nivel superior: **Raíz**, arriba, vuelve a los fondos, y cada nombre abre lo que contiene.
 4. Marca su círculo y pulsa **Seleccionar**.
