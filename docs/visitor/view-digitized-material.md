@@ -17,11 +17,11 @@ El archivo decide si su catálogo usa este visor. Si no lo usa, los PDF se abren
 El visor se abre al pulsar la miniatura del documento, en la ficha o en los resultados. Según el archivo, aparece encima o en
 otra ventana. Si está encima, para seguir viendo la ficha pulsa **Más** y **Abrir en otra pestaña**.
 
-![La parte derecha del visor, con un documento abierto por la página 3 de 48: arriba, los botones «Índice», «Buscar», «Más», «Descargar» y «Cerrar»; abajo, los de ampliar y girar y, a su derecha, el número de página y «Páginas».](../assets/screenshots/es/visitor/document/reader.png){ width="688" }
+![La parte derecha del visor, con un documento abierto por la página 3 de 48: arriba, los botones de «Índice» a «Cerrar»; abajo, los de ampliar y girar, y el número de página.](../assets/screenshots/es/visitor/document/reader.png){ width="688" }
 
 El nombre de cada botón aparece al pasar el ratón. **Girar** gira solo la página que estás leyendo. **Índice** solo aparece si el
-documento tiene marcados sus apartados, y en el móvil está en **Más**. Ahí está siempre **Ficha**, con los datos de la descripción a
-la que pertenece el documento, que se abre con **Ver la ficha completa**.
+documento tiene marcados sus apartados, y en el móvil está en **Más**. Ahí está siempre **Ficha**, con los datos de la descripción, que
+se abre con **Ver la ficha completa**.
 
 En una pantalla ancha, **Vista** ofrece **Dos páginas**, que las muestra por parejas, como un libro abierto. Si las parejas no
 son las del original, quita ahí mismo la marca de **Primera página sola**.
