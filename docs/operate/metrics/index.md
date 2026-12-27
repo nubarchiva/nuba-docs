@@ -30,8 +30,8 @@ y para ver o cambiar la política necesitas además el permiso que cambia la pol
 personalizar, los dos los tiene el rol de administración. Sin el segundo no ves **Política** ni **Detener la
 medición**.
 
-En **Administración**, apartado **Sistema**, pulsa **Métricas**. Se abre el **Estado**. La barra de arriba lleva a los
-otros apartados, **Medidas**, **Informe diario** y **Política**.
+En **Administración**, apartado **Sistema**, pulsa **Métricas**. Se abre el **Estado**. La barra de debajo del título lleva
+a los otros apartados, **Medidas**, **Informe diario** y **Política**.
 
 Bajo la barra, una línea dice en qué nodo estás y cada cuánto mide, con el nombre del nodo en lugar de los puntos:
 «Estás en el nodo …. Mide cada 30 s.». Si la medición de ese nodo está detenida, la línea dice solo en qué nodo estás.

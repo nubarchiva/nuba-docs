@@ -10,7 +10,7 @@ tags:
 Al guardar el estudio, aparece en la lista de **Valoraciones** con el número que le da la aplicación en la columna
 **Identificador**.
 
-1. En el menú, pulsa **Valoraciones** y, bajo la lista, **Añadir ...**.
+1. En el menú, pulsa **Valoraciones** y, arriba a la derecha, **Añadir valoración**. Se abre **Nueva valoración**.
 2. Escribe en **1.1. Denominación** el nombre de la serie que estudias, como «Padrones de habitantes».
 3. Pulsa **Guardar**.
 

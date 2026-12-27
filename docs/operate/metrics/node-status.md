@@ -14,7 +14,7 @@ El **Estado** dice, nodo a nodo, si la aplicación está midiendo y si guarda lo
 2. En **Nodos de la instalación**, busca la fila de cada nodo. El que te sirve la página lleva la etiqueta **Este
    nodo**.
 
-    ![La tabla Nodos de la instalación, con Este nodo midiendo cada 30 s y el almacenamiento Activo.](../../assets/screenshots/es/metrics/node-status/nodes.png){ width="498" }
+    ![La tabla Nodos de la instalación, con Este nodo midiendo cada 30 s y el almacenamiento Activo.](../../assets/screenshots/es/metrics/node-status/nodes.png){ width="499" }
 
 3. Para leer el estado de nuevo, pulsa **Actualizar**. Al lado sale la hora de la lectura, por ejemplo «Leído a las
    10:30:20». La página no se actualiza sola.

@@ -26,7 +26,7 @@ Las tres pantallas están en **Administración**, apartado **Configuración de l
 **Formularios de descripción** y **Listas de valores**. De serie, solo las ve el rol **Administrador**.
 
 En las tablas de estas pantallas, los iconos **Editar** y **Eliminar** de cada fila aparecen al pasar el ratón por
-ella. **Añadir ...**, debajo de la tabla, crea una fila nueva.
+ella. El botón de añadir, junto al título, crea una fila nueva.
 
 Ocultar un campo de un formulario no borra lo que ya está escrito en las descripciones. El campo deja de salir al
 describir, pero su dato sigue guardado y vuelve a verse si lo muestras de nuevo.

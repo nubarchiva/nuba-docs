@@ -12,10 +12,10 @@ revisa el fichero y dice qué le falta, con el bloque y el campo.
 
 ## Importar el fichero
 
-1. En la lista **Páginas del portal** ([Antes de empezar](index.md#antes-de-empezar)), despliega el menú de al lado de **Nueva
-   página** y pulsa **Importar desde archivo…**.
+1. En la lista **Páginas del portal** ([Antes de empezar](index.md#antes-de-empezar)), pulsa **Más acciones**, al
+   lado de **Nueva página**, e **Importar desde archivo…**.
 
-    ![El menú de al lado de Nueva página, con Importar desde archivo….](../../assets/screenshots/es/diffusion-portal/import-page/menu.png){ width="220" }
+    ![El menú Más acciones, al lado de Nueva página, con Importar desde archivo….](../../assets/screenshots/es/diffusion-portal/import-page/menu.png){ width="223" }
 
 2. Elige el fichero, de 1 MB como mucho y con la extensión `.yml` o `.yaml`, y pulsa **Revisar el archivo**.
 3. Lee lo que dice la revisión. Si el fichero se puede importar, pulsa **Importar**.

@@ -12,12 +12,12 @@ material digitalizado si lo tiene.
 
 1. En los resultados, pulsa la descripción, en la lista o en el mosaico.
 
-![La ficha del expediente «Nombramiento de escribano del concejo», con la barra «Volver a resultados», «< Anterior», «12 de 15» y «Siguiente >», la ruta del cuadro de clasificación y la imagen del documento.](../assets/screenshots/es/visitor/item.png){ width="638" }
+![La ficha del expediente «Nombramiento de escribano del concejo», con la barra «Volver a resultados», «< Anterior», «12 de 15» y «Siguiente >», la ruta «Ayuntamiento de Oscaria › Libros de actas del pleno ›» encima del nombre, «Generar PDF» y la imagen del documento.](../assets/screenshots/es/visitor/item.png){ width="638" }
 
 ## Lo que dice la ficha
 
-Arriba, **Cuadro de clasificación** dice dónde está la descripción dentro del archivo: el fondo y la serie a los que
-pertenece. Cada nombre, salvo el del fondo, es un enlace a su ficha.
+El título es el nombre de la descripción. Encima, la ruta dice dónde está dentro del archivo: el fondo y la serie a los
+que pertenece. Cada nombre abre su ficha. Debajo del título está su signatura.
 
 Debajo van los datos, agrupados en apartados como **Identificación** o **Contexto**: el código de referencia, el
 título, las fechas, quién lo produjo y lo que contiene. Cada archivo rellena los que conoce. Si la descripción tiene
@@ -48,9 +48,10 @@ En la barra de arriba, **< Anterior** y **Siguiente >** abren la descripción an
 sin volver a la lista. El contador, como «1 de 3», dice en cuál estás. **Volver a resultados** te lleva a la lista donde la dejaste, y
 **Nueva búsqueda**, a la búsqueda vacía.
 
-## Imprimir o descargar la ficha
+## Generar un PDF o descargar la ficha
 
-**Imprimir**, arriba (en el móvil, dentro de **Menú**), ofrece la ficha en PDF, para imprimirla o guardarla. Debajo de **Elija un listado:**, pulsa
+**Generar PDF**, a la derecha de la signatura, ofrece la ficha en PDF, para imprimirla o guardarla. En una
+pantalla estrecha, si no lo ves, está en **Más acciones** (⋮). Debajo de **Elija un listado:**, pulsa
 **(versión PDF)** junto al que quieras, como **ISAD Completo**.
 
 **Descargar en formato archivístico**, al final, descarga los datos de la descripción en un formato que leen otros

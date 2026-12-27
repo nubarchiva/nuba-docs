@@ -23,7 +23,7 @@ Corbalán Ortega».
 
 4. Pulsa **Guardar**.
 
-La otra forma sigue en la **Relación de Autoridades**, con **no** en **Forma Autorizada**. Si después guardas una
+La otra forma sigue en la lista de **Autoridades**, con **no** en **Forma Autorizada**. Si después guardas una
 descripción con ella, la descripción se guarda con la forma autorizada.
 
 ## Separar las dos formas

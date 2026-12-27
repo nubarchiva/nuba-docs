@@ -15,7 +15,8 @@ entrado nunca, asígnale una temporal. Si la recuerda, exígele el cambio y cons
 La aplicación genera la contraseña y te la enseña una sola vez, para que se la comuniques.
 
 1. En **Administración**, apartado **Usuarios y auditoría**, pulsa **Usuarios** y, en la lista, el usuario.
-2. En su ficha, pulsa **Asignar contraseña temporal** y, en la ventana que se abre, **Generar contraseña temporal**.
+2. En su ficha, pulsa **Asignar contraseña temporal** y, en la ventana que se abre, **Generar contraseña temporal**. Si
+   no ves la primera, está en **Más acciones** (⋮).
 3. Pulsa **Copiar** y comunícasela al usuario.
 
 La contraseña no se vuelve a mostrar. Si la pierdes antes de comunicarla, genera otra: la anterior deja de valer.
@@ -28,7 +29,8 @@ Si la cuenta estaba bloqueada, asignar la temporal también la desbloquea
 Tú no ves ni escribes ninguna contraseña.
 
 1. Abre la ficha del usuario desde la lista de usuarios.
-2. Pulsa **Exigir cambio de contraseña** y confírmalo en la ventana con el mismo botón.
+2. Pulsa **Exigir cambio de contraseña**, que en una pantalla estrecha está en **Más acciones** (⋮), y confírmalo en la
+   ventana con el mismo botón.
 
 La acción queda desactivada hasta que el usuario cambie su contraseña. Si la ha olvidado, exigir el cambio no le
 sirve, porque necesita su contraseña para entrar.

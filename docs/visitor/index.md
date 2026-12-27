@@ -14,9 +14,9 @@ El archivo describe sus documentos de lo general a lo particular: el fondo, que 
 una institución; sus series, y dentro de ellas los expedientes y los documentos. Cada una de esas fichas es una
 descripción, y la búsqueda las encuentra todas.
 
-Las páginas te mandan a menudo al menú de arriba del catálogo. En el móvil, sus opciones están dentro de
-**Menú**. En los resultados y en la ficha de una descripción no tienes las búsquedas a mano: pulsa antes **Nueva
-búsqueda**.
+Las formas de buscar están juntas, debajo del título **Búsqueda**. En el móvil, se abren con **Formas de buscar**. En
+los resultados y en la ficha de una descripción no tienes las búsquedas a mano: pulsa antes **Nueva búsqueda**. En una
+pantalla estrecha, los botones que no ves están en **Más acciones** (⋮).
 
 ## Tareas
 

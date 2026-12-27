@@ -17,6 +17,7 @@ búsqueda.
 - [Crear varias descripciones parecidas](create-similar-descriptions.md)
 - [Editar una descripción](edit-description.md)
 - [Ver y recuperar versiones de una descripción](recover-version.md)
+- [Cambiar varias descripciones a la vez](modify-many-descriptions.md)
 - [Mover una descripción a otra serie o fondo](move-description.md)
 - [Añadir personas, lugares y materias](add-access-points.md)
 - [Eliminar una descripción](delete-description.md)
@@ -52,5 +53,5 @@ El formulario puede mostrar además dos campos, si un administrador los activa:
 
 ## Lo que se puede personalizar
 
-nubarchiva se puede configurar para cambiar a la vez un mismo campo en todas las descripciones de una búsqueda.
-Viene apagado.
+nubarchiva se puede configurar para [cambiar a la vez un mismo campo](modify-many-descriptions.md) en todas las
+descripciones de una búsqueda. Viene apagado.
