@@ -7,44 +7,26 @@ tags:
 
 # Cambiar un campo de una plantilla de descripción
 
-Puedes cambiar cómo se llama un campo al describir, dónde sale, si es obligatorio y si se puede escribir en él o
-verlo. El cambio vale para todas las descripciones que usan esa plantilla, las nuevas y las que ya existen.
+Lo que cambies en un campo vale para todas las descripciones que usan esa plantilla, también las que ya existen.
 
-1. En **Administración**, apartado **Configuración de la descripción**, pulsa **Plantillas de descripción**.
-2. Pasa el ratón por la fila de la plantilla y pulsa el icono **Editar**.
-3. En **Contenidos de la plantilla**, pasa el ratón por la fila del campo y pulsa el icono **Editar**. Se abre la
-   ventana **Edición de Campo de plantilla**.
-4. Cambia lo que necesites y pulsa **Guardar** en la ventana. La lista de campos cambia, pero la plantilla aún no
-   está guardada.
-5. Pulsa **Guardar**, debajo de la lista de campos.
+En **Administración**, apartado **Configuración de la descripción**, pulsa **Plantillas de descripción**, edita la
+plantilla y, en **Contenidos de la plantilla**, el campo. Al pulsar **Guardar** en la ventana del campo, la plantilla
+todavía no se guarda: hay que pulsar también el **Guardar** que está debajo de la lista de campos. Si sales antes, el cambio
+se pierde.
 
-Si sales sin el último **Guardar**, o pulsas **Descartar**, la plantilla se queda como estaba.
-
-## Qué hace cada dato
-
-| Dato | Qué hace al describir |
+| Dato | Efecto al describir |
 |---|---|
-| **Título** | Es el nombre del campo al describir |
-| **Orden** | El campo sale después de los que tienen un número menor |
-| **Obligatorio** | La descripción no se guarda sin ese dato, y la pantalla avisa con «El campo '…' es obligatorio.» |
+| **Título** | Es el nombre del campo |
+| **Orden** | Los campos van de menor a mayor. Para poner uno entre el 10 y el 20, dale un número intermedio, como el 15 |
+| **Obligatorio** | No se puede guardar la descripción sin ese dato |
 | **Editable** | Si lo desmarcas, el campo se ve con su dato, pero no se puede cambiar |
-| **Visible** | Si lo desmarcas, el campo deja de salir al describir |
+| **Visible** | Si lo desmarcas, el campo no aparece. Las descripciones que ya tienen ese dato lo conservan y lo siguen mostrando en su ficha |
 | **Ayuda** | Es el texto que muestra el icono de información que hay junto al nombre del campo |
 
-Para poner un campo entre otros dos sin cambiar los demás, dale un **Orden** entre los de ellos: con 15, sale entre
-el campo del 10 y el del 20.
+Los campos más comunes, como **Título** o **Alcance y contenido**, ya tienen una ayuda de nubarchiva, y la conservan aunque
+les cambies el nombre. Lo que escribas en **Ayuda** la sustituye, pero solo en esa plantilla, y si lo borras vuelve la de nubarchiva. En los demás campos, el icono no
+aparece hasta que escribes un texto.
 
-## De dónde sale la ayuda de un campo
-
-Los campos más comunes, como **Título** o **Alcance y contenido**, ya tienen una ayuda de nubarchiva, que los reconoce por
-su nombre y por el sitio donde guardan el dato. La conservan aunque después les cambies el nombre. Los demás no tienen icono
-hasta que escribes un texto en **Ayuda**. Lo que escribes ahí sustituye a la ayuda de nubarchiva, solo en esa plantilla.
-
-## Ocultar un campo que no usas
-
-Para que un campo no salga al describir, desmarca **Visible**. Las descripciones que ya tienen ese dato lo conservan y
-lo siguen mostrando en su ficha. Si vuelves a marcarlo, el campo sale otra vez con su dato.
-
-No cambies **Tipo**, **Valor por defecto** ni **Configuración**. Definen cómo funciona el campo por dentro. Si el
-**Tipo** o la **Configuración** quedan mal, al describir sale «Este campo no se puede mostrar.» en el sitio del campo.
-Los demás campos se rellenan y se guardan, y lo que ese campo ya tenía se conserva.
+No cambies **Tipo**, **Valor por defecto** ni **Configuración**, que dependen de cómo está programado el campo. Si el
+**Tipo** o la **Configuración** no son correctos, al describir aparece «Este campo no se puede mostrar.» en el lugar del
+campo. Los datos que las descripciones ya tienen en él se conservan, y los demás campos se pueden seguir rellenando y guardando.

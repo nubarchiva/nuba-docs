@@ -24,9 +24,9 @@ otra serie o fondo ([Mover una descripción a otra serie o fondo](move-descripti
 Tampoco se puede eliminar una descripción con solicitudes o préstamos: «La descripción no se puede eliminar porque
 tiene asociadas consultas o préstamos.».
 
-## Retirarla sin borrarla
+## Marcarla como eliminada
 
-Si al describir te sale **Estado de la descripción**, elegir **Eliminada** y guardar la retira sin borrarla. Deja
-de salir en las búsquedas, también en las tuyas. Quien administra la aplicación sigue viéndola, marcada «Borrada»,
-y puede devolverle otro estado o eliminarla definitivamente desde **Administración**, apartado **Operaciones sobre
-los datos**, **Eliminación definitiva de descripciones**.
+Si al describir aparece el campo **Estado de la descripción**, puedes guardarla como **Eliminada**. No se borra, pero deja
+de aparecer en las búsquedas, también en las tuyas. Quien administra la aplicación sigue viéndola, marcada «Borrada», y
+puede devolverle otro estado o eliminarla definitivamente desde **Administración**, apartado **Operaciones sobre los
+datos**, **Eliminación definitiva de descripciones**.

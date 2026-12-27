@@ -7,44 +7,28 @@ tags:
 
 # Preparar la hoja para importar con una plantilla
 
-La hoja queda en el catálogo de hojas, y quien importa la descarga desde la pantalla de importación para
-rellenarla. En la nota de cada celda de su primera fila va el campo en el que se guarda esa columna
-([Columnas de la hoja de importación](spreadsheet-columns.md)).
+La hoja se añade en **Hojas de cálculo para importar**, con **Añadir hoja**.
 
-1. En **Administración**, apartado **Importación y exportación**, pulsa **Hojas de cálculo para importar**.
-2. Pulsa **Añadir hoja**.
-3. En **Fichero**, elige **Subir un fichero** para una hoja preparada en tu programa de hojas de cálculo ([más
-   abajo](#subir-una-hoja-preparada)), o **Generarlo desde una plantilla de descripción** para que la escriba la
-   aplicación ([más abajo](#generar-la-hoja-desde-una-plantilla)).
-4. Marca **Importable** si la hoja, una vez rellena, se carga en **Importación desde hoja de cálculo**. Solo las
-   importables salen en esa pantalla.
-5. Pulsa **Guardar hoja**.
-
-La hoja aparece en el catálogo con su nombre, que es el enlace para descargarla. La **Descripción** sale debajo, y
-quien importa llega a ella desde la pantalla de importación. Cuenta en ella qué descripciones se cargan con la hoja.
+Marca **Importable** si la hoja, una vez rellena, se va a cargar en **Importación desde hoja de cálculo**, porque en esa
+pantalla solo aparecen las que tienen esa marca. Quien vaya a importar podrá leer en el catálogo de hojas lo que
+escribas en **Descripción**.
 
 ![La hoja «Descripción de un Expediente» en el catálogo, bajo «Añadir hoja», con su tipo y tamaño, «Sin descripción.», la marca «Importable» y las acciones «Editar», «Ocultar» y «Eliminar».](../../assets/screenshots/es/admin/import-export/prepare-template/catalog.png){ width="638" }
 
-Solo el rol **Administrador** añade y cambia hojas. Quien importa ve el catálogo y descarga sus hojas.
+## Generar la hoja desde una plantilla
+
+Con **Generarlo desde una plantilla de descripción**, la hoja tiene una columna por cada dato que se puede modificar con la
+plantilla que elijas. Los valores que la plantilla asigna quedan escritos en su [pestaña
+«Configuración»](spreadsheet-columns.md#la-pestana-configuracion), y se aplican a las descripciones nuevas cuando su celda
+está vacía.
+
+No se puede generar si la plantilla tiene algún campo que la hoja de cálculo no admite. Ocurre con las plantillas que trae
+nubarchiva, por su campo **Tipo de documento**, así que para ellas hay que subir una hoja preparada a mano.
+
+La hoja no se actualiza cuando cambia la plantilla: hay que volver a generarla.
 
 ## Subir una hoja preparada
 
-El catálogo admite `.xls`, `.xlsx` y `.ods`, pero la importación solo lee `.xls` y `.xlsx`. Cada columna necesita su
-nota con la definición del campo, y la pestaña «Configuración» es opcional
-([Columnas de la hoja de importación](spreadsheet-columns.md)).
-
-## Generar la hoja desde una plantilla
-
-Con **Generarlo desde una plantilla de descripción**, elige la **Plantilla de descripción**. La ventana propone el
-nombre de la plantilla y una descripción que dice desde qué plantilla y en qué fecha se genera. Puedes cambiar los
-dos.
-
-La hoja tiene una columna por cada dato que se puede modificar con la plantilla, con su nombre como cabecera. Su
-pestaña «Configuración» lleva ya escritos los valores que asigna la plantilla, y cada descripción nueva
-los recibe si deja vacía su columna.
-
-Si la plantilla tiene un campo que la hoja de cálculo no admite, la ventana lo nombra con su motivo y no guarda la
-hoja. Les pasa a las plantillas que trae nubarchiva, por su campo **Tipo de documento**. Para esas plantillas, sube
-una hoja preparada a mano.
-
-La hoja no sigue sola los cambios de la plantilla. Si la plantilla cambia, genera otra vez la hoja.
+Con **Subir un fichero**, el catálogo admite hojas `.xls`, `.xlsx` y `.ods`, pero las `.ods` no se pueden importar. La
+celda de la primera fila de cada columna tiene que llevar una nota con [la definición de su campo](spreadsheet-columns.md). La pestaña
+«Configuración» es opcional.

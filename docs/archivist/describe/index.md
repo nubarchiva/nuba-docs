@@ -7,10 +7,37 @@ tags:
 
 # Descripción
 
-Una descripción es la ficha de un fondo, una serie, un expediente o un documento de tu archivo. La creas
-con **Nueva descripción**, en el menú, y la cambias desde los resultados de una búsqueda.
+Al crear una descripción eliges su nivel superior entre las que ya existen, por lo que una serie tiene que estar dada de alta
+antes que sus expedientes. El nivel superior [se puede cambiar más adelante](move-description.md). Si cambias el de una serie,
+sus expedientes siguen dentro de ella.
+
+Los campos que aparecen, y cuáles son obligatorios, dependen de la plantilla que elijas en **Plantilla:**, y [un administrador
+puede cambiar los campos de cada una](../../admin/description-setup/change-form-field.md). Algunos campos tienen junto a su nombre un icono de información
+que explica qué se espera en ellos. Con el cursor en el campo, esa ayuda se abre también con F1 y se cierra con Escape.
+
+También puedes cambiar de plantilla, incluso después de guardar la descripción. Si la nueva no tiene
+algún campo, sus datos se conservan. Lo que acabas de escribir en él se muestra al final y se guarda con lo demás, salvo que lo
+borres ahí. Lo que ya estaba guardado deja de verse al describir, y para corregirlo hay que volver a elegir una plantilla que
+tenga ese campo.
+
+Para describir varios expedientes parecidos, **Guardar y nuevo** guarda la descripción y abre otra con los mismos datos, salvo los
+ficheros adjuntos. Las casillas que hay a la izquierda de los campos [indican cuáles se copian](create-similar-descriptions.md). Las descripciones que
+ya tengas en una hoja de cálculo [se pueden importar](../../admin/import-export/import-spreadsheet.md).
+
+Las personas, los lugares y las materias se añaden en el apartado **Puntos de acceso**. Si un nombre no coincide exactamente con el
+de una autoridad, incluidas las tildes, al guardar [se crea una autoridad nueva](add-access-points.md).
+
+Las descripciones que se crean con **Nueva descripción** son privadas, y las que se crean con **Guardar y nuevo** tienen la
+misma visibilidad que la original. Para que aparezcan en el catálogo público, su **Visibilidad** tiene que ser [**Acceso
+Libre**](../opac/publish-in-opac.md). Ni ese campo ni **Estado de la descripción** aparecen al describir hasta que un
+administrador los activa.
+
+nubarchiva se puede configurar para cambiar un campo en todas las descripciones de una búsqueda sin abrirlas una a una. Por
+defecto viene desactivado.
 
 ## Tareas
+
+Puedes hacerlas con el rol **Archivero** o **Administrador**.
 
 - [Crear una descripción](create-description.md)
 - [Crear varias descripciones parecidas](create-similar-descriptions.md)
@@ -18,40 +45,3 @@ con **Nueva descripción**, en el menú, y la cambias desde los resultados de un
 - [Mover una descripción a otra serie o fondo](move-description.md)
 - [Añadir personas, lugares y materias](add-access-points.md)
 - [Eliminar una descripción](delete-description.md)
-
-## Antes de empezar
-
-Puedes crear, editar y eliminar descripciones con el rol **Archivero** o **Administrador**.
-
-Al describir, arriba, **Archivo:** dice a qué archivo pertenece la descripción y **Plantilla:** qué campos tiene.
-Hay una plantilla para cada tipo de descripción, como «Descripción de una Serie» o «Descripción de un Expediente».
-Si cambias de plantilla con algo escrito, se conserva. Lo que la plantilla nueva no muestra queda al final,
-debajo de los demás campos, y se guarda con lo demás. Si no lo quieres, bórralo ahí. Para corregirlo, también después de
-guardar, elige otra vez la plantilla que tiene ese campo.
-
-Algunos campos admiten varios valores, que pasan a su lista con **Añadir**. Si guardas sin pulsarlo, lo escrito se
-añade solo.
-
-**Nivel de Descripción** y **Nivel Superior** dicen dónde va la descripción en el cuadro de clasificación: qué es
-y dentro de qué está.
-
-Los campos, su orden y cuáles son obligatorios los decide cada plantilla. Los obligatorios llevan un asterisco. Quien
-administra la aplicación mantiene las plantillas en **Administración**, apartado **Configuración de la
-descripción**, **Plantillas de descripción**.
-
-El icono de información que tienen algunos campos junto a su nombre explica qué se espera en ellos. Con el cursor en el
-campo, también se abre con F1 y se cierra con Escape.
-
-## Visibilidad y estado
-
-Al describir pueden salir además dos campos, si un administrador los activa:
-
-- **Visibilidad** decide quién ve la descripción. Solo las de **Acceso Libre** salen en el catálogo público
-  ([Publicar una descripción en el OPAC](../opac/publish-in-opac.md)).
-- **Estado de la descripción** dice en qué situación está: **Descrita**, **Prestada**, **Expurgada**, **Eliminada** y
-  otras. Con **Eliminada** la retiras sin borrarla ([Eliminar una descripción](delete-description.md)).
-
-## Lo que se puede personalizar
-
-nubarchiva se puede configurar para cambiar a la vez un mismo campo en todas las descripciones de una búsqueda.
-Viene apagado.
