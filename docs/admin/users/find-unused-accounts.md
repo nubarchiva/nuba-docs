@@ -7,38 +7,13 @@ tags:
 
 # Encontrar las cuentas que no se usan
 
-La lista de usuarios muestra cuándo entró cada uno por última vez. Con su filtro te quedas con las cuentas que llevan
-meses sin usarse o que no se han usado nunca.
+En **Administración**, apartado **Usuarios y auditoría**, la lista de **Usuarios** tiene el filtro **Último acceso**. Las
+opciones **Hace más de 6 meses** y **Hace más de un año** no incluyen las cuentas sin fecha, que se ven aparte, con **Nunca o no
+consta**. Por defecto solo salen los usuarios activos, y para ver también los demás hay que elegir **Todos** en **Estado**.
 
-## Buscar las cuentas
+En las cuentas sin fecha, la columna **Último acceso** distingue dos casos. «Nunca» es que el usuario todavía no ha entrado. «No
+consta» es que la cuenta ya existía cuando nubarchiva empezó a anotar los accesos, y no se sabe cuándo entró por última vez.
+Solo se anotan las entradas con usuario y contraseña.
 
-1. En **Administración**, apartado **Usuarios y auditoría**, pulsa **Usuarios**.
-2. En **Último acceso**, elige **Hace más de 6 meses**, **Hace más de un año** o **Nunca o no consta**.
-3. Pulsa el nombre de un usuario para abrir su ficha.
-
-De entrada, la lista muestra solo los usuarios activos. Son las cuentas con las que alguien todavía puede entrar. Si
-quieres ver también las inactivas, en **Estado** elige **Todos**.
-
-**Hace más de 6 meses** y **Hace más de un año** no incluyen a los usuarios sin fecha de último acceso. Para verlos,
-elige **Nunca o no consta**. **En los últimos 30 días** muestra, al revés, los que han entrado hace poco.
-
-**Limpiar filtros** devuelve **Último acceso** a **Cualquier fecha**, junto con los demás filtros. Los otros filtros
-de la lista se explican en [Encontrar un usuario](find-user.md).
-
-## Qué dice la columna Último acceso
-
-La columna **Último acceso** dice cuánto hace de la última entrada: «Hoy», «Ayer», «Hace 12 días», «Hace un mes»,
-«Hace 3 meses» o «Hace más de un año». Si pasas el ratón por encima, ves la fecha y la hora. La ficha del
-usuario las dice siempre, junto con su fecha de alta.
-
-Sin fecha, la columna dice una de estas dos cosas:
-
-- «Nunca», si el usuario se dio de alta y todavía no ha entrado.
-- «No consta», si la cuenta ya existía cuando la aplicación empezó a anotar los accesos. No se sabe cuándo entró.
-
-Solo se anota la entrada con usuario y contraseña que termina bien. Una contraseña equivocada no cuenta.
-
-## Ordenar por último acceso
-
-Pulsa la cabecera **Último acceso**. La primera vez salen primero los que han entrado más recientemente. Si la pulsas
-otra vez, salen primero los que llevan más tiempo sin entrar. Los usuarios sin fecha van siempre al final.
+También puedes ordenar la lista por esa columna. Al pulsar dos veces su cabecera salen primero los que llevan más tiempo sin
+entrar, y los que no tienen fecha quedan siempre al final. La fecha y la hora exactas están en la ficha de cada usuario.
