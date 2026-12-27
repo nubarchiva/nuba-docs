@@ -21,12 +21,13 @@ otra ventana. Si está encima, para seguir viendo la ficha pulsa **Más** y **Ab
 
 **Índice** solo aparece si el documento tiene marcados sus apartados, y **Girar** gira solo la página que estás leyendo.
 **Ficha** muestra los datos de la descripción a la que pertenece el documento, y desde ellos se abre con **Ver la ficha
-completa**. En el móvil, los botones que no caben, como **Girar** o **Citar y enlazar**, están en **Más**.
+completa**. Si no ves alguno de estos botones, o **Citar y enlazar**, está en **Más**.
 
 En una pantalla ancha, **Vista** ofrece **Dos páginas**, que las muestra por parejas, como un libro abierto. Si las parejas no
 son las del original, quita ahí mismo la marca de **Primera página sola**.
 
-Para pasar a otro documento de la descripción, pulsa el número de abajo a la derecha, como **1 de 5**.
+Para pasar a otro documento de la descripción, pulsa el número del que estás viendo, como **1 de 5**. Si has llegado desde los
+resultados, pulsa **5 ficheros**, el botón que dice cuántos hay.
 
 ## Buscar en el texto
 
