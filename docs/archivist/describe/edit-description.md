@@ -16,6 +16,9 @@ segunda tiene que volver a abrir la descripción, que ya tendrá esos cambios, y
 El estado **Prestada** no hace falta ponerlo a mano. nubarchiva lo pone al [registrar el préstamo](../requests/handle-request.md)
 y, al [registrar la devolución](../requests/register-return.md), la descripción pasa a **Descrita**.
 
+Los datos que tenía una descripción antes de un cambio ya guardado se pueden recuperar [desde su
+historial](recover-version.md).
+
 ## Cambiar muchas descripciones a la vez
 
 nubarchiva se puede configurar para cambiar un campo en todas las descripciones de una búsqueda sin abrirlas una a una. Por

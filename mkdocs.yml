@@ -106,6 +106,7 @@ nav:
           - Crear una descripción: archivist/describe/create-description.md
           - Crear varias parecidas: archivist/describe/create-similar-descriptions.md
           - Editar una descripción: archivist/describe/edit-description.md
+          - Ver y recuperar versiones: archivist/describe/recover-version.md
           - Mover a otra serie o fondo: archivist/describe/move-description.md
           - Añadir personas, lugares y materias: archivist/describe/add-access-points.md
           - Eliminar descripciones: archivist/describe/delete-description.md
@@ -115,6 +116,7 @@ nav:
           - Crear una autoridad: archivist/authorities/create-authority.md
           - Cambiar el nombre: archivist/authorities/rename-authority.md
           - Unir dos formas de un nombre: archivist/authorities/merge-name-forms.md
+          - Ver y recuperar versiones: archivist/authorities/recover-authority-version.md
           - Ver sus descripciones: archivist/authorities/view-authority-descriptions.md
           - Eliminar una autoridad: archivist/authorities/delete-authority.md
       - Solicitudes y préstamos:

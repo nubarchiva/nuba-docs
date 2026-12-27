@@ -16,3 +16,5 @@ descripciones cambian en cuanto pulsas **Guardar**. El nombre anterior no se con
 
 El tipo no se puede cambiar. Tampoco puedes ponerle el nombre de otra autoridad del mismo tipo: en ese caso, lo que hay
 que hacer es [unir las dos](merge-name-forms.md).
+
+Si guardas un nombre equivocado, puedes recuperar el anterior [desde el historial de la autoridad](recover-authority-version.md).
