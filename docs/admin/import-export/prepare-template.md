@@ -17,18 +17,18 @@ escribas en **Descripción**.
 
 ## Generar la hoja desde una plantilla
 
-Con **Generarlo desde una plantilla de descripción**, la hoja tiene una columna por cada dato que se puede modificar con la
-plantilla que elijas. Los valores que la plantilla asigna quedan escritos en su [pestaña
-«Configuración»](spreadsheet-columns.md#la-pestana-configuracion), y se aplican a las descripciones nuevas cuando su celda
-está vacía.
+Con **Generarlo desde una plantilla de descripción**, la hoja tiene una columna por cada dato que se puede modificar con
+la plantilla que elijas. Los valores que la plantilla asigna quedan escritos en su [pestaña
+«Configuración»](spreadsheet-columns.md#la-pestana-configuracion), y se aplican a las descripciones nuevas cuando su
+celda está vacía.
 
-No se puede generar si la plantilla tiene algún campo que la hoja de cálculo no admite. Ocurre con las plantillas que trae
-nubarchiva, por su campo **Tipo de documento**, así que para ellas hay que subir una hoja preparada a mano.
+No se puede generar si la plantilla tiene algún campo que la hoja de cálculo no admite. Ocurre con las plantillas que
+trae nubarchiva, por su campo **Tipo de documento**, así que para ellas hay que subir una hoja preparada a mano.
 
 La hoja no se actualiza cuando cambia la plantilla: hay que volver a generarla.
 
 ## Subir una hoja preparada
 
 Con **Subir un fichero**, el catálogo admite hojas `.xls`, `.xlsx` y `.ods`, pero las `.ods` no se pueden importar. La
-celda de la primera fila de cada columna tiene que llevar una nota de la hoja de cálculo con [la definición de su campo](spreadsheet-columns.md). La pestaña
-«Configuración» es opcional.
+celda de la primera fila de cada columna tiene que llevar una nota de la hoja de cálculo con [la definición de su
+campo](spreadsheet-columns.md). La pestaña «Configuración» es opcional.
