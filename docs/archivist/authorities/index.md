@@ -17,6 +17,7 @@ cualquiera de ellas se llega a las demás.
 - [Crear una autoridad](create-authority.md)
 - [Cambiar el nombre de una autoridad](rename-authority.md)
 - [Unir dos formas de un mismo nombre](merge-name-forms.md)
+- [Ver y recuperar versiones de una autoridad](recover-authority-version.md)
 - [Ver las descripciones de una autoridad](view-authority-descriptions.md)
 - [Eliminar una autoridad](delete-authority.md)
 
