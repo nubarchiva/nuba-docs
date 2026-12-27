@@ -26,7 +26,7 @@ Baja para leer la página siguiente. Para ir a una, escribe su número en **Pág
 Abajo están **Ampliar**, **Reducir** y **Girar**, que gira solo la página que lees. **Vista** ofrece
 **Ajustar al ancho**, **Página entera** o, en una pantalla ancha, **Dos páginas**. De las dos, se cita la del borde marcado: pulsa la otra para cambiar.
 
-Sobre la ficha, **Agrandar** extiende el visor a toda la ventana, también al abrir otro. **Ficha** enseña los datos de la
+Sobre la ficha, **Maximizar** extiende el visor a toda la ventana, también al abrir otro. **Ficha** enseña los datos de la
 descripción y te lleva a ella.
 
 En el móvil amplías con dos dedos, y otros botones están en **Más**.
