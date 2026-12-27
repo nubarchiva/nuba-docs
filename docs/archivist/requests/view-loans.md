@@ -7,31 +7,12 @@ tags:
 
 # Ver los préstamos sin devolver
 
-**Préstamos** te enseña los documentos que siguen fuera del archivo, cada uno con su fecha límite de devolución. Así
-sabes cuáles tienen que volver y cuándo.
+Por defecto, **Préstamos** muestra los documentos que siguen fuera del archivo, y la búsqueda de **Mostrar filtro** se limita
+a ellos. Para buscar también entre los devueltos hay que marcar **Devuelto** en **Estado**.
 
-En el menú, pulsa **Préstamos**. Se abre **Préstamos de documentos**, con una fila por documento prestado y las
-columnas **Signatura**, **Departamento**, **Descripción**, **Fecha de préstamo**, **Fecha límite de devolución** y
-**Estado**. Sin filtro, solo salen los que tienen el estado **Prestado**.
+En ese mismo filtro está **No reclamable**, un estado que se pone a mano en el préstamo. El documento sigue constando como no
+devuelto y no se puede volver a prestar, pero su préstamo ya no aparece en la lista mientras no marques **No reclamable** en
+el filtro.
 
-Para abrir un préstamo, pasa el puntero por su fila y pulsa **Editar**. Desde ahí se [registra su
-devolución](register-return.md).
-
-## Buscar un préstamo
-
-1. Pulsa **Mostrar filtro**.
-2. En **Cualquier campo:**, escribe lo que buscas, por ejemplo la signatura del documento.
-3. En **Estado:**, marca los estados que quieres ver: **En préstamo**, **Devuelto** o **No reclamable**. **En
-   préstamo** son los que tienen el estado **Prestado**.
-4. Pulsa **Filtrar búsqueda**.
-
-La lista muestra solo los préstamos que cumplen el filtro. **En préstamo** viene marcado: para ver solo los devueltos,
-desmárcalo y marca **Devuelto**.
-
-## Imprimir la relación de préstamos
-
-1. Pulsa **Imprimir**. Debajo sale **Elija un listado:**.
-2. Junto a **Relación de documentos prestados**, pulsa **(versión PDF)**.
-
-Se descarga un PDF con la signatura y la descripción de los documentos prestados, y sitio para el sello y la fecha de
-quien los recibe.
+La **Relación de documentos prestados**, en **Generar PDF**, es un PDF con los préstamos que muestra la lista en ese momento.
+Lleva la signatura y la descripción de cada documento, y un espacio para que quien los recibe ponga su sello y la fecha.

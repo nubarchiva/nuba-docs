@@ -7,33 +7,14 @@ tags:
 
 # Añadir personas, lugares y materias
 
-En el apartado **Autoridades:**, al final del formulario, añades a una descripción las personas, los lugares y las
-materias que trata. En su ficha, cada nombre lleva a la ficha de la autoridad, y desde ahí **Ver descripciones
-asociadas** encuentra las demás descripciones que lo tienen.
+Las personas, los lugares y las materias de una descripción se añaden en el apartado **Autoridades** del formulario, donde las
+materias van en el campo **Tema**. Desde la ficha de la descripción, al pulsar uno de esos nombres se abre la autoridad, y
+**Ver descripciones asociadas** muestra todas las descripciones que llevan ese nombre.
 
-1. Abre la descripción: nueva o para editarla.
-2. En **Autoridades:**, escribe el nombre en su campo: **Tema**, **Lugares**, **Personas**, **Institución** o
-   **Congresos**.
-3. Pulsa **Añadir**, a su derecha. El nombre aparece debajo del campo. Si guardas sin pulsarlo, se añade solo. En ese
-   caso, si el nombre no está en las autoridades, antes te pregunta si quieres crearla. Con **Cancelar** no se
-   guarda nada y puedes corregir el nombre.
-4. Pulsa **Guardar**.
+Al guardar la descripción, los nombres que no estén en la lista de [**Autoridades**](../authorities/find-authority.md) se dan
+de alta como autoridades nuevas. «Matias Corbalan Ortega», sin tildes, sería una autoridad distinta de «Matías Corbalán Ortega».
+Si un nombre ya está repetido, [se pueden unir las dos formas](../authorities/merge-name-forms.md). nubarchiva solo pregunta
+antes de crear la autoridad si guardas con el nombre escrito y sin haber pulsado **Añadir**.
 
-Para añadir otro del mismo tipo, repite los pasos 2 y 3. Para quitar uno, pulsa la cruz roja que tiene delante.
-
-![El apartado «Autoridades:» del formulario, con «Matías Corbalán Ortega» añadido debajo de «Personas» y su cruz para quitarlo.](../../assets/screenshots/es/archivist/describe/access-points.png){ width="686" }
-
-## Lo que pasa al guardar
-
-Cada nombre que no es todavía una autoridad se da de alta en **Autoridades**, el apartado del menú, como forma
-autorizada. Escribe el nombre igual que la autoridad que ya existe: «Matias Corbalan Ortega», sin tildes, sería otra
-autoridad distinta de «Matías Corbalán Ortega». Si ya ha pasado, [une las dos formas](../authorities/merge-name-forms.md).
-
-Para ver qué autoridades hay, [busca en la relación de autoridades](../authorities/find-authority.md).
-
-## Lo que se puede personalizar
-
-nubarchiva se puede configurar para:
-
-- Sugerir los nombres que ya se han usado mientras escribes.
-- Elegir el nombre de una lista, con una lupa junto al campo.
+Se puede configurar para que, mientras escribes, sugiera los nombres que ya se han usado, o para elegirlos en una lista que se
+abre con una lupa junto al campo.

@@ -7,24 +7,14 @@ tags:
 
 # Crear un estudio de tipo
 
-Al guardar el estudio, aparece en la lista de **Valoraciones** con el número que le da la aplicación en la columna
-**Identificador**.
+En **Valoraciones**, **Añadir valoración** abre la ficha de un estudio nuevo. En **1.1. Denominación** se escribe el nombre de la
+serie, como «Padrones de habitantes», que no puede ser exactamente igual que el de otro estudio. Si ya existe uno con ese
+nombre, búscalo y completa sus datos.
 
-1. En el menú, pulsa **Valoraciones** y, bajo la lista, **Añadir ...**.
-2. Escribe en **1.1. Denominación** el nombre de la serie que estudias, como «Padrones de habitantes».
-3. Pulsa **Guardar**.
-
-No puedes poner a un estudio la denominación de otro, escrita igual. Si ya hay uno con ella, al guardar se abre la ventana
-**Validación** con el aviso «La valoración no puede crearse porque ya existe una con la misma denominación.». Busca
-el que ya existe ([Buscar un estudio de tipo](find-study.md)) y complétalo.
-
-La lista no muestra el **1.2. Código**, y el filtro no busca por él. Para encontrar el estudio después, usa su
-denominación.
+El **1.2. Código** no aparece en la lista de estudios ni se puede buscar por él. Para [encontrar el
+estudio](find-study.md) más adelante hace falta su denominación o el número que nubarchiva le da al guardarlo.
 
 ## Cambiar o eliminar un estudio
 
-Pasa el puntero por la fila del estudio y pulsa uno de los iconos que aparecen a la derecha:
-
-- **Editar** abre la ficha para cambiarla. Guarda con **Guardar**.
-- **Eliminar** abre la ficha sin poder cambiarla. Abajo, pulsa **Eliminar** y confirma en la ventana. El estudio
-  desaparece de la lista.
+Los estudios se cambian y se eliminan con los iconos de su fila en la lista. **Eliminar** muestra antes la ficha, para que
+compruebes que es la correcta, porque un estudio eliminado no se puede recuperar.

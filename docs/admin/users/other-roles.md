@@ -5,35 +5,17 @@ tags:
   - Administrar
 ---
 
-# Dar un rol de «Otros roles»
+# Dar un rol de la columna «Otros roles»
 
-Algunos roles solo los usan unas pocas personas. Se puede configurar la instalación para que esos roles se vean
-juntos en una sola columna, **Otros roles**, al final de la tabla de roles, en lugar de tener una columna cada uno. Si
-tu instalación no tiene ninguno, la columna no aparece y la tabla es la de siempre.
+Los roles que usan pocas personas se pueden reunir en una sola columna, **Otros roles**, la última de la tabla de **Archivos
+y roles** de la [ficha del usuario](give-user-access.md). La columna solo aparece si la instalación está configurada así, y
+es esa configuración la que decide qué roles contiene.
 
-La columna está en la ficha de un usuario ([Dar acceso a varios archivos](give-user-access.md)). Funciona como las
-demás: nada cambia hasta que pulsas **Guardar cambios**.
+Para dar o quitar uno, pulsa la celda de esa columna en la fila del archivo y márcalo o desmárcalo en la lista. La celda solo
+muestra el nombre del primero que tiene y cuántos más hay, por ejemplo «+1».
 
-## Dar o quitar uno de esos roles en una fila
+Para cambiarlo en varios archivos a la vez, pulsa **Otros roles** en la cabecera. El cambio llega a los mismos archivos que
+con [los demás roles](give-user-access.md).
 
-1. Pulsa la celda **Otros roles** de la fila. La celda dice el primero de los roles que tiene y, si tiene más, cuántos,
-   por ejemplo «+1». Una raya indica que no tiene ninguno.
-2. En la lista que se abre, marca o desmarca los roles. La lista sigue abierta para que cambies varios; se cierra al
-   pulsar fuera de ella o la tecla Esc.
-3. Pulsa **Guardar cambios**.
-
-La celda que has cambiado aparece resaltada y la frase de debajo de la tabla cuenta esos roles con los demás.
-
-## Dar o quitar uno de esos roles a todos a la vez
-
-1. Si quieres cambiar solo algunas filas, búscalas antes.
-2. Pulsa **Otros roles** en la cabecera de la columna.
-3. Pulsa el rol debajo de **Marcar en las 3 filas** o de **Desmarcar en las 3 filas**, con el número de filas que ves
-   sin contar **Sin archivo**.
-4. Pulsa **Guardar cambios**.
-
-## Al crear un usuario y al buscarlo
-
-En **Nuevo usuario**, esos roles están aparte, en el grupo **Otros roles**, debajo de **Con los roles**
-([Crear un usuario](create-user.md)). En la lista de usuarios, el filtro **Rol** los ofrece al final, bajo **Otros roles**
-([Encontrar un usuario](find-user.md)).
+Estos roles también están aparte, bajo el rótulo **Otros roles**, al [crear un usuario](create-user.md) y en el filtro
+**Rol** de la [lista de usuarios](find-user.md).

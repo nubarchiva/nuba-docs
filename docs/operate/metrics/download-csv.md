@@ -7,28 +7,20 @@ tags:
 
 # Descargar los datos de una medida
 
-**Descargar CSV** baja en un fichero lo que muestra la historia de una medida, para abrirlo en una hoja de cálculo o
-en otro programa.
+**Descargar CSV** está debajo de la gráfica de la [historia de la medida](read-history.md). El fichero lleva los datos del
+intervalo, los nodos, la resolución y las series que hayas elegido ahí.
 
-1. En la ficha de la medida, elige el intervalo, los nodos, la resolución y las series que quieras ([Ver la historia
-   de una medida](read-history.md)).
-2. Pulsa **Descargar CSV**, bajo la gráfica. No hace falta desplegar **Ver los datos**.
+El fichero sigue el RFC 4180, en UTF-8, con la coma como separador y el punto para los decimales. Las horas están en UTC y en
+formato ISO 8601, así que pueden no coincidir con las que ves en la pantalla.
 
-El fichero se llama como el nombre técnico de la medida, por ejemplo `nuba.jvm.threads.live.csv`.
+Cada fila es un periodo guardado o un tramo sin datos, con estas columnas:
 
-## Qué lleva el fichero
-
-El fichero es CSV según el RFC 4180, en UTF-8, con la coma como separador y el punto como separador decimal. Las horas
-van en formato ISO 8601, en la hora universal (UTC), así que pueden no coincidir con las que ves en la pantalla.
-
-Cada fila es un periodo guardado o un tramo de periodos sin datos. La columna `row` vale `summary` en un periodo
-guardado y `gap` en un tramo sin datos. En un tramo sin datos, `reason` lleva el código de su motivo y los valores van
-vacíos ([Saber por qué falta un periodo](read-gap.md)).
-
-Las demás columnas dicen de qué es cada fila y sus valores:
-
-- `node_id`, el nodo, vacío con los nodos sumados;
-- `resolution`, `period_start` y `period_minutes`, la resolución, el comienzo del periodo y sus minutos;
-- `metric`, `tags`, `kind` y `base_unit`, la medida, las etiquetas de la serie, el tipo y la unidad;
-- `sample_count`, `total`, `min`, `max`, `mean` y `last`, los valores del periodo;
-- `episode`, si el periodo empieza, sigue o cierra un episodio.
+| Columna | Qué contiene |
+|---|---|
+| `row` | `summary` en un periodo guardado y `gap` en un tramo sin datos |
+| `reason` | El código del [motivo](read-gap.md) por el que faltan los datos. En esas filas, los valores van vacíos |
+| `node_id` | El nodo. Vacío si los nodos están sumados |
+| `resolution`, `period_start`, `period_minutes` | La resolución, el comienzo del periodo y los minutos que dura |
+| `metric`, `tags`, `kind`, `base_unit` | El nombre de la medida, las etiquetas de la serie, el tipo y la unidad |
+| `sample_count`, `total`, `min`, `max`, `mean`, `last` | Los valores del periodo |
+| `episode` | Si el periodo empieza, sigue o cierra un episodio |
