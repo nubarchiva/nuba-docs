@@ -17,7 +17,7 @@ las descripciones que contiene van con ella.
 4. Marca su círculo y pulsa **Seleccionar**.
 5. Pulsa **Guardar**.
 
-La ficha de la descripción dice su nueva ruta en **Cuadro de clasificación**.
+La ficha de la descripción dice su nueva ruta encima del título.
 
 Una descripción no puede ir dentro de sí misma ni de una de las suyas. Al recorrer la ventana, su círculo no se puede
 marcar ni se puede entrar en ella. Con **filtrar**, en cambio, salen también las que cuelgan de ella, con su círculo

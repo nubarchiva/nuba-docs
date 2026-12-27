@@ -7,10 +7,10 @@ tags:
 
 # Registrar un ingreso
 
-Al guardar el ingreso, la aplicación le da el número siguiente al último que ha dado, y el ingreso aparece en el
-**Libro de ingresos** como **Enviada**. Si ese número ya lo tiene otro ingreso, le da el primero que esté libre.
+Al guardar el ingreso, la aplicación le da el número siguiente al último que ha dado, y el ingreso aparece en
+**Ingresos** como **Enviada**. Si ese número ya lo tiene otro ingreso, le da el primero que esté libre.
 
-1. En el menú, pulsa **Ingresos** y, bajo la lista, **Añadir ...**. Se abre **Creación de Ingreso de Documentos**.
+1. En el menú, pulsa **Ingresos** y, arriba a la derecha, **Añadir ingreso**. Se abre **Nuevo ingreso**.
 2. En **Remitente:** sale tu nombre. Cámbialo por el de quien entrega los documentos.
 3. Escribe el **Departamento:** del que vienen y su **Tipo documental:**, como «Libros de actas del pleno».
 4. Pulsa **Guardar**.

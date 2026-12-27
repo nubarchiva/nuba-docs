@@ -17,13 +17,14 @@ cualquiera de ellas se llega a las demás.
 - [Crear una autoridad](create-authority.md)
 - [Cambiar el nombre de una autoridad](rename-authority.md)
 - [Unir dos formas de un mismo nombre](merge-name-forms.md)
+- [Ver y recuperar versiones de una autoridad](recover-authority-version.md)
 - [Ver las descripciones de una autoridad](view-authority-descriptions.md)
 - [Eliminar una autoridad](delete-authority.md)
 
 ## Antes de empezar
 
 Puedes ver y mantener las autoridades con el rol **Archivero** o **Administrador**. En el menú, pulsa
-**Autoridades**: se abre la **Relación de Autoridades**, con la forma, el tipo y si es la forma autorizada de cada
+**Autoridades**: se abre la lista, con la forma, el tipo y si es la forma autorizada de cada
 una.
 
 Hay cinco tipos de autoridad: **Lugar**, **Materia**, **Persona**, **Institución** y **Congreso**. En el apartado

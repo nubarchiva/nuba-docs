@@ -13,8 +13,8 @@ dirección. Se copian en el catálogo y se eligen después desde el editor, en l
 ## Copiar en el catálogo
 
 La acción **Copiar referencia para el portal** la ven las cuentas con permiso de administración del portal. En la
-ficha es un botón con su texto; en los resultados y en el cuadro, un icono que sale al pasar el ratón por la fila o al
-llegar a ella con Tab. Está en:
+ficha es un botón con su texto. Si la ventana es estrecha o hay más acciones, puede estar en **Más acciones** (⋮). En los
+resultados y en el cuadro es un icono que sale al pasar el ratón por la fila o al llegar a ella con Tab. Está en:
 
 - la ficha de una descripción;
 - el visor de un adjunto, que copia la digitalización;

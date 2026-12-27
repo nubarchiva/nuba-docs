@@ -40,7 +40,7 @@ Otra búsqueda fija, «Filtrar descripciones marcadas para borrado», oculta ade
 Lo hace una vez un administrador, y vale para todos los formularios de descripción.
 
 1. En **Administración**, apartado **Sistema**, pulsa **Variables de configuración**.
-2. Pulsa **Añadir ...** y crea la variable `desar.web.forms.hidevisibility`. Su valor, `false`, se rellena solo.
+2. Pulsa **Añadir variable** y crea la variable `desar.web.forms.hidevisibility`. Su valor, `false`, se rellena solo.
 
 El formulario muestra **Visibilidad** desde ese momento, sin reiniciar la aplicación. La variable
 `desar.web.forms.hidedescriptionstate` hace lo mismo con el campo **Estado de la descripción**.
@@ -58,11 +58,11 @@ La descripción sale en el OPAC en cuanto la guardas. Para retirarla, cambia su 
 
 ## Comprobar en la ficha si una descripción es pública
 
-Abre la ficha de la descripción con tu cuenta. Debajo de su cabecera ves si la encuentra quien consulta el OPAC sin
+Abre la ficha de la descripción con tu cuenta. Junto a su signatura ves si la encuentra quien consulta el OPAC sin
 cuenta: «En el catálogo público» o «No está en el catálogo público». Si la instalación está configurada para ello, ves
 también si se ofrece por OAI-PMH: «En el servidor OAI» o «No está en el servidor OAI».
 
-![La cabecera de la ficha de una descripción, con la marca «En el catálogo público» bajo «Editar descripción».](../../assets/screenshots/es/publicar-en-el-opac/marcas-de-la-ficha.png){ width="636" }
+![La cabecera de la ficha de una descripción, con la marca «En el catálogo público» debajo del nombre y el botón «Editar descripción».](../../assets/screenshots/es/publicar-en-el-opac/marcas-de-la-ficha.png){ width="638" }
 
 Lo ves si puedes editar la descripción. Si el OPAC no está abierto a quien no tiene cuenta, la ficha no dice nada del catálogo
 público.

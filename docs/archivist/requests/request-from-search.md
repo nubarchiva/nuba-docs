@@ -16,8 +16,8 @@ pedir las cajas, los expedientes y los documentos.
 ## Desde la ficha de una descripción
 
 1. En los resultados de la búsqueda, abre la ficha de la descripción.
-2. Arriba, pulsa **Solicitar préstamo/consulta**. Se abre **Solicitud de préstamo o consulta de Archivo**, con el
-   aviso «Ha seleccionado 1 descripción para incluirla en su solicitud».
+2. Arriba, pulsa **Solicitar préstamo/consulta**. Si no lo ves, está en **Más acciones** (⋮). Se abre **Solicitud de
+   préstamo o consulta de Archivo**, con el aviso «Ha seleccionado 1 descripción para incluirla en su solicitud».
 3. Revisa la solicitud y pulsa **Guardar**.
 
 Si en los resultados habías marcado otras descripciones, la solicitud las incluye también, junto a la de la ficha.

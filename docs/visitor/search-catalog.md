@@ -10,7 +10,7 @@ tags:
 La búsqueda sencilla encuentra las descripciones que contienen todas las palabras que escribes, en cualquiera de sus
 datos: el título, el código de referencia, las personas, los lugares o las materias.
 
-1. En el menú de arriba, pulsa **Búsqueda sencilla**. Es la pantalla con la que se abre el catálogo.
+1. Debajo del título **Búsqueda**, pulsa **Búsqueda sencilla**. Es la pantalla con la que se abre el catálogo.
 2. En **Términos de búsqueda:**, escribe una o varias palabras y pulsa **Buscar**.
 
 La pantalla de resultados dice cuántas descripciones ha encontrado y las lista. Desde ahí puedes

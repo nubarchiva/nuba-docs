@@ -12,8 +12,8 @@ archivo. Sus textos y sus imágenes son de un archivo inventado. Los colores pri
 
 ## Crear las páginas
 
-1. En la lista **Páginas del portal** ([Antes de empezar](index.md#antes-de-empezar)), despliega el menú de al lado de
-   **Nueva página** y pulsa **Empezar con un portal de ejemplo…**.
+1. En la lista **Páginas del portal** ([Antes de empezar](index.md#antes-de-empezar)), pulsa **Más acciones**, al
+   lado de **Nueva página**, y **Empezar con un portal de ejemplo…**.
 2. Elige un portal. **Vista previa** lo abre en otra pestaña.
 
     ![El diálogo Empezar con un portal de ejemplo, con sus tres portales.](../../assets/screenshots/es/diffusion-portal/start-from-example/choose-example.png){ width="640" }

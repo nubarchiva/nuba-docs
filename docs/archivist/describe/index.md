@@ -16,6 +16,8 @@ búsqueda.
 - [Crear una descripción](create-description.md)
 - [Crear varias descripciones parecidas](create-similar-descriptions.md)
 - [Editar una descripción](edit-description.md)
+- [Ver y recuperar versiones de una descripción](recover-version.md)
+- [Cambiar varias descripciones a la vez](modify-many-descriptions.md)
 - [Mover una descripción a otra serie o fondo](move-description.md)
 - [Añadir personas, lugares y materias](add-access-points.md)
 - [Eliminar una descripción](delete-description.md)
@@ -26,7 +28,12 @@ Puedes crear, editar y eliminar descripciones con el rol **Archivero** o **Admin
 
 Arriba del formulario, **Archivo:** dice a qué archivo pertenece la descripción y **Formulario:** qué campos tiene.
 Hay un formulario para cada tipo de descripción, como «Descripción de una Serie» o «Descripción de un Expediente».
-Elígelo antes de escribir: al cambiar de formulario se pierde lo que habías escrito.
+Si cambias de formulario con algo escrito, se conserva. Lo que el nuevo formulario no muestra queda al final,
+debajo de los demás campos, y se guarda con lo demás. Si no lo quieres, bórralo ahí. Para corregirlo, también después de
+guardar, elige otra vez el formulario que tiene ese campo.
+
+Algunos campos admiten varios valores, que pasan a su lista con **Añadir**. Si guardas sin pulsarlo, lo escrito se
+añade solo.
 
 **Nivel de Descripción:** y **Nivel Superior:** dicen dónde va la descripción en el cuadro de clasificación: qué es
 y dentro de qué está.
@@ -46,5 +53,5 @@ El formulario puede mostrar además dos campos, si un administrador los activa:
 
 ## Lo que se puede personalizar
 
-nubarchiva se puede configurar para cambiar a la vez un mismo campo en todas las descripciones de una búsqueda.
-Viene apagado.
+nubarchiva se puede configurar para [cambiar a la vez un mismo campo](modify-many-descriptions.md) en todas las
+descripciones de una búsqueda. Viene apagado.

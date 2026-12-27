@@ -56,7 +56,7 @@ Quien administra el portal añade, actualiza, oculta y elimina las plantillas
 
 - Para crear a la vez las páginas de un portal entero, usa un ejemplo
   ([Empezar con un portal de ejemplo](start-from-example.md)).
-- Para traer una página guardada en un fichero, despliega el menú de al lado de **Nueva página** y pulsa **Importar
+- Para traer una página guardada en un fichero, pulsa **Más acciones**, al lado de **Nueva página**, e **Importar
   desde archivo…** ([Importar una página](import-page.md)).
 - Para partir de una página que ya tienes, en su fila pulsa **Más acciones** y **Duplicar**. La copia aparece en la
   lista con «(copia)» detrás del título ([Organizar las páginas del portal](manage-pages.md#duplicar-una-pagina)).

@@ -24,4 +24,4 @@ Para volver a ver todos los estudios, pulsa **Mostrar filtro**, **Limpiar** y **
 solo vacía el filtro.
 
 Para abrir el estudio, pasa el puntero por su fila y pulsa **Ver**, el primero de los iconos que aparecen a la
-derecha. **Volver** te lleva de nuevo a la lista.
+derecha. Para volver a la lista, pulsa **Valoraciones**, encima del título del estudio.

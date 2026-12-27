@@ -11,7 +11,7 @@ El cuadro de fondos enseña cómo ha ordenado el archivo sus documentos: los fon
 Sirve para ver qué guarda el archivo sin saber qué buscar. En el móvil, el catálogo no lo enseña: ábrelo en una
 pantalla más ancha, como la de un ordenador o una tableta.
 
-1. En el menú de arriba, pulsa **Cuadro de fondos**.
+1. Debajo del título **Búsqueda**, pulsa **Cuadro de fondos**.
 2. Pulsa el triángulo de un fondo para ver lo que contiene, y así en cada nivel.
 3. Pasa el puntero por el nombre de un fondo o una serie. A su lado aparecen dos enlaces.
 

@@ -7,26 +7,20 @@ tags:
 
 # Crear una autoridad
 
-La autoridad que creas queda en la **Relación de Autoridades** como forma autorizada, y ya la puedes usar en
-cualquier descripción. Sirve para darla de alta con sus datos antes de describir con ella.
+Una autoridad se puede dar de alta antes de usarla en una descripción, en **Autoridades**, con **Añadir autoridad**.
 
-1. En el menú, pulsa **Autoridades** y después **Añadir ...**.
-2. En **Tipo:**, elige el tipo de autoridad. Aparecen los campos de ese tipo.
-3. Escribe el nombre en **Forma autorizada:**.
-4. Pulsa **Guardar**.
+## Si te equivocas de tipo
 
-Vuelves a la relación, donde la autoridad tiene **sí** en **Forma Autorizada**.
+El tipo solo se puede cambiar antes de guardar la autoridad. Los datos que solo tenía el tipo
+anterior quedan al final, debajo de los demás campos, y se guardan con la autoridad. Si no los quieres, bórralos antes de guardar,
+porque después ya no aparecen al editarla.
 
-Elige bien el tipo: después no se puede cambiar. Los demás campos dependen del tipo. Una persona, por ejemplo, tiene
-**Fecha de nacimiento:** y **Fecha de fallecimiento:**.
+Lo que hayas añadido en **Otras formas del nombre** no se guarda con el tipo nuevo. Si vuelves a elegir el anterior antes de guardar,
+lo recuperas.
 
 ## Si el nombre ya existe
 
-No puede haber dos autoridades con el mismo nombre y el mismo tipo. Si la hay, al guardar se abre la ventana
-**Validación** con el aviso «La autoridad no puede crearse porque ya existe una con el mismo nombre y mismo tipo.».
-[Busca la que ya existe](find-authority.md) y usa esa.
+No puede haber dos autoridades del mismo tipo con el mismo nombre. Si son de tipos distintos, sí.
 
-El mismo nombre sí puede ser autoridad de dos tipos distintos, como una persona y una materia.
-
-Un nombre escrito de otra forma es otra autoridad, aunque solo cambien las tildes o las mayúsculas. «Matias Corbalan
-Ortega», sin tildes, sería distinta de «Matías Corbalán Ortega». Si ya las tienes las dos, [únelas](merge-name-forms.md).
+Basta con que cambie una tilde o una mayúscula para que sea otra autoridad: «Matias Corbalan Ortega» y «Matías Corbalán
+Ortega» son dos. Si tienes las dos en la lista, [únelas](merge-name-forms.md).

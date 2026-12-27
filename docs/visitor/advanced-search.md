@@ -10,7 +10,7 @@ tags:
 La búsqueda avanzada encuentra las descripciones que cumplen a la vez todo lo que escribes en sus campos: por ejemplo,
 una palabra del título, una persona y un periodo.
 
-1. En el menú de arriba, pulsa **Búsqueda avanzada**.
+1. Debajo del título **Búsqueda**, pulsa **Búsqueda avanzada**.
 2. Escribe en cada campo que te interese y pulsa **Buscar**. Los campos vacíos no cuentan.
 
 **Limpiar** vacía los campos para empezar otra búsqueda.

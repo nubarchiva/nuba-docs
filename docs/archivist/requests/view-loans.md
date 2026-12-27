@@ -10,9 +10,9 @@ tags:
 **Préstamos** te enseña los documentos que siguen fuera del archivo, cada uno con su fecha límite de devolución. Así
 sabes cuáles tienen que volver y cuándo.
 
-En el menú, pulsa **Préstamos**. Se abre **Préstamos de documentos**, con una fila por documento prestado y las
-columnas **Signatura**, **Departamento**, **Descripción**, **Fecha de préstamo**, **Fecha límite de devolución** y
-**Estado**. Sin filtro, solo salen los que tienen el estado **Prestado**.
+En el menú, pulsa **Préstamos**. Se abre la lista, con una fila por documento prestado y las columnas **Signatura**,
+**Departamento**, **Descripción**, **Fecha de préstamo**, **Fecha límite de devolución** y **Estado**. Sin
+filtro, solo salen los que tienen el estado **Prestado**.
 
 Para abrir un préstamo, pasa el puntero por su fila y pulsa **Editar**. Desde ahí se [registra su
 devolución](register-return.md).
@@ -28,9 +28,9 @@ devolución](register-return.md).
 La lista muestra solo los préstamos que cumplen el filtro. **En préstamo** viene marcado: para ver solo los devueltos,
 desmárcalo y marca **Devuelto**.
 
-## Imprimir la relación de préstamos
+## Sacar la relación de préstamos en PDF
 
-1. Pulsa **Imprimir**. Debajo sale **Elija un listado:**.
+1. Arriba a la derecha, pulsa **Generar PDF**. Debajo sale **Elija un listado:**.
 2. Junto a **Relación de documentos prestados**, pulsa **(versión PDF)**.
 
 Se descarga un PDF con la signatura y la descripción de los documentos prestados, y sitio para el sello y la fecha de
