@@ -7,15 +7,14 @@ tags:
 
 # Ver las fotografías
 
-Puedes ampliar las fotografías para ver un detalle y pasar de una a otra sin cerrar el visor, incluso entre las fichas de una
-búsqueda. Cada archivo decide si se abren en el [visor de los documentos](view-digitized-material.md), que es el que se explica
-aquí, o en otro con botones distintos. También puede quitar algunos botones, como **Voltear**, **Girar** o **Descargar**.
-El nombre de cada uno aparece al pasar el ratón.
+La institución que publica el catálogo decide con qué visor se abren las fotografías. Esta página explica el que comparten con
+[los documentos](view-digitized-material.md). Si tus botones son otros, tu catálogo usa el otro visor. También pueden faltar
+algunos, como **Voltear**, **Girar** o **Descargar**, si la institución los ha quitado.
 
 ## Ampliar una fotografía
 
-Pulsa con el ratón la parte que quieras ver de cerca o, en el móvil, tócala dos veces. También puedes usar **Ampliar** y
-**Reducir**, abajo. Mientras la fotografía está ampliada, las flechas del teclado y el dedo sirven para moverla.
+Pulsa con el ratón la parte que quieras ver de cerca o, en el móvil, tócala dos veces. Mientras está ampliada, las flechas del
+teclado la mueven, y en el móvil se mueve con el dedo.
 
 ## Pasar de una a otra
 
@@ -23,20 +22,18 @@ Cuando la fotografía se ve entera, se pasa a la siguiente con las flechas de lo
 deslizando el dedo. Si está ampliada, solo sirven las flechas de la pantalla, que en el móvil están abajo, junto a **2 de 9**. Al
 pulsar ese número puedes elegir otra por su miniatura.
 
-Si el archivo abre también los documentos en este visor, aparecen entre las fotografías. Mientras ves un documento, las flechas del
-teclado pasan sus páginas, igual que las que hay junto al número de página. Para seguir con la fotografía o el documento siguiente,
-usa las flechas de los lados o, en el móvil, las que están junto a **2 de 9**.
+Entre las fotografías puede haber documentos. Mientras ves uno, las flechas del teclado pasan sus páginas. Para salir de él, usa las
+mismas flechas de la pantalla que en una fotografía.
 
 ## Recorrer los resultados de una búsqueda
 
-Cuando abres una fotografía desde los resultados, las flechas pasan a la ficha siguiente, y así hasta la última de la búsqueda. Si
-una ficha tiene más fotografías o documentos, un botón indica cuántos hay, como **12 digitalizaciones**. Al elegir uno, las flechas
-recorren solo los de esa ficha, hasta que pulses **Seguir con los resultados**, que en el móvil se llama **Resultados**.
-
-Al cerrar el visor vuelves a los resultados, a la altura de la última ficha que has visto.
+Cuando abres una fotografía desde los resultados, las flechas pasan a la ficha siguiente, y así hasta la última de la búsqueda.
+Para ver las demás fotografías de una ficha, pulsa el botón que dice cuántas tiene, como **12 digitalizaciones**, y elige una.
+Desde ese momento las flechas recorren solo las de esa ficha, hasta que pulses **Seguir con los resultados**, que en el móvil se
+llama **Resultados**.
 
 ## Citar o enlazar una fotografía
 
-**Citar y enlazar** está en **Más** y funciona [como en los documentos](view-digitized-material.md#citar-o-enlazar-una-pagina), salvo
-si has ampliado la fotografía. En ese caso, el enlace la abre por la zona que estás viendo. Para que se abra entera, quita la marca
-de **Enlazar a la zona ampliada** antes de copiarlo.
+**Citar y enlazar** está en **Más** y funciona [como en los documentos](view-digitized-material.md#citar-o-enlazar-una-pagina), con
+una diferencia: si has ampliado la fotografía, el enlace la abre por la zona que estás viendo. Para que se abra entera, quita la
+marca de **Enlazar a la zona ampliada** antes de copiarlo.
