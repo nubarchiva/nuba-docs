@@ -7,11 +7,10 @@ tags:
 
 # Ver las descripciones de una autoridad
 
-Desde la ficha de una autoridad, **Ver descripciones asociadas** busca todas las descripciones enlazadas con ella.
+En los resultados de una búsqueda y en la ficha de una descripción, el nombre de cada persona, lugar o materia lleva a la
+**Ficha descripción autoridad**. En ella, **Ver descripciones asociadas** busca todas las descripciones enlazadas con esa
+autoridad. Desde la **Relación de Autoridades** no se llega a esa ficha: hay que partir de una descripción que tenga el
+nombre.
 
-1. En los resultados de una búsqueda o en la ficha de una descripción, pulsa el nombre de la persona, el lugar o la
-   materia. Se abre la **Ficha descripción autoridad**.
-2. Pulsa **Ver descripciones asociadas**.
-
-Los resultados tienen como criterio el código de la autoridad, como «Código de persona = 1». Desde ahí trabajas
-con ellos como con [cualquier búsqueda](../search/index.md).
+Los resultados son como los de [cualquier búsqueda](../search/index.md), pero en el criterio aparece el código de la
+autoridad en lugar de su nombre, por ejemplo «Código de persona = 1».
