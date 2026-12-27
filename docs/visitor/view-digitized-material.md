@@ -26,6 +26,8 @@ Baja para leer la página siguiente. Para ir a una, escribe su número en **Pág
 Abajo están **Ampliar**, **Reducir** y **Girar**, que gira solo la página que lees. **Vista** ofrece
 **Ajustar al ancho**, **Página entera** o, en una pantalla ancha, **Dos páginas**. De las dos, se cita la del borde marcado: pulsa la otra para cambiar.
 
+Si las parejas no son las del original, quita en **Vista** la marca de **Primera página sola**.
+
 Sobre la ficha, **Maximizar** extiende el visor a toda la ventana, también al abrir otro. **Ficha** enseña los datos de la
 descripción y te lleva a ella.
 
@@ -36,13 +38,13 @@ En el móvil amplías con dos dedos, y otros botones están en **Más**.
 Si la descripción tiene varios documentos, abajo a la derecha se lee cuál ves, como **1 de 5**. Púlsalo y elige
 otro. Para las fotos, mira [Ver las fotografías](view-photographs.md).
 
-Sobre la ficha, **Cerrar**, Escape o Atrás en el navegador te devuelven a donde estabas. Para tener a la vista la ficha y
-el documento, pulsa **Más** y **Abrir en otra pestaña**.
+Sobre la ficha, **Cerrar**, Escape o Atrás en el navegador te devuelven a donde estabas. Para conservar
+la ficha a la vista, pulsa **Más** y **Abrir en otra pestaña**.
 
 ## Buscar en el texto
 
 1. Pulsa **Buscar**, escribe una palabra o una frase y pulsa Intro.
-2. Pulsa un resultado. El visor va a su página, con lo que buscas marcado.
+2. Pulsa un resultado. El visor va a su página y lo marca.
 
 ![El panel «Buscar en el documento» con los resultados de «boda»: la página de cada uno y las palabras de alrededor.](../assets/screenshots/es/visitor/document/search.png){ width="368" }
 
@@ -50,11 +52,11 @@ No importan las mayúsculas ni las tildes. Si no hay texto reconocido, el visor
 avisa: «No se puede buscar en este documento.». El texto reconocido puede tener errores:
 prueba con una parte de la palabra.
 
-Esta búsqueda es solo de este documento, no del catálogo ([Buscar en el catálogo](search-catalog.md)).
+Solo busca en este documento, no en [el catálogo](search-catalog.md).
 
 ## Citar o enlazar una página
 
-1. Ve a la página y pulsa **Citar y enlazar**. En el móvil está en **Más**.
+1. Ve a la página y pulsa **Citar y enlazar**.
 2. Pulsa **Copiar la cita** o **Copiar el enlace**.
 
 La cita reúne los datos de la descripción, el número de página, el enlace y el día de la consulta. El enlace abre el
