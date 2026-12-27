@@ -33,9 +33,8 @@ Ir a una versión:
 
 #### [Portal de difusión](../admin/diffusion-portal/index.md)
 
-- Las pestañas del editor cambiaban de color de un sitio a otro, y la que recibía el foco parecía pulsada. Ahora son
-  iguales en todos, con los colores del tema: la que está abierta tiene una barra del color principal y las demás van en
-  gris.
+- Las pestañas del editor tienen el mismo aspecto en todas sus ventanas y paneles, con los colores del tema. Antes
+  cambiaban de color según dónde estuvieran, y alguna parecía pulsada sin estarlo.
 
 #### [Importación y exportación](../admin/import-export/index.md)
 
@@ -45,19 +44,17 @@ Ir a una versión:
 
 #### Otros cambios
 
-- Donde la aplicación decía «Borrar» para algo que se quita definitivamente, ahora dice «Eliminar», como en el resto.
-  Cambia en el icono «Eliminar la descripción» de los resultados, en la eliminación de varias digitalizaciones a la vez,
-  en los avisos de que algo no se puede eliminar y en el historial de cambios.
+- Para eliminar algo definitivamente, la aplicación decía «Borrar» en unos sitios y «Eliminar» en otros. Ahora dice
+  siempre «Eliminar», también en los resultados de búsqueda, al eliminar varias digitalizaciones a la vez y en el
+  historial de cambios.
 
 ### Corregido
 
 #### [Búsqueda](../archivist/search/index.md)
 
 - En el móvil, el menú de acciones de los resultados y el de ordenarlos salían cortados. Ya se ven enteros.
-- En las instalaciones con un tema propio que trae su versión de Bootstrap, el menú de acciones de los resultados era
-  demasiado estrecho y los textos se salían del recuadro. Ahora se adapta al más largo.
-- En ese mismo menú, «Realizar modificaciones sobre los resultados obtenidos ...», «Exportar resultados de búsqueda ...»
-  y «Solicitar préstamo/consulta» no tenían icono y quedaban desalineadas. Ya están como las demás.
+- En ese mismo menú, las opciones «Realizar modificaciones sobre los resultados obtenidos ...», «Exportar resultados de
+  búsqueda ...» y «Solicitar préstamo/consulta» no tenían icono ni estaban alineadas con las demás. Ya lo están.
 
 #### [Descripción](../archivist/describe/index.md)
 
@@ -66,17 +63,16 @@ Ir a una versión:
 
 #### [Mantener la instalación](../operate/index.md)
 
-- El JavaScript de Bootstrap y sus iconos se cargaban desde un servidor de Internet. Ahora están incluidos en la
-  aplicación, en la misma versión. Si la instalación tiene una plantilla propia que todavía los pide a ese servidor, sus
-  páginas pueden seguir quedándose en blanco cuando no responda.
+- El JavaScript de Bootstrap y sus iconos se cargaban desde un servidor de Internet y, cuando no respondía, las páginas
+  se quedaban en blanco. Ahora están incluidos en la aplicación, en la misma versión. Si la instalación tiene una
+  plantilla propia que todavía los pide a ese servidor, puede seguir pasando en sus páginas.
 
 #### Otros cambios
 
-- Las páginas se quedaban en blanco cuando no respondía un servidor de Internet del que dependían. Ya no dependen de él,
-  salvo si la instalación tiene una plantilla propia que lo siga usando.
-- Algunos botones salían en azul, verde o rojo, en lugar de con los colores del tema, cuando estaban desactivados, al
-  pulsarlos o al abrir su menú. Pasaba también en la paginación, las listas y las etiquetas. Ahora llevan siempre los
-  colores del tema.
+- Las páginas podían quedarse en blanco por un fallo ajeno a la aplicación, el de un servidor de Internet del que
+  cargaba una parte. Ahora la aplicación incluye esa parte.
+- Al pulsar algunos botones, al abrir su menú o cuando estaban desactivados, salían en azul, verde o rojo en lugar de
+  con los colores del tema. Ahora los respetan, igual que la paginación, las listas y las etiquetas.
 
 ## 2.26.19 · 13 de diciembre de 2026 { #2.26.19 }
 
@@ -84,10 +80,10 @@ Ir a una versión:
 
 #### [Digitalizaciones](../archivist/digitizations/index.md)
 
-- Puedes poner una imagen propia como miniatura de un fichero del gestor de digitalizaciones, con «Cambiar miniatura…»,
-  que sustituye a «Regenerar miniatura» en el menú «⋮». También sirve para volver a generarla. La imagen se reduce si es
-  mayor que las demás miniaturas, y se conserva cuando se regeneran las de una carpeta o las de todo el almacén. Hace
-  falta que el almacén admita escritura.
+- Puedes poner una imagen propia como miniatura de un fichero del gestor de digitalizaciones. Se hace con «Cambiar
+  miniatura…», que sustituye a «Regenerar miniatura» en el menú «⋮» y que también permite generar otra vez la del
+  fichero. La imagen se reduce si es mayor que las demás miniaturas, y se conserva cuando se regeneran las de una
+  carpeta o las de todo el almacén. Hace falta que el almacén admita escritura.
   En la guía: [Cambiar la miniatura de un fichero](../archivist/digitizations/change-file-thumbnail.md).
 - Los DjVu que subas al gestor de digitalizaciones tendrán como miniatura su primera página, si el servidor tiene
   instalado DjVuLibre. Los que ya estaban subidos la reciben al regenerar las miniaturas que faltan.
@@ -100,43 +96,43 @@ Ir a una versión:
 
 #### [Usuarios y auditoría](../admin/users/index.md)
 
-- Por defecto, una cuenta se bloquea durante una hora tras 5 fallos de contraseña en una hora. Mientras tanto, el
-  usuario puede seguir entrando desde los navegadores en los que ya había entrado, y al hacerlo ve un aviso con la hora
-  a la que termina el bloqueo. Si cambia su contraseña, el único que sigue valiendo es el navegador con el que la ha
-  cambiado. Quien administra los usuarios encuentra las cuentas bloqueadas con el filtro «Bloqueados» y las desbloquea
-  en su ficha. Cada instalación puede cambiar el número de fallos y el tiempo, o desactivar el bloqueo.
+- Por defecto, una cuenta se bloquea durante una hora tras 5 fallos de contraseña en una hora. El bloqueo no afecta a
+  los navegadores en los que el usuario ya había entrado: desde ellos puede seguir entrando, y ve un aviso con la hora a
+  la que termina. Si cambia su contraseña, solo queda exento el navegador con el que la ha cambiado. Quien administra
+  los usuarios encuentra las cuentas bloqueadas con el filtro «Bloqueados» y las desbloquea en su ficha.
 - Con «Exigir cambio de contraseña», en su ficha, un usuario tiene que cambiar la contraseña la próxima vez que entre.
-  Hasta entonces conserva la que tiene.
   En la guía: [Cambiar la contraseña de un usuario](../admin/users/assign-temporary-password.md#exigir-un-cambio-de-contrasena).
-- Se puede configurar que algunos roles vayan aparte, juntos en una última columna de la ficha del usuario, «Otros
-  roles». También salen aparte al crear un usuario y en el filtro de rol de la lista.
+- Una instalación puede configurar que algunos roles se muestren aparte de los demás, en una última columna de la ficha
+  del usuario, «Otros roles».
   En la guía: [Dar un rol de la columna «Otros roles»](../admin/users/other-roles.md).
 
 #### [Mantener la instalación](../operate/index.md)
 
 - Para que los DjVu tengan miniatura hay que instalar DjVuLibre en el servidor. Si falta, se indica en «Regenerar
   miniaturas».
-- Una instalación puede dar miniatura a un tipo de fichero para el que nubarchiva no la genera, con un componente propio
-  que se instala junto a la aplicación web o al importador. Sus variables de configuración las documenta el propio
-  componente. En el importador DESAR se aplican sus valores por defecto.
+- El bloqueo de cuentas viene activado. Se desactiva con `auth.lockout.enabled=false`, y el número de fallos se cambia
+  con `auth.lockout.maxFailures`.
+- Con un componente propio, que se instala junto a la aplicación web o al importador, se puede generar la miniatura de
+  un tipo de fichero para el que nubarchiva no la genera. Sus variables de configuración están en la documentación del
+  componente. El importador DESAR no las lee: usa los valores que el componente trae por defecto.
 - La ruta de `ddjvu` y la del programa que use un componente propio para las miniaturas se ponen en el fichero de
   configuración de la instalación, como las de `ffmpeg`, `pdftoppm` y `prlimit`. No se pueden añadir, cambiar ni borrar
   en «Variables de configuración».
 
 #### Otros cambios
 
-- En Administración, cuando hay más de ocho opciones, «Buscar opción» deja a la vista solo las que coinciden con lo que
-  escribes. Basta con el comienzo de cada palabra, sin tildes, y también las encuentra por palabras que no están en su
-  nombre: con «excel» aparece la importación desde hoja de cálculo, y con «borrar», la eliminación definitiva de
-  descripciones. La tecla «/» lleva al campo, y con las flechas se recorren las opciones.
+- En Administración, «Buscar opción» deja a la vista solo las opciones que coinciden con lo que escribes. Basta con el
+  comienzo de cada palabra, sin tildes, y también las encuentra por palabras que no están en su nombre: con «excel»
+  aparece la importación desde hoja de cálculo, y con «borrar», la eliminación definitiva de descripciones. La tecla «/»
+  lleva al campo, que solo aparece cuando hay más de ocho opciones.
 
 ### Cambiado
 
 #### [Consultar el catálogo](../visitor/index.md)
 
 - «Ayuda» abre, en una pestaña nueva, la página de esta guía que explica la pantalla en la que estás, en lugar de la
-  ayuda antigua, que se ha retirado. Ahora funciona también en la búsqueda experta y en el cuadro de fondos. Los enlaces
-  a la ayuda antigua llevan a la guía.
+  ayuda antigua, que ya no existe. Ahora funciona también en la búsqueda experta y en el cuadro de fondos. Los enlaces a
+  la ayuda antigua llevan a la guía.
 - El vídeo y el audio de una ficha se ven y se escuchan con el reproductor del navegador, y en el vídeo se puede saltar
   a cualquier punto. Si el navegador no puede reproducir un formato, como AVI, el fichero se puede descargar.
 - Un PDF preparado para la web muestra su primera página sin esperar a que se descargue entero, y una descarga que se
@@ -151,24 +147,21 @@ Ir a una versión:
 - La previsualización de un fichero es ahora una ventana grande con sus datos, «Descargar» y «Más acciones». Desde ella
   se pasa al fichero anterior o al siguiente con «‹ ›» o con las flechas del teclado y, al cerrarla, el último que has
   visto queda marcado en la lista.
-- Las estadísticas de una carpeta se consultan con «Ver estadísticas», en su menú «⋮». Incluyen lo que hay en sus
-  subcarpetas.
+- Las estadísticas de una carpeta están en «Ver estadísticas», en su menú «⋮», e incluyen lo que hay en sus subcarpetas.
   En la guía: [Ver las estadísticas de una carpeta](../archivist/digitizations/folder-statistics.md).
 - Cuando el gestor de digitalizaciones o «Gestión de recursos» no pueden mostrar algún fichero, el aviso indica ahora
   cuántos son y cómo se llaman, para que los revise quien administra el servidor.
-- En el mosaico, las miniaturas se ven ampliadas y enteras, sin que las tapen la casilla ni el «⋮». En la lista, el «⋮»
-  de cada fila está siempre a la vista y no tapa el tamaño.
-- Si subes al gestor una imagen con el nombre de la miniatura de un fichero que ya está subido, como `minfoto.jpg` para
-  `foto.jpg`, se reduce cuando es mayor que las demás miniaturas. Si no se puede leer como imagen, se guarda tal como
-  llega. En los dos casos aparece un aviso al terminar la subida.
+- Para poner a mano la miniatura de un fichero también se puede subir una imagen con el nombre que le corresponde, como
+  `minfoto.jpg` para `foto.jpg`. Ahora esa imagen se reduce si es mayor que las demás miniaturas. Si el fichero está
+  dañado o no es una imagen, se guarda sin cambios. En los dos casos aparece un aviso al terminar la subida.
 - Si en una carpeta hay un DjVu y un PDF con el mismo nombre, como `acta.djvu` y `acta.pdf`, los dos tienen la miniatura
   del DjVu, y no la del PDF como hasta ahora. Hace falta que el servidor tenga instalado DjVuLibre, y el cambio se nota
   al guardar el DjVu o al regenerar su miniatura.
 
 #### [Mi perfil](../archivist/profile/index.md)
 
-- Al pulsar tu nombre en la cabecera se abre un menú con «Mi perfil» y «Cambiar mi contraseña», en lugar de ir
-  directamente al perfil. En el perfil ya no se cambia la contraseña, ni hay que escribirla para guardar el nombre.
+- Al pulsar tu nombre en la cabecera se abre un menú, en lugar de ir directamente al perfil. En «Mi perfil» ya no se
+  cambia la contraseña, ni hay que escribirla para guardar el nombre.
 
 #### [Usuarios y auditoría](../admin/users/index.md)
 
@@ -180,21 +173,18 @@ Ir a una versión:
 - Las contraseñas nuevas tienen que tener al menos 8 caracteres. Cada instalación puede pedir más y exigir mayúsculas,
   minúsculas y números. Las que ya están guardadas siguen valiendo.
 - La ficha de un usuario muestra sus archivos y roles en una tabla, en la que se pueden dar o quitar varios roles de una
-  vez. En ella también se cambia su nombre, se le asigna contraseña, se activa o desactiva y se elimina. Se abre
-  pulsando su fila en la lista, que ya no tiene los iconos de ver, editar y eliminar.
-- Al crear un usuario se eligen ya sus archivos y sus roles.
+  vez. Se abre pulsando su fila en la lista, que ya no tiene los iconos de ver, editar y eliminar.
+- Los archivos y los roles de un usuario se eligen ya al crearlo.
 - La pantalla de entrada indica a quién escribir si se olvida la contraseña, con el contacto de la instalación.
-- «Ayuda», en la lista de usuarios, en la ficha y al crear un usuario, abre en una pestaña nueva la página de esta guía
-  que lo explica, en lugar de la ayuda que traía la aplicación.
+- «Ayuda» abre esta guía también en la lista de usuarios, en la ficha y al crear un usuario.
 
 #### [Importación y exportación](../admin/import-export/index.md)
 
 - Las importaciones desde Archivo 3000 y las recolecciones de un repositorio OAI que tienen errores o avisos cuentan
   ahora con un informe, como ya lo tenía la hoja de cálculo. Indica el registro de cada problema, y se puede filtrar por
   tipo y descargar. Está debajo del seguimiento y en «Ver informe», en «Tareas de larga duración».
-- El seguimiento de esas importaciones solo indica cuántos errores y avisos ha habido. Antes nombraba los primeros
-  registros de Archivo 3000 con campos que no se importan y cada descripción que no se había podido pedir al repositorio
-  OAI.
+- El seguimiento de esas importaciones solo indica cuántos errores y avisos ha habido. Los registros afectados, que
+  antes aparecían ahí, están en el informe.
 
 #### [Mantener la instalación](../operate/index.md)
 
@@ -203,19 +193,18 @@ Ir a una versión:
   efecto.
 - El motivo por el que un fichero no se puede mostrar en el gestor de digitalizaciones o en «Gestión de recursos» ya no
   aparece en el aviso, sino en el log.
-- Las opciones que un módulo o la instalación añaden a Administración salen por orden alfabético con las demás de su
-  bloque. Antes iban al final, en un orden que podía cambiar de un arranque a otro. También se pueden poner delante.
+- Las opciones que un módulo o la instalación añaden a Administración van por orden alfabético con las demás de su
+  bloque, salvo las que se configuren para ir delante. Antes iban al final, en un orden que podía cambiar de un arranque
+  a otro.
 
 #### Otros cambios
 
-- Las opciones de Administración están repartidas en bloques nuevos: «Importación y exportación», «Archivo 3000»,
-  «Imágenes y digitalizaciones», «Difusión», «Configuración de la descripción», «Usuarios y auditoría», «Operaciones
-  sobre los datos» y «Sistema». Dentro de cada bloque van por orden alfabético. Cada persona sigue teniendo las mismas
-  opciones.
+- Las opciones de Administración están repartidas en bloques nuevos, por orden alfabético. Cada persona sigue teniendo
+  las mismas.
 - Los desplegables con buscador, como los filtros de la lista de usuarios o los de las métricas, muestran todas sus
   opciones al abrirlos y todas las que coinciden al escribir. Antes solo mostraban las 50 primeras.
-- En el móvil, las páginas sin barra de menú, como la de entrada, tienen ya la cabecera con el logotipo y el nombre de
-  la instalación. Antes no aparecía.
+- En el móvil, la pantalla de entrada y las demás páginas sin barra de menú tienen ya la cabecera con el logotipo y el
+  nombre de la instalación.
 
 ### Corregido
 
@@ -227,9 +216,8 @@ Ir a una versión:
   ficha: salía un aviso de que no se habían podido cargar, o el visor en blanco. Ahora se ven, y también su miniatura.
 - En el móvil, los botones «Filtrar», «Menú contenido» y «Menú archivos» de los resultados y de la búsqueda avanzada
   tenían el texto en blanco sobre blanco. Ya se leen.
-- Las facetas, el cuadro de clasificación y lo demás que se carga después de la página podían dar «Error de aplicación»
-  si su petición se repetía o llegaba sin la cookie de sesión, como las de los rastreadores. Además, tardaban un segundo
-  de más. Ahora aparecen sin ese error y en cuanto la página está lista.
+- Las facetas y el cuadro de clasificación podían dar «Error de aplicación» en lugar de aparecer, y tardaban un segundo
+  de más. Ahora aparecen en cuanto la página está lista.
 - Las sugerencias de búsqueda y el filtro de las listas de autoridades distinguían la «ñ» de la «n», la «ç» de la «c» y
   letras como la «ã» de «João». Ahora, al escribir «penalba» se encuentra «Peñalba». Las sugerencias tampoco salen ya
   vacías al escribir un texto largo sin tildes.
@@ -243,38 +231,37 @@ Ir a una versión:
 - Un fichero recién vinculado o subido no se podía ver ni descargar en el visor hasta guardar la descripción, y en la
   lista salía el icono de su tipo en lugar de su miniatura. Ahora se ve desde que lo añades. La miniatura de uno recién
   subido solo aparece si ya está generada.
-- Después de cambiar de sitio un fichero de la lista, las miniaturas no abrían el visor hasta recargar la página. Ya lo
-  abren, y puedes seguir moviendo el fichero con el teclado sin volver a buscar el botón.
+- Después de cambiar de sitio un fichero de la lista, sus miniaturas no abrían el visor hasta recargar la página, y para
+  seguir moviéndolo con el teclado había que volver a llegar al botón. Ya no hace falta ninguna de las dos cosas.
 
 #### [Autoridades](../archivist/authorities/index.md)
 
-- Los filtros de autoridades, del selector de autoridades, de expurgos, de préstamos y de «Variables de configuración»
-  distinguían las tildes, la «ñ» y la «ç». Ahora, al escribir «penalba» se encuentra «Peñalba». Para buscar un texto tal
-  como lo escribes, ponlo entre comillas: «"Carinena"» encuentra una autoridad dada de alta sin «ñ», y no «Cariñena».
+- Los filtros de autoridades y del selector de autoridades distinguían las tildes, la «ñ» y la «ç». Ahora, al escribir
+  «penalba» se encuentra «Peñalba». Para buscar un texto tal como lo escribes, ponlo entre comillas: «"Carinena"»
+  encuentra una autoridad dada de alta sin «ñ», y no «Cariñena». Los filtros de expurgos, de préstamos y de «Variables
+  de configuración» funcionan igual.
 
 #### [Valoraciones](../archivist/disposals/index.md)
 
-- Las descripciones cuyo formulario tiene el enlace al expurgo dentro de un bloque repetible daban «Error de aplicación»
-  al crearlas y al editarlas, desde la versión 2.25.6.1. Ahora se abren y guardan el enlace de cada bloque.
+- Desde la versión 2.25.6.1, daba «Error de aplicación» crear o editar una descripción si su formulario tenía el enlace
+  al expurgo dentro de un bloque repetible. Ahora se puede, y se guarda el enlace de cada bloque.
 
 #### [Digitalizaciones](../archivist/digitizations/index.md)
 
 - Al subir varios ficheros a la vez, los que superaban el tamaño máximo de su tipo se descartaban sin ningún aviso.
   Ahora aparece un aviso con el motivo por cada fichero que no se sube, y los demás se siguen subiendo.
 - Dos ficheros de una carpeta que se llaman igual salvo la extensión, como un PDF y su JPEG, comparten miniatura. Al
-  eliminar, mover o renombrar uno, el otro podía quedarse sin ella, aunque la hubieras puesto a mano. Ahora la conserva
-  o, si no era una imagen tuya, se genera otra vez.
-- En «Renombrar digitalización», «Renombrar carpeta» y «Nueva carpeta», la tecla Intro no hacía nada y había que pulsar
-  el botón. Ahora hace lo mismo que el botón.
-- Los tamaños de los ficheros se escribían con punto decimal y en unidades como «MiB». Ahora se escriben como en un
-  explorador de ficheros: «1,9 MB» en lugar de «1.9 MiB».
+  eliminar, mover o renombrar uno, el otro podía quedarse sin ella. Ahora conserva la miniatura si la habías puesto a
+  mano y, si no, se le genera otra.
+- En «Renombrar digitalización», «Renombrar carpeta» y «Nueva carpeta», la tecla Intro no hacía nada. Ahora hace lo
+  mismo que el botón.
+- Los tamaños de los ficheros se escriben ahora con coma decimal y con las unidades habituales, «1,9 MB» en lugar de
+  «1.9 MiB».
 
 #### [Usuarios y auditoría](../admin/users/index.md)
 
 - «Mi perfil» daba «Error de aplicación» con un nombre demasiado largo. Ahora no deja escribir más de lo que cabe, y el
   nombre de un usuario puede tener hasta 100 caracteres, en lugar de 60.
-- En la lista de usuarios había que escribir cada tilde para encontrar un nombre. Ahora «altorricon» encuentra
-  «Altorricón», y «penalba», «Peñalba». Lo mismo pasa al buscar en la tabla de roles de la ficha.
 
 #### [Importación y exportación](../admin/import-export/index.md)
 
@@ -294,27 +281,28 @@ Ir a una versión:
   aplicación» aunque se usara «Vaciar caché de segundo nivel», en Administración, «Base de datos». Ahora esa opción
   vacía también la caché de consultas, y el error no aparece.
 - Con las miniaturas de calidad alta (`opac.web.thumbnailHigherQuality`), generar varias de PDF a la vez podía agotar la
-  memoria si era justa. Ya no ocurre.
-- Con `resource.store.attachments.exists.cache.ttl-seconds` mayor que 0, una miniatura recién generada no se veía
-  enseguida, y al regenerar otra vez se contaba como nueva. Ahora se ve en cuanto existe y se cuenta una sola vez.
-- «Descargar ficheros de Log» ofrecía enlaces rotos y ficheros sin permiso de lectura, que fallaban al descargarlos.
-  Ahora los nombra debajo de la lista, y el motivo queda en el log.
+  memoria del servidor cuando quedaba poca libre. Ya no ocurre.
+- Con `resource.store.attachments.exists.cache.ttl-seconds` mayor que 0, una miniatura recién generada tardaba en verse,
+  y «Regenerar miniaturas» volvía a incluirla en el recuento de las generadas. Ahora se ve en cuanto existe y se cuenta
+  una sola vez.
+- En «Descargar ficheros de Log» aparecían enlaces rotos y ficheros sin permiso de lectura, que fallaban al
+  descargarlos. Ahora están aparte, debajo de la lista, y el motivo queda en el log.
 
 #### Otros cambios
 
-- Los desplegables con buscador no encontraban lo que se escribía sin tildes, y distinguían la «ñ» de la «n» y la «ç» de
-  la «c». Ahora, en «Rol», «publico» encuentra «Público».
+- En los desplegables con buscador, en la lista de usuarios y en la tabla de roles de su ficha había que escribir cada
+  tilde y la «ñ» para encontrar un nombre. Ahora no hace falta: con «altorricon» se encuentra «Altorricón».
 - Al recorrer la aplicación con el teclado apenas se distinguía dónde estabas. Ahora los enlaces, los botones, las
-  pestañas y las casillas tienen un contorno bien visible, que cada instalación puede ajustar en su tema. Con el ratón
-  no cambia nada.
-- En los formularios que se abren en una ventana, el tabulador recorre ya los botones en el orden en que se ven.
-- En el aspecto por defecto, según el servidor, podía salir la cabecera anterior, con el logotipo de nubarchiva a la
-  izquierda. Ahora sale siempre la que se rehízo en la 2.26.17, con ese hueco libre para el logotipo de tu institución.
-- En «Variables de configuración», al restaurar el valor por defecto de una lista vacía se guardaba «[]». Ahora ese
-  valor se muestra como «Vacío» y no se puede restaurar, y los de las demás listas se guardan con sus elementos, sin
-  corchetes.
-- El pie de las páginas mostraba siempre el año 2021. Ahora muestra el actual, salvo en las instalaciones que tienen su
-  propio texto, que lo conservan. También se han quitado los sellos WAI-AA y XHTML 1.0, que nadie comprobaba.
+  pestañas y las casillas tienen un contorno bien visible, que cada instalación puede ajustar en su tema.
+- En los formularios que se abren en una ventana, el tabulador no recorría los botones en el orden en que se ven. Ahora
+  sí lo sigue.
+- En las instalaciones con el aspecto por defecto podía salir la cabecera anterior a la 2.26.17, con el logotipo de
+  nubarchiva a la izquierda. Ahora sale siempre la nueva, que deja ese sitio para el logotipo de tu institución.
+- En «Variables de configuración», al restaurar el valor por defecto de una lista se guardaba con corchetes, y si era
+  una lista vacía, como «[]». Ahora se guardan sus elementos, y un valor por defecto vacío no se puede restaurar.
+- El pie de las páginas mostraba siempre el año 2021. Ahora muestra el actual, salvo si la instalación tiene su propio
+  texto.
+- Los sellos de conformidad WAI-AA y XHTML 1.0 ya no aparecen en el pie, porque esa conformidad no se comprobaba.
 
 ## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }
 
@@ -337,20 +325,18 @@ Ir a una versión:
   dejar la fecha que propone la página. También se detiene, y lo indica, si al servidor le queda poco espacio libre.
 - Cuando «Regenerar miniaturas» termina, aparece la lista de los ficheros que se han quedado sin miniatura, con su
   carpeta, el motivo y qué hacer. Se puede descargar en CSV.
-- Para rehacer la miniatura de un solo fichero, o generarla si le falta, está «Regenerar miniatura» en su menú «⋮».
-  Tampoco cambia las que se pusieron a mano ni las hechas con otra herramienta, y también necesita que el almacén admita
-  escritura.
+- Con «Regenerar miniatura», en el menú «⋮» de un fichero, se rehace solo la suya, con las mismas condiciones.
 - Los vídeos MP4 tienen como miniatura uno de sus fotogramas, si el servidor tiene instalado `ffmpeg`. Para los que ya
-  estaban subidos hay que lanzar «Regenerar miniaturas». Los que necesitan más de 2 GB de memoria, que no son los
-  corrientes, siguen con el icono de su tipo.
+  estaban subidos hay que lanzar «Regenerar miniaturas». Los que necesitan más de 2 GB de memoria siguen con el icono de
+  su tipo.
 - Si el servidor tiene instalado Poppler, muchos PDF que se quedaban sin miniatura ya la tienen, y en las de los PDF con
   imágenes JPEG 2000 se ven también esas imágenes. Para los PDF ya subidos que no tienen miniatura hay que lanzar
   «Regenerar miniaturas».
 
 #### [Publicación en el OPAC](../archivist/opac/index.md)
 
-- En las instalaciones con catálogo público, la ficha de una descripción indica si está en él, es decir, si la encuentra
-  quien lo consulta sin identificarse. Solo lo ve quien puede editar la descripción.
+- En las instalaciones con catálogo público, la ficha de una descripción indica si los visitantes la encuentran en él.
+  Solo lo ve quien puede editarla.
 
 #### [Usuarios y auditoría](../admin/users/index.md)
 
@@ -362,29 +348,29 @@ Ir a una versión:
 #### [Importación y exportación](../admin/import-export/index.md)
 
 - Se pueden importar hojas de cálculo guardadas como .xlsx, además de las .xls.
-- Al comprobar o importar una hoja creada con «Generarlo desde un formulario», un aviso señala las celdas con varios
-  valores donde el formulario solo admite uno, las que los separan con otro carácter y las filas con datos que no pueden
-  ir juntos, como una fecha única y un rango. Para que avisen también las hojas de versiones anteriores, hay que volver
-  a generarlas desde «Editar».
+- Al comprobar o importar una hoja creada con «Generarlo desde un formulario», hay avisos nuevos. Señalan las celdas con
+  varios valores donde el formulario solo admite uno o que los separan con otro carácter, y las filas con datos que no
+  pueden ir juntos, como una fecha única y un rango. Las hojas de versiones anteriores no los dan hasta que se vuelven a
+  generar desde «Editar».
 - En cualquier hoja de cálculo o CSV, otro aviso señala las descripciones que quedarían con más de un autor o productor
   principal.
 - En la hoja generada desde un formulario, el título de cada columna que admite varios valores indica con qué carácter
   se separan, por ejemplo «Digitalizaciones (varios, separados por #)».
 - El informe de una importación y los de «Comprobar hoja» y «Comprobar fichero» se descargan con el nombre del fichero
   importado delante.
-- Si el almacén de las hojas plantilla no está disponible, «Hojas de cálculo plantilla» lo avisa al abrirse y no deja
-  añadir ni cambiar ninguna. También avisa la importación desde hoja de cálculo.
+- Si el almacén de las hojas plantilla no está disponible, «Hojas de cálculo plantilla» no deja añadir ni cambiar
+  ninguna, y lo indica un aviso, igual que al importar una hoja de cálculo.
 
 #### [Mantener la instalación](../operate/index.md)
 
 - Para que los vídeos MP4 tengan miniatura hay que instalar `ffmpeg` en el servidor. Si falta, el registro lo indica.
   También hace falta `prlimit`, que impide que un vídeo use más de 2 GB de memoria.
-- Con Poppler instalado en el servidor, se genera la miniatura de muchos PDF con los que la aplicación no puede por la
-  memoria o el trabajo que piden.
-- Con las variables `resource.store.thumbnails.*` se configuran el tamaño y la calidad de las miniaturas, con qué se
-  generan las de los PDF y los MP4, de qué página o de qué segundo, o que no se generen. También, cuánto las espera la
-  subida y los topes de memoria y de tiempo. Si no se tocan, las miniaturas salen igual que antes, y las que ya existen
-  solo cambian al rehacerlas.
+- Con Poppler instalado en el servidor se genera también la miniatura de muchos PDF que piden demasiada memoria para
+  generarla sin él.
+- Con las variables `resource.store.thumbnails.*` se configuran el tamaño y la calidad de las miniaturas, los topes de
+  memoria y de tiempo, y cuánto puede retrasar una miniatura la subida de su fichero. Para los PDF y los MP4 se
+  configura además con qué programa se generan y de qué página o de qué segundo, o que no se generen. Si no se tocan,
+  las miniaturas salen igual que antes, y las que ya existen solo cambian al rehacerlas.
 - Las rutas de `ffmpeg`, `pdftoppm` y `prlimit` solo se pueden cambiar en el fichero de configuración de la instalación,
   no en «Variables de configuración».
 - «Regenerar miniaturas» la puede lanzar cualquiera que entre en el gestor de digitalizaciones. Para limitarlo está el
@@ -402,12 +388,12 @@ Ir a una versión:
 
 #### [Ingresos](../archivist/submissions/index.md)
 
-- Atención si repites «Crear descripciones» en una remisión importada antes de actualizar: si su hoja no traía un origen
-  propio y tenía en «Configuración» valores comunes o datos de la descripción, la primera vez se pierde lo que se haya
-  editado en sus descripciones, además de la fecha de creación y de las digitalizaciones y la sede que venían de
+- La primera vez que repitas «Crear descripciones» en una remisión importada antes de actualizar, puede perderse lo que
+  se haya editado en sus descripciones. Pasa si la hoja no indica un origen y tiene en «Configuración» valores comunes o
+  datos de la descripción. Se pierden también la fecha de creación y las digitalizaciones y la sede que venían de
   «Configuración». Se conservan el estado, la visibilidad, el formulario, el nivel y el superior.
-- Si la hoja de una remisión ya importada traía un origen propio, al repetir «Crear descripciones» se crean otra vez
-  todas sus descripciones. Las que ya había no cambian.
+- Si la hoja de una remisión ya importada indicaba un origen, al repetir «Crear descripciones» no se actualizan las
+  descripciones que creó: se crean otras nuevas y quedan duplicadas.
 - «Crear descripciones» importa ahora la hoja igual que «Importación desde hoja de cálculo». Aplica los valores comunes
   de «Configuración» y, si se repite, las descripciones que ya existen conservan su formulario, nivel, archivo,
   superior, estado y visibilidad.
@@ -417,8 +403,7 @@ Ir a una versión:
 - La subida de un PDF o de un vídeo MP4 ya no espera a que termine su miniatura si tarda más de tres segundos. El
   fichero se ve mientras tanto con el icono de su tipo, y la miniatura aparece sola en el gestor de digitalizaciones. Si
   tarda más de diez minutos, hay que volver a abrir la carpeta para verla.
-- Después de subir ficheros, el gestor de digitalizaciones volvía al principio de la lista. Ahora se queda donde estaba,
-  con la misma vista y el detalle abierto, y los nuevos aparecen en su sitio.
+- Después de subir ficheros, el gestor de digitalizaciones volvía al principio de la lista. Ahora se queda donde estaba.
 
 #### [Usuarios y auditoría](../admin/users/index.md)
 
@@ -444,22 +429,22 @@ Ir a una versión:
 - Si la instalación tiene su propia regla de miniaturas, hay que ponerla en el bean `attachmentsThumbnailConvention`. Si
   se deja en `resourceThumbnailGenerator`, solo la usan la ficha y el visor; el gestor de digitalizaciones, la
   generación y «Regenerar miniaturas» siguen la del producto.
-- Para seguir descargando en .xls las hojas generadas y las exportaciones hay que cambiar su variable de configuración.
+- Para seguir descargando en .xls hay que dar el valor `XLS` a dos variables de configuración:
+  `admin.spreadsheetTemplates.generatedFormat`, para las hojas generadas desde un formulario, y
+  `csvWriter.output.format`, para las exportaciones.
 - Un tema propio puede invertir el orden de los botones de las ventanas con `--nb-modal-actions-direction`.
 
 #### Otros cambios
 
-- En las ventanas que piden confirmación, «Cancelar» está a la izquierda y la acción a la derecha, con su nombre en
-  lugar de «Aceptar», como «Eliminar campo». El orden es el mismo al elegir contenido, subir ficheros, exportar a PDF,
-  ordenar los resultados y en los formularios que se abren en una ventana.
+- En las ventanas que piden confirmación, «Cancelar» está a la izquierda y la acción a la derecha, con su nombre en lugar
+  de «Aceptar», como «Eliminar campo». El orden es el mismo al subir ficheros, exportar a PDF u ordenar los resultados.
 
 ### Corregido
 
 #### [Búsqueda](../archivist/search/index.md)
 
 - En las instalaciones con un módulo que añade acciones a los resultados y al cuadro de clasificación, como el portal de
-  difusión, las filas se alargaban y su texto se movía al pasar el ratón o llegar a ellas con el teclado. Ya no se
-  mueven.
+  difusión, las filas se alargaban y su texto se movía al pasar el ratón. Ya no se mueven.
 
 #### [Ingresos](../archivist/submissions/index.md)
 
@@ -493,22 +478,22 @@ Ir a una versión:
   actualizar.
 - Si una hoja o una remisión cambia una descripción a la que no tienes acceso, ahora se rechaza solo esa fila, con un
   error que «Comprobar hoja» muestra antes de importar. El resto se importa, pero las descripciones que faltan en la
-  hoja no se marcan como eliminadas, y el informe lo avisa. Una fila nueva rechazada gasta su número del contador de
-  «Configuración». A los administradores no les afecta.
+  hoja no se marcan como eliminadas, y el informe lo avisa. Si la fila rechazada era de una descripción nueva, el número
+  que le tocaba en el contador de «Configuración» queda sin usar. A los administradores no les afecta.
 - En la hoja generada desde un formulario, las opciones de un desplegable que contienen «#», «|» o «\» no se guardaban
   enteras. Ya se guardan completas.
 - Los errores de la cabecera de una hoja remitían a la plantilla original. Ahora indican qué columna hay que corregir y
   cómo.
 - Al elegir una hoja vacía o que no es de importación salía un error por cada columna. Ahora sale uno solo.
 - Si un valor de «Configuración» no es uno de los previstos, un aviso lo indica al elegir, comprobar o importar la hoja.
-- Daba un error de la aplicación elegir una hoja con una columna que declara un separador y además continúa el campo
-  anterior o junta varios subcampos. Ahora un aviso indica qué columna es, también al importar un CSV.
+- Si una columna de la hoja declaraba un separador y además continuaba el campo anterior o juntaba varios subcampos, al
+  elegir la hoja salía un error de la aplicación. Ahora un aviso indica qué columna es, también al importar un CSV.
 
 #### [Mantener la instalación](../operate/index.md)
 
-- Subir o regenerar PDF escaneados podía agotar la memoria si había menos de la que piden las miniaturas configuradas.
-  Ahora, los que no caben en la memoria libre los genera Poppler, más despacio. Si no está instalado, se quedan con el
-  icono de su tipo y «Regenerar miniaturas» indica qué hacer.
+- Subir PDF escaneados o regenerar sus miniaturas podía agotar la memoria si había menos de la que piden las miniaturas
+  configuradas. Ahora, las miniaturas que no caben en la memoria libre se generan con Poppler, más despacio. Si no está
+  instalado, esos PDF se quedan con el icono de su tipo y «Regenerar miniaturas» indica qué hacer.
 - Una carpeta de digitalizaciones con un enlace roto, o con uno que lleva a una carpeta que la contiene, no se podía
   abrir o repetía su contenido. Ahora se abre, con un aviso que indica qué enlace es, y «Regenerar miniaturas» revisa el
   resto.
