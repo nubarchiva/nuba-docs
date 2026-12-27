@@ -19,9 +19,18 @@ Sirven de modelo la página [Eliminar descripciones](docs/archivist/describe/del
 
 Vale para las páginas, para las líneas de «Novedades» y para las notas de actualización.
 
-### Primero, quitar
+### Primero, las preguntas
 
-Antes de redactar se mira cada frase con los ojos de su lector, y se quita la que cumple una de estas tres:
+Antes de redactar se escriben las preguntas con las que alguien abriría la página: qué no encuentra, qué no se atreve a hacer
+o qué le ha salido como no esperaba. La página las contesta, en el orden en que es más probable que lleguen. Un dato que no
+contesta ninguna no va, aunque sea útil: va en la página donde alguien lo buscaría.
+
+- Correcto: cambiar de formulario se cuenta en «Crear una descripción», donde está quien se ha equivocado al elegirlo.
+- Incorrecto: contarlo en la portada, entre otros datos sueltos.
+
+### Después, quitar
+
+Se mira cada frase con los ojos de su lector, y se quita la que cumple una de estas tres:
 
 - **Ya lo sabía**, por su oficio o por sentido común. Aquí entra definir una palabra del oficio, decir para qué sirve algo
   evidente y contar una consecuencia que cualquiera deduce.
@@ -180,9 +189,9 @@ importación o cómo se escribe una búsqueda. Se titula con lo que reúne: «Co
 
 Un área tiene pocos conceptos y consultas. La mayoría de sus páginas son tareas.
 
-La portada de un área se titula con el nombre del área. Lista sus tareas y cuenta lo que afecta a varias y no se adivina: qué
-hace nubarchiva por su cuenta, qué no se ve y por qué. No presenta el área ni dice qué es cada cosa. Si no hay nada que
-contar, solo lista las tareas. Es el `index.md` de la carpeta del área, y su modelo, `archivist/describe/index.md`. Una portada lista ocho tareas como mucho. Para añadir otra, se funde con una que ya está o se
+La portada de un área se titula con el nombre del área. Lista sus tareas, y solo
+cuenta aparte lo que hay que saber antes de cualquiera de ellas, como quién ve una descripción nueva. No presenta el área ni
+reúne los datos que no se sabe dónde poner. Lo normal es que solo liste las tareas. Es el `index.md` de la carpeta del área, y su modelo, `archivist/describe/index.md`. Una portada lista ocho tareas como mucho. Para añadir otra, se funde con una que ya está o se
 explica en el pull request por qué hace falta.
 
 La portada de un lector lista sus áreas, o sus tareas si no tiene áreas, y es el `index.md` de su carpeta. «Novedades»
@@ -372,7 +381,7 @@ lista que ya cumple su tope o que ya no existe: de esa solo avisa, para quitarla
 ## Lista de comprobación
 
 1. La página es de un solo lector y contesta que sí a las tres preguntas de «Qué entra en la guía».
-2. Ninguna frase cuenta lo que el lector ya sabe por su oficio, ve en la pantalla o deduce. Lo ha juzgado alguien que no la ha
+2. Contesta las preguntas con las que llega su lector, y nada más. Ninguna frase cuenta lo que el lector ya sabe por su oficio, ve en la pantalla o deduce. Lo ha juzgado alguien que no la ha
    escrito.
 3. Una tarea, un concepto o una consulta por página. La portada no presenta el área, y lista ocho
    tareas como mucho.
