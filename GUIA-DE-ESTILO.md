@@ -297,7 +297,7 @@ Las novedades se escriben en el changelog de la aplicación y de cada módulo, y
 usa nubarchiva, no quien ha hecho el cambio.
 
 - Una línea habla de una sola cosa y a un solo lector. Lo que nota quien usa la aplicación no va junto a lo que tiene que
-  hacer quien mantiene el servidor.
+  hacer quien mantiene el servidor, que en la página se pasa a mano a «Mantener la instalación», delante de «Otros cambios».
 - En una corrección se dice qué pasaba y cuándo, y qué pasa ahora. En un cambio, cómo era y cómo es.
 - Se dice en qué pantalla se nota, con el nombre que tiene en la aplicación. Las piezas internas y los casos que nadie va a
   encontrarse no se cuentan.
