@@ -4,14 +4,15 @@ type: task
 tags:
   - Administrar
 ---
+
 # Añadir un valor a una lista
 
 En **Administración**, apartado **Configuración de la descripción**, pulsa **Listas de valores** y, debajo de la tabla,
 **Añadir ...**. Lo que se elige al rellenar un campo es la **Clave**, así que el valor nuevo se escribe ahí, tal como quieres
-que aparezca. En **Valor** se explica para qué sirve.
+que aparezca. En **Valor**, a pesar de su nombre, va una explicación.
 
 Por ejemplo, las claves de la lista **Prioridad de los prestamos** son las que se eligen en **Prioridad:** al registrar una
-solicitud. El **Valor** de esa lista solo se ve en **Listas de valores**.
+solicitud, y su **Valor** solo se ve en **Listas de valores**.
 
 La **Clave** es también lo que se guarda al elegir. Si ya se ha elegido alguna vez, no la cambies ni la elimines: cambia solo
 el **Valor**, si la explicación ya no sirve, o añade un valor nuevo con otra clave.

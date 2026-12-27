@@ -4,6 +4,7 @@ type: audience
 tags:
   - Administrar
 ---
+
 # Administrar
 
 Las pantallas de esta guía están en **Administración**, donde cada usuario ve solo las que le permiten sus roles.
@@ -14,11 +15,11 @@ Las pantallas de esta guía están en **Administración**, donde cada usuario ve
 - [Configuración de la descripción](description-setup/index.md): los archivos, los campos de los formularios y las listas de
   valores.
 - [Portal de difusión](diffusion-portal/index.md): las páginas de la web pública de tu archivo.
-- [Importación y exportación](import-export/index.md): crear o cambiar muchas descripciones con una hoja de cálculo, y
-  exportarlas a otra.
+- [Importación y exportación](import-export/index.md): crear, cambiar y exportar muchas descripciones con una hoja de
+  cálculo.
 
 Si la búsqueda no encuentra una descripción recién guardada, o sigue encontrando una que ya se ha eliminado, puedes comprobar
 y reparar [el índice de búsqueda](check-search-index.md).
 
-El trabajo diario con las digitalizaciones y el OPAC está en [Trabajar en el archivo](../archivist/index.md), y lo del
-servidor, en [Mantener la instalación](../operate/index.md).
+El trabajo diario con las digitalizaciones y el OPAC está en [Trabajar en el archivo](../archivist/index.md), y la medición
+de la actividad del servidor, en [Mantener la instalación](../operate/index.md).
