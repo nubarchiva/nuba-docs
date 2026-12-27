@@ -45,7 +45,7 @@ momento, el ingreso no se puede eliminar.
 
 ## Repetir el proceso con otra hoja
 
-En un ingreso con descripciones, «Haga clic aquí para repetir el proceso» permite adjuntar otra hoja, que sustituye a la
+En un ingreso con descripciones, «Pulsa aquí para repetir el proceso» permite adjuntar otra hoja, que sustituye a la
 primera. Tiene que llevar todos los documentos del ingreso, no solo los nuevos, porque las descripciones que no están en ella
 quedan en estado **Eliminada**. Si falta una fila por error, no basta con volver a importar la hoja completa: después, un
 administrador tiene que cambiar el estado de esa descripción en su formulario.

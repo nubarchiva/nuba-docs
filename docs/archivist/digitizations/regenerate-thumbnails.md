@@ -17,7 +17,7 @@ Tienen miniatura las imágenes que nubarchiva puede leer, como los JPEG, los PNG
 vídeos MP4. La de un PDF o un DjVu es su primera página, y la de un vídeo, uno de sus fotogramas. Los demás ficheros aparecen
 con el icono de su tipo.
 
-Los vídeos y los DjVu necesitan un programa que instala quien administra el servidor: `ffmpeg` para los MP4 y DjVuLibre para
+Los vídeos y los DjVu necesitan un programa que instala el equipo técnico: `ffmpeg` para los MP4 y DjVuLibre para
 los DjVu. Con un tercero, Poppler, se generan las de algunos PDF que sin él se quedan sin miniatura o con una incompleta,
 como los que tienen una imagen muy grande o imágenes JPEG 2000. Si las miniaturas se han configurado grandes, a un PDF
 escaneado puede faltarle la suya por falta de memoria.

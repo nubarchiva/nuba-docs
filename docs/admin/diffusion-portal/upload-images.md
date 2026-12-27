@@ -54,7 +54,7 @@ La pestaña o la ventana dicen qué fichero no se ha guardado y por qué:
 - Una imagen nueva no sustituye a otra con el mismo nombre en la carpeta: «Ya hay un fichero llamado «escudo.png» en la
   carpeta. Elígelo en la lista o cámbiale el nombre y vuelve a subirlo.».
 - Si tu institución tiene una cuota de espacio y la imagen no cabe en lo que queda, no se sube: «escudo.png: no cabe
-  en la cuota de espacio (1017,3KB disponibles). Libera espacio eliminando archivos que ya no necesites o solicita
+  en la cuota de espacio (1017,3KB disponibles). Libera espacio eliminando ficheros que ya no necesites o solicita
   ampliar la cuota.».
 
 La pantalla **Imágenes y vídeos del portal** enseña cuánto ocupa tu institución y su cuota. Si lo que falta es espacio
