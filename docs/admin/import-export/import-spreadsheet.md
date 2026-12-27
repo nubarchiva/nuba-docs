@@ -11,34 +11,31 @@ Se hace en **Administración**, apartado **Importación y exportación**, con **
 
 ## Preparar la hoja
 
-En **Hojas plantilla y cómo rellenarlas** puedes descargar la que corresponda a las descripciones que vas a cargar. Rellena una
-fila por descripción y no cambies la primera fila ni sus notas, que indican en qué campo se guarda [cada
-columna](spreadsheet-columns.md).
+En **Hojas plantilla y cómo rellenarlas** están las que se pueden descargar. No cambies la primera fila ni sus notas, que
+indican en qué campo se guarda [cada columna](spreadsheet-columns.md).
 
 ![La parte «Hoja de cálculo» con «Hojas plantilla y cómo rellenarlas (1)» desplegada: la hoja «Descripción de un Expediente» con «Descargar», el enlace «Ver en el catálogo para qué sirve cada una», el aviso de no cambiar la primera fila y, debajo, «Elegir fichero…».](../../assets/screenshots/es/admin/import-export/import-spreadsheet/templates.png){ width="638" }
 
-Cada descripción se crea por debajo de la descripción superior que indica su fila. Si la fila no indica ninguna, o la que indica
-no existe, se crea por debajo del **Cuadro de clasificación** que elijas en la pantalla y, si no eliges ninguno, en la raíz del
-cuadro.
+Si una fila no indica su descripción superior, o la que indica no existe, la descripción se crea por debajo del **Cuadro de
+clasificación** que elijas en la pantalla y, si no eliges ninguno, en la raíz del cuadro.
 
 ## Elegir los valores por defecto
 
-El **Cuadro de clasificación**, el **Archivo**, el **Nivel de descripción** y el **Formulario de edición** que no estén en la hoja
-se eligen en **Valores por defecto**, y solo se aplican a las descripciones nuevas. Si la fila tiene un valor propio, se usa ese.
-Si no lo tiene, se usa el de la pestaña «Configuración» de la hoja, y el de la pantalla solo cuando tampoco está ahí. Al elegir la
-hoja, un aviso indica qué valores fija esa pestaña.
+El **Cuadro de clasificación**, el **Archivo**, el **Nivel de descripción** y el **Formulario de edición** que no estén en la
+hoja se eligen en **Valores por defecto**, y solo se aplican a las descripciones nuevas. Si la fila no tiene un valor propio,
+se usa el de la pestaña «Configuración» de la hoja, y el de la pantalla solo cuando tampoco está ahí.
 
 ![Elegido «expedientes.xlsx», el aviso «La pestaña «Configuración» de la hoja fija estos valores, que en las descripciones nuevas prevalecen sobre los elegidos en pantalla:», con el origen de los datos, el archivo, el formulario de edición y el nivel de descripción.](../../assets/screenshots/es/admin/import-export/import-spreadsheet/sheet-values.png){ width="652" }
 
-Los **Valores por defecto** y las opciones de **Configuración avanzada** se guardan al importar, y en tu siguiente importación
-desde el mismo navegador aparecen ya elegidos. Revísalos siempre, porque algunas de esas opciones [cambian descripciones que ya
-existen](update-descriptions.md). **Restablecer** vuelve a poner los originales, pero si sales sin importar, la próxima vez
-aparecerán otra vez los guardados.
+Los **Valores por defecto** y las opciones de **Configuración avanzada** se guardan al importar, y en tu siguiente
+importación desde el mismo navegador aparecen ya elegidos. Revísalos siempre, porque algunas de esas opciones [cambian
+descripciones que ya existen](update-descriptions.md). **Restablecer** solo los cambia para la importación que estás
+haciendo: si sales sin importar, la próxima vez volverán a aparecer los guardados.
 
 ## Comprobar e importar
 
-**Comprobar hoja** revisa la hoja entera sin guardar nada, y cuenta las filas correctas, las que tienen problemas y las
-autoridades que se crearían. [Corrige los problemas](import-problems.md) en la hoja antes de pulsar **Importar**.
+**Comprobar hoja** no guarda nada. Los [problemas que encuentra](import-problems.md) se corrigen en la hoja, y después se
+pulsa **Importar**.
 
 La importación continúa aunque salgas de la pantalla. Para ver después el resultado, busca «Importación de descripciones» en
 **Tareas de larga duración**, en **Administración**, y pulsa **Ver informe**. Hace falta el rol **Administrador**.

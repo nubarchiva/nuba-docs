@@ -9,12 +9,11 @@ tags:
 
 Puedes exportar todas las descripciones, las que encuentre una búsqueda o solo algunas de ellas.
 
-Para exportar una búsqueda, pulsa **Más acciones** (⋮) encima de los resultados y elige **Exportar resultados de búsqueda ...**. Si
-has marcado las casillas de algunas descripciones, solo se exportan esas. La pantalla que se abre indica cuántas son antes de que
-pulses **Comenzar exportación**.
+Para exportar una búsqueda, pulsa **Más acciones** (⋮) encima de los resultados y elige **Exportar resultados de búsqueda
+...**. Si has marcado las casillas de algunas descripciones, solo se exportan esas.
 
-A esa misma pantalla se llega desde **Administración**, apartado **Importación y exportación**, con **Exportación de
-descripciones**, pero desde ahí se exportan todas.
+Para exportarlas todas, en **Administración**, apartado **Importación y exportación**, pulsa **Exportación de
+descripciones**. En los dos casos se empieza con **Comenzar exportación**.
 
 ## Descargar la hoja
 
@@ -24,6 +23,6 @@ La exportación se hace en segundo plano y, cuando termina, la hoja aparece en *
 
 ## Qué lleva la hoja
 
-Cada descripción ocupa una fila, y hay una columna por cada dato que tenga alguna de las exportadas. La nota de cada cabecera
-indica en qué campo se guarda el dato, como en [la hoja de importación](spreadsheet-columns.md). Se puede configurar qué otras
-columnas lleva, como el identificador de la descripción, su descripción superior o su estado.
+Hay una columna por cada dato que tenga al menos una de las descripciones exportadas. La nota de cada cabecera indica en qué
+campo se guarda el dato, como en [la hoja de importación](spreadsheet-columns.md). Se puede configurar qué otras columnas
+lleva, como el identificador de la descripción, su descripción superior o su estado.

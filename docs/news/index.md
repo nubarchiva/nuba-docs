@@ -204,7 +204,7 @@ Ir a una versión:
   valiendo.
 - «Ayuda», en la lista y en la ficha de usuarios, abre en una pestaña nueva su página de la guía de usuario pública
   (`docs.nubarchiva.es`), en lugar de la ayuda que traía la aplicación. La lista lleva a «Encontrar un usuario», la
-  ficha a «Dar acceso a varios archivos» y el alta a «Crear un usuario».
+  ficha a «Cambiar los roles de un usuario» y el alta a «Crear un usuario».
 - La ficha de un usuario de Administración enseña sus archivos o instituciones y roles en una tabla, un rol por
   columna, donde se asignan o quitan varios de una vez. El nombre, la contraseña, la activación y la eliminación están
   en la ficha, y al crear un usuario se eligen ya sus archivos o instituciones y roles.

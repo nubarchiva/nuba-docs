@@ -11,7 +11,6 @@ En **Administración**, apartado **Configuración de la descripción**, pulsa **
 ...**. Solo es obligatorio el nombre, que se escribe en **Archivo**. Los demás datos [se muestran en la ficha de sus
 descripciones](change-archive.md).
 
-Al crear una descripción, en **Archivo:** aparece elegido el archivo en el que el usuario tiene su rol. A quien no tiene
-ningún archivo en sus roles le aparece el primero por orden alfabético. Por eso, si el nombre del archivo nuevo va antes que
-los demás, esos usuarios lo encontrarán elegido y tendrán que cambiarlo para describir en otro. Los roles de cada usuario se
-asignan [archivo por archivo](../users/give-user-access.md).
+Al crear una descripción, en **Archivo:** aparece elegido uno de los archivos en los que el usuario tiene algún rol. A quien
+solo tiene roles sin archivo le aparece el primero por orden alfabético, que puede ser el que acabas de añadir. Los roles de
+cada usuario se asignan [archivo por archivo](../users/give-user-access.md).
