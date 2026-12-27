@@ -22,9 +22,9 @@ ya tengas en una hoja de cálculo [se pueden importar](../../admin/import-export
 Las personas, los lugares y las materias se añaden en el apartado **Autoridades**. Si un nombre no coincide exactamente con el
 de una autoridad, incluidas las tildes, al guardar [se crea una autoridad nueva](add-access-points.md).
 
-Las descripciones nuevas son privadas, excepto las que se crean con **Guardar y nuevo**, que tienen la misma visibilidad que la
-original. Para que aparezcan en el catálogo público, su **Visibilidad** tiene que ser
-[**Acceso Libre**](../opac/publish-in-opac.md). El formulario no muestra ese campo hasta que un administrador lo activa.
+Las descripciones que se crean con **Nueva descripción** son privadas, y las que se crean con **Guardar y nuevo** tienen la
+misma visibilidad que la original. Para que aparezcan en el catálogo público, su **Visibilidad** tiene que ser [**Acceso
+Libre**](../opac/publish-in-opac.md). El formulario no muestra ese campo hasta que un administrador lo activa.
 
 ## Tareas
 

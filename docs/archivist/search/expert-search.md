@@ -16,9 +16,9 @@ Los criterios se añaden en **Buscar por...**, y los que se dejan vacíos no cue
 todos. En cada uno se puede escribir lo mismo que en la búsqueda sencilla: [frases entre comillas, `%`, `or` y
 `not`](../../visitor/search-syntax.md).
 
-El mismo campo se puede añadir varias veces, salvo **Fecha entre**, **Nivel de descripción** y **Archivo**. Así se combinan
-varias alternativas sin usar paréntesis: un **Título** con `padrón or censo` y otro con `habitantes or vecinos` encuentran las
-descripciones que tienen en el título una palabra de cada pareja.
+El mismo campo se puede añadir varias veces, salvo algunos, como **Fecha entre**, **Nivel de descripción** y **Archivo**. Así
+se combinan varias alternativas sin usar paréntesis: un **Título** con `padrón or censo` y otro con `habitantes or vecinos`
+encuentran las descripciones que tienen en el título una palabra de cada pareja.
 
 ## Campos
 

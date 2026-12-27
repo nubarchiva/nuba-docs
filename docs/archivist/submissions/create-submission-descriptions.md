@@ -40,21 +40,22 @@ anterior y adjunta la nueva, con todas sus filas, también las que ya se hubiera
 
 ## Ver las descripciones del ingreso
 
-Una vez creadas, en **Relación de documentos** aparece cuántas descripciones tiene el ingreso, y al pulsar el número se
-abren en los resultados de la búsqueda. A partir de ese momento, el ingreso no se puede eliminar.
+En **Relación de documentos** aparece cuántas descripciones tiene el ingreso, y al pulsar el número se abren. A partir de ese
+momento, el ingreso no se puede eliminar.
 
 ## Repetir el proceso con otra hoja
 
-En un ingreso con descripciones, «Haga clic aquí para repetir el proceso» permite adjuntar otra hoja, que sustituye a la primera.
-Tiene que llevar todos los documentos del ingreso, no solo los que cambian o los nuevos, porque las descripciones que no están en
-ella quedan en estado **Eliminada**. Si falta una fila por error, no basta con volver a importar la hoja completa: después hay que
-cambiar el estado de esa descripción en su formulario.
+En un ingreso con descripciones, «Haga clic aquí para repetir el proceso» permite adjuntar otra hoja, que sustituye a la
+primera. Tiene que llevar todos los documentos del ingreso, no solo los nuevos, porque las descripciones que no están en ella
+quedan en estado **Eliminada**. Si falta una fila por error, no basta con volver a importar la hoja completa: después, un
+administrador tiene que cambiar el estado de esa descripción en su formulario.
 
-Si la hoja lleva el identificador en el origen, cada fila cambia la descripción que tiene su mismo identificador, y solo en los
-campos que trae la hoja. Las digitalizaciones y los demás datos se conservan.
+Si la hoja lleva el identificador en el origen, cada fila cambia la descripción que tiene su mismo identificador, y solo en
+los campos que trae la hoja. Lo demás se conserva.
 
 Si no lo lleva, cada fila cambia la descripción que se creó con su mismo número de fila, que pierde las digitalizaciones y los datos
 añadidos después que no estén en la hoja. Las filas tienen que seguir además en el mismo orden, y las nuevas, ir al final: si se quita
 o se inserta una en medio, las siguientes se guardan en las descripciones de otros documentos.
 
-Las filas que no han cambiado dejan su descripción como está.
+La nueva hoja tiene que llevar esa columna solo si la llevaba la primera. Si se añade o se quita, todas las descripciones se
+crean de nuevo y las anteriores quedan en estado **Eliminada**. Las filas que no han cambiado dejan su descripción como está.

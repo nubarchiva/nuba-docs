@@ -8,8 +8,8 @@ tags:
 # Recorrer el cuadro de fondos
 
 El cuadro de fondos muestra cómo ha ordenado el archivo sus documentos: los fondos y, dentro de cada uno, sus series, que se
-despliegan con el triángulo o al pulsar su nombre. Se abre con **Cuadro de fondos**, en el menú de arriba. En el móvil no
-aparece: hace falta una pantalla más ancha, de ordenador o de tableta.
+despliegan con el triángulo o al pulsar su nombre. Se abre con **Cuadro de fondos**, en el menú de arriba. En la pantalla de
+un móvil no cabe y no aparece: ábrelo en un ordenador o en una tableta.
 
 Al pasar el puntero por el nombre de un fondo o de una serie aparecen dos enlaces a su lado. En una tableta se ven siempre.
 

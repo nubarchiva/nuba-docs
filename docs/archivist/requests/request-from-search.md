@@ -18,4 +18,4 @@ pedir, tienes que quitarlo de la selección para poder pedir lo demás.
 Se abre entonces una ventana con los datos de la solicitud, donde primero se elige el tipo, porque al cambiarlo se borra lo
 escrito en **Solicitante**. Si ese campo ya tiene tu nombre, cámbialo por el de quien pide los documentos. En **Petición** ya
 están las signaturas. En lugar de crear una solicitud nueva, puedes elegir en esa ventana otra que siga pendiente y añadirle
-los documentos.
+los documentos, que se registran al pulsar **Guardar**.
