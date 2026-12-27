@@ -14,5 +14,5 @@ En ese mismo filtro está **No reclamable**, un estado que se pone a mano en el 
 devuelto y no se puede volver a prestar, pero su préstamo ya no aparece en la lista mientras no marques **No reclamable** en
 el filtro.
 
-La **Relación de documentos prestados**, en **Imprimir**, es un PDF con los préstamos que muestra la lista en ese momento.
+La **Relación de documentos prestados**, en **Generar PDF**, es un PDF con los préstamos que muestra la lista en ese momento.
 Lleva la signatura y la descripción de cada documento, y un espacio para que quien los recibe ponga su sello y la fecha.

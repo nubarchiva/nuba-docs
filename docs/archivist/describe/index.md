@@ -34,6 +34,7 @@ Puedes hacerlas con el rol **Archivero** o **Administrador**.
 - [Crear varias descripciones parecidas](create-similar-descriptions.md)
 - [Editar una descripción](edit-description.md)
 - [Ver y recuperar versiones de una descripción](recover-version.md)
+- [Cambiar varias descripciones a la vez](modify-many-descriptions.md)
 - [Mover una descripción a otra serie o fondo](move-description.md)
 - [Añadir personas, lugares y materias](add-access-points.md)
 - [Eliminar descripciones](delete-description.md)

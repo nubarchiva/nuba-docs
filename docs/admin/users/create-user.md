@@ -7,7 +7,7 @@ tags:
 
 # Crear un usuario
 
-En **Administración**, apartado **Usuarios y auditoría**, pulsa **Usuarios** y, debajo de la tabla, **Añadir usuario**.
+En **Administración**, apartado **Usuarios y auditoría**, pulsa **Usuarios** y, junto al título, **Añadir usuario**.
 
 El **Usuario**, con el que esa persona entrará, solo puede tener letras, sin tildes ni «ñ», y números, y después no se puede
 cambiar, a diferencia del **Nombre**.

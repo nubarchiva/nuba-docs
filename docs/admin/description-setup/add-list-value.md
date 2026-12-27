@@ -7,8 +7,8 @@ tags:
 
 # Añadir un valor a una lista
 
-En **Administración**, apartado **Configuración de la descripción**, pulsa **Listas de valores** y, debajo de la tabla,
-**Añadir ...**. Lo que se elige al rellenar un campo es la **Clave**, así que el valor nuevo se escribe ahí, tal como quieres
+En **Administración**, apartado **Configuración de la descripción**, pulsa **Listas de valores** y, junto al título,
+**Añadir valor**. Lo que se elige al rellenar un campo es la **Clave**, así que el valor nuevo se escribe ahí, tal como quieres
 que aparezca. En **Valor**, a pesar de su nombre, va una explicación.
 
 Por ejemplo, las claves de la lista **Prioridad de los prestamos** son las que se eligen en **Prioridad:** al registrar una

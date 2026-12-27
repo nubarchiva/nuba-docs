@@ -7,7 +7,7 @@ tags:
 
 # Crear un estudio de tipo
 
-En **Valoraciones**, **Añadir ...** abre la ficha de un estudio nuevo. En **1.1. Denominación** se escribe el nombre de la
+En **Valoraciones**, **Añadir valoración** abre la ficha de un estudio nuevo. En **1.1. Denominación** se escribe el nombre de la
 serie, como «Padrones de habitantes», que no puede ser exactamente igual que el de otro estudio. Si ya existe uno con ese
 nombre, búscalo y completa sus datos.
 

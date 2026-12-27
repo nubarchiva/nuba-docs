@@ -7,7 +7,7 @@ tags:
 
 # Buscar una autoridad
 
-La **Relación de Autoridades**, que se abre con **Autoridades** en el menú, se puede filtrar por nombre y por tipo. Del
+La lista de **Autoridades**, que se abre desde el menú, se puede filtrar por nombre y por tipo. Del
 nombre basta con escribir una parte, como un apellido, siempre que vaya seguida: «matias ortega» no encuentra «Matías
 Corbalán Ortega», porque en medio falta una palabra. El filtro no distingue las mayúsculas ni las tildes, ni tampoco la ñ
 de la n o la ç de la c.

@@ -21,9 +21,10 @@ descripción](view-description.md), con sus imágenes. Los documentos en PDF se 
 [su visor](view-digitized-material.md), en ella puedes buscar en su texto y copiar la cita de una página. En [**Búsquedas
 recientes**](recent-searches.md) puedes repetir las últimas que has hecho.
 
-Las búsquedas y el cuadro de fondos están en el menú de arriba. En el móvil, ese menú se abre con **Menú** y no tiene el
-cuadro de fondos. En los resultados y en las fichas no aparecen las búsquedas, y hay que pulsar antes **Nueva búsqueda** o, si
-vienes del cuadro de fondos, **Volver al cuadro de clasificación**.
+Las búsquedas y el cuadro de fondos están juntos, debajo del título **Búsqueda**. En el móvil se abren con **Formas de
+buscar**, que no tiene el cuadro de fondos. En los resultados y en las fichas no aparecen, y hay que pulsar antes **Nueva
+búsqueda** o, si vienes del cuadro de fondos, **Volver al cuadro de clasificación**. En una pantalla estrecha, los botones que
+no se ven están en **Más acciones** (⋮).
 
 No necesitas una cuenta si el archivo ha abierto su catálogo al público. Cada archivo configura el suyo, por lo que puede tener
 otro aspecto, otros campos de búsqueda u otros filtros, o abrirse con una página de presentación que tiene su propia caja de

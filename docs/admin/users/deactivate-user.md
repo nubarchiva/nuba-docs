@@ -12,11 +12,12 @@ recuperar.
 
 ## Desactivarlo
 
-Se hace en la [ficha del usuario](find-user.md), con **Desactivar usuario**, y no se pide confirmación. A partir de entonces,
-aunque el usuario escriba bien su contraseña, verá el mismo aviso que si fuera incorrecta.
+Se hace en la [ficha del usuario](find-user.md), con **Desactivar usuario**, en el menú **Más acciones** que hay a la derecha
+de su nombre, y no se pide confirmación. A partir de entonces, aunque el usuario escriba bien su contraseña, verá el mismo
+aviso que si fuera incorrecta.
 
-Para volver a activarlo, búscalo con **Inactivos** en el filtro **Estado** y pulsa **Activar usuario** en su ficha. Si además
-la cuenta está bloqueada, también hay que [desbloquearla](unlock-account.md).
+Para volver a activarlo, búscalo con **Inactivos** en el filtro **Estado** y pulsa **Activar usuario** en el mismo menú
+de su ficha. Si además la cuenta está bloqueada, también hay que [desbloquearla](unlock-account.md).
 
 ## Eliminarlo
 

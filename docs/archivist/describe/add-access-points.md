@@ -11,7 +11,7 @@ Las personas, los lugares y las materias de una descripción se añaden en el ap
 materias van en el campo **Tema**. Desde la ficha de la descripción, al pulsar uno de esos nombres se abre la autoridad, y
 **Ver descripciones asociadas** muestra todas las descripciones que llevan ese nombre.
 
-Al guardar la descripción, los nombres que no estén en la [**Relación de Autoridades**](../authorities/find-authority.md) se dan
+Al guardar la descripción, los nombres que no estén en la lista de [**Autoridades**](../authorities/find-authority.md) se dan
 de alta como autoridades nuevas. «Matias Corbalan Ortega», sin tildes, sería una autoridad distinta de «Matías Corbalán Ortega».
 Si un nombre ya está repetido, [se pueden unir las dos formas](../authorities/merge-name-forms.md). nubarchiva solo pregunta
 antes de crear la autoridad si guardas con el nombre escrito y sin haber pulsado **Añadir**.

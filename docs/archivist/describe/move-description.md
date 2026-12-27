@@ -15,4 +15,4 @@ abre donde está el nivel superior actual. Para llevar la descripción a otro fo
 se busca con **filtrar**.
 
 Las descripciones que se mueven al mismo sitio se pueden cambiar todas a la vez si nubarchiva está configurado para
-[modificar los resultados de una búsqueda](edit-description.md#cambiar-muchas-descripciones-a-la-vez).
+[modificar los resultados de una búsqueda](modify-many-descriptions.md).

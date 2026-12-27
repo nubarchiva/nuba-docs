@@ -107,6 +107,7 @@ nav:
           - Crear varias parecidas: archivist/describe/create-similar-descriptions.md
           - Editar una descripción: archivist/describe/edit-description.md
           - Ver y recuperar versiones: archivist/describe/recover-version.md
+          - Cambiar varias a la vez: archivist/describe/modify-many-descriptions.md
           - Mover a otra serie o fondo: archivist/describe/move-description.md
           - Añadir personas, lugares y materias: archivist/describe/add-access-points.md
           - Eliminar descripciones: archivist/describe/delete-description.md

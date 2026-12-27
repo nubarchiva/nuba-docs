@@ -10,8 +10,8 @@ tags:
 La mayoría de las autoridades se crean solas. Al guardar una descripción, los nombres nuevos de su apartado
 **Autoridades** [se dan de alta](../describe/add-access-points.md) como autoridades, cada uno con el tipo que corresponde a
 su campo: **Lugar**, **Persona**, **Institución**, **Congreso** o, si se ha escrito en **Tema**, **Materia**. También puedes
-[crear una autoridad](create-authority.md) antes de usarla, para completar sus datos. Todas están en la **Relación de
-Autoridades**, que se abre con **Autoridades** en el menú.
+[crear una autoridad](create-authority.md) antes de usarla, para completar sus datos. Todas están en
+**Autoridades**, en el menú.
 
 Cada descripción queda enlazada con sus autoridades, y desde cualquiera de esos nombres [se llega a las demás
 descripciones](view-authority-descriptions.md) que lo tienen. Por eso, cuando [cambias el nombre de una

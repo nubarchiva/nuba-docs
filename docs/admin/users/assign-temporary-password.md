@@ -8,7 +8,8 @@ tags:
 # Cambiar la contraseña de un usuario
 
 A un usuario que ha olvidado su contraseña, o que no ha entrado nunca, se le asigna una temporal. Al que la recuerda se le
-puede exigir que la cambie, y mientras tanto conserva la que tiene. Las dos cosas se hacen en su [ficha](find-user.md).
+puede exigir que la cambie, y mientras tanto conserva la que tiene. Las dos cosas se hacen en su [ficha](find-user.md). En
+una pantalla estrecha, los botones que no se ven están en **Más acciones** (⋮).
 
 ## Asignar una contraseña temporal
 

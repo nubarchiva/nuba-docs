@@ -10,12 +10,12 @@ tags:
 La ficha de una descripción se abre desde los resultados. Además de leer sus datos y ver sus imágenes, desde ella se llega a otras
 descripciones relacionadas y se puede guardar en PDF.
 
-![La ficha del expediente «Nombramiento de escribano del concejo», con la barra «Volver a resultados», «< Anterior», «12 de 15» y «Siguiente >», la ruta del cuadro de clasificación y la imagen del documento.](../assets/screenshots/es/visitor/item.png){ width="638" }
+![La ficha del expediente «Nombramiento de escribano del concejo», con la barra «Volver a resultados», «< Anterior», «12 de 15» y «Siguiente >», la ruta «Ayuntamiento de Oscaria › Libros de actas del pleno ›» encima del nombre, «Generar PDF» y la imagen del documento.](../assets/screenshots/es/visitor/item.png){ width="638" }
 
 ## Lo que dice la ficha
 
-**Cuadro de clasificación** indica en qué parte del archivo está la descripción: el fondo y la serie a los que pertenece. Todos
-los nombres, salvo el del fondo, llevan a su ficha.
+Encima del nombre, una ruta indica en qué parte del archivo está la descripción: el fondo y la serie a los que pertenece. Cada
+uno lleva a su ficha. Debajo del nombre está la signatura.
 
 Los datos van en apartados, como **Identificación** o **Contexto**, y cada archivo rellena los que conoce. Cuando la
 descripción tiene imágenes u otros ficheros, al principio se ven los datos principales, como el título, las fechas, la
@@ -38,10 +38,11 @@ pueden ver en el navegador tienen el botón **Descargar el vídeo**, para verlos
 **< Anterior** y **Siguiente >** recorren las fichas de los resultados sin volver a la lista, en el mismo orden. **Volver a
 resultados** abre la lista por donde la dejaste, y **Nueva búsqueda**, la búsqueda vacía.
 
-## Imprimir o descargar la ficha
+## Generar un PDF o descargar la ficha
 
-**Imprimir**, arriba, ofrece la ficha en PDF, para imprimirla o guardarla. El archivo puede tener varios modelos, como **ISAD
-Completo**, y el PDF de cada uno se abre con **(versión PDF)**. En el móvil, **Imprimir** está dentro de **Menú**.
+**Generar PDF**, a la derecha de la signatura, ofrece la ficha en PDF, para imprimirla o guardarla. El archivo puede tener varios modelos, como **ISAD
+Completo**, y el PDF de cada uno se abre con **(versión PDF)**. En una pantalla estrecha,
+**Generar PDF** puede estar en **Más acciones** (⋮).
 
 **Descargar en formato archivístico**, al final de los datos o dentro de **Más información**, descarga sus datos para usarlos
 en otros programas de archivos y bibliotecas. Para leerla no hace falta.

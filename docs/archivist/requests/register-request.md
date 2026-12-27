@@ -7,7 +7,7 @@ tags:
 
 # Registrar una solicitud
 
-En **Solicitudes**, con **Añadir ...**, se registra una petición sin tener que buscar todavía los documentos. El tipo de
+En **Solicitudes**, con **Añadir solicitud**, se registra una petición sin tener que buscar todavía los documentos. El tipo de
 solicitud se elige primero, porque al cambiarlo se borra lo escrito en **Solicitante**, y una vez guardada ya no se puede
 cambiar. Si en **Solicitante** aparece tu nombre, cámbialo por el de quien pide los documentos.
 

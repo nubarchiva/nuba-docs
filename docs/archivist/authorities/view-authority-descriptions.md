@@ -8,8 +8,8 @@ tags:
 # Ver las descripciones de una autoridad
 
 En los resultados de una búsqueda y en la ficha de una descripción, el nombre de cada persona, lugar o materia lleva a la
-**Ficha descripción autoridad**. En ella, **Ver descripciones asociadas** busca todas las descripciones enlazadas con esa
-autoridad. Desde la **Relación de Autoridades** no se llega a esa ficha: hay que partir de una descripción que tenga el
+ficha de esa autoridad. En ella, **Ver descripciones asociadas** busca todas las descripciones enlazadas con
+ella. Desde la lista de **Autoridades** no se llega a esa ficha: hay que partir de una descripción que tenga el
 nombre.
 
 Los resultados son como los de [cualquier búsqueda](../search/index.md), pero en el criterio aparece el código de la

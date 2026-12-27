@@ -11,7 +11,7 @@ Cuando termina una regeneración de miniaturas y alguna no se ha podido generar,
 la franja del gestor, muestra esos ficheros con su carpeta, el problema y qué hacer. La lista se limita a los cien primeros.
 **Descargar el informe** guarda hasta cien mil en un fichero CSV.
 
-![En el gestor, los ficheros sin miniatura nueva, con su carpeta, su nombre, el problema y qué hacer, y el botón Descargar el informe.](../../assets/screenshots/es/regenerar-miniaturas/informe.png){ width="638" }
+![En el gestor, los ficheros sin miniatura nueva, con su carpeta, su nombre, el problema y qué hacer, y el botón Descargar el informe.](../../assets/screenshots/es/regenerar-miniaturas/informe.png){ width="614" }
 
 Si la regeneración se hizo con **También las que ya existen**, incluye además las miniaturas que no se han podido rehacer y
 las que no se han tocado, por haberse [asignado a mano](change-file-thumbnail.md) o no haberlas generado nubarchiva. De los

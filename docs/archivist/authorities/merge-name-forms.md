@@ -11,7 +11,7 @@ Cuando una persona, un lugar o una materia está dos veces con nombres distintos
 como forma autorizada y unirle la otra como otra forma de su nombre. Ocurre, por ejemplo, si se guarda una descripción con
 «Matias Corbalan Ortega», sin tildes, y ya existía «Matías Corbalán Ortega».
 
-En la [**Relación de Autoridades**](find-authority.md), pulsa **Editar** en la fila de la autoridad que quieres
+En la lista de [**Autoridades**](find-authority.md), pulsa **Editar** en la fila de la autoridad que quieres
 conservar. En **Otras formas del nombre**, la lupa de **Añadir forma** abre una ventana con las demás autoridades del
 mismo tipo. Al pulsar una, pasa a la lista de otras formas, pero no queda unida hasta que pulsas **Guardar**.
 
@@ -21,7 +21,7 @@ Las descripciones que tenían el nombre de la autoridad unida pasan a mostrar la
 adelante guardas una descripción con ese nombre. Si la autoridad unida ya tenía otras formas del nombre, se añaden a la
 lista de la que has conservado.
 
-La autoridad unida sigue en la **Relación de Autoridades**, con **no** en **Forma Autorizada**. Los demás datos que
+La autoridad unida sigue en la lista de **Autoridades**, con **no** en **Forma Autorizada**. Los demás datos que
 tuviera, como fechas o notas, no se copian a la que has conservado.
 
 ## Separar las dos formas

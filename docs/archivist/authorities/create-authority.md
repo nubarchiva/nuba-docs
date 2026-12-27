@@ -7,7 +7,7 @@ tags:
 
 # Crear una autoridad
 
-En **Autoridades**, **Añadir ...** abre el formulario de una autoridad nueva. Primero se elige el **Tipo**, porque de él
+En **Autoridades**, **Añadir autoridad** abre el formulario de una autoridad nueva. Primero se elige el **Tipo**, porque de él
 dependen los demás campos: una persona, por ejemplo, tiene **Fecha de nacimiento** y **Fecha de fallecimiento**.
 
 Hasta que guardas la autoridad puedes cambiar su tipo, y lo que hayas escrito se conserva. Los datos que no tienen campo

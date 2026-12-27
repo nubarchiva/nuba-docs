@@ -7,8 +7,9 @@ tags:
 
 # Repetir una búsqueda reciente
 
-Para repetir una de las últimas búsquedas sin volver a escribirla, elígela en **Búsquedas recientes**, en el menú de arriba. Si
-estás en los resultados o en una ficha, pulsa antes **Nueva búsqueda**.
+Para repetir una de las últimas búsquedas sin volver a escribirla, elígela en **Búsquedas recientes**, debajo del título
+**Búsqueda**. Si estás en los resultados o en una ficha, pulsa antes **Nueva búsqueda**, que en una pantalla estrecha puede estar en
+**Más acciones** (⋮).
 
 La lista guarda diez búsquedas, salvo que el archivo haya configurado otro número, y cuando está llena, cada búsqueda nueva
 sustituye a la más antigua. Los resultados a los que añades un filtro se guardan como otra búsqueda. Si repites una que ya está en

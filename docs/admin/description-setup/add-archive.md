@@ -7,8 +7,8 @@ tags:
 
 # Añadir un archivo
 
-En **Administración**, apartado **Configuración de la descripción**, pulsa **Archivos** y, debajo de la lista, **Añadir
-...**. Solo es obligatorio el nombre, que se escribe en **Archivo**. [La imagen, la web y las notas](change-archive.md) se
+En **Administración**, apartado **Configuración de la descripción**, pulsa **Archivos** y, junto al título, **Añadir
+archivo**. Solo es obligatorio el nombre, que se escribe en **Archivo**. [La imagen, la web y las notas](change-archive.md) se
 pueden añadir después.
 
 Al crear una descripción, en **Archivo:** aparece elegido uno de los archivos en los que el usuario tiene algún rol. A quien

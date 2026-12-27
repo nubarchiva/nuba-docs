@@ -7,8 +7,8 @@ tags:
 
 # Pedir un préstamo o una consulta desde la búsqueda
 
-Para pedir un documento, pulsa **Solicitar préstamo/consulta** en la ficha de su descripción. En los resultados de búsqueda,
-esa misma opción está en **Más acciones** (⋮) y pide a la vez todos los que hayas marcado. Los que estén marcados en los
+Para pedir un documento, pulsa **Solicitar préstamo/consulta** en la ficha de su descripción o, si no lo ves, en **Más
+acciones** (⋮). En los resultados de búsqueda, esa misma opción está siempre en **Más acciones** (⋮) y pide a la vez todos los que hayas marcado. Los que estén marcados en los
 resultados se piden también cuando la solicitud se hace desde una ficha.
 
 Por defecto solo se pueden pedir cajas, expedientes y documentos, aunque se puede configurar para otros niveles de

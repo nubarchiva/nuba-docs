@@ -8,7 +8,7 @@ tags:
 # Hacer una búsqueda avanzada
 
 La búsqueda avanzada encuentra las descripciones que cumplen a la vez todo lo que escribes en sus campos: por ejemplo, una palabra
-del título, una persona y un periodo. Se abre con **Búsqueda avanzada**, en el menú de arriba, y en sus campos [se escribe
+del título, una persona y un periodo. Se abre con **Búsqueda avanzada**, debajo del título **Búsqueda**, y en sus campos [se escribe
 igual](search-syntax.md) que en la búsqueda sencilla.
 
 ## Qué busca cada campo

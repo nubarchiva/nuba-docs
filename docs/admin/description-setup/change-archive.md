@@ -10,8 +10,8 @@ tags:
 En **Administración**, apartado **Configuración de la descripción**, pulsa **Archivos** y, en la fila del archivo, el icono
 **Editar**. Los cambios se ven al momento en todas sus descripciones.
 
-El nombre se escribe en **Archivo**. En la ficha de cada descripción se muestran también la imagen, a la izquierda del
-**Cuadro de clasificación**, y las **Notas**, debajo de ella. **Website** es la página que se abre al pulsar la imagen, así
+El nombre se escribe en **Archivo**. En la ficha de cada descripción se muestran también la imagen, a la izquierda de
+sus datos, y las **Notas**, debajo de ella. **Website** es la página que se abre al pulsar la imagen, así
 que no se ve si el archivo no tiene imagen.
 
 En **URL de la imagen** y en **Website** se escribe la dirección completa, con `https://` o `http://` delante. Con una

@@ -7,7 +7,7 @@ tags:
 
 # Eliminar una autoridad
 
-En la [**Relación de Autoridades**](find-authority.md), el icono **Eliminar** de cada fila muestra los datos de la
+En la lista de [**Autoridades**](find-authority.md), el icono **Eliminar** de cada fila muestra los datos de la
 autoridad antes de que confirmes que quieres eliminarla, porque después no se puede recuperar.
 
 Las descripciones que la usaban siguen mostrando su nombre. Si después guardas una de ellas, ese nombre se da de alta otra

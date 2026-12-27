@@ -11,7 +11,7 @@ En el **Estado**, la página con la que se abre **Métricas**, hay una fila por 
 horas. Un nodo que empieza a medir aparece al minuto siguiente. La página no se actualiza sola, sino al pulsar
 **Actualizar**.
 
-![La tabla Nodos de la instalación, con Este nodo midiendo cada 30 s y el almacenamiento Activo.](../../assets/screenshots/es/metrics/node-status/nodes.png){ width="498" }
+![La tabla Nodos de la instalación, con Este nodo midiendo cada 30 s y el almacenamiento Activo.](../../assets/screenshots/es/metrics/node-status/nodes.png){ width="499" }
 
 ## Si el nodo mide
 
