@@ -1,16 +1,78 @@
 # Guía de estilo de la documentación de usuario
 
-Cómo se escribe una página de este sitio. Antes de proponer un cambio se repasa la lista de comprobación.
+Cómo se escribe una página de este sitio y una línea de «Novedades». Antes de proponer un cambio se repasa la lista de
+comprobación.
 
 ## El principio
 
-Una página sirve si responde pronto a la duda con la que se llega a ella. Quien la abre usa aplicaciones web a diario:
-sabe rellenar un formulario, moverse por un menú y pulsar un botón. La página explica lo propio de nubarchiva, lo que no
-se ve en la pantalla y lo que tiene consecuencias. Ante un caso que las reglas no cubran, se elige lo que deja la
-respuesta antes y con menos texto.
+Esto es la documentación de nubarchiva, no una ayuda de cada pantalla. Cada área empieza por contar para qué sirve y cómo
+se trabaja con ella, y después van sus tareas.
 
-- Correcto: «**Continuar a la vista pública** muestra la página, pero cierra tu sesión de gestión.» (`publish.md`).
-- Incorrecto: una tabla de lo que abre cada entrada del menú.
+Quien la lee es una persona inteligente que usa aplicaciones a diario: sabe rellenar un formulario, moverse por un menú y
+confirmar una ventana. La página cuenta lo que esa persona no puede saber mirando la pantalla: para qué está cada cosa,
+dónde se hace, qué consecuencias tiene y qué lo impide. Ante un caso que las reglas no cubran, se elige lo que le deje
+hacer su trabajo sabiendo lo que hace.
+
+La página que sirve de modelo es [Eliminar descripciones](docs/archivist/describe/delete-description.md), y la portada,
+[Descripción](docs/archivist/describe/index.md).
+
+## Cómo se escribe un texto
+
+Vale para las páginas, para las líneas de «Novedades» y para las notas de actualización.
+
+### Primero, para qué sirve
+
+Antes de redactar se escribe en una línea para qué sirve cada función y de dónde se sabe: un rótulo, un manual, lo que
+cuenta quien la usa, la necesidad por la que se hizo. Lo que pasa al usarla es la consecuencia, no el objetivo. Si no se
+sabe, el texto cuenta lo que pasa y no dice «si quieres…» ni «para…».
+
+- Correcto: «Primero hay que marcarlas, poniéndolas en estado **Eliminada**.», en el apartado que explica cómo eliminar
+  muchas descripciones después de revisarlas.
+- Incorrecto: «Retirarla sin borrarla». Una descripción marcada no aparece en las búsquedas, pero no se marca para eso.
+
+### Desde los hechos, no desde la frase que hay
+
+Para corregir un texto se saca la lista de lo que dice, se cierra y se escribe de nuevo. Retocar la frase conserva su
+construcción, que suele ser el problema. Al acabar se compara con la lista: las condiciones no se pierden, y lo que se
+quita se quita a propósito. Lo que no viene activado de serie, o solo tiene un rol, se dice.
+
+- Correcto: «Se quedaba bloqueada, sin llegar a terminar, si en el índice de búsqueda seguía habiendo descripciones que
+  ya no existían.».
+- Incorrecto: «Ya no se queda bloqueada.». Sin decir cuándo pasaba, parece que fallaba siempre.
+
+### En español de España, no en inglés con palabras españolas
+
+Los calcos que más se notan son verbos y construcciones correctos que nadie usa. Si la frase se puede pasar al inglés
+palabra por palabra, se redacta otra vez.
+
+| Así no | Así sí |
+|---|---|
+| retirar una descripción de las búsquedas | que no aparezca en las búsquedas |
+| siguen teniendo acceso a ella | la seguirán viendo |
+| cambiar de nuevo su estado | volver a cambiarle el estado |
+| una descripción que contiene otras | una descripción que tiene otras por debajo |
+| si el formulario incluye ese campo | si el formulario tiene ese campo |
+
+Si el diccionario de la RAE marca un uso como de América, se escribe el de España: «un móvil», no «un celular».
+
+### Breve, pero no parco
+
+No se dice lo que el lector ya sabe. Lo que se cuenta, se explica con su porqué, y las frases se enlazan: una causa va con su
+efecto y una condición con lo que depende de ella, en la misma frase si hace falta.
+
+- Correcto: «Antes verás sus datos, para que te asegures de que es la correcta, porque una vez eliminada no se puede
+  recuperar.».
+- Incorrecto: «Se abre el formulario con sus datos. Comprueba que es la que quieres. No se puede deshacer.».
+
+### De tú, y como un manual
+
+Se habla de tú, con verbos corrientes en un programa: pulsar, seleccionar, aparecer, mostrar, eliminar. Un manual no tiene por
+qué ser aburrido, pero tampoco cuenta una historia ni imita una conversación. Sin situaciones imaginadas («es
+posible que un compañero te diga…»), sin hacer hablar a la pantalla («la tabla dice», «el formulario no te ofrece») y sin
+coloquialismos. Tampoco de usted ni «el usuario deberá».
+
+Una palabra tiene un solo sentido en toda la página: si el lector «pulsa» un botón, no lo «presiona» después. Van fuera los
+incisos entre rayas, los paréntesis largos y los juegos de palabras, que además no se dejan traducir.
 
 ## Lo que la página promete
 
@@ -95,10 +157,11 @@ importación o cómo se escribe una búsqueda. Se titula con lo que reúne: «Co
 
 Un área tiene pocos conceptos y consultas. La mayoría de sus páginas son tareas.
 
-La portada de un área se titula con el nombre del área, dice para qué sirve, lista sus tareas y explica lo que
-necesitan todas antes de empezar. Es el `index.md` de la carpeta del área. Ejemplo de cómo se escribe:
-`operate/metrics/index.md`, aunque sus nueve tareas pasan del tope. Una portada lista ocho tareas como mucho.
-Para añadir otra, se funde con una que ya está o se explica en el pull request por qué hace falta.
+La portada de un área se titula con el nombre del área. Cuenta para qué sirve y cómo se trabaja con ella: qué es cada cosa,
+en qué orden se hace, qué conviene saber antes y qué consecuencias tiene. Después lista sus tareas. Quien lee solo la portada
+entiende el área, y quien ya la conoce llega a su tarea. Es el `index.md` de la carpeta del área, y su modelo,
+`archivist/describe/index.md`. Una portada lista ocho tareas como mucho. Para añadir otra, se funde con una que ya está o se
+explica en el pull request por qué hace falta.
 
 La portada de un lector lista sus áreas, o sus tareas si no tiene áreas, y es el `index.md` de su carpeta. «Novedades»
 tiene una entrada por versión, con lo que cambia para quien usa nubarchiva, y el portal de difusión tiene la suya en
@@ -148,66 +211,33 @@ La entrada de la página en `nav` de `mkdocs.yml` es su título o una forma más
 
 - Correcto: «Montar un carrusel» en `nav` para la página «Montar un carrusel de imágenes» (`carousel.md`).
 
-## El resultado, en la primera frase
+## Lo primero, qué se consigue
 
-La primera frase dice qué consigue el lector o qué hace la aplicación. Después, los pasos. El contexto y los matices
-van al final, y solo si cambian lo que el lector va a hacer.
+La página de una tarea empieza por lo que se puede hacer y, si hay más de una forma, cuándo conviene cada una. No empieza
+por cómo funciona por dentro.
 
-- Correcto: «El editor guarda cada cambio solo: no hay botón de guardar.» (`save-changes.md`).
-- Incorrecto: empezar explicando cómo funciona el guardado por dentro.
+- Correcto: «Puedes eliminar las descripciones de una en una o, si son muchas, marcarlas primero para revisarlas con
+  calma antes de borrarlas definitivamente.» (`delete-description.md`).
+- Incorrecto: «**Eliminar la descripción** la elimina del todo, después de que lo confirmes.».
 
-## Pasos numerados
+## Dónde se hace, no cómo se maneja la pantalla
 
-Las acciones propias de la tarea van en una lista numerada, en su orden. Rellenar un formulario o aceptar una
-ventana no es un paso. Tras la acción se dice solo lo que la pantalla no muestra o lo que tiene consecuencias.
+Se dice en qué pantalla y con qué botón se hace, en una frase. Poner el puntero, rellenar un formulario, confirmar una
+ventana o volver atrás no se cuenta.
 
-- Correcto: «Arriba, pulsa **Móvil**, **Tableta** o **Escritorio**. La página se dibuja con el ancho de ese
-  dispositivo: 375, 768 o 1280 píxeles.» (`publish.md`).
-- Incorrecto: tres pasos para escribir el usuario, escribir la contraseña y pulsar **Entrar**.
+- Correcto: «Se hace desde los resultados de búsqueda, con el icono **Eliminar la descripción**.».
+- Incorrecto: «1. Pasa el puntero por la descripción. 2. Pulsa el icono de la papelera. 3. Pulsa **Eliminar**.».
 
-Si la tarea se hace de varias formas, cada una va en su sección, con su lista. Una alternativa corta, como el
-teclado, va en una frase tras la lista.
-
-## Tuteo, con la voz del producto
-
-Se habla al lector de tú, con la voz formal de los textos de la aplicación.
-El registro es el cuidado que espera quien trabaja en un archivo o una biblioteca, sin coloquialismos, y la cercanía
-la da el tú; para matizar se usan el condicional con «si» y las construcciones con «se». La fuente de esta voz es
-la guía de microcopy del producto (`microcopy-guidelines.md` del workspace, §1).
-
-- Correcto: «Los visitantes del portal no ven nada de lo que cambias hasta que publicas.» (`publish.md`).
-- Correcto: «Si recargas la página, el cambio sigue ahí.» (`save-changes.md`).
-- Incorrecto: «El usuario deberá pulsar…», «Pulse…».
-
-## Castellano de España
-
-Si el diccionario de la RAE marca un uso como de América, se escribe el de España.
-
-- Correcto: «un móvil» (`publish.md`). Incorrecto: «un celular».
-- Correcto: «En cuanto sales…». Incorrecto: «Recién sales…».
-- Correcto: «Si no encuentras **Publicar**…». Incorrecto: «Si no ubicas **Publicar**…».
-
-## Castellano fácil de traducir
-
-Habrá versión en inglés, así que se escribe para que se traduzca frase a frase:
-
-- Una idea por frase. Dos verbos principales unidos por «y» suelen ser dos frases.
-- Sin incisos entre rayas ni paréntesis largos.
-- Sin modismos ni juegos de palabras.
-- Una palabra, un sentido en toda la página. Si el lector «pulsa» un botón, no lo «presiona» ni lo «clica» después.
-
-Ejemplo correcto: «Para cambiar un bloque, primero lo seleccionas. Sus opciones se abren en el panel de la derecha.»
-(`select-block.md`).
-
-Las reglas generales de redacción están en la guía de idioma del workspace (`language-guidelines.md`, §2 y §5).
+La lista numerada queda para lo que tiene varios pasos propios de nubarchiva cuyo orden no se adivina, como preparar una
+hoja de importación. Si la tarea se hace de varias formas, cada una va en su sección.
 
 ## Botones, menús y campos, como los rotula la aplicación
 
 Lo que se ve escrito en pantalla se nombra con el texto exacto de la aplicación, con sus mayúsculas:
 
 - Botones, menús, pestañas y campos, en negrita: **Publicar**, **Vista previa**, **Más acciones**.
-- Los avisos y mensajes, entre comillas angulares y completos: «¡Publicado! Los visitantes ya ven tus cambios.»
-  (`publish.md`).
+- Un aviso se cita solo si el lector llega a la página con él, porque no lo entiende o lo está buscando. Entonces va entero,
+  entre comillas angulares. Los demás no se cuentan: ya los ve en su pantalla.
 - Para llegar a una pantalla, su ruta en un solo paso: «En **Administración**, apartado **Difusión**, pulsa **Páginas
   del portal**.». Incorrecto: dos pasos, uno por menú.
 
@@ -215,6 +245,25 @@ El texto se comprueba en el código o en la pantalla, nunca de memoria. Si la ap
 cambia con ella.
 
 Las teclas van en texto normal: Tab, Intro.
+
+## Cómo se escribe una novedad
+
+Las novedades se escriben en el changelog de la aplicación y de cada módulo, y de ahí pasan a «Novedades». Las lee quien
+usa nubarchiva, no quien ha hecho el cambio.
+
+- Una línea habla de una sola cosa y a un solo lector. Lo que nota quien usa la aplicación no va junto a lo que tiene que
+  hacer quien mantiene el servidor.
+- En una corrección se dice qué pasaba y cuándo, y qué pasa ahora. En un cambio, cómo era y cómo es.
+- Se dice en qué pantalla se nota, con el nombre que tiene en la aplicación. Las piezas internas y los casos que nadie va a
+  encontrarse no se cuentan.
+- Una propiedad de configuración solo aparece si quien mantiene la instalación tiene que tocarla, y se dice qué cambia al
+  hacerlo.
+
+Correcto: «En el móvil, el menú de acciones de los resultados y el de ordenarlos salían cortados. Ya se ven
+enteros.». Incorrecto: «El desplegable con buscador de la gestión sabe enseñar una lista en árbol.».
+
+Una nota de actualización conserva su formato de siempre, dónde, qué hacer y cómo comprobarlo, y sus órdenes no se tocan. Lo que
+cambia es la frase, con estas mismas reglas.
 
 ## Página de producto, sin cliente
 
@@ -238,7 +287,7 @@ la página de producto para lo común.
   - Correcto: cambiar el paso `portal.save-changes` si no se lee el aviso «Guardado».
   - Incorrecto: el menú superior entero en una franja de 1038 × 89 píxeles, de letra diminuta en el sitio.
 - Una captura va solo donde ayuda a localizar algo en la pantalla o a reconocer el resultado.
-- La captura acompaña al paso que muestra, nunca lo sustituye: la página se entiende sin ver las imágenes.
+- La captura acompaña a lo que muestra, nunca lo sustituye: la página se entiende sin ver las imágenes.
 - Cada imagen lleva un texto alternativo que dice lo que muestra.
 
 ## Oscaria, el mundo de los ejemplos
@@ -301,22 +350,24 @@ lista que ya cumple su tope o que ya no existe: de esa solo avisa, para quitarla
 ## Lista de comprobación
 
 1. La página es de un solo lector y contesta que sí a las tres preguntas de «Qué entra en la guía».
-2. Una tarea, un concepto o una consulta por página; una portada lista ocho tareas como mucho.
-3. 600 palabras o menos, sin la cabecera.
-4. El título de una tarea dice la tarea, en infinitivo y con las palabras del lector.
-5. La primera frase dice el resultado.
-6. Ningún paso enseña a rellenar un formulario, aceptar una ventana ni moverse por un menú.
-7. Tuteo, con la voz de la aplicación, en castellano de España.
-8. Una idea por frase, sin incisos entre rayas ni modismos.
-9. Cada rótulo y aviso coincide letra a letra con la aplicación.
-10. No nombra clientes, instituciones reales ni el trabajo con varias instituciones; las personalizaciones, como
+2. Se sabe para qué sirve cada función que cuenta, y de dónde se sabe. Ninguna consecuencia se cuenta como objetivo.
+3. Una tarea, un concepto o una consulta por página. La portada explica el área antes de listar sus tareas, ocho como mucho.
+4. 600 palabras o menos, sin la cabecera.
+5. El título de una tarea dice la tarea, en infinitivo y con las palabras del lector.
+6. Empieza por lo que se consigue.
+7. Nada explica cómo se maneja una pantalla: ni el puntero, ni un formulario, ni confirmar una ventana.
+8. Ninguna frase se puede pasar al inglés palabra por palabra. Las frases se enlazan, de tú, sin escenas ni pantallas que
+   hablan.
+9. Comparada con el texto anterior, no falta ninguna condición, y lo que se ha quitado se ha quitado a propósito.
+10. Cada rótulo coincide letra a letra con la aplicación, y solo se cita el aviso que el lector busca o no entiende.
+11. No nombra clientes, instituciones reales ni el trabajo con varias instituciones; las personalizaciones, como
     capacidades.
-11. Cada captura sale de la orden sin retoques, se lee en el sitio y ayuda a localizar algo o a ver el resultado.
-12. Ejemplos con los datos de Oscaria, sin relato, e imágenes de dominio público o CC0 con su procedencia registrada.
-13. La cabecera dice el público, su etiqueta y el tipo, `python3 tools/check_pages.py` no encuentra nada y la página
+12. Cada captura sale de la orden sin retoques, se lee en el sitio y ayuda a localizar algo o a ver el resultado.
+13. Ejemplos con los datos de Oscaria, sin relato, e imágenes de dominio público o CC0 con su procedencia registrada.
+14. La cabecera dice el público, su etiqueta y el tipo, `python3 tools/check_pages.py` no encuentra nada y la página
     está en la carpeta de su área y en `nav` de `mkdocs.yml`.
-14. Si la página se mueve, se funde o se retira, deja su línea en `redirects.yml` y pone al día las suyas de
+15. Si la página se mueve, se funde o se retira, deja su línea en `redirects.yml` y pone al día las suyas de
     `help.yml`.
-15. Lo que dice se ha visto funcionar o, si falla o falta configuración y está claro cómo debe ir, lo cuenta así, con
+16. Lo que dice se ha visto funcionar o, si falla o falta configuración y está claro cómo debe ir, lo cuenta así, con
     su incidencia y su caso `known-bug`. Es la forma recomendada y, si dice cómo se comporta la aplicación, un caso de
     `nuba-qa` lo comprueba y nombra la página.

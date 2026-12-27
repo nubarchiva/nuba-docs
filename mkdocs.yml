@@ -108,7 +108,7 @@ nav:
           - Editar una descripción: archivist/describe/edit-description.md
           - Mover a otra serie o fondo: archivist/describe/move-description.md
           - Añadir personas, lugares y materias: archivist/describe/add-access-points.md
-          - Eliminar una descripción: archivist/describe/delete-description.md
+          - Eliminar descripciones: archivist/describe/delete-description.md
       - Autoridades:
           - archivist/authorities/index.md
           - Buscar una autoridad: archivist/authorities/find-authority.md
