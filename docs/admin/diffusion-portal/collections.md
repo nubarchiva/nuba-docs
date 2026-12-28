@@ -17,8 +17,8 @@ Cada tarjeta se añade en la pestaña **Elementos**, [eligiendo a qué lleva](ch
 ficha, la tarjeta toma de ella el título, el resumen, la imagen y la fecha, y se actualiza cuando cambian. Lo que cambies en la
 tarjeta no cambia la página ni la ficha. Los visitantes no ven la tarjeta si no pueden ver la página o la ficha a la que lleva.
 
-De cualquier otro enlace, como una búsqueda, un PDF o una dirección web, no se toma ningún dato, así que tienes que escribir el
-título y [elegir la imagen](choose-images.md), que se pone en **Portada**.
+Si lleva a otro sitio, como una búsqueda, un PDF o una dirección web, la tarjeta no toma ningún dato, así que tienes que escribir
+el título y [elegir la imagen](choose-images.md), que se pone en **Portada**.
 
 Una tarjeta que [abre una galería](collection-gallery.md) se crea con **Añadir tarjeta sin enlace**.
 
@@ -29,9 +29,10 @@ la imagen, se muestran el título, la fecha y el resumen. Si va sobre la imagen,
 portada no se ven.
 
 Con el texto sobre la imagen, el título va en una franja al pie de la portada. Si está activado **Título y capa al pasar el
-ratón**, la portada se oscurece al pasar el ratón y muestra también la **Imagen redonda**, si la has puesto, y, en las tarjetas
-que abren una página, un enlace con el texto que escribas en **Texto del enlace de cada tarjeta**. Si no escribes ninguno, no hay
-enlace. Si lo desactivas, tienes que marcar **Título siempre visible** para que el título se siga viendo.
+ratón**, la portada se oscurece al pasar el ratón y muestra también la **Imagen redonda** que hayas puesto. Las tarjetas que abren
+una página muestran además un enlace, si has escrito algo en **Texto del enlace de cada tarjeta**.
+
+Si desactivas **Título y capa al pasar el ratón**, tienes que marcar **Título siempre visible** para que el título se siga viendo.
 
 Las portadas se recortan según lo que elijas en **Forma de las portadas**.
 

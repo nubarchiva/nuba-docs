@@ -17,8 +17,8 @@ En **Administración**, apartado **Difusión**, abre **Páginas del portal**. En
 ![El diálogo Empezar con un portal de ejemplo, con sus tres portales.](../../assets/screenshots/es/diffusion-portal/start-from-example/choose-example.png){ width="640" }
 
 Se puede hacer aunque ya tengas un portal, porque tus páginas, tu portada y tu menú no se modifican. Si una página del ejemplo
-tiene la misma dirección que una tuya, se crea con una dirección distinta, y los enlaces del ejemplo ya la tienen en cuenta. El
-menú del ejemplo solo se crea si el portal no tiene todavía páginas ni menú.
+tiene la misma dirección que una tuya, se crea con una dirección distinta, y los enlaces del ejemplo llevan a ella. El menú del
+ejemplo solo se crea si el portal no tiene todavía páginas ni menú.
 
 ## Adaptarlas a tu archivo
 
@@ -26,8 +26,8 @@ Además de los textos y las imágenes, cambia [los PDF de muestra](link-pdf.md).
 fotografías, puedes mostrar en ellos las de tu catálogo con [una búsqueda](catalog-search-block.md).
 
 En la lista, las páginas que conservan textos o imágenes del ejemplo tienen la marca **Contenido del ejemplo**. La marca puede
-desaparecer aunque quede algún dato inventado, porque basta con cambiar la frase en la que está. Por eso, antes de publicar una
-página, léela entera y revisa sobre todo el teléfono, el correo, la dirección y los días de los avisos.
+desaparecer aunque quede algún dato inventado. Por ejemplo, si corriges una frase y dejas en ella el teléfono del ejemplo. Por
+eso, antes de publicar una página, léela entera y revisa sobre todo el teléfono, el correo, la dirección y los días de los avisos.
 
 ## Publicarlas o eliminarlas
 
@@ -36,10 +36,10 @@ Si lo cierras, no vuelve a aparecer, pero puedes hacer lo mismo [seleccionándol
 
 ![El mensaje del portal de ejemplo, encima de la lista de páginas.](../../assets/screenshots/es/diffusion-portal/start-from-example/started-example.png){ width="638" }
 
-**Publicar todas…** indica antes en qué páginas queda contenido del ejemplo, aunque no impide publicarlas. Tu portada solo se
-sustituye por la del ejemplo si lo eliges al publicar, y las páginas solo se añaden al menú que ya tuvieras si lo indicas.
+Al pulsar **Publicar todas…** puedes ver en qué páginas queda contenido del ejemplo antes de confirmar. Si ya tenías portada o
+menú, ahí mismo decides si la del ejemplo sustituye a la tuya y si sus páginas se añaden a tu menú.
 
-Si con el ejemplo se creó un menú, al publicar sus páginas los visitantes lo ven en lugar del menú de la aplicación, también en el
+Si con el ejemplo se creó un menú, al publicar las páginas los visitantes lo ven en lugar del menú de la aplicación, también en el
 catálogo público. La instalación se puede configurar para que [se muestren los dos](portal-menu.md).
 
 Al eliminar las páginas del ejemplo se pierden también los cambios que hayas hecho en ellas y el menú que se creó con el ejemplo,

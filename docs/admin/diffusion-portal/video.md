@@ -7,10 +7,11 @@ tags:
 
 # Poner un vídeo
 
-El bloque **Vídeo** puede mostrar uno de YouTube, uno de Vimeo o un fichero MP4 que tengas en nubarchiva.
+Con el bloque **Vídeo** puedes poner en la página un vídeo de YouTube, de Vimeo o de un fichero MP4 que tengas en nubarchiva.
 
-El bloque nuevo tiene un vídeo, un título y un pie de ejemplo. Cambia los tres. Si se te olvida el título o el pie, aparecerán [en
-la revisión que se hace al publicar](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla), pero el vídeo no.
+El bloque nuevo tiene un vídeo, un título y un pie de ejemplo. Cambia los tres. [La revisión que se hace al
+publicar](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla) avisa si quedan el título o el pie del ejemplo, pero no si
+queda el vídeo.
 
 ## Un vídeo de YouTube
 
@@ -36,4 +37,4 @@ Un MP4 puede subirse bien y no reproducirse después. En ese caso, expórtalo de
 ## Al abrir la página
 
 En el grupo **Al abrir la página** puedes hacer que el vídeo empiece solo. Empezará siempre sin sonido, porque los navegadores no
-permiten otra cosa, y el visitante podrá activar el sonido. Este grupo no aparece en un vídeo de YouTube que se abre en YouTube.
+permiten otra cosa, pero el visitante podrá activarlo. Este grupo no aparece si has elegido que el vídeo se abra en YouTube.

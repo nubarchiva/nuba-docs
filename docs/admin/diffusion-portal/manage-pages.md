@@ -21,8 +21,7 @@ Las páginas que tenga dentro se mueven con ella. No hace falta corregir los enl
 solos, y los visitantes los ven ya corregidos. Quien tenga guardada la dirección anterior, o la haya enlazado desde otra web,
 llegará a la nueva.
 
-El título no se cambia ahí, sino en el editor, en **Más acciones**, **Propiedades de la página**, junto a [sus demás
-datos](page-details.md).
+El título se cambia en el editor, en **Propiedades de la página**, con [los demás datos de la página](page-details.md).
 
 ## Duplicar una página
 
@@ -35,7 +34,7 @@ visitantes.
 Al eliminar una página, los visitantes dejan de verla y se pierde su historial de versiones. No se puede deshacer. Si solo quieres
 que no se vea, puedes [dejar de publicarla](publish.md#dejar-de-publicar-una-pagina).
 
-Una página que tiene otras dentro solo se puede eliminar con todas ellas. Para conservar alguna, muévela antes.
+Si la página tiene otras dentro, se eliminan todas. Para conservar alguna, muévela antes.
 
 También puedes [eliminar varias a la vez](several-pages.md).
 
@@ -47,7 +46,7 @@ publicadas. Muestra el contenido que falta en cada una y los enlaces a páginas 
 línea se abre el bloque que hay que corregir.
 
 Aunque ninguna página de la lista tenga la marca **Le falta contenido**, puede haber enlaces que los visitantes no puedan abrir,
-porque la marca no los señala. En las páginas sin publicar no aparece nunca, aunque les falte algo.
+porque la marca no los señala. Tampoco aparece en una página sin publicar, aunque le falte algo.
 
 ## Otras acciones
 

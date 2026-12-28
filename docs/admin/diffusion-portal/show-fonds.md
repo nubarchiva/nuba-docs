@@ -8,7 +8,7 @@ tags:
 # Mostrar los fondos del archivo
 
 Un bloque **Tarjetas** puede mostrar los fondos del archivo, o las descripciones de otro nivel, como las series. Solo aparecen las
-descripciones públicas. Si más adelante añades otra de ese nivel al catálogo, aparecerá también en el bloque.
+descripciones públicas. Las que añadas más adelante al catálogo aparecerán también en el bloque.
 
 ## Elegir qué se muestra
 
@@ -17,10 +17,10 @@ En la pestaña **Elementos** del bloque, elige **De un nivel de descripción del
 ![La pestaña Elementos de un bloque Tarjetas, con las series del catálogo elegidas.](../../assets/screenshots/es/diffusion-portal/show-fonds/level-source.png){ width="394" }
 
 Si eliges un nivel que está por debajo de otro, como las series, puedes mostrar solo las de un fondo, en **Qué parte del cuadro se
-muestra**. También puedes reunir las tarjetas por uno de los niveles superiores, en **Agrupar**. Estos dos campos no aparecen si
-el nivel elegido no tiene ninguno por encima en tu cuadro.
+muestra**. En **Agrupar** puedes juntar las tarjetas que pertenecen a un mismo nivel superior, por ejemplo las series de cada
+fondo. Estos dos campos no aparecen si el nivel elegido no tiene ninguno por encima en tu cuadro.
 
-Si hay más de 2000 fichas de ese nivel, el bloque no se muestra. En ese caso, elige otro nivel o solo una parte del cuadro.
+Si hay más de 2000 descripciones de ese nivel, el bloque no se muestra. En ese caso, elige otro nivel o solo una parte del cuadro.
 
 ## Escribir otro resumen
 
@@ -39,5 +39,5 @@ Con **Una** en **Tarjetas por fila** se muestran como una lista, con el nombre d
 
 ## Qué se abre al pulsar una tarjeta
 
-Se abre en el catálogo una búsqueda con todo lo que depende de esa descripción o, si no hay nada, su ficha. Allí, el visitante
-tiene un enlace para volver a tu página.
+Se abre en el catálogo una búsqueda con todo lo que contiene ese fondo o esa serie. Si no contiene nada, se abre su ficha. Allí,
+el visitante tiene un enlace para volver a tu página.

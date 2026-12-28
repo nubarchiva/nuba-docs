@@ -14,8 +14,8 @@ sección](page-structure.md). En la vista **Visual** basta con pulsar el título
 
 ## Fondo
 
-Si eliges uno de los dos colores del portal, el fondo cambiará cuando cambie el color del portal. Si eliges un color a mano, con
-**Otro color**, no cambiará. El color del texto y de los enlaces se adapta al fondo para que se puedan leer.
+El color del portal, suave o intenso, se actualiza si más adelante se cambia ese color en todo el portal. El que elijas en **Otro
+color** se queda como está. El texto y los enlaces se ven claros u oscuros según el fondo, para que se puedan leer.
 
 ## Ancho
 

@@ -19,17 +19,16 @@ cambios hay que publicar la página.
 Si no los cambias, el resumen es el primer párrafo de la página, abreviado si es largo, y la imagen, la primera que tenga. Si
 escribes otro resumen, se muestra el tuyo hasta que pulses **Usar el primer párrafo de la página**.
 
-Para elegir la primera imagen no se tienen en cuenta el fondo de una **Caja de búsqueda**, los vídeos ni las imágenes que salen de
-una búsqueda del catálogo. Tampoco cuenta, ni para la imagen ni para el resumen, lo que haya en un **Aviso** que solo se muestra
-unos días.
+El fondo de una **Caja de búsqueda**, los vídeos y las imágenes que salen de una búsqueda del catálogo no cuentan como primera
+imagen. Lo que haya en un **Aviso** que solo se muestra unos días no se usa para la imagen ni para el resumen.
 
 ## La fecha
 
 La fecha puede ser un día (12/06/1931), un mes (06/1931) o un año (1931). Si está vacía cuando publicas la página por primera vez,
 se pone la de ese día, y no cambia al publicarla de nuevo.
 
-En la página de un acto, escribe el día en que se celebra, y así un bloque podrá [mostrar solo los próximos](show-pages.md). La
-fecha no retrasa la publicación: los visitantes ven la página desde que la publicas.
+En la página de un acto, escribe el día en que se celebra, y así un bloque podrá [mostrar solo los próximos actos](show-pages.md).
+Aunque la fecha sea futura, los visitantes ven la página desde que la publicas.
 
 Al duplicar una página se copian el resumen, la imagen y las etiquetas, pero no la fecha.
 
@@ -41,5 +40,5 @@ el buscador y pulsa **Usar**.
 ## El aspecto de la página
 
 Para que la fecha se vea también en la propia página, sin escribirla en el texto, marca **Mostrar la fecha debajo del título** en
-**Aspecto de la página**, en las mismas propiedades. Solo se ve si está marcada también **Mostrar el título en el contenido**. Ahí
-se eligen además el **Ancho de la página** y la **Separación entre columnas**.
+**Aspecto de la página**, en las mismas propiedades. La fecha solo se ve si está marcada también **Mostrar el título en el
+contenido**. Ahí se eligen además el **Ancho de la página** y la **Separación entre columnas**.
