@@ -26,7 +26,8 @@ El bloque muestra las páginas que están dentro de la página donde lo pones. P
 en la de inicio, elige «Noticias» en **Qué páginas se muestran**. Solo aparecen las que están publicadas. Las que haya dentro de
 una noticia no se muestran. Puedes limitarlas por **Etiquetas** o por **Fechas**, y mostrar 30 como máximo.
 
-Si ninguna página cumple lo que has elegido, los visitantes no ven el bloque.
+Si falta alguna que esperabas, el motivo está en la pestaña **Elementos** del bloque. Cuando no se puede mostrar ninguna, los
+visitantes no ven el bloque.
 
 ## Cambiar una de las páginas
 

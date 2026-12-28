@@ -42,5 +42,7 @@ debajo. Si dejas de publicar una página, conserva su sitio y su texto en el men
 
 Cuando no queda en el menú ninguna página publicada, los visitantes vuelven a ver el de la aplicación.
 
-Con la sesión iniciada se mantiene el menú de la aplicación y, en las páginas del portal, el del portal aparece debajo. Para verlo
-como un visitante, abre el portal en una ventana privada del navegador.
+## Verlo como un visitante
+
+Con la sesión iniciada se mantiene el menú de la aplicación y, en las páginas del portal, el del portal aparece debajo. Para ver
+solo el del portal, abre el portal en una ventana privada del navegador.

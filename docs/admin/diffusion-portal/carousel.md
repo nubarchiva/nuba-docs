@@ -22,13 +22,13 @@ las imágenes. De ella dependen otras opciones:
 
 | Forma | Qué se ajusta |
 |---|---|
-| **Una, a todo el ancho** | La **Altura**: 300 píxeles si es **Baja**, 400 si es **Media** y 500 si es **Alta**. También puedes poner debajo unos puntos con los que el visitante va directamente a una imagen. |
+| **Una, a todo el ancho** | La **Altura**: 300 píxeles si es **Baja**, 400 si es **Media** y 500 si es **Alta**. Es la única forma con un punto por imagen, para ir directamente a cualquiera de ellas. |
 | **Varias, cada una con su forma** | La **Altura**, con las mismas medidas. |
 | **Varias, del mismo tamaño** | El **Tamaño de las imágenes**: en un ordenador se ven cinco si son **Pequeñas**, cuatro si son **Medianas** y tres si son **Grandes**. Cada imagen puede llevar una **Descripción** debajo del título. |
 
 ## Que las imágenes pasen solas
 
-Un carrusel nuevo cambia de imagen cada 5 segundos. Mientras el visitante tiene el ratón encima, no se mueve. Para que no se mueva
-nunca solo, desactiva **Pasar las imágenes solas**.
+Un carrusel nuevo cambia de imagen cada 5 segundos. Se para mientras el visitante tiene el ratón encima, y deja de moverse solo en
+cuanto pasa una imagen a mano. Para que no se mueva nunca solo, desactiva **Pasar las imágenes solas**.
 
-Ahí mismo puedes cambiar los 5 segundos.
+El tiempo se cambia en **Cada cuánto**.

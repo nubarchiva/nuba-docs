@@ -34,7 +34,7 @@ bloque la necesita, el cambio se guarda, pero el campo queda marcado como [dato 
 
 ## Ancho recomendado
 
-Una imagen demasiado estrecha para el bloque puede verse borrosa. El editor te avisa cuando la eliges. Estos son los anchos
+Una imagen demasiado estrecha para el bloque puede verse borrosa. El editor te avisa debajo de la miniatura. Estos son los anchos
 recomendados, en píxeles:
 
 | Bloque | Campo | Ancho |

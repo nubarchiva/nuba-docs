@@ -31,6 +31,6 @@ vuelve al último valor guardado. Ese es también el que verán los visitantes s
 Al quitar algo con contenido, como un bloque, una sección con sus bloques o una tarjeta con datos, aparece un aviso con el botón
 **Deshacer**. Solo sirve para lo último que has quitado, y deja de funcionar en cuanto se cambia cualquier otra cosa en la página.
 
-Si ya no puedes deshacerlo y la página está publicada, puedes recuperarlo [descartando los cambios sin
+Si ya no puedes deshacerlo y la página ya se había publicado, puedes recuperarlo [descartando los cambios sin
 publicar](versions.md#descartar-los-cambios-sin-publicar) o [volviendo a una versión anterior](versions.md). En los dos casos
 pierdes también los demás cambios que no hayas publicado.

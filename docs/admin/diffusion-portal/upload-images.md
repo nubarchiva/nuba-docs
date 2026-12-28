@@ -30,7 +30,8 @@ MP4](video.md#un-video-de-la-institucion) y [PDF](link-pdf.md), salvo que la ins
 
 Las imágenes tienen que ser jpg, jpeg, png, webp o gif. Se comprueba también el contenido del fichero, no solo la extensión.
 
-Una imagen nunca sustituye a otra que se llame igual en la misma carpeta: la nueva no se sube.
+Una imagen nunca sustituye a otra que se llame igual en la misma carpeta: la nueva no se sube. Cámbiale el nombre, o elige la que
+ya está si es la misma.
 
 Si tu institución tiene una cuota de espacio, en **Ficheros del portal** puedes ver cuánto queda. Antes de eliminar un fichero
 para hacer sitio, mira en la columna **Se usa en** si lo muestra alguna página.

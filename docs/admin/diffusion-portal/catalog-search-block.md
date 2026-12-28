@@ -20,8 +20,7 @@ Después, en la pestaña **Elementos** del bloque, elige **De una búsqueda del 
 
 Lo que hubieras añadido tú al bloque deja de verse, pero se conserva por si vuelves a elegir **Lo añado yo**.
 
-El bloque puede mostrar 30 fichas como máximo. Si la página de resultados del catálogo tiene menos, solo muestra las de esa
-primera página.
+El bloque puede mostrar 30 fichas como máximo. Las busca entre los 30 primeros resultados.
 
 En las **Tarjetas**, lo que ocurre al pulsar la portada se elige para todas a la vez, en la pestaña **Opciones**, grupo **Al
 pulsar una tarjeta**.
