@@ -47,13 +47,15 @@ Si la plantilla conserva textos o imágenes del ejemplo de un bloque, la página
 editor te los señala
 ([Si hay que revisar la página antes de publicarla](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla)).
 
-La página usa las imágenes y los vídeos de la plantilla, que están en **Imágenes y vídeos del portal**.
+La página usa las imágenes y los vídeos de la plantilla, que están en **Ficheros del portal**.
 
 Quien administra el portal añade, actualiza, oculta y elimina las plantillas
 ([Mantener las plantillas de página](maintain-templates.md)).
 
 ## Otras formas de empezar
 
+- Para crear a la vez las páginas de un portal entero, usa un ejemplo
+  ([Empezar con un portal de ejemplo](start-from-example.md)).
 - Para traer una página guardada en un fichero, pulsa **Más acciones**, al lado de **Nueva página**, e **Importar
   desde archivo…** ([Importar una página](import-page.md)).
 - Para partir de una página que ya tienes, en su fila pulsa **Más acciones** y **Duplicar**. La copia aparece en la

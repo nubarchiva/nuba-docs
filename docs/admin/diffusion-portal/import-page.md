@@ -15,7 +15,7 @@ revisa el fichero y dice qué le falta, con el bloque y el campo.
 1. En la lista **Páginas del portal** ([Antes de empezar](index.md#antes-de-empezar)), pulsa **Más acciones**, al
    lado de **Nueva página**, e **Importar desde archivo…**.
 
-    ![El menú Más acciones, al lado de Nueva página, con Importar desde archivo….](../../assets/screenshots/es/diffusion-portal/import-page/menu.png){ width="223" }
+    ![El menú Más acciones, al lado de Nueva página, con Importar desde archivo….](../../assets/screenshots/es/diffusion-portal/import-page/menu.png){ width="290" }
 
 2. Elige el fichero, de 1 MB como mucho y con la extensión `.yml` o `.yaml`, y pulsa **Revisar el archivo**.
 3. Lee lo que dice la revisión. Si el fichero se puede importar, pulsa **Importar**.
@@ -35,7 +35,7 @@ sustituirlos se muestran las diferencias. **Sustituir mis cambios** los pierde.
 antes:», la lista dice qué queda por arreglar en la página. Puedes importarla y arreglarlo después en el editor. Por
 ejemplo:
 
-- Una imagen del fichero no está en **Imágenes y vídeos del portal**: «En «Imagen con pie», lo elegido en «Imagen» ya no
+- Una imagen del fichero no está en **Ficheros del portal**: «En «Imagen con pie», lo elegido en «Imagen» ya no
   está disponible. Vuelve a seleccionarlo.». También puedes subir antes la imagen, en la misma carpeta y con el mismo
   nombre que en el fichero ([Elegir imágenes](choose-images.md)).
 - Falta un dato obligatorio: «En «Imagen con pie», falta «Pie de foto». Complétalo.».
