@@ -46,7 +46,7 @@ Está en **Administración**, apartado **Imágenes y digitalizaciones**, **Gesti
 puede usar el rol **Administrador**, aunque se puede configurar para otros roles. Para añadir digitalizaciones desde el
 formulario de una descripción basta con el rol **Archivero**.
 
-Las imágenes y los vídeos del portal se guardan aparte, en **Imágenes y vídeos del portal**, dentro del apartado
+Las imágenes, los vídeos y los PDF del portal se guardan aparte, en **Ficheros del portal**, dentro del apartado
 **Difusión**. Los ficheros se previsualizan, se mueven y se eliminan del mismo modo, y sus miniaturas también se pueden
 cambiar y regenerar. En cambio, al subir un fichero no se puede sobrescribir otro con el mismo nombre.
 

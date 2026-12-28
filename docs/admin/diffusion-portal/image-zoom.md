@@ -10,7 +10,7 @@ tags:
 El bloque **Imagen con pie** muestra una imagen con un texto debajo. Puedes hacer que, al pulsarla, el visitante la
 vea ampliada sobre la página, con el mismo pie.
 
-En **Fondos y colecciones**, cada colección puede abrir su galería, una serie de imágenes que el visitante recorre al
+En **Tarjetas**, cada tarjeta puede abrir su galería, una serie de imágenes que el visitante recorre al
 pulsar la portada ([Abrir la galería de una colección](collection-gallery.md)).
 
 ## Configurar la ampliación
