@@ -10,9 +10,8 @@ tags:
 Lo que cambies en un campo se aplica a todas las descripciones que usan esa plantilla, también a las que ya existen.
 
 Los campos se cambian en **Administración**, apartado **Configuración de la descripción**, **Plantillas de
-descripción**. Al editar la plantilla, están en **Contenidos de la plantilla**. El botón **Guardar** de la ventana del
-campo todavía no guarda la plantilla: si sales sin pulsar también el **Guardar** que está debajo de la lista de campos,
-el cambio se pierde.
+descripción**. Al editar la plantilla, están en **Contenidos de la plantilla**. Cuando cierres la ventana del campo con
+**Guardar**, pulsa también el **Guardar** que está debajo de la lista de campos. Si no, el cambio se pierde.
 
 | Dato | Efecto al describir |
 |---|---|
@@ -29,5 +28,5 @@ hasta que escribes su ayuda.
 
 No cambies **Tipo**, **Valor por defecto** ni **Configuración**, que dependen de cómo está programado el campo. Si el
 **Tipo** o la **Configuración** no son correctos, al describir aparece «Este campo no se puede mostrar.» en el lugar del
-campo. Las descripciones conservan los datos que ya tenían en ese campo, y los demás se pueden seguir
-rellenando y guardando.
+campo. Las descripciones conservan los datos que ya tenían en él, y se pueden seguir rellenando y guardando los demás
+campos.

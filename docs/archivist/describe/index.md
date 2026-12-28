@@ -11,15 +11,15 @@ Al crear una descripción eliges su nivel superior entre las que ya existen, por
 alta antes que sus expedientes. El nivel superior [se puede cambiar más adelante](move-description.md). Si cambias el de
 una serie, sus expedientes siguen dentro de ella.
 
-Los campos que aparecen, y cuáles son obligatorios, dependen de la plantilla que elijas en **Plantilla:**. [Un
+Los campos que aparecen, y cuáles son obligatorios, dependen de lo que elijas en **Plantilla:** al describir. [Un
 administrador puede cambiar los campos de cada una](../../admin/description-setup/change-form-field.md). Algunos campos
 tienen junto a su nombre un icono de información que explica qué se espera en ellos, y esa ayuda se abre también con F1
 cuando el cursor está en el campo.
 
 La plantilla se puede cambiar por otra, incluso después de guardar la descripción. Si la nueva no tiene alguno de los
-campos de la anterior, sus datos se conservan. Los que acabas de escribir se muestran al final y se guardan con lo demás,
-salvo que los borres ahí. Los que ya estaban guardados dejan de verse al describir, y para corregirlos hay que volver a
-elegir una plantilla que tenga ese campo.
+campos de la anterior, sus datos se conservan. Lo que acabas de escribir se muestra al final de la página y se guarda
+con lo demás, salvo que lo borres ahí. En cambio, los datos que ya estaban guardados dejan de verse al describir, y para
+corregirlos hay que volver a elegir una plantilla que tenga ese campo.
 
 Para describir varios expedientes parecidos, **Guardar y nuevo** guarda la descripción y abre otra con los mismos datos,
 salvo las digitalizaciones. Las casillas que hay a la izquierda de los campos [indican cuáles se

@@ -17,17 +17,16 @@ Una digitalización que ya está en la descripción no se añade otra vez.
 
 ## Subir ficheros de tu equipo
 
-Con **Subir ficheros** puedes subir varios a la vez, o carpetas enteras. Se guardan en cuanto se suben, antes de guardar
-la descripción, en la **Carpeta de destino** que elijas del [gestor de
-digitalizaciones](index.md#el-gestor-de-digitalizaciones). Por eso, si sales sin guardar la descripción, siguen en el
-gestor, aunque no estén en ninguna.
+Con **Subir ficheros** puedes subir varios a la vez, o carpetas enteras. Quedan desde ese momento en la **Carpeta de
+destino** que elijas del [gestor de digitalizaciones](index.md#el-gestor-de-digitalizaciones), aunque después salgas sin
+guardar la descripción.
 
 Si el mismo fichero ya está en esa carpeta, no se guarda otra vez, y la descripción usa el que había. Si hay otro
 distinto con el mismo nombre, con **Cambiar el nombre** el tuyo se sube con un número detrás, como «acta (2).pdf». Al
 pulsar **Cancelar la subida**, los ficheros que ya se habían subido se quedan.
 
 Los que superan el tamaño máximo o tienen un formato no admitido se quedan fuera, y los demás se suben. Esos límites [se
-pueden configurar](index.md#lo-que-se-puede-personalizar). Si el almacén de digitalizaciones está configurado como de
+pueden configurar](index.md#lo-que-se-puede-personalizar). Si el gestor de digitalizaciones está configurado como de
 solo lectura, el botón **Subir ficheros** no aparece.
 
 ## Elegir ficheros que ya están subidos
@@ -49,9 +48,9 @@ miniatura. Los dos se pueden cambiar después con **Corregir el enlace**.
 ## Ordenar las digitalizaciones
 
 La ficha muestra las digitalizaciones en el orden que tienen en este campo, y en los resultados de búsqueda aparece la
-primera. Para cambiarlo, arrástralas o escribe su número con **Mover a otra posición**. Si marcas varias y arrastras una,
-o pulsas **Mover**, se mueven todas y quedan juntas, en el orden que tenían. **Ordenar por nombre**, en cambio, las
-ordena todas, no solo las marcadas.
+primera. Para cambiar el orden, arrástralas o escribe su número con **Mover a otra posición**. Si marcas varias y
+arrastras una, o pulsas **Mover**, se mueven todas y quedan juntas, en el orden que tenían. **Ordenar por nombre**, en
+cambio, las ordena todas, no solo las marcadas.
 
 ![Dos digitalizaciones marcadas en la vista de lista. Arriba, «2 seleccionados» y los botones «Deseleccionar», «Mover» y «Quitar».](../../assets/screenshots/es/archivist/digitizations/resources-selection.png){ width="645.5" }
 
