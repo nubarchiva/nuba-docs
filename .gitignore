@@ -1,6 +1,7 @@
-# MkDocs
+# Sitio construido
 site/
 .cache/
+.build-*
 
 # Python
 *.pyc

@@ -7,53 +7,31 @@ tags:
 
 # Subir digitalizaciones al gestor
 
-En el gestor de digitalizaciones subes de una vez muchos ficheros o carpetas enteras. Después los asocias a sus
-descripciones con **Seleccionar del archivo**, al editar cada una
-([Añadir digitalizaciones a una descripción](add-to-description.md#elegir-ficheros-que-ya-estan-subidos)).
+En el [gestor de digitalizaciones](index.md#el-gestor-de-digitalizaciones) se suben de una vez muchos ficheros o carpetas
+enteras, que después se asocian a cada descripción [con **Seleccionar del
+archivo**](add-to-description.md#elegir-ficheros-que-ya-estan-subidos). Por defecto solo lo puede usar un administrador; si
+no lo ves en **Administración**, pídele que suba los ficheros o que te dé acceso.
 
-De serie, el gestor solo lo tiene el rol **Administrador**. Si no lo ves en **Administración**, pide a quien administra
-nubarchiva que suba los ficheros o que te dé acceso.
-
-1. En **Administración**, apartado **Imágenes y digitalizaciones**, pulsa **Gestión de digitalizaciones**.
-2. Entra en la carpeta donde quieres los ficheros. **Nueva carpeta** crea una dentro de la que tienes abierta.
-3. Pulsa **Subir**. Se abre la ventana **Subir ficheros**.
-4. Arrastra a la ventana los ficheros o las carpetas de tu equipo. También puedes pulsar **Subir ficheros** o **Subir
-   carpeta** y elegirlos.
+Los ficheros se guardan en la carpeta que tengas abierta, y con **Nueva carpeta** puedes crear otra dentro de ella. Pulsa
+**Subir** y arrastra a la ventana los ficheros o las carpetas de tu equipo, o elígelos con **Subir ficheros** o
+**Subir carpeta**. La subida empieza en ese momento, sin confirmarla, y las carpetas conservan sus subcarpetas.
 
 ![La ventana «Subir ficheros», con la zona para arrastrar los ficheros o las carpetas y los botones «Subir ficheros» y «Subir carpeta».](../../assets/screenshots/es/archivist/digitizations/upload-window.png){ width="739" }
 
-La subida empieza en cuanto eliges los ficheros, y la ventana dice por cuál va. Al terminar, un aviso dice cuántas
-digitalizaciones se han subido y aparecen en la carpeta con su miniatura. La de un PDF o un vídeo puede tardar: mientras
-tanto, la fila dice «Generando miniatura…».
+Si un fichero no se admite por su tamaño, su formato o su nombre, los demás se suben igualmente. Con **Cancelar la subida**
+se conservan los que ya se han subido enteros.
 
-Para cancelar una subida en marcha, pulsa **Cancelar la subida**, debajo del progreso. Los ficheros que ya habían
-llegado enteros se quedan; el que iba a medias y los que faltaban no se guardan. La ventana dice cuántos se han subido
-y puedes volver a subir en ella.
+## Si ya hay un fichero con el mismo nombre
 
-Si cierras la ventana durante la subida, nubarchiva te pregunta antes. **Mantener la subida** la deja seguir;
-**Cancelar la subida** la detiene y cierra la ventana.
+Cuando en la carpeta ya hay un fichero con ese nombre, nubarchiva pregunta qué hacer. **Sobrescribir** sustituye el que
+había, también en las descripciones que lo usan. **Cambiar el nombre** conserva los dos y añade un número al nuevo, como
+«acta (2).pdf». Con **Omitir** no se sube ese fichero y se sigue con los demás, mientras que **Cancelar** detiene toda la
+subida.
 
-## Si ya hay un fichero con ese nombre
+## Mover, renombrar o eliminar ficheros
 
-Si en la carpeta ya hay un fichero con el mismo nombre, la ventana **Conflicto de nombre** pregunta qué hacer:
+Un fichero se puede renombrar o mover a otra carpeta sin que deje de estar en sus descripciones.
 
-- **Sobrescribir** pone el fichero nuevo en lugar del que había.
-- **Cambiar el nombre** sube el nuevo con un número detrás del nombre, como «acta (2).pdf».
-- **Omitir** no sube ese fichero y sigue con los demás.
-- **Cancelar** detiene la subida.
-
-Si subes muchos, marca **Aplicar la misma decisión al resto** para no contestar en cada uno.
-
-## Si un fichero no se puede subir
-
-Si un fichero pasa del tamaño máximo, su formato no está admitido o su nombre no vale, un aviso dice cuál y por qué, y
-los demás se suben. Si el almacén se queda sin espacio, el aviso lo dice y te pide que liberes espacio.
-
-## Borrar un fichero que usa una descripción
-
-En el gestor, **Eliminar** en el menú **Más acciones** (⋮) de la fila borra el fichero. Si alguna descripción lo
-tiene entre sus digitalizaciones, sale después la ventana **Recurso vinculado**, una por fichero, con su número entre
-los que borras, como «1 de 3». **Continuar** lo borra igualmente, y la descripción sigue apuntando a un fichero que ya
-no está. **Omitir** lo deja donde estaba y sigue con el siguiente, y **Cancelar** deja de borrar.
-
-Cambiar el nombre de un fichero o moverlo a otra carpeta no lo separa de sus descripciones.
+Si eliminas uno que está en alguna descripción, aparece el aviso **Recurso vinculado**. Con **Continuar** se elimina y la
+descripción sigue apuntando a un fichero que ya no existe. **Omitir** lo conserva y sigue con el siguiente, y **Cancelar**
+detiene la eliminación.

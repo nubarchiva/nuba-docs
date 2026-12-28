@@ -7,11 +7,28 @@ tags:
 
 # Importación y exportación
 
-Con una hoja de cálculo o un fichero CSV creas muchas descripciones de una vez, o cambias las que ya existen. Cada
-fila es una descripción, y cada columna, uno de sus datos. La exportación hace lo contrario: deja descripciones en una
-hoja.
+En la hoja de cálculo con la que se importan descripciones hay una fila por descripción. La primera celda de cada
+columna lleva una nota, de las que se añaden a una celda en el programa de hojas de cálculo, que indica en qué campo se
+guarda el dato. Para no tener que escribir esas notas, un administrador puede [preparar hojas para
+importar](prepare-template.md), y quien importa las descarga y las rellena. En una hoja hecha a mano hay que poner [la
+definición de cada columna](spreadsheet-columns.md).
+
+La misma hoja puede [cambiar descripciones que ya existen](update-descriptions.md) si cada fila lleva el identificador de la
+suya. Las filas sin identificador crean siempre una descripción nueva.
+
+Una importación no se puede deshacer desde la aplicación. Antes de [importar la hoja](import-spreadsheet.md) se puede
+comprobar entera sin guardar nada, y de cada problema se indica la fila, la columna y [cómo corregirlo](import-problems.md).
+
+Las hojas tienen que estar en `.xls` o `.xlsx`. También se pueden importar ficheros CSV, que se escriben [con algunas
+diferencias](spreadsheet-columns.md#fichero-csv) y para los que no hay hojas preparadas.
+
+La exportación genera una hoja con todas las descripciones o [con las que encuentra una búsqueda](export-descriptions.md).
 
 ## Tareas
+
+Están en **Administración**, apartado **Importación y exportación**. Por defecto, puedes importar y descargar las hojas
+con el rol **Archivero** o **Administrador**. Preparar las hojas, exportar descripciones y consultar las importaciones
+en **Tareas de larga duración** solo se puede con el rol **Administrador**.
 
 - [Preparar la hoja para importar con una plantilla](prepare-template.md)
 - [Importar descripciones con una hoja de cálculo](import-spreadsheet.md)
@@ -23,31 +40,6 @@ hoja.
 
 - [Columnas de la hoja de importación](spreadsheet-columns.md)
 
-## Antes de empezar
-
-Las pantallas están en **Administración**, apartado **Importación y exportación**.
-
-**Importación desde hoja de cálculo** lee hojas `.xls` y `.xlsx`. Ofrece las hojas del catálogo para descargarlas, lee
-la hoja en cuanto la eliges y la comprueba entera antes de importarla.
-
-**Importación desde fichero CSV** lee un fichero de texto con las columnas separadas por punto y coma. Tiene los mismos
-valores por defecto y comprueba el fichero con **Comprobar fichero**. No ofrece hojas para descargar ni lee una pestaña
-«Configuración» ([Fichero CSV](spreadsheet-columns.md#fichero-csv)).
-
-**Hojas de cálculo para importar** es el catálogo de las hojas que se descargan para rellenarlas.
-
-**Exportación de descripciones** deja en una hoja todas las descripciones, o las que encuentra una búsqueda si se
-abre desde sus resultados.
-
-De serie, importan los usuarios con el rol **Archivero** o **Administrador**. Solo el rol **Administrador** añade
-hojas al catálogo, ve el resultado de cada importación en **Tareas de larga duración** y exporta descripciones.
-
-Una importación no se puede deshacer desde la aplicación. Comprueba antes la hoja, sobre todo si cambia descripciones
-que ya existen.
-
 ## Lo que se puede personalizar
 
-nubarchiva se puede configurar para:
-
-- Dar las pantallas de importación y exportación a otros roles, o quitárselas a estos.
-- Ofrecer la importación desde un fichero XML.
+nubarchiva se puede configurar para cambiar qué roles importan y exportan, y para importar también desde un fichero XML.

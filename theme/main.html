@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{#- El título de la portada en la pestaña del navegador es el del sitio, sin «Inicio - » delante -#}
+{% block htmltitle %}
+  {% if page.url in ["", ".", "./", "/"] or not page.title %}
+    <title>{{ config.site_name }}</title>
+  {% else %}
+    <title>{{ page.title | striptags }} - {{ config.site_name }}</title>
+  {% endif %}
+{% endblock %}

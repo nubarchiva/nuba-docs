@@ -7,58 +7,47 @@ tags:
 
 # Resolver los problemas de una importación
 
-Cada problema de la hoja sale con su fila, su columna y qué hacer para corregirlo. Mira la lista antes de importar con
-**Comprobar hoja**, que no guarda nada.
+**Comprobar hoja** muestra los problemas antes de importar, cada uno con cómo corregirlo. Después de corregir la hoja hay que
+volver a seleccionarla con **Elegir fichero…**.
 
-1. En la pantalla de importación, con la hoja elegida, pulsa **Comprobar hoja**.
-
-    ![«Comprobación de la hoja» con «2 filas correctas, 3 con problemas, 1 autoridad nueva.», los filtros «Todos», «Errores», «Avisos» e «Información», el botón «Descargar el informe» y la tabla con un error en la fila 5, dos avisos en las filas 3 y 4 y una información en la fila 6.](../../assets/screenshots/es/admin/import-export/import-problems/check-report.png){ width="638" }
-
-2. Lee cada problema en **Problema y qué hacer**. Los filtros muestran solo los de un tipo.
-3. Corrige la hoja en tu programa de hojas de cálculo y guárdala.
-4. Elige otra vez la hoja con **Elegir fichero…** y vuelve a pulsar **Comprobar hoja**, hasta que diga «La hoja no
-   tiene ningún problema.» o solo queden avisos que aceptas.
-5. Pulsa **Importar**.
-
-Para trabajar la lista fuera de la aplicación, pulsa **Descargar el informe**.
+![«Comprobación de la hoja» con «2 filas correctas, 3 con problemas, 1 autoridad nueva.», los filtros «Todos», «Errores», «Avisos» e «Información», el botón «Descargar el informe» y la tabla con un error en la fila 5, dos avisos en las filas 3 y 4 y una información en la fila 6.](../../assets/screenshots/es/admin/import-export/import-problems/check-report.png){ width="638" }
 
 ## Los tres tipos de problema
 
-- **Error**: la fila no se puede importar, por ejemplo porque cita una plantilla de descripción que no existe.
-- **Aviso**: la fila se importa, pero no como dice la hoja, o deja una signatura repetida. Por ejemplo, una descripción
-  superior que no existe hace que la descripción se cree bajo el **Cuadro de clasificación** elegido en pantalla, o en
-  la raíz si no se eligió. También da un aviso una columna con la definición mal escrita, que no se importa.
-- **Información**: la fila se importa como dice, y el mensaje cuenta algo útil. Por ejemplo, que se crea una autoridad
-  nueva porque el valor no coincide con ninguna. Si debía coincidir con una que ya existe, escríbelo igual.
+- **Error**: la fila no se puede importar, por ejemplo porque indica una plantilla de descripción que no existe. Si importas la
+  hoja sin corregirlo, la importación se detiene en esa fila.
+- **Aviso**: la fila se importa, pero el resultado no es el que indica la hoja. Si la descripción superior no existe, por
+  ejemplo, la descripción se crea por debajo del **Cuadro de clasificación** elegido en la pantalla o, si no se eligió
+  ninguno, en la raíz. También son avisos una signatura repetida y una columna con la definición mal escrita, que no se
+  importa.
+- **Información**: la fila se importa como indica la hoja. Aquí aparecen las autoridades nuevas, que se crean porque el
+  nombre no coincide con ninguna. Si esa autoridad ya existía, escribe su nombre exactamente igual en la hoja.
 
 ## Signaturas repetidas
 
-Si tu instalación controla las signaturas repetidas, avisa de cada fila cuya signatura ya está en otra descripción o en
-otra fila. Suele pasar al importar dos veces una hoja. Para actualizar las descripciones,
-[identifícalas en la hoja](update-descriptions.md). Si los avisos son más de diez, pulsa **Mostrar las filas** para
-verlos.
+Si tu instalación controla las signaturas repetidas, hay un aviso por cada fila cuya signatura ya tiene otra descripción u
+otra fila. Para cambiar las descripciones que ya existen en lugar de crearlas otra vez, [identifícalas en la
+hoja](update-descriptions.md#como-reconoce-una-descripcion-que-ya-existe).
 
 ## Si la importación se detiene
 
-Si importas una hoja con un error, la importación se detiene en esa fila. El resultado dice cuál es y qué filas se
-guardaron.
+Cuando la hoja tiene 2000 filas o menos, no se guarda ninguna. Corrige el error y vuelve a importarla entera.
 
 ![«Resultado de la importación» con «La importación se detuvo en la fila 5.» y «No se guardó ninguna fila.».](../../assets/screenshots/es/admin/import-export/import-problems/stopped.png){ width="652" }
 
-En una hoja de menos de unos pocos miles de filas, un error hace que no se guarde ninguna. Las filas con avisos que no se
-guardaron lo dicen en su tipo, «Aviso (fila no guardada)».
+Una hoja más larga se guarda por partes, de 2000 en 2000 filas, y el resultado indica hasta cuál se ha guardado. Lo que hay
+que hacer después depende de si las filas llevan [su origen y su identificador en el
+origen](update-descriptions.md#como-reconoce-una-descripcion-que-ya-existe). Si los llevan, corrige el error e importa otra
+vez la hoja entera, con **Aplicar cambios**. Si no los llevan, quita antes de la hoja las filas guardadas, porque se crearían
+otra vez.
 
-Corrige el error y vuelve a importar la hoja entera.
-
-En una hoja muy larga, el resultado puede decir que se guardaron las filas hasta una dada. Quita de la hoja esas filas
-antes de importarla otra vez, para no crearlas de nuevo. Si la hoja da a cada fila
-[su origen y su identificador en el origen](update-descriptions.md#como-reconoce-una-descripcion-que-ya-existe), puedes
-importarla entera con **Si la descripción ya existe** en **No importar**.
+Si quitas filas, desmarca **Marcar como eliminadas descripciones no importadas** antes de importar. Si no, [quedarían
+marcadas](update-descriptions.md#marcar-como-eliminadas-las-que-faltan) las descripciones que ya se habían guardado.
 
 ## Deshacer una importación
 
-La aplicación no deshace una importación. Si las descripciones nuevas no son las que querías, elimínalas desde el
-cuadro de clasificación. Si cambiaste descripciones que ya existían, vuelve a importar una hoja con sus datos
-anteriores. Para quitar un dato que no tenían, incluye su columna con la celda vacía.
+No se puede hacer de una vez. Las descripciones nuevas que sobren hay que eliminarlas desde el cuadro de clasificación. Las
+que ya existían recuperan sus datos anteriores si importas una hoja con ellos. En esa hoja, las columnas de los datos que
+antes no tenían también tienen que estar, con la celda vacía, para que se borren.
 
 El resultado de cada importación queda en **Tareas de larga duración**, con **Ver informe**.

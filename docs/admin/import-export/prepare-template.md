@@ -13,7 +13,7 @@ Marca **Importable** si la hoja, una vez rellena, se va a cargar en **Importaci�
 pantalla solo aparecen las que tienen esa marca. Quien vaya a importar podrá leer en el catálogo de hojas lo que
 escribas en **Descripción**.
 
-![La hoja «Descripción de un Expediente» en el catálogo, bajo «Añadir hoja», con su tipo y tamaño, «Sin descripción.», la marca «Importable» y las acciones «Editar», «Ocultar» y «Eliminar».](../../assets/screenshots/es/admin/import-export/prepare-template/catalog.png){ width="638" }
+![La pantalla «Hojas de cálculo para importar», con «Añadir hoja» a la derecha del título y, debajo, la hoja «Descripción de un Expediente», con su tipo y tamaño, «Sin descripción.», la marca «Importable» y las acciones «Editar», «Ocultar» y «Eliminar».](../../assets/screenshots/es/admin/import-export/prepare-template/catalog.png){ width="652" }
 
 ## Generar la hoja desde una plantilla
 

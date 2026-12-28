@@ -7,71 +7,36 @@ tags:
 
 # Publicar una descripción en el OPAC
 
-Quien consulta el OPAC sin entrar con una cuenta solo ve las descripciones con visibilidad **Acceso Libre**. Las
-descripciones nuevas se crean como **Privado**. La visibilidad no sale al describir hasta que un administrador la
-activa.
+Una descripción se publica eligiendo **Acceso Libre** en su campo **Visibilidad**. Aparece en el OPAC en cuanto la
+guardas, salvo que esté en estado **Eliminada**. Las que se crean a partir de ella con **Guardar y nuevo** son también
+de **Acceso Libre**. Para que una descripción deje de estar en el OPAC, se cambia su visibilidad a **Archivo** o a
+**Privado**. Con cualquiera de las dos, por defecto solo la ve el personal del archivo.
 
-## Qué ve el público
+Para publicar muchas descripciones sin abrirlas una a una, nubarchiva se puede configurar para [cambiar la visibilidad de todos
+los resultados de una búsqueda](../describe/modify-many-descriptions.md).
 
-Cada descripción tiene una de estas visibilidades:
+## Comprobar si una descripción es pública
 
-- **Acceso Libre**: sale en el OPAC.
-- **Archivo** y **Privado**: no salen en el OPAC. Las ve el personal del archivo, que entra con su cuenta.
+La ficha indica, junto a la signatura, si la descripción está en el catálogo público. Solo lo ve quien puede editarla, y no
+aparece si el OPAC no está abierto a quien no tiene cuenta. Si la instalación ofrece sus descripciones por OAI-PMH, la ficha
+indica también si están en ese servidor.
 
-Lo decide la búsqueda fija «Mostrar a usuario PUBLIC solo visibilidad FREE». La encuentras en **Administración**,
-apartado **Difusión**, **Búsquedas fijas**.
-
-![La tabla de búsquedas fijas, con «Mostrar a usuario PUBLIC solo visibilidad FREE» entre ellas.](../../assets/screenshots/es/publicar-en-el-opac/busquedas-fijas.png){ width="638" }
-
-PUBLIC es el rol de quien consulta el OPAC sin cuenta. En esa búsqueda fija, el término **Tipo de visibilidad -
-VISIBILITY_TYPE** con el valor F deja pasar solo **Acceso Libre**, y la condición **ROLE** la aplica solo a ese rol.
-
-![La búsqueda fija «Mostrar a usuario PUBLIC solo visibilidad FREE», con el término de visibilidad y la condición de rol.](../../assets/screenshots/es/publicar-en-el-opac/regla-canal-publico.png){ width="634" }
-
-Otra búsqueda fija, «Filtrar descripciones marcadas para borrado», oculta además las descripciones en estado
-**Eliminada**, aunque sean de **Acceso Libre**.
-
-!!! warning "Si desactivas la búsqueda fija"
-    Si quitas la marca de **Activa** de «Mostrar a usuario PUBLIC solo visibilidad FREE», o si eliminas la búsqueda
-    fija, el público ve todas las descripciones, también las de **Privado**.
+![La cabecera de la ficha de una descripción, con la marca «En el catálogo público» debajo del nombre y el botón «Editar descripción».](../../assets/screenshots/es/publicar-en-el-opac/marcas-de-la-ficha.png){ width="638" }
 
 ## Mostrar el campo Visibilidad al describir
 
-Lo hace una vez un administrador, y vale para todas las plantillas de descripción.
+Por defecto, el campo **Visibilidad** no aparece al describir. Para activarlo, un administrador tiene que entrar en
+**Administración**, apartado **Sistema**, **Variables de configuración**, y crear con **Añadir variable** la variable
+`desar.web.forms.hidevisibility`, con el valor `false`. El campo aparece desde ese momento en todas las plantillas de
+descripción, y para volver a ocultarlo hay que eliminar la variable.
 
-1. En **Administración**, apartado **Sistema**, pulsa **Variables de configuración**.
-2. Pulsa **Añadir ...** y crea la variable `desar.web.forms.hidevisibility`. Su valor, `false`, se rellena solo.
+El campo **Estado de la descripción** se activa de la misma forma, con la variable `desar.web.forms.hidedescriptionstate`.
 
-**Visibilidad** sale al describir desde ese momento, sin reiniciar la aplicación. La variable
-`desar.web.forms.hidedescriptionstate` hace lo mismo con el campo **Estado de la descripción**.
+## Cambiar lo que ve el público
 
-Para volver a ocultar el campo, elimina la variable.
+Que el público solo vea las descripciones de **Acceso Libre** depende de una búsqueda fija, «Mostrar a usuario PUBLIC solo
+visibilidad FREE», que está en **Administración**, apartado **Difusión**, **Búsquedas fijas**. Si un administrador la elimina o le
+quita la marca de **Activa**, el público ve todas las descripciones, también las de **Privado**.
 
-## Publicar una descripción
-
-1. Abre la descripción: **Nueva descripción** para una nueva, o el icono **Editar la descripción** de su fila en los
-   resultados de una búsqueda. El icono aparece al pasar el puntero por la fila.
-2. En **Visibilidad**, elige **Acceso Libre** y pulsa **Guardar**.
-
-La descripción sale en el OPAC en cuanto la guardas. Para retirarla, cambia su visibilidad a **Archivo** o
-**Privado**.
-
-## Comprobar en la ficha si una descripción es pública
-
-Abre la ficha de la descripción con tu cuenta. Debajo de su cabecera ves si la encuentra quien consulta el OPAC sin
-cuenta: «En el catálogo público» o «No está en el catálogo público». Si la instalación está configurada para ello, ves
-también si se ofrece por OAI-PMH: «En el servidor OAI» o «No está en el servidor OAI».
-
-![La cabecera de la ficha de una descripción, con la marca «En el catálogo público» bajo «Editar descripción».](../../assets/screenshots/es/publicar-en-el-opac/marcas-de-la-ficha.png){ width="636" }
-
-Lo ves si puedes editar la descripción. Si el OPAC no está abierto a quien no tiene cuenta, la ficha no dice nada del catálogo
-público.
-
-## Lo que se puede personalizar
-
-nubarchiva se puede configurar para:
-
-- Publicar según un campo de la descripción, como una casilla. Una búsqueda fija sobre ese campo deja ver al público solo
-  las descripciones que lo tienen marcado.
-- Filtrar según el canal por el que llega la consulta, como el OPAC o la recolección de metadatos por OAI-PMH. Cada
-  canal tiene entonces su búsqueda fija, con una condición **CHANNEL**.
+Con otras búsquedas fijas, nubarchiva se puede configurar para publicar las descripciones según un campo de la
+plantilla, como una casilla, o para que las que se ofrecen por OAI-PMH no sean las mismas que las del OPAC.

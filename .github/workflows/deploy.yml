@@ -83,11 +83,7 @@ jobs:
           python -m venv "$RUNNER_TEMP/venv-main"
           source "$RUNNER_TEMP/venv-main/bin/activate"
           pip install -r requirements.txt
-          if [ -f tools/build_site.sh ]; then
-            bash tools/build_site.sh "$GITHUB_WORKSPACE/_site"
-          else
-            mkdocs build --strict --site-dir "$GITHUB_WORKSPACE/_site"
-          fi
+          bash tools/build_site.sh "$GITHUB_WORKSPACE/_site"
 
       # Si develop no construye, se publica main sin vista previa: lo publicado no depende de lo que está en preparación.
       - name: Build develop in preview/
@@ -98,11 +94,7 @@ jobs:
           source "$RUNNER_TEMP/venv-develop/bin/activate"
           pip install -r requirements.txt
           preview="$RUNNER_TEMP/preview"
-          if [ -f tools/build_site.sh ] && [ -f mkdocs-preview.yml ]; then
-            bash tools/build_site.sh --preview "$preview"
-          else
-            mkdocs build --strict --site-dir "$preview"
-          fi
+          bash tools/build_site.sh --preview "$preview"
           mv "$preview" "$GITHUB_WORKSPACE/_site/preview"
 
       - name: Keep preview/ out of search engines

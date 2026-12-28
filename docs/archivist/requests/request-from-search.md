@@ -7,36 +7,15 @@ tags:
 
 # Pedir un préstamo o una consulta desde la búsqueda
 
-Desde la búsqueda pides las descripciones que has encontrado sin escribir sus signaturas. La solicitud queda en
-**Solicitudes** como **Enviada**, con esas descripciones dentro.
+Para pedir un documento, pulsa **Solicitar préstamo/consulta** en la ficha de su descripción o, si no lo ves, en **Más
+acciones** (⋮). En los resultados de búsqueda, esa misma opción está siempre en **Más acciones** (⋮) y pide a la vez todos los que hayas marcado. Los que estén marcados en los
+resultados se piden también cuando la solicitud se hace desde una ficha.
 
-Se piden desde la ficha de una descripción o desde los resultados, para pedir varias a la vez. De serie se pueden
-pedir las cajas, los expedientes y los documentos.
+Por defecto solo se pueden pedir cajas, expedientes y documentos, aunque se puede configurar para otros niveles de
+descripción. Tampoco se puede pedir lo que está en estado **Expurgada** o **Prestada**. Si has marcado algo que no se puede
+pedir, tienes que quitarlo de la selección para poder pedir lo demás.
 
-## Desde la ficha de una descripción
-
-1. En los resultados de la búsqueda, abre la ficha de la descripción.
-2. Arriba, pulsa **Solicitar préstamo/consulta**. Se abre **Solicitud de préstamo o consulta de Archivo**, con el
-   aviso «Ha seleccionado 1 descripción para incluirla en su solicitud».
-3. Revisa la solicitud y pulsa **Guardar**.
-
-Si en los resultados habías marcado otras descripciones, la solicitud las incluye también, junto a la de la ficha.
-
-## Desde los resultados
-
-1. En los resultados, marca la casilla de cada descripción que quieres pedir.
-2. Abre **Más acciones** (⋮) y pulsa **Solicitar préstamo/consulta**. Se abre **Solicitud de préstamo o consulta de
-   Archivo**, que dice cuántas has marcado, por ejemplo «Ha seleccionado 1 descripción para incluirla en su
-   solicitud».
-3. Revisa la solicitud y pulsa **Guardar**.
-
-## La solicitud
-
-La ventana trae **Préstamo** en **Tipo solicitud:**. En **Solicitante:** sale tu nombre: cámbialo por el de quien
-pide los documentos. **Petición:** ya trae la signatura de cada descripción. Escribe el **Motivo:**, para qué los
-pide.
-
-Al guardar, la ventana avisa «La solicitud ha sido creada con éxito.».
-
-La solicitud está en **Solicitudes** como **Enviada**. Sus descripciones están en la tabla **Documentos:**, con el
-estado **Sin atender**. Ya puedes [atender la solicitud](handle-request.md).
+Se abre entonces una ventana con los datos de la solicitud, donde primero se elige el tipo, porque al cambiarlo se borra lo
+escrito en **Solicitante**. Si ese campo ya tiene tu nombre, cámbialo por el de quien pide los documentos. En **Petición** ya
+están las signaturas. En lugar de crear una solicitud nueva, puedes elegir en esa ventana otra que siga pendiente y añadirle
+los documentos, que se registran al pulsar **Guardar**.

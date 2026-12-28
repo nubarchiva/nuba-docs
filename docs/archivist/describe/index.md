@@ -7,9 +7,9 @@ tags:
 
 # Descripción
 
-Al crear una descripción eliges su nivel superior entre las que ya existen, por lo que una serie tiene que estar dada de
-alta antes que sus expedientes. El nivel superior [se puede cambiar más adelante](move-description.md). Si cambias el de
-una serie, sus expedientes siguen dentro de ella.
+Al crear una descripción eliges su nivel superior entre las que ya existen, por lo que una serie tiene que estar dada de alta
+antes que sus expedientes. El nivel superior [se puede cambiar más adelante](move-description.md). Si cambias el de una serie,
+sus expedientes siguen dentro de ella.
 
 Los campos que aparecen, y cuáles son obligatorios, dependen de la plantilla que elijas en **Plantilla:**, y [un
 administrador puede cambiar los campos de cada una](../../admin/description-setup/change-form-field.md). Algunos campos
@@ -32,11 +32,7 @@ nueva](add-access-points.md).
 
 Las descripciones que se crean con **Nueva descripción** son privadas, y las que se crean con **Guardar y nuevo** tienen
 la misma visibilidad que la original. Para que aparezcan en el catálogo público, su **Visibilidad** tiene que ser
-[**Acceso Libre**](../opac/publish-in-opac.md). Ni ese campo ni **Estado de la descripción** aparecen al describir hasta
-que un administrador los activa.
-
-nubarchiva se puede configurar para cambiar un campo en todas las descripciones de una búsqueda sin abrirlas una a una.
-Por defecto viene desactivado.
+[**Acceso Libre**](../opac/publish-in-opac.md). Ese campo no aparece al describir hasta que un administrador lo activa.
 
 ## Tareas
 
@@ -45,6 +41,8 @@ Puedes hacerlas con el rol **Archivero** o **Administrador**.
 - [Crear una descripción](create-description.md)
 - [Crear varias descripciones parecidas](create-similar-descriptions.md)
 - [Editar una descripción](edit-description.md)
+- [Ver y recuperar versiones de una descripción](recover-version.md)
+- [Cambiar varias descripciones a la vez](modify-many-descriptions.md)
 - [Mover una descripción a otra serie o fondo](move-description.md)
 - [Añadir personas, lugares y materias](add-access-points.md)
-- [Eliminar una descripción](delete-description.md)
+- [Eliminar descripciones](delete-description.md)

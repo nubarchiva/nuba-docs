@@ -7,29 +7,20 @@ tags:
 
 # Editar una descripción
 
-Cambias una descripción en la misma pantalla en que se creó. Los cambios cuentan desde que pulsas **Guardar**, y
-vuelves a la búsqueda de la que venías.
+Al guardar los cambios de una descripción se añade también lo que hayas escrito en un campo sin pulsar su botón
+**Añadir**. Un aviso indica qué se ha añadido, y con **Volver a la ficha** se abre otra vez la descripción para
+comprobarlo.
 
-1. Ábrela para editarla de una de estas dos formas:
-   - En los resultados, pasa el puntero por la descripción y pulsa **Editar la descripción**, el icono del lápiz.
-   - En su ficha, pulsa **Editar descripción**.
-2. Cambia lo que necesites y pulsa **Guardar**.
+Si dos personas editan a la vez la misma descripción, solo se guardan los cambios de la primera que pulsa **Guardar**. La
+segunda tiene que volver a abrir la descripción, que ya tendrá esos cambios, y repetir los suyos.
 
-Si habías escrito algo en un campo sin pulsar su **Añadir**, también se guarda. Un aviso dice qué se ha añadido, y
-**Volver a la ficha** abre otra vez la descripción para que lo compruebes.
+Si sales con cambios sin guardar, el navegador te pide antes que lo confirmes.
 
-**Descartar** sale sin guardar tus cambios.
+El estado **Prestada** no hace falta ponerlo a mano. nubarchiva lo pone al [registrar el préstamo](../requests/handle-request.md)
+y, al [registrar la devolución](../requests/register-return.md), la descripción pasa a **Descrita**.
 
-## Si otra persona la cambia a la vez
+Los datos que tenía una descripción antes de un cambio ya guardado se pueden recuperar [desde su
+historial](recover-version.md).
 
-Dos personas pueden abrir la misma descripción a la vez. La primera que guarda se queda con sus cambios. Cuando la
-segunda pulsa **Guardar**, sale el aviso «Otro usuario ha modificado esta descripción mientras la editaba y sus
-cambios no se han guardado. Vuelva a abrirla para ver la versión actual y aplique de nuevo sus cambios.».
-
-Sus cambios no se guardan. Vuelve a abrir la descripción desde los resultados, mira lo que cambió la otra persona y
-repite los tuyos.
-
-## Cambiar dónde está
-
-Para llevar la descripción a otra serie o a otro fondo, cambia su **Nivel Superior**
-([Mover una descripción a otra serie o fondo](move-description.md)).
+nubarchiva se puede configurar para [cambiar un campo en todas las descripciones de una
+búsqueda](modify-many-descriptions.md) sin abrirlas una a una.

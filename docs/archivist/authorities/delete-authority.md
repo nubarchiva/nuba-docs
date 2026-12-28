@@ -7,30 +7,18 @@ tags:
 
 # Eliminar una autoridad
 
-**Eliminar** quita la autoridad de la **Relación de Autoridades**, después de que lo confirmes. No se puede deshacer.
+En la lista de [**Autoridades**](find-authority.md), el icono **Eliminar** de cada fila muestra los datos de la
+autoridad antes de que confirmes que quieres eliminarla, porque después no se puede recuperar.
 
-1. [Busca la autoridad](find-authority.md) en la **Relación de Autoridades**.
-2. Pasa el puntero por su fila y pulsa **Eliminar**, el icono que aparece a la derecha.
-3. Se abre **Eliminación de Autoridad** con sus datos. Comprueba que es la que quieres y pulsa **Eliminar**.
+Las descripciones que la usaban siguen mostrando su nombre. Si después guardas una de ellas, ese nombre se da de alta otra
+vez como autoridad, igual que cualquier nombre nuevo. Antes de eliminarla puedes [ver qué descripciones la
+usan](view-authority-descriptions.md).
 
-Una ventana pide que lo confirmes: «Por favor, confirme la eliminación». Al pulsar en ella **Eliminar**, vuelves a
-la relación, ya sin la autoridad. **Volver** sale sin eliminar nada.
+Si lo que ocurre es que el mismo nombre está escrito de dos formas, no la elimines: [únela a la
+correcta](merge-name-forms.md), y sus descripciones pasarán a mostrar la forma autorizada.
 
-## Las descripciones que la usaban
+## Autoridades unidas a otras
 
-Las descripciones siguen mostrando el nombre de la autoridad eliminada. Si guardas una de ellas, ese nombre se da de
-alta otra vez como autoridad, igual que cualquier nombre nuevo de su apartado **Puntos de acceso**
-([Añadir personas, lugares y materias](../describe/add-access-points.md)).
-
-Antes de eliminarla, puedes [ver qué descripciones la usan](view-authority-descriptions.md). Si la autoridad es el
-mismo nombre escrito de otra forma, no la elimines: [únela a la buena](merge-name-forms.md). Así sus descripciones
-pasan a mostrar la forma autorizada.
-
-## Lo que impide eliminarla
-
-No se puede eliminar una autoridad que tiene otras formas del nombre, ni la que es otra forma del nombre de una
-autoridad. La pantalla lo dice al abrirse y no ofrece **Eliminar**: «No se permite eliminar autoridades con
-relaciones existentes.». Si pulsas **Eliminar** en la fila de otra forma del nombre, la pantalla muestra la autoridad
-a la que está unida.
-
-Para eliminar una autoridad unida a otras, [separa antes las formas unidas](merge-name-forms.md#separar-las-dos-formas).
+Cuando dos autoridades están unidas, no se puede eliminar ninguna de las dos sin [separarlas
+antes](merge-name-forms.md#separar-las-dos-formas). Si pulsas **Eliminar** en la que tiene **no** en **Forma
+Autorizada**, los datos que se muestran son los de la autoridad a la que está unida.

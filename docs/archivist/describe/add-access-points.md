@@ -11,12 +11,9 @@ Las personas, los lugares y las materias de una descripción se añaden en el ap
 ficha de la descripción, al pulsar uno de esos nombres se abre la autoridad, y **Ver descripciones asociadas** muestra
 todas las descripciones que llevan ese nombre.
 
-![El apartado «Puntos de acceso», con «Matías Corbalán Ortega» añadido debajo de «Personas» y la papelera para quitarlo.](../../assets/screenshots/es/archivist/describe/access-points.png){ width="675.5" }
-
-Al guardar la descripción, los nombres que no estén en la [**Relación de
-Autoridades**](../authorities/find-authority.md) se dan de alta como autoridades nuevas. «Matias Corbalan Ortega», sin
-tildes, sería una autoridad distinta de «Matías Corbalán Ortega». Si ya hay dos autoridades para un mismo nombre, [se
-pueden unir](../authorities/merge-name-forms.md).
+Al guardar la descripción, los nombres que no estén en la lista de [**Autoridades**](../authorities/find-authority.md)
+se dan de alta como autoridades nuevas. «Matias Corbalan Ortega», sin tildes, sería una autoridad distinta de «Matías
+Corbalán Ortega». Si ya hay dos autoridades para un mismo nombre, [se pueden unir](../authorities/merge-name-forms.md).
 
 Lo que hayas escrito en un campo sin pulsar **Añadir** también se guarda. Solo en ese caso, si el nombre no tiene
 autoridad, nubarchiva pregunta antes de crearla. Con **Cancelar** no se guarda nada y puedes corregir el nombre.
