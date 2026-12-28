@@ -7,7 +7,7 @@ tags:
 
 # Ver y recuperar versiones de una autoridad
 
-Quien edita las autoridades puede ver también quién ha cambiado cada una y cuándo, y recuperar los datos que tenía
+Quien puede editar las autoridades puede ver quién ha cambiado cada una y cuándo, y recuperar los datos que tenía
 antes de un cambio.
 
 ## Ver qué cambió
@@ -18,8 +18,8 @@ está configurado para no guardar los cambios de las autoridades.
 
 ![El historial de una persona con dos versiones. En la actual cambió la forma autorizada, que ha perdido el apellido «Ortega», y se añadió la actividad.](../../assets/screenshots/es/archivist/authorities/versions.png){ width="654" }
 
-El historial incluye también los datos que no están en el formulario de la autoridad. «Otro dato» es el que nubarchiva
-guarda pero no enseña en ninguno.
+El historial incluye también datos que se guardan con la autoridad y no aparecen al editarla. Se llaman «Otro dato»
+cuando ningún formulario les da un nombre.
 
 ## Recuperar datos de una versión
 
@@ -31,15 +31,15 @@ Para dejarlos como quedaron con el cambio, pulsa el mismo botón debajo de **Des
 
 ## Recuperar el nombre
 
-También se puede recuperar un nombre que la autoridad conserva ahora como otra forma, a la vista u oculta. El que
-tenía hasta ese momento no se guarda entre las otras formas.
+Un nombre anterior se puede recuperar aunque la autoridad lo conserve como otra forma del nombre o como forma oculta.
+El nombre al que sustituye no se conserva.
 
-No se puede recuperar un nombre que ahora tiene otra autoridad del mismo tipo, tampoco si es una de sus otras formas.
+No se puede recuperar si ahora lo tiene otra autoridad del mismo tipo, como nombre o como una de sus otras formas.
 
 ## Lo que no se puede recuperar
 
 El historial no guarda qué [otras formas del nombre](merge-name-forms.md) ha tenido una autoridad ni quién las añadió
-o las quitó. Por eso no se recuperan con una versión anterior.
+o las quitó.
 
 De una autoridad que está unida a otra puedes ver el historial, pero no recuperar datos.
 
@@ -49,5 +49,4 @@ La versión más antigua se llama «Primera versión guardada» si la autoridad 
 guardar los cambios. Sus datos son los que había antes del primer cambio guardado o, si la autoridad no ha cambiado
 desde entonces, los actuales, que pueden no ser los originales.
 
-Un «Cambio sin autor ni fecha» no se guardó cuando se hizo. nubarchiva lo ha deducido al comparar los datos de dos
-versiones.
+Un «Cambio sin autor ni fecha» se hizo fuera de nubarchiva: consta qué cambió, pero no quién ni cuándo.
