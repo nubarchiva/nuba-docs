@@ -7,30 +7,28 @@ tags:
 
 # Unir dos formas de un mismo nombre
 
-Si una persona, un lugar o una materia está repetida con dos nombres, como «Matías Corbalán Ortega» y «Matias Corbalan
-Ortega», sin tildes, puedes unir las dos autoridades. Una queda como forma autorizada y la otra, como otra forma de su
-nombre.
+Si hay dos autoridades de una misma persona, un lugar o una materia, como «Matías Corbalán Ortega» y «Matias Corbalan
+Ortega», puedes unirlas para que las descripciones muestren un solo nombre.
 
-Se hace en la lista de [**Autoridades**](find-authority.md), con **Editar** en la fila de la que quieres conservar. En
-**Otras formas del nombre**, la lupa de **Añadir forma** permite elegir otra autoridad del mismo tipo, que no queda
-unida hasta que pulsas **Guardar**.
+En la lista de [**Autoridades**](find-authority.md), edita la que quieres conservar. En **Otras formas del nombre**,
+la lupa de **Añadir forma** permite elegir otra autoridad del mismo tipo, que no queda unida hasta que pulsas
+**Guardar**.
 
 ![El campo «Otras formas del nombre:» con «Matias Corbalan Ortega» en su lista, la lupa de «Añadir forma» y «Eliminar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="417" }
 
-Las descripciones que tenían el nombre de la autoridad unida pasan a mostrar la forma autorizada, igual que las que
-guardes con él más adelante. Si esa autoridad ya tenía otras formas del nombre, también quedan unidas a la que has
-conservado. En cambio, sus demás datos, como las fechas o las notas, no se copian.
+Las descripciones que tenían el otro nombre pasan a mostrar el que has conservado, y ocurre lo mismo si después
+guardas alguna con el otro. Si la autoridad que has unido ya tenía otras formas del nombre, pasan también a la que
+conservas. En cambio, sus demás datos, como las fechas o las notas, no se copian.
 
 La autoridad unida no desaparece de la lista de **Autoridades**, donde tiene **no** en la columna **Forma Autorizada**.
 
 ## Ocultar una forma
 
-Una errata o un nombre que viene de otro catálogo se puede [conservar como forma oculta](rename-authority.md), para que no
-lo vea quien consulta. Selecciónalo en **Otras formas del nombre**, pulsa **Ocultar forma** y guarda la autoridad. Las
-descripciones que lleguen con ese nombre se seguirán enlazando con ella.
+Una errata o el nombre que usa otro catálogo se puede [conservar como forma oculta](rename-authority.md), para que no
+lo vea quien consulta: se elige en **Otras formas del nombre**, se pulsa **Ocultar forma** y se guarda la autoridad.
+Las descripciones que se guarden o se importen con ese nombre se siguen enlazando con la autoridad.
 
-Las formas ocultas están en la misma ficha, en **Ver las formas ocultas**. Con **Mostrar**, el nombre vuelve a **Otras
-formas del nombre** al guardar.
+Para que se vuelva a ver, pulsa **Mostrar** en **Ver las formas ocultas** y guarda.
 
 ## Separar las dos formas
 
