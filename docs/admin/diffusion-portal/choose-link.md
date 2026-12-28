@@ -7,8 +7,8 @@ tags:
 
 # Elegir un enlace
 
-Un campo de enlace, como **Enlace** o **Página**, lleva a una página de tu portal, a algo del catálogo o a otro sitio
-web. Se elige en el diálogo **Elegir enlace**, sin escribir la dirección a mano.
+Un campo de enlace, como **Enlace** o **Página**, lleva a una página de tu portal, a un PDF, a algo del catálogo o a otro
+sitio web. Se elige en el diálogo **Elegir enlace**, sin escribir la dirección a mano.
 
 ## Elegir el enlace
 
@@ -16,6 +16,8 @@ web. Se elige en el diálogo **Elegir enlace**, sin escribir la dirección a man
 2. Pulsa la pestaña de lo que quieres enlazar:
     - En **Del catálogo** están las fichas, las búsquedas y los niveles del cuadro de clasificación que has copiado
       ([Elegir contenido del catálogo](catalog-content.md)).
+    - En **Ficheros del portal** están los PDF subidos al portal, como una solicitud
+      ([Enlazar un PDF](link-pdf.md)).
     - En **Páginas del portal** están las páginas de tu portal, con su título y su dirección.
     - En **Dirección web** se escribe la dirección de otro sitio.
 3. Pulsa la fila de lo que quieres enlazar. Con una dirección web, escríbela y pulsa **Usar esta dirección**.
