@@ -7,27 +7,17 @@ tags:
 
 # Plegar un texto por apartados
 
-Un **Texto enriquecido** largo, como unas preguntas frecuentes, puede mostrar solo sus títulos. El visitante abre los
-apartados que le interesan.
+En un **Texto enriquecido** largo, como unas preguntas frecuentes, puedes hacer que los visitantes vean solo los títulos y abran los
+apartados que les interesen. Se hace con la casilla **Plegar el texto que hay bajo cada título**, debajo del texto.
 
-## Crear los apartados
+Los apartados salen de los títulos que pongas en [**Estilo del párrafo**](rich-text.md). Cada **Título** empieza un apartado, que
+llega hasta el siguiente. Los **Subtítulos** solo empiezan apartados si en el texto no hay ningún **Título**.
 
-1. Escribe el texto y aplica el estilo **Título** a cada pregunta, en **Estilo del párrafo**
-   ([Escribir un texto enriquecido](rich-text.md)).
-2. Debajo del texto, marca **Plegar el texto que hay bajo cada título**.
-
-Cada **Título** inicia un apartado, que llega hasta el siguiente. Si el texto no contiene ninguno, los inicia cada
-**Subtítulo**. Lo que escribas antes del primero se ve siempre. Un título sin nada debajo no se pliega.
-
-Si el texto no tiene títulos ni subtítulos, los visitantes lo ven entero, y la ayuda de la casilla explica cómo crear un
-apartado.
+Lo que escribas antes del primer título se ve siempre, y un título sin nada debajo no se pliega.
 
 ## Comprobar cómo queda
 
-Mientras editas, todos los apartados permanecen abiertos. En **Visual**, una flecha señala cada título que inicia uno.
+Mientras editas, el texto se ve entero, y en **Visual** una flecha señala los títulos que empiezan un apartado. Para verlos cerrados,
+como los encontrará un visitante, abre la [**Vista previa**](preview.md).
 
-En **Vista previa** los verás cerrados, como un visitante
-([Ver la página como la verá un visitante](preview.md)). Se abren al pulsar en el título o con el teclado, y puede haber
-varios abiertos a la vez.
-
-Al generar un PDF de la página, los apartados salen abiertos.
+Si alguien guarda la página como PDF, los apartados salen abiertos.

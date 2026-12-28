@@ -7,63 +7,43 @@ tags:
 
 # Organizar la página en secciones, filas y columnas
 
-Una página del portal se divide en secciones, que van una debajo de otra. Cada sección tiene una o varias filas, y cada
-fila reparte su ancho entre sus columnas, en una rejilla de 12 partes: dos columnas de 6 de 12 ocupan la mitad de la
-fila cada una. Los bloques van dentro de las columnas.
+Una página del portal se divide en secciones, que van una debajo de otra. Cada sección tiene una o varias filas, y cada fila,
+una o varias columnas, que es donde van los bloques. El ancho de una fila se cuenta en doce partes: dos columnas de 6 de 12
+ocupan media fila cada una.
 
-## Abrir el menú de una sección, una fila o una columna
-
-En el lienzo, cada sección, cada fila y cada columna tiene su menú **Más acciones**.
-
-1. Pasa el ratón por la columna, por la fila o por la cabecera de la sección. A la derecha aparece su botón **Más
-   acciones**, el de los tres puntos.
-2. Pulsa el botón. El menú se abre con el nombre de la pieza arriba, por ejemplo «Columna 2 de la fila 1».
-3. Pulsa la acción que quieras. El cambio se guarda solo.
-
-Con el teclado, llega al botón con Tab y ábrelo con Intro. En una pantalla táctil, los botones se ven siempre.
-
-## Cambiar el ancho de una columna
-
-![El menú de una columna, con los segmentos del ancho y sus acciones.](../../assets/screenshots/es/diffusion-portal/page-structure/column-menu.png){ width="615" }
-
-Arriba del menú de la columna está su ancho. Pulsa el segmento del ancho que quieres darle, o usa **−** y **+**. Una
-columna ocupa al menos 2 de 12 y una fila no pasa de 12: para ensanchar una columna en una fila llena, estrecha antes
-otra.
-
-Debajo están las acciones de la columna:
-
-- Con **Dividir en dos columnas**, su ancho se reparte entre dos. Sus bloques se quedan en la primera.
-- Con **Juntar con la columna de la izquierda** o **Juntar con la columna de la derecha**, queda una sola columna con
-  el ancho y los bloques de las dos.
-- Con **Ocultar en móvil**, los visitantes no la ven en el móvil. **Mostrar en móvil** la devuelve.
-- Con **Quitar columna**, se quita con sus bloques. Una fila conserva siempre una columna.
-
-Si las columnas de una fila no llegan a 12, al final de la fila se ve lo libre, por ejemplo «Libre: 4 de 12». Pulsa
-**Añadir columna** para poner ahí una columna vacía de ese ancho.
+Todo se cambia en **Lienzo**, la vista con que se abre el editor. Cada sección, cada fila y cada columna tiene su propio menú **Más
+acciones**, el botón de los tres puntos. Solo aparece al pasar el ratón por la columna, por la fila o por la cabecera de la sección,
+salvo en una pantalla táctil, donde se ve siempre.
 
 ## Cambiar las columnas de una fila
 
 ![El menú de una fila, con el campo Columnas y sus acciones.](../../assets/screenshots/es/diffusion-portal/page-structure/row-menu.png){ width="634" }
 
-En el menú de la fila, escribe en **Columnas** cuántas quieres, de 1 a 6, y pulsa Intro. La fila reparte su ancho por
-igual entre ellas. Las columnas nuevas se añaden vacías al final. Al bajar el
-número, los bloques de las columnas que sobran pasan a la última que queda.
+En el menú de la fila, escribe en **Columnas** cuántas quieres, de 1 a 6, y pulsa Intro. Todas pasan a tener el mismo ancho,
+aunque antes fueran distintas. Las nuevas se añaden vacías al final y, si pones menos de las que había, los bloques de las que
+sobran pasan a la última que queda.
 
-Con **Subir fila** y **Bajar fila** la cambias de sitio dentro de su sección. **Quitar fila** la quita con sus
-columnas y sus bloques.
+## Cambiar el ancho de una columna
 
-Si una fila escrita a mano en **Editar YAML** pasa de 12, el lienzo la marca. Pulsa **Repartir el ancho por igual** para
-arreglarla.
+![El menú de una columna, con los segmentos del ancho y sus acciones.](../../assets/screenshots/es/diffusion-portal/page-structure/column-menu.png){ width="615" }
 
-## Ordenar las secciones
+El ancho se elige en el menú de la columna. Una columna ocupa como mínimo 2 de 12, y las de una fila no pueden sumar más de 12,
+así que, si la fila está llena, antes de ensanchar una hay que estrechar otra. Cuando no llegan a 12, al final de la fila se indica
+lo que queda libre, y **Añadir columna** pone ahí una columna vacía de ese ancho.
 
-![El menú de una sección, con sus acciones.](../../assets/screenshots/es/diffusion-portal/page-structure/section-menu.png){ width="646" }
+**Dividir en dos columnas** reparte el ancho de la columna entre dos y deja todos los bloques en la primera. Al juntarla con la de
+la izquierda o la de la derecha, la columna que queda tiene el ancho y los bloques de las dos. Con **Ocultar en móvil**, quien
+visite la página desde un móvil no verá esa columna ni sus bloques.
 
-Con **Subir sección** y **Bajar sección** la cambias de sitio en la página. **Añadir fila** pone al final de la sección
-una fila de una sola columna. **Quitar sección** la quita con sus filas y sus bloques. **Propiedades de la sección**
-cambia su título, su fondo y su ancho ([Cambiar el aspecto de una sección](section-look.md)).
+Una fila escrita a mano en **Editar YAML** puede pasar de 12. En ese caso aparece marcada en el lienzo, y se corrige con **Repartir
+el ancho por igual**.
 
-Para añadir una, pulsa **Añadir sección**, debajo de la última.
+## Añadir, mover y quitar
 
-Quitar algo con bloques pregunta antes, y después se puede deshacer
-([Deshacer lo quitado](save-changes.md#deshacer-lo-quitado)).
+Las secciones nuevas se añaden al final de la página, con **Añadir sección**, y las filas, al final de su sección, con **Añadir
+fila**. Después puedes subirlas o bajarlas desde su menú. Las filas solo se mueven dentro de su sección.
+
+Al quitar una sección, una fila o una columna se quitan también sus bloques, aunque [se puede
+deshacer](save-changes.md#deshacer-lo-quitado). La última columna de una fila no se puede quitar.
+
+El título, el fondo y el ancho de una sección se cambian en [**Propiedades de la sección**](section-look.md), en su menú.

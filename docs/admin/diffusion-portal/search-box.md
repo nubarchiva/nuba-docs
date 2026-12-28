@@ -7,36 +7,21 @@ tags:
 
 # Configurar la caja de búsqueda
 
-El bloque **Caja de búsqueda** pone en la página un buscador del catálogo del archivo. Puede llevar un enlace a la
-búsqueda avanzada y unos filtros para buscar solo en una parte del catálogo, como las series.
+El bloque **Caja de búsqueda** permite buscar en el catálogo del archivo desde una página del portal. Puedes añadirle un enlace a
+la búsqueda avanzada y [unos filtros](search-box-filters.md) para buscar solo en una parte del catálogo, como las series.
 
-## Añadir la caja de búsqueda
-
-1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)).
-2. Pulsa **Añadir bloque** y elige **Caja de búsqueda**. Sus opciones se abren a la derecha.
-3. Arriba están **Título**, **Subtítulo** e **Imagen de fondo**, con un ejemplo. Cámbialos por los tuyos o déjalos
-   vacíos ([Cambiar o quitar la imagen](choose-images.md#cambiar-o-quitar-la-imagen)). Las demás opciones están en
-   grupos plegados ([Ver y cambiar las demás opciones de un bloque](block-options.md)).
-
-En el grupo **Fondo**, **Altura** da el alto de la caja en la página: **Baja**, **Media**, la que tiene una caja nueva,
-o **Alta**.
+Se añade desde el editor de la página, con **Añadir bloque**. El **Título**, el **Subtítulo** y la **Imagen de fondo** son
+opcionales y llegan con un ejemplo. Si no los quieres, déjalos vacíos.
 
 ## El enlace a la búsqueda avanzada
 
-Una caja nueva no tiene enlace. Para ponerlo, pulsa el grupo **Búsqueda avanzada** y, en **Al pulsar el enlace**,
-elige qué pasa:
+Al añadir la caja, no tiene enlace. Se pone en el grupo **Búsqueda avanzada**, eligiendo qué ocurre **Al pulsar el enlace**:
 
-- **Ir a otra página**: el enlace lleva a la página cuya dirección escribes en **Página de búsqueda avanzada**. Si
-  está vacía, el enlace no aparece.
-- **Abrir la búsqueda avanzada en la caja** o **Abrir la búsqueda experta en la caja**: ese formulario se abre en la
-  misma caja, sin salir de la página.
+- **Ir a otra página** lleva a la que indiques en **Página de búsqueda avanzada**. Mientras ese campo esté vacío, los
+  visitantes no ven el enlace.
+- **Abrir la búsqueda avanzada en la caja** y **Abrir la búsqueda experta en la caja** muestran ese formulario dentro de la
+  caja, sin salir de la página.
 
-Con un enlace aparecen sus opciones: **Texto del enlace**, **Icono**, **Dónde va el enlace** y **Alineación del
-enlace**. Para quitarlo, elige **No hay enlace**.
+Las opciones para cambiar el texto del enlace, su icono y su sitio aparecen después de elegir una de las tres.
 
-## Los filtros
-
-Los filtros limitan la búsqueda a una parte del catálogo, como las series. Una caja nueva no tiene ninguno
-([Añadir filtros a la caja de búsqueda](search-box-filters.md)).
-
-Para comprobarlo, pulsa **Vista previa** y busca. Después, vuelve al editor y pulsa **Publicar**.
+La búsqueda se puede probar en **Vista previa** antes de publicar la página.

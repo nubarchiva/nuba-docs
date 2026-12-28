@@ -5,61 +5,47 @@ tags:
   - Administrar
 ---
 
-# Destacar fondos y colecciones
+# Montar un bloque de tarjetas
 
-El bloque **Tarjetas** pone en la página tus colecciones destacadas, cada una con su portada y su título,
-en una cuadrícula. Al pulsar una portada, el visitante abre una página o recorre la galería de esa colección.
+Una tarjeta es una imagen con su título. Al pulsarla se abre una página del portal, una ficha del catálogo, otro sitio web o una
+galería de imágenes. Puedes añadir las tarjetas una a una, como se explica aquí, o hacer que salgan de
+[las páginas del portal](show-pages.md), de [una búsqueda del catálogo](catalog-search-block.md) o de
+[los fondos del archivo](show-fonds.md).
 
-## Añadir el bloque y sus colecciones
+El bloque se llama **Tarjetas** y está en el apartado **Destacados** de **Añadir bloque**.
 
-1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)).
-2. Pulsa **Añadir bloque** y elige **Tarjetas**, en **Destacados**. Llega con un ejemplo de tres
-   tarjetas.
-3. Pasa a la pestaña **Elementos** y pulsa una tarjeta.
-4. Escribe su **Título** y, en **Portada**, pulsa **Cambiar** y elige su imagen
-   ([Elegir las imágenes de un bloque](choose-images.md)).
-5. En **Al pulsar la portada**, elige qué pasa:
-    - Con **Abrir una página**, elige la página en **Enlace** ([Elegir un enlace](choose-link.md)).
-    - Con **Abrir su galería**, prepara sus imágenes ([Abrir la galería de una colección](collection-gallery.md)).
-    - Con **Nada**, la portada se muestra sin enlace.
-6. Pulsa **← Volver** y repite con cada tarjeta.
+## Añadir las tarjetas
 
-Para quitar una del ejemplo, pulsa **Quitar**. Con **Subir** y **Bajar** cambias el orden.
+En la pestaña **Elementos**, pulsa **Añadir tarjeta** y [elige a qué lleva](choose-link.md). Si es una página del portal
+o una ficha, la tarjeta toma de ella el título, el resumen, la imagen y la fecha, y se actualiza cuando cambian. Puedes poner
+otros datos en la tarjeta, o dejarlos vacíos, sin que cambien en la página ni en la ficha. Los visitantes no ven la tarjeta
+si no pueden ver la página o la ficha a la que lleva.
 
-Para añadir una, pulsa **Añadir tarjeta** y elige a qué lleva ([Elegir un enlace](choose-link.md)):
+De una dirección web no se toma ningún dato, así que tienes que escribir el título y [elegir la imagen](choose-images.md), que
+se pone en **Portada**.
 
-- De una página o una ficha, la tarjeta toma el título, el resumen, la imagen y la fecha, y cambia con ella. Puedes
-  cambiar o vaciar cada dato solo en la tarjeta. Si los visitantes no ven la página o la ficha, no ven la tarjeta.
-- De una dirección web no toma nada: escribe tú los datos.
+Para las tarjetas que no llevan a ningún sitio o que abren una galería está **Añadir tarjeta sin enlace**. Lo que ocurre
+al pulsar cada una se elige en **Al pulsar la portada**. Con **Abrir su galería** hay que
+[añadir después las imágenes](collection-gallery.md).
 
-Si abre su galería o no abre nada, pulsa **Añadir tarjeta sin enlace**.
-
-Una tarjeta sin **Portada** solo se ve si tiene título y el texto va debajo o al lado de la imagen. El editor señala lo
-que le falta a cada una ([Completar lo que le falta a un bloque](missing-data.md)).
-
-**Imagen redonda**, opcional, se ve sobre la portada al pasar el ratón.
-
-Las tarjetas también pueden salir solas de [una búsqueda del catálogo](catalog-search-block.md), de
-[las páginas del portal](show-pages.md) o de [los fondos del archivo](show-fonds.md).
+La **Imagen redonda** es opcional y aparece encima de la portada al pasar el ratón.
 
 ## Elegir cómo se ven
 
-En la pestaña **Opciones**, el grupo **Aspecto** tiene:
+En la pestaña **Opciones**, el grupo **Aspecto** permite elegir **Dónde va el texto**. Debajo o al lado de la imagen se
+muestran el título, la fecha y el resumen, y una tarjeta con título se ve aunque no tenga portada. Sobre la imagen solo cabe el
+título, y las tarjetas sin portada no se ven.
 
-| Opción | Qué hace |
-|---|---|
-| **Dónde va el texto** | **Sobre la imagen** enseña solo el título. **Debajo de la imagen** y **Al lado de la imagen** añaden la fecha y un resumen, que quitas con **Mostrar la fecha** y **Mostrar el resumen**. |
-| **Tarjetas por fila** | Cuántas se ven en cada fila, en un ordenador y en un móvil, por ejemplo **Tres, una en el móvil**. |
-| **Forma de las portadas** | Recorta cada portada a una forma: **Todas de la misma altura**, **Apaisadas**, **Cuadradas** o **Verticales**. |
-| **Título y capa al pasar el ratón** | El título va en una franja al pie de la portada. Al pasar el ratón o llegar con el teclado, la portada se oscurece y enseña el título y, si abre una página, su enlace. |
-| **Título siempre visible** | Sin la capa, el título se ve siempre en la franja. |
-| **Texto del enlace de cada tarjeta** | El texto del enlace que sale sobre la portada con la capa. Vacío, no sale enlace. |
+Cuando el texto va sobre la imagen, hay tres opciones más:
 
-Las tres últimas solo salen con el texto sobre la imagen.
+- **Título y capa al pasar el ratón** pone el título en una franja al pie de la portada. Al pasar el ratón, o al llegar
+  con el teclado, la portada se oscurece y aparecen el título y el enlace, si la tarjeta abre una página.
+- **Título siempre visible** deja la franja con el título cuando la opción anterior está desactivada.
+- **Texto del enlace de cada tarjeta** es el del enlace que aparece al oscurecerse la portada. Si está vacío, no hay enlace.
 
-Arriba, **Enlace «Ver más»** pone al pie del bloque un enlace a otra página, con el **Texto del enlace «Ver más»**.
+**Forma de las portadas** recorta las imágenes para que todas tengan la misma forma.
 
-## Comprobar el resultado
+En **Enlace «Ver más»** puedes elegir otra página, a la que se llega con un enlace al pie del bloque.
 
-Pulsa **Vista previa** y pulsa la portada de cada tarjeta ([Ver la página como la verá un visitante](preview.md)).
-Después, pulsa **Publicar** en el editor.
+En el editor, pulsar una tarjeta sirve para seleccionarla. Lo que se abre al pulsarla se comprueba en
+[**Vista previa**](preview.md).

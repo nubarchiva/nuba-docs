@@ -7,53 +7,31 @@ tags:
 
 # Seleccionar un bloque
 
-Para cambiar un bloque, primero lo seleccionas. Sus opciones se abren en el panel de la derecha
-([Ver y cambiar las demás opciones de un bloque](block-options.md)). Puedes seleccionarlo
-en las dos vistas del editor: **Lienzo**, la vista con que se abre, y **Visual**.
+Para cambiar un bloque, púlsalo en el editor de la página: queda resaltado y [sus opciones](block-options.md) se abren en el panel
+de la derecha. Si la ventana mide menos de 1200 píxeles de ancho, el panel tapa parte de la página.
 
-El editor ocupa todo el ancho de la ventana. Con 1200 píxeles de ancho o más, el panel queda a la derecha de la página
-y no tapa nada; en una ventana más estrecha se abre encima de la derecha de la página.
+El editor tiene dos vistas, y en las dos se pueden seleccionar los bloques.
 
 ## En el lienzo
 
-1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)). El lienzo muestra cada bloque como una
-   ficha.
-2. Pulsa en cualquier punto de la ficha del bloque.
-3. El panel de la derecha se abre enseguida con «Cargando propiedades…» y, al momento, muestra las opciones del
-   bloque.
-4. La ficha seleccionada queda resaltada, para que sepas qué bloque estás cambiando.
+**Lienzo** es la vista con que se abre el editor. Cada bloque es una ficha, colocada en su sección, su fila y su columna, y se
+selecciona pulsando en cualquier punto de ella.
 
-    ![La ficha del bloque Imagen con pie seleccionado en el lienzo, resaltada, con los botones de subir, bajar, duplicar y quitar.](../../assets/screenshots/es/diffusion-portal/select-block/block-selected.png){ width="740" }
-
-Con el teclado, lleva el foco a la ficha con la tecla Tab y pulsa Intro.
-
-Un bloque que acabas de añadir con **Añadir bloque** queda ya seleccionado.
+![La ficha del bloque Imagen con pie seleccionado en el lienzo, resaltada, con los botones de subir, bajar, duplicar y quitar.](../../assets/screenshots/es/diffusion-portal/select-block/block-selected.png){ width="740" }
 
 ## En la vista Visual
 
-1. Pulsa **Visual**. El editor muestra la página con su aspecto final, como se ve en un escritorio.
-2. Pulsa sobre el bloque, en cualquier punto. Un bloque sin contenido se ve como una franja con borde de
-   puntos, y también responde.
+**Visual** muestra la página con su aspecto final, como en un escritorio. Si no cabe en la ventana, se ve más pequeña. Los bloques
+sin contenido aparecen como una franja con borde de puntos, para que también puedas seleccionarlos.
 
-    ![Vista Visual: un bloque de Texto enriquecido seleccionado, resaltado y con su barra de acciones.](../../assets/screenshots/es/diffusion-portal/select-block/visual-view.png){ width="695" }
+![Vista Visual: un bloque de Texto enriquecido seleccionado, resaltado y con su barra de acciones.](../../assets/screenshots/es/diffusion-portal/select-block/visual-view.png){ width="695" }
 
-3. Como en el lienzo, el panel muestra «Cargando propiedades…» y después las opciones. El bloque queda resaltado.
-   Si la página no cabe a lo ancho, junto al panel o en una ventana estrecha, se ve más pequeña.
+En esta vista importa en qué parte del bloque pulsas. Si es el título, una imagen o el enlace del pie, el panel se abre
+directamente en la opción con la que se cambia. Si es una de las imágenes o tarjetas de un bloque que tiene varias, se abre el
+formulario de esa. En cualquier otra parte, solo se selecciona el bloque.
 
-Las partes de un bloque llevan directamente a lo que las cambia, como su título, una imagen o el enlace del pie: el
-panel abre su grupo, pliega los demás y señala la opción con una barra a la izquierda, lista para escribir. Pulsar una
-imagen de una lista, como una tarjeta de **Tarjetas**, abre su formulario. Pulsar cualquier otra parte
-del bloque lo selecciona sin más.
+Algunos textos, como los títulos o el de un [**Texto enriquecido**](rich-text.md), se escriben sobre la propia página: con el bloque ya
+seleccionado, pulsa en el texto.
 
-Con el bloque ya seleccionado, un texto que se escribe en la propia página, como un título o el texto de un **Texto
-enriquecido**, se escribe al pulsarlo ([Escribir un texto enriquecido](rich-text.md)).
-
-En las dos vistas, un clic selecciona el bloque. Lo que hace un clic del visitante, como seguir un enlace o ampliar una
-imagen, se prueba en **Vista previa**.
-
-## Cerrar las opciones
-
-Pulsa la X de la esquina superior derecha del panel, **Cerrar el panel de propiedades**, que sigue a la vista aunque
-bajes por las opciones. El panel se cierra y el bloque deja de estar resaltado.
-
-![El editor con el panel de propiedades cerrado y ningún bloque resaltado.](../../assets/screenshots/es/diffusion-portal/select-block/panel-closed.png){ width="738" }
+Como en el editor un clic sirve para seleccionar, los enlaces no se abren ni las imágenes se amplían. Eso se prueba en
+[**Vista previa**](preview.md).

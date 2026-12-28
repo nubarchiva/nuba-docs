@@ -7,72 +7,54 @@ tags:
 
 # Publicar una página
 
-Los visitantes del portal no ven nada de lo que cambias hasta que publicas. Una vez publicada, el editor te da la
-dirección pública de la página, la que puedes compartir o enlazar. Antes de publicar, mira cómo queda en **Vista
-previa** ([Ver la página como la verá un visitante](preview.md)).
+Lo que cambias en una página se guarda como borrador, y los visitantes no lo ven hasta que pulsas **Publicar**, arriba en el
+editor. El botón solo aparece cuando hay cambios sin publicar. Antes puedes comprobar cómo queda la página con [**Vista
+previa**](preview.md).
 
 ## Publicar
 
-1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)).
-2. Pulsa **Publicar**, en la barra de arriba del editor.
-3. Sale el aviso «¡Publicado! Los visitantes ya ven tus cambios.».
+Si publicas por error una página que los visitantes ya veían, pulsa **Deshacer la publicación** en el aviso que aparece al
+publicarla. Los visitantes vuelven a ver la versión anterior y tus cambios se conservan como borrador. Deja de ser posible en
+cuanto la página vuelve a cambiar, y entonces hay que recurrir al [historial de versiones](versions.md).
 
-    ![El aviso «¡Publicado!», con el texto «Los visitantes ya ven tus cambios».](../../assets/screenshots/es/diffusion-portal/publish/published.png){ width="415" }
+![El aviso «¡Publicado!», con el texto «Los visitantes ya ven tus cambios».](../../assets/screenshots/es/diffusion-portal/publish/published.png){ width="415" }
 
-El estado de la página pasa a **Publicada** y el botón **Publicar** desaparece hasta que hagas otro cambio.
-
-Si te has equivocado, pulsa **Deshacer la publicación** en el mismo aviso. Los visitantes vuelven a ver la versión
-anterior, y tus cambios siguen como borrador. Solo sale si los visitantes ya veían la página. Si la página ha cambiado
-después de publicarla, no se deshace.
-
-Lo que no se ha guardado, como un valor que no es válido, no se publica. Otro aviso lo dice y pide corregirlo y volver
-a publicar.
+Los valores que el editor no ha podido guardar, porque no son válidos, tampoco se publican. El resto de la página sí, así que
+después de corregirlos hay que volver a publicarla.
 
 ## Si hay que revisar la página antes de publicarla
 
-Al pulsar **Publicar** puede salir el diálogo **Revisa la página antes de publicarla**. Sale si a la página le falta
-algún dato, si usa algo que los visitantes no pueden ver, si conserva textos o imágenes del ejemplo o si enlaza a una
-página que los visitantes no pueden ver. El diálogo nombra cada caso, y cada línea lleva a su campo o a su bloque.
+Al pulsar **Publicar**, la aplicación comprueba si a la página le falta algún dato, si conserva textos o imágenes del ejemplo y si
+usa contenidos o enlaza a páginas que los visitantes no pueden ver. Si encuentra algo, lo muestra en una lista, y al pulsar cada
+línea se abre el campo o el bloque que hay que corregir.
 
 ![El diálogo Revisa la página antes de publicarla.](../../assets/screenshots/es/diffusion-portal/publish/missing-content.png){ width="640" }
 
-**Publicar igualmente** la publica tal como está. **Cancelar** no publica, y lo que habías guardado sigue en el
-borrador.
-
-Cuentan como ejemplo una imagen del ejemplo, aunque la hayas copiado a otro bloque, y un texto igual al del ejemplo en
-el mismo campo.
+Un texto se considera del ejemplo mientras siga igual en el mismo campo, y una imagen, aunque la hayas copiado a otro bloque. Nada
+de esto impide publicar: con **Publicar igualmente**, la página se publica como está.
 
 ## Copiar la dirección pública
 
-1. Pulsa **Más acciones**, el último botón de la barra del editor.
+Para compartir la página o enlazarla desde otra web, pulsa **Más acciones** en el editor y después **Copiar dirección pública**.
+La página tiene que estar publicada.
 
-    ![El menú Más acciones desplegado.](../../assets/screenshots/es/diffusion-portal/publish/more-actions.png){ width="349" }
+![El menú Más acciones desplegado.](../../assets/screenshots/es/diffusion-portal/publish/more-actions.png){ width="349" }
 
-2. Pulsa **Copiar dirección pública**. Sale el aviso «Dirección pública copiada.».
-
-    ![El aviso «Dirección pública copiada.».](../../assets/screenshots/es/diffusion-portal/publish/address-copied.png){ width="276" }
-
-Si la página aún no se ha publicado, el menú dice «Publica la página para tener su dirección pública.».
-
-Para ver la página como un visitante sin cerrar tu sesión, pega la dirección en una ventana privada del navegador.
-
-!!! warning "Si abres la dirección con la sesión abierta"
-    En una pestaña del mismo navegador en que tienes la sesión abierta, sale el aviso «Vas a entrar en la vista
-    pública». **Continuar a la vista pública** muestra la página, pero cierra tu sesión de gestión. **Volver a la
-    gestión** mantiene tu sesión. La dirección que muestra la barra mientras sale este aviso no sirve para compartir
-    la página.
+Si quieres verla como un visitante, abre esa dirección en una ventana privada del navegador. En una ventana normal, como tienes la
+sesión iniciada, aparece el aviso «Vas a entrar en la vista pública»: **Continuar a la vista pública** muestra la página, pero
+cierra tu sesión, y **Volver a la gestión** la mantiene. Mientras se muestra ese aviso, la dirección que hay en el navegador no
+sirve para compartir la página.
 
 ## Cambiar una página publicada
 
-Al hacer un cambio en el editor, el estado de la página pasa a **Cambios sin publicar** y vuelve el botón
-**Publicar**. Mientras no publiques, los visitantes siguen viendo la versión anterior. Para dejar la página como está
-publicada, pulsa **Más acciones** y **Descartar cambios sin publicar** ([Volver a una versión anterior](versions.md)).
+Cuando cambias una página publicada, su estado pasa a **Cambios sin publicar** y los visitantes siguen viendo la versión anterior
+hasta que vuelves a publicarla. Si al final no quieres esos cambios, [puedes
+descartarlos](versions.md#descartar-los-cambios-sin-publicar).
 
 ## Dejar de publicar una página
 
-Para que los visitantes dejen de verla sin eliminarla, pulsa **Más acciones** y **Dejar de publicar**. La página pasa
-a **Sin publicar**: puedes seguir editándola y volver a publicarla. Si está en el menú, antes pide confirmación. Lo
-mismo está en **Más acciones** de su fila, en la lista.
+Con **Dejar de publicar**, en **Más acciones** del editor o de la lista **Páginas del portal**, los visitantes dejan de ver la
+página, pero tú puedes seguir editándola y volver a publicarla.
 
-**Comprobar páginas** encuentra los enlaces de otras páginas que llevan a ella
-([Comprobar las páginas publicadas](manage-pages.md#comprobar-las-paginas-publicadas)).
+Los enlaces que llevan a ella desde otras páginas no se quitan. Para encontrarlos, [comprueba las páginas
+publicadas](manage-pages.md#comprobar-las-paginas-publicadas).
