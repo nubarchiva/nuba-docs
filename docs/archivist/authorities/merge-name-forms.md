@@ -24,8 +24,16 @@ lista de la que has conservado.
 La autoridad unida sigue en la lista de **Autoridades**, con **no** en **Forma Autorizada**. Los demás datos que
 tuviera, como fechas o notas, no se copian a la que has conservado.
 
+## Ocultar una forma
+
+Si el otro nombre es una errata o viene de otro catálogo, selecciónalo en **Otras formas del nombre**, pulsa **Ocultar
+forma** y después **Guardar**. Quien consulta deja de verlo, y las descripciones que lleguen con él se siguen enlazando
+con la autoridad. Queda en **Formas ocultas**, donde **Mostrar** lo devuelve a la lista de otras formas.
+
 ## Separar las dos formas
 
 Edita la autoridad que conservaste, selecciona en **Otras formas del nombre** el nombre que quieres separar, pulsa
 **Eliminar forma** y después **Guardar**. Ese nombre no se borra: vuelve a ser una autoridad aparte, con **sí** en **Forma
 Autorizada**. Las descripciones que cambiaron al unirlas no recuperan el nombre que tenían.
+
+Para separar una forma oculta, abre **Ver las formas ocultas** y pulsa la papelera de su fila.

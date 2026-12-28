@@ -32,7 +32,8 @@ Para dejarlos como quedaron con el cambio, pulsa el mismo botón debajo de **Des
 ## Recuperar el nombre
 
 Un nombre anterior se puede recuperar aunque la autoridad lo conserve como otra forma del nombre o como forma oculta.
-El nombre al que sustituye no se conserva.
+El nombre al que sustituye queda en el historial, pero no entre las otras formas. El recuperado pasa a todas las
+descripciones enlazadas con la autoridad.
 
 No se puede recuperar si ahora lo tiene otra autoridad del mismo tipo, como nombre o como una de sus otras formas.
 

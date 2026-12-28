@@ -16,7 +16,8 @@ y **Editar** abre la otra.
 Al guardar se pregunta qué hacer con el nombre anterior. Si lo conservas como **Otra forma del nombre** o como **Forma
 oculta**, las descripciones que se guarden o se importen con él quedan enlazadas con esta autoridad. La forma oculta
 es para las erratas y los nombres que vienen de otro catálogo, porque no la ve quien consulta. Cuando solo cambian
-mayúsculas, tildes, espacios o la puntuación del final, no se pregunta y el nombre anterior no se conserva.
+mayúsculas, tildes, espacios o la puntuación del final, no se pregunta y el nombre anterior no se guarda como otra
+forma.
 
 Si las descripciones son miles, o si aún no ha terminado el cambio de otra autoridad, tardan varios minutos en mostrar
 el nombre nuevo. Mientras tanto no se puede modificar la autoridad.
