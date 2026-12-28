@@ -14,8 +14,8 @@ tengas que editarlas. Una descripción queda enlazada cuando se guarda con ese n
 **Forma autorizada**. Si en esa columna de la lista pone **no**, lo que se abre es la autoridad a la que está unida. El
 nombre anterior no se conserva entre las otras formas del nombre.
 
-Las descripciones cambian después de guardar. Si son miles, tardan varios minutos, y hasta que terminan no puedes
-modificar la autoridad.
+Las descripciones cambian después de guardar. Tardan varios minutos si son miles o si antes hay que terminar otro cambio,
+y hasta entonces no puedes modificar la autoridad.
 
 El tipo no se puede cambiar. Tampoco puedes ponerle el nombre de otra autoridad del mismo tipo: en ese caso, lo que hay
 que hacer es [unir las dos](merge-name-forms.md).
