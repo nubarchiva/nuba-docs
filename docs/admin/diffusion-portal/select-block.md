@@ -42,7 +42,7 @@ Un bloque que acabas de añadir con **Añadir bloque** queda ya seleccionado.
 
 Las partes de un bloque llevan directamente a lo que las cambia, como su título, una imagen o el enlace del pie: el
 panel abre su grupo, pliega los demás y señala la opción con una barra a la izquierda, lista para escribir. Pulsar una
-imagen de una lista, como una colección de **Fondos y colecciones**, abre su formulario. Pulsar cualquier otra parte
+imagen de una lista, como una tarjeta de **Tarjetas**, abre su formulario. Pulsar cualquier otra parte
 del bloque lo selecciona sin más.
 
 Con el bloque ya seleccionado, un texto que se escribe en la propia página, como un título o el texto de un **Texto

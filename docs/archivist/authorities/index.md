@@ -24,6 +24,9 @@ descripciones, y la otra, como otra forma de su nombre.
 Si en lugar de unirla [eliminas una autoridad](delete-authority.md), las descripciones conservan su nombre, y la
 autoridad se crea otra vez al guardar cualquiera de ellas.
 
+Las materias y los lugares pueden formar un tesauro, en el que unos términos están dentro de otros. Se carga [con una hoja de
+cálculo](../../admin/import-export/import-thesaurus.md), y sus términos se ven y se ordenan en **Tesauros**, en el menú.
+
 ## Tareas
 
 Puedes hacerlas con el rol **Archivero** o **Administrador**.
