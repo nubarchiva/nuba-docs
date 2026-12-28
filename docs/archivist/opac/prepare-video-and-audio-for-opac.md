@@ -22,5 +22,5 @@ punto del vídeo hasta que se haya descargado entero.
 
 Cuando el fichero ya no está en el gestor de digitalizaciones, o el servidor no lo entrega, el visitante ve el aviso «No se ha
 podido cargar este vídeo. Inténtalo de nuevo más tarde y, si sigue sin cargarse, comunícalo a la institución.». Si es
-un audio, una imagen o un documento, el aviso dice «este audio», «esta imagen» o «este documento». En los PDF que se leen [página a página](../../visitor/view-digitized-material.md), el
+un audio, una imagen o un documento, el aviso dice «este audio», «esta imagen» o «este documento». En los documentos que se leen [página a página](../../visitor/view-digitized-material.md), el
 aviso de que el fichero ya no está es «No se ha encontrado el documento».

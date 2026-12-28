@@ -18,6 +18,17 @@ elige los de su catálogo. En el móvil, los filtros están en **Filtrar**.
 
 ![Los resultados de buscar «Oscaria», con la etiqueta «Cualquier término contiene Oscaria» y, a la izquierda, los filtros «Personas», «Archivo» y «Nivel de descripción».](../assets/screenshots/es/visitor/results.png){ width="652" }
 
+## Filtrar por materias y lugares
+
+Hay catálogos en los que una materia puede tener otras dentro, y lo mismo los lugares. Al elegir una en el filtro se ven sus
+descripciones y también las de las materias que tiene dentro.
+
+![El filtro «Materias» en árbol, con «Actividades económicas» y «Administración municipal» abiertas, el número de descripciones de cada materia y el botón «Buscar».](../assets/screenshots/es/visitor/level-filter.png){ width="160" }
+
+Si eliges dos materias, quedan las descripciones que tienen las dos. Pero cuando una está dentro de la otra, solo cuenta la última
+que has elegido. Por ejemplo, «Préstamos de grano» está dentro de «Agricultura». Si eliges primero «Agricultura» y después
+«Préstamos de grano», quedan solo las descripciones de «Préstamos de grano».
+
 ## Cambiar la búsqueda
 
 **Modificar búsqueda** permite corregir lo que habías escrito, quitar criterios y añadir otros, eligiendo su campo en **Buscar
