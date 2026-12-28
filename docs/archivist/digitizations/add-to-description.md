@@ -26,7 +26,7 @@ distinto con el mismo nombre, con **Cambiar el nombre** el tuyo se sube con un n
 pulsar **Cancelar la subida**, los ficheros que ya se habían subido se quedan.
 
 Los que superan el tamaño máximo o tienen un formato no admitido se quedan fuera, y los demás se suben. Esos límites [se
-pueden configurar](index.md#lo-que-se-puede-personalizar). Si el gestor de digitalizaciones está configurado como de
+pueden configurar](index.md#lo-que-se-puede-personalizar). Si el almacén de digitalizaciones está configurado como de
 solo lectura, el botón **Subir ficheros** no aparece.
 
 ## Elegir ficheros que ya están subidos

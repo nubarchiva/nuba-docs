@@ -18,8 +18,8 @@ Corbalán Ortega». Si ya hay dos autoridades para un mismo nombre, [se pueden u
 También se guarda lo que hayas escrito en un campo sin pulsar **Añadir**, y solo entonces nubarchiva pregunta antes de
 crear una autoridad nueva. Con **Cancelar** no se guarda la descripción, y puedes corregir el nombre.
 
-Los nombres añadidos se quitan con la papelera que aparece al final de cada uno. El nombre que quitas vuelve a su campo,
-por si querías corregirlo. Si lo dejas ahí sin cambiarlo, no se guarda, salvo que vuelvas a pulsar **Añadir**.
+Al pasar el puntero por un nombre añadido aparece al final una papelera para quitarlo. El nombre que quitas vuelve a su
+campo, por si querías corregirlo. Si lo dejas ahí sin cambiarlo, no se guarda, salvo que vuelvas a pulsar **Añadir**.
 
 Se puede configurar que nubarchiva sugiera los nombres ya usados mientras escribes, o que se elijan en una lista, con
 una lupa junto al campo.

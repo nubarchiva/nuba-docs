@@ -30,5 +30,5 @@ La hoja no se actualiza cuando cambia la plantilla: hay que volver a generarla.
 ## Subir una hoja preparada
 
 Con **Subir un fichero** se pueden añadir al catálogo hojas `.xls`, `.xlsx` y `.ods`, pero las `.ods` no se pueden
-importar. En la primera fila, la celda de cada columna tiene que llevar una nota del programa de hojas de cálculo con
-[la definición de su campo](spreadsheet-columns.md). La pestaña «Configuración» es opcional.
+importar. Con el programa de hojas de cálculo, añade a la primera celda de cada columna una nota con [la definición de
+su campo](spreadsheet-columns.md). La pestaña «Configuración» es opcional.

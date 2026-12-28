@@ -8,10 +8,10 @@ tags:
 # Importación y exportación
 
 Las descripciones se importan con una hoja de cálculo que tiene una fila por descripción. La primera celda de cada
-columna lleva una nota del programa de hojas de cálculo, que indica en qué campo se guarda el dato. Un administrador
-puede [preparar hojas para importar](prepare-template.md) que ya tienen esas notas, y quien importa solo tiene que
-descargarlas y rellenarlas. En una hoja hecha a mano, cada nota se escribe con [la definición de su
-columna](spreadsheet-columns.md).
+columna lleva una nota, añadida a la celda con el programa de hojas de cálculo, que indica en qué campo se guarda el
+dato. Un administrador puede [preparar hojas para importar](prepare-template.md) que ya tienen esas notas, y quien
+importa solo tiene que descargarlas y rellenarlas. En una hoja hecha a mano, cada nota se escribe con [la definición de
+su columna](spreadsheet-columns.md).
 
 Una hoja también puede [cambiar descripciones que ya existen](update-descriptions.md), si cada fila lleva el
 identificador de su descripción. Las filas sin identificador crean siempre una descripción nueva.
@@ -44,4 +44,4 @@ importaciones en **Tareas de larga duración** solo se puede con el rol **Admini
 
 ## Lo que se puede personalizar
 
-nubarchiva se puede configurar para que importen y exporten otros roles, y para importar también desde un fichero XML.
+nubarchiva se puede configurar para cambiar qué roles importan y exportan, y para importar también desde un fichero XML.
