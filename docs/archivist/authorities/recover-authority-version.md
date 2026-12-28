@@ -39,11 +39,11 @@ El nombre que recuperes cambia también en todas las descripciones enlazadas con
 mano](rename-authority.md).
 
 No se puede recuperar un nombre que ya tiene otra autoridad del mismo tipo, ni uno que ahora es otra forma del nombre de
-alguna autoridad, aunque sea de la misma.
+otra. Si es otra forma de la misma autoridad, deja de serlo al recuperarlo.
 
 ## Lo que no se puede recuperar
 
-Las [otras formas del nombre](merge-name-forms.md) de una autoridad no cambian al recuperar una versión. Tampoco se guarda
+Las demás [formas del nombre](merge-name-forms.md) de una autoridad no cambian al recuperar una versión. Tampoco se guarda
 una versión cuando se añaden o se quitan, así que en el historial no consta quién lo hizo.
 
 Solo se recuperan datos de las formas autorizadas. De una autoridad que se ha unido a otra puedes ver el historial, pero no
