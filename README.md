@@ -95,8 +95,8 @@ printf 'zensical\npyyaml\n' \
 ```
 
 Si cambia la versión de `zensical-ui`, que es el tema, la construcción falla hasta que se revisan las piezas propias que
-dependen de ella: la traducción del buscador (`docs/assets/javascripts/search-es.js`) y las plantillas de `theme/`. Los
-pasos están al principio de `tools/check_theme.py`.
+dependen de ella: la traducción del buscador (`docs/assets/javascripts/search-es.js`), el ancho de la página y sus
+columnas (`reading.css` y `reading.js`) y las plantillas de `theme/`. Los pasos están al principio de `tools/check_theme.py`.
 
 ## Licencia
 

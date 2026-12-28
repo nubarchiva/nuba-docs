@@ -258,12 +258,14 @@ extra:
       link: https://github.com/nubarchiva/nuba-docs
       name: nubarchiva en GitHub
 
-# Extra CSS
+# reading.css: el ancho de la página y las columnas que se pliegan
 extra_css:
   - assets/stylesheets/extra.css
+  - assets/stylesheets/reading.css
 
 # help-fallback.js lleva, en la página de «no encontrada», un identificador de ayuda que help.yml no conoce a la página de
-# su área. search-es.js traduce el buscador
+# su área. search-es.js traduce el buscador. reading.js pone los botones que ocultan las columnas y ensanchan el texto
 extra_javascript:
   - assets/javascripts/help-fallback.js
   - assets/javascripts/search-es.js
+  - assets/javascripts/reading.js

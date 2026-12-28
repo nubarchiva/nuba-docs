@@ -7,3 +7,13 @@
     <title>{{ page.title | striptags }} - {{ config.site_name }}</title>
   {% endif %}
 {% endblock %}
+{#- Lo que eligió el lector con los botones de reading.js se aplica antes de pintar, para que la página no salte -#}
+{% block extrahead %}
+  <script>
+    try {
+      ["menu", "toc", "wide"].forEach(function (key) {
+        if (localStorage.getItem("guide." + key)) document.documentElement.classList.add("guide-" + key);
+      });
+    } catch (e) {}
+  </script>
+{% endblock %}

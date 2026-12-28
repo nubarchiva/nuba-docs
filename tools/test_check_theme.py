@@ -36,5 +36,34 @@ class SearchScriptTest(unittest.TestCase):
             self.assertRegex(f.read(), rf"\nextra_javascript:\n(  - \S+\n)*  - {re.escape(script)}\n")
 
 
+class ReadingTest(unittest.TestCase):
+    """The width of the page and its columns. Read as text, like the search."""
+
+    def read(self, path):
+        with open(os.path.join(ROOT, path), encoding="utf-8") as f:
+            return f.read()
+
+    def styles(self, config):
+        listed = re.search(r"^extra_css:\n((?:  - \S+\n)+)", self.read(config), re.MULTILINE).group(1)
+        return re.findall(r"  - (\S+)", listed)
+
+    def test_script_is_loaded_by_the_site(self):
+        self.assertRegex(self.read("mkdocs.yml"),
+                         r"\nextra_javascript:\n(  - \S+\n)*  - assets/javascripts/reading\.js\n")
+
+    def test_preview_repeats_the_styles_of_the_site(self):
+        """The preview replaces the list of the site instead of adding to it."""
+        site = self.styles("mkdocs.yml")
+        self.assertIn("assets/stylesheets/reading.css", site)
+        self.assertEqual(site, self.styles("mkdocs-preview.yml")[:len(site)])
+
+    def test_page_applies_every_choice_that_the_buttons_save(self):
+        """A choice that main.html does not apply is lost when the page changes."""
+        saved = re.findall(r'^  (?:if .*\) )?button\("(\w+)"', self.read("docs/assets/javascripts/reading.js"), re.MULTILINE)
+        applied = re.search(r"\[([^\]]+)\]\.forEach", self.read("theme/main.html")).group(1)
+        self.assertEqual(["menu", "toc", "wide"], sorted(saved))
+        self.assertEqual(sorted(saved), sorted(re.findall(r'"(\w+)"', applied)))
+
+
 if __name__ == "__main__":
     unittest.main()
