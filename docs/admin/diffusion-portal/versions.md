@@ -11,8 +11,8 @@ Las cinco últimas versiones que has publicado de una página se conservan en **
 editor o de la lista **Páginas del portal**.
 
 **Ver qué cambió** compara una versión anterior con la que ven ahora los visitantes. Para ver entera la versión anterior, usa
-**Vista previa**. Las versiones con el texto «Cambio automático» las crea la propia aplicación cuando cambia algo que la página
-usa, por ejemplo al mover un fichero que muestra.
+**Vista previa**. Las versiones con el texto «Cambio automático» las crea la propia aplicación cuando se mueve o se cambia de
+nombre algo que la página usa, como una imagen.
 
 ## Volver a una versión
 

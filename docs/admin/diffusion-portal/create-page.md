@@ -12,8 +12,8 @@ visitantes vean la página, después hay que [publicarla](publish.md).
 
 ## Crear la página
 
-En **Dentro de** eliges si la página va dentro de otra o en el primer nivel del portal. También puedes crearla ya dentro de otra
-con **Añadir página dentro**, que está en **Más acciones** de esa otra página, en la lista y en el editor.
+En **Dentro de** eliges si la página va dentro de otra o directamente en el portal. También puedes crearla ya dentro de otra con
+**Añadir página dentro**, que está en **Más acciones** de esa otra página, en la lista y en el editor.
 
 La **Dirección** es solo la última parte de la dirección pública: si la página va dentro de otra, delante lleva la de esa otra.
 Por ejemplo, `fotografos`, dentro de `/galerias`, se abre en `/galerias/fotografos`.
@@ -26,8 +26,8 @@ la página.
 ![La ventana Nueva página con una plantilla elegida en Empezar con.](../../assets/screenshots/es/diffusion-portal/templates/new-page-from-template.png){ width="640" }
 
 La página es una copia: puedes cambiarla sin que cambie la plantilla y, si la plantilla se modifica después, tu página sigue
-igual. Las imágenes, los vídeos y los PDF, en cambio, son los mismos que usa la plantilla: si eliminas uno, desaparece de la
-página y de la plantilla.
+igual. En cambio, pueden usar las mismas imágenes, vídeos y PDF. Antes de eliminar uno de **Ficheros del portal**, mira en la
+columna **Se usa en** dónde se muestra.
 
 Si la plantilla conserva textos o imágenes de ejemplo, el editor [te avisa al publicar la
 página](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla).

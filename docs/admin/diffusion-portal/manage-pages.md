@@ -26,8 +26,7 @@ El título se cambia en el editor, en **Propiedades de la página**, con [los de
 ## Duplicar una página
 
 La copia que crea **Duplicar** está sin publicar. Su título termina en «(copia)» y su dirección, en `-copia`. Conviene cambiar los
-dos antes de publicarla. Si la página original tiene cambios sin publicar, no se copian: la copia se hace con lo que ven los
-visitantes.
+dos antes de publicarla. Si la página original está publicada y tiene cambios sin publicar, esos cambios no se copian.
 
 ## Eliminar una página
 

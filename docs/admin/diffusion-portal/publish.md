@@ -20,7 +20,7 @@ por error una página nueva, usa [**Dejar de publicar**](#dejar-de-publicar-una-
 
 ![El aviso «¡Publicado!», con el texto «Los visitantes ya ven tus cambios».](../../assets/screenshots/es/diffusion-portal/publish/published.png){ width="415" }
 
-Lo que el editor no ha podido guardar, porque el campo no lo admite, no se publica. Después de corregirlos hay que volver a
+Lo que el editor no ha podido guardar, porque el campo no lo admite, no se publica. Después de corregirlo hay que volver a
 publicar la página.
 
 ## Si hay que revisar la página antes de publicarla

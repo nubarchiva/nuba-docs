@@ -13,7 +13,7 @@ aplicación. La instalación se puede configurar para que se muestren los dos.
 ## Crearlo
 
 En **Administración**, apartado **Difusión**, abre **Páginas del portal** y pulsa **Menú del portal** y **Crear el menú**. El menú
-se crea con las páginas publicadas del primer nivel del portal. Si los visitantes pueden consultar el catálogo y las autoridades,
+se crea con las páginas publicadas que no están dentro de otra. Si los visitantes pueden consultar el catálogo y las autoridades,
 tiene también **Catálogo** y **Autoridades**.
 
 El menú no se publica: los visitantes lo ven en cuanto lo creas, y después ven al momento cada cambio que hagas.

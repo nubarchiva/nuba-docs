@@ -51,8 +51,9 @@ Para agrupar por año y para pasar a las siguientes, el texto tiene que ir debaj
 ## Mostrar solo las próximas actividades
 
 En **Fechas**, elige **De hoy en adelante**. Las actividades se ordenan de la más cercana a la más lejana, y cada una deja de
-mostrarse al día siguiente de su fecha. Una página tiene una sola fecha, así que en una actividad de varios días conviene poner la
-del último. Con la del primero, desaparece antes de terminar.
+mostrarse al día siguiente de su fecha. Una página tiene una sola fecha, así que una actividad de varios días desaparece antes de
+terminar si pones la del primero. Si pones la del último, no desaparece, pero esa es la fecha que verán los visitantes en la
+tarjeta.
 
 Las que ya se han celebrado se pueden mostrar en otro bloque, con **Anteriores a hoy**. Para mostrar efemérides, elige **El mismo
 día y mes que hoy, de cualquier año**.

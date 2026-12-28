@@ -8,7 +8,7 @@ tags:
 # Mostrar los fondos del archivo
 
 Un bloque **Tarjetas** puede mostrar los fondos del archivo, o las descripciones de otro nivel, como las series. Solo aparecen las
-descripciones públicas. Las que añadas más adelante al catálogo aparecerán también en el bloque.
+descripciones públicas. Las descripciones de ese nivel que añadas más adelante al catálogo aparecerán también en el bloque.
 
 ## Elegir qué se muestra
 
@@ -32,7 +32,7 @@ fecha se corrigen en el catálogo.
 ## Cambiar su aspecto
 
 Para que estas tarjetas tengan imagen, activa **Mostrar la imagen** en la pestaña **Opciones**, grupo **Aspecto**, y cada una
-mostrará la de su ficha. En **Elementos** puedes elegir otra.
+mostrará la de su ficha, si los visitantes pueden verla. En **Elementos** puedes elegir otra.
 
 Con **Una** en **Tarjetas por fila** se muestran como una lista, con el nombre de cada grupo a la izquierda. Si hay muchos grupos,
 **Mostrar un índice de los grupos al principio** pone un enlace a cada uno.

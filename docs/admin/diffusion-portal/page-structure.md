@@ -18,9 +18,9 @@ sección, salvo en una pantalla táctil, donde se ve siempre.
 
 ![El menú de una fila, con el campo Columnas y sus acciones.](../../assets/screenshots/es/diffusion-portal/page-structure/row-menu.png){ width="634" }
 
-En el menú de la fila, escribe en **Columnas** cuántas quieres, de 1 a 6, y pulsa Intro. El ancho de la fila se reparte entre
-todas por igual, aunque antes fueran distintas. Si pones menos de las que había, no se pierde ningún bloque: los de las columnas
-que desaparecen pasan a la última.
+En el menú de la fila, escribe en **Columnas** cuántas quieres, de 1 a 6, y pulsa Intro. El ancho de la fila se reparte de nuevo
+entre todas, aunque antes fueran distintas. Si pones menos de las que había, no se pierde ningún bloque: los de las columnas que
+desaparecen pasan a la última.
 
 ## Cambiar el ancho de una columna
 

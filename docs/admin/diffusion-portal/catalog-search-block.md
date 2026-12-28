@@ -20,7 +20,7 @@ Después, en la pestaña **Elementos** del bloque, elige **De una búsqueda del 
 
 Lo que hubieras añadido tú al bloque deja de verse, pero se conserva por si vuelves a elegir **Lo añado yo**.
 
-El bloque puede mostrar 30 fichas como máximo. Son las primeras de la búsqueda que cumplen esas dos condiciones.
+El bloque puede mostrar 30 fichas como máximo. Son las primeras de la búsqueda que son públicas y tienen alguna digitalización.
 
 En las **Tarjetas**, lo que ocurre al pulsar la portada se elige para todas a la vez, en la pestaña **Opciones**, grupo **Al
 pulsar una tarjeta**.
