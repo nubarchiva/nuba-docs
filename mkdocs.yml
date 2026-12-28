@@ -205,8 +205,8 @@ nav:
           - Ampliar una imagen: admin/diffusion-portal/image-zoom.md
           - Montar un carrusel: admin/diffusion-portal/carousel.md
           - Montar una galería: admin/diffusion-portal/image-gallery.md
-          - Destacar fondos y colecciones: admin/diffusion-portal/collections.md
-          - Abrir la galería de una colección: admin/diffusion-portal/collection-gallery.md
+          - Montar un bloque de tarjetas: admin/diffusion-portal/collections.md
+          - Abrir una galería al pulsar una tarjeta: admin/diffusion-portal/collection-gallery.md
           - Mostrar páginas del portal: admin/diffusion-portal/show-pages.md
           - Mostrar los fondos del archivo: admin/diffusion-portal/show-fonds.md
           - Configurar la caja de búsqueda: admin/diffusion-portal/search-box.md
