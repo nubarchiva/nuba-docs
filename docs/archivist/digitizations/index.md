@@ -7,13 +7,13 @@ tags:
 
 # Digitalizaciones
 
-Las digitalizaciones se añaden a una descripción en el campo **Recursos:** de su formulario, y se ven en su ficha. En ese
-campo se puede [subir un fichero de tu equipo, elegir uno que ya esté subido o enlazar el de otra
+Las digitalizaciones se añaden a una descripción en el campo **Recursos**, al crearla o editarla, y se ven en su ficha.
+En ese campo se puede [subir un fichero de tu equipo, elegir uno que ya esté subido o enlazar el de otra
 web](add-to-description.md).
 
 Todos los ficheros que se suben se guardan en el gestor de digitalizaciones. Si son muchos, [se suben directamente al
-gestor](upload-to-manager.md), por carpetas enteras, y después se eligen desde el formulario de cada descripción o se asocian
-con una [hoja de importación](../../admin/import-export/spreadsheet-columns.md). En el gestor se pueden también
+gestor](upload-to-manager.md), por carpetas enteras, y después se eligen al editar cada descripción o se asocian con una
+[hoja de importación](../../admin/import-export/spreadsheet-columns.md). En el gestor se pueden también
 [previsualizar](preview-file.md), renombrar, mover y eliminar, y ver [cuántos hay en una carpeta y cuánto
 ocupan](folder-statistics.md).
 
@@ -42,9 +42,9 @@ fallado](thumbnail-regeneration-report.md).
 
 ## El gestor de digitalizaciones
 
-Está en **Administración**, apartado **Imágenes y digitalizaciones**, **Gestión de digitalizaciones**. Por defecto solo lo
-puede usar el rol **Administrador**, aunque se puede configurar para otros roles. Para añadir digitalizaciones desde el
-formulario de una descripción basta con el rol **Archivero**.
+Está en **Administración**, apartado **Imágenes y digitalizaciones**, **Gestión de digitalizaciones**. Por defecto solo
+lo puede usar el rol **Administrador**, aunque se puede configurar para otros roles. Para añadir digitalizaciones al
+crear o editar una descripción basta con el rol **Archivero**.
 
 Las imágenes y los vídeos del portal se guardan aparte, en **Imágenes y vídeos del portal**, dentro del apartado
 **Difusión**. Los ficheros se previsualizan, se mueven y se eliminan del mismo modo, y sus miniaturas también se pueden

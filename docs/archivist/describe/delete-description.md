@@ -17,9 +17,10 @@ asegures de que es la correcta, porque una vez eliminada no se puede recuperar.
 
 ## Eliminar muchas descripciones
 
-Primero hay que marcarlas, poniéndolas en estado **Eliminada**. Se hace en el formulario de cada una, con el campo **Estado de la
-descripción**, si el formulario lo tiene. También se puede configurar para [marcarlas todas a la vez desde los
-resultados de búsqueda](modify-many-descriptions.md).
+Primero hay que marcarlas, poniéndolas en estado **Eliminada**. Para ello, edita cada una y cambia el campo **Estado de
+la descripción**, que [no aparece hasta que un administrador lo
+activa](../opac/publish-in-opac.md#mostrar-el-campo-visibilidad-al-describir). También se puede configurar para
+[marcarlas todas a la vez desde los resultados de búsqueda](modify-many-descriptions.md).
 
 Las descripciones marcadas todavía no se han borrado, aunque dejarás de verlas en tus búsquedas. Las que eran de **Acceso
 Libre** tampoco aparecen ya en el catálogo público. Por defecto, solo las ven los administradores, con la etiqueta «Borrada», y
