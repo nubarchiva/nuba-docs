@@ -46,7 +46,7 @@ La cita cuenta las páginas desde el principio del fichero, y ese número puede 
 Si has ampliado la página con **Ampliar** y quieres que el enlace la abra por la misma zona, pon antes la marca de **Enlazar a la
 zona ampliada**. Los vídeos y los audios también se abren en este visor, y su enlace lleva al momento en que lo has parado.
 
-Si la institución retira el documento, el enlace lleva a la ficha.
+Si el documento ya no está en la ficha, el enlace lleva a ella.
 
 ## Descargar o imprimir
 
