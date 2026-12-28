@@ -17,8 +17,8 @@ Corbalán Ortega». Si ya hay dos autoridades para un mismo nombre, [se pueden u
 
 Antes de guardar, debajo de cada nombre nuevo se lee «Se creará al guardar.».
 
-Al pasar el puntero por un nombre aparece al final una papelera para quitarlo. Hasta que guardas, puedes recuperarlo con
-**Deshacer**.
+Al pasar el puntero por un nombre aparece al final una papelera para quitarlo. Hasta que guardas o cambias de plantilla, puedes
+recuperarlo con **Deshacer**.
 
 Se puede configurar que nubarchiva sugiera los nombres ya usados mientras escribes, o que se elijan en una lista, con
 una lupa junto al campo.
