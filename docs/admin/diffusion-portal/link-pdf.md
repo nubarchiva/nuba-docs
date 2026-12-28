@@ -10,6 +10,8 @@ tags:
 Un enlace, un botón o una tarjeta pueden llevar a un PDF subido al portal, como una solicitud o las normas de la sala. La
 página añade junto al enlace su formato y su tamaño, por ejemplo «(PDF, 1,2 MB)».
 
+Se pueden subir PDF salvo que la configuración de la instalación limite los tipos de fichero y no los incluya.
+
 Un documento descrito en el catálogo no necesita subirse: enlaza su ficha
 ([Elegir contenido del catálogo](catalog-content.md)).
 

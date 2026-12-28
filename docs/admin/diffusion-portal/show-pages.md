@@ -52,8 +52,9 @@ Si hay más páginas que las del número elegido, usa estas opciones:
 
 - **Si hay más páginas**, en **Elementos**: con **Permitir pasar a las siguientes**, el pie del bloque lleva a las
   anteriores y a las siguientes.
-- **Agrupar**, en **Aspecto**: con **Por año**, cada año tiene su título, y un índice lleva a cada uno. Se muestran años
-  completos, así que puede haber más tarjetas que el número elegido.
+- **Agrupar**, en **Aspecto**: con **Por año**, cada año tiene su título, y un índice lleva a cada uno. Si se
+  permite pasar a las siguientes, se muestran años completos y puede haber más tarjetas que el número elegido. Si no, se
+  ven justo las del número elegido, sin índice, y el último año puede quedar a medias.
 
 Las dos opciones necesitan que el texto vaya debajo o al lado de la imagen.
 

@@ -64,7 +64,8 @@ público una página a la que enlaza.
    enlaces a páginas que los visitantes no pueden ver.
 3. Pulsa una línea para abrir la página en su bloque.
 
-En la lista, **Le falta contenido** señala las páginas con datos sin completar, pero no esos enlaces.
+En la lista, **Le falta contenido** señala las páginas publicadas que enseñan algo que ya no está, como una imagen
+borrada. No señala esos enlaces, ni lo que falta en un borrador que aún no se ha publicado.
 **Comprobar de nuevo** repite la comprobación.
 
 ## Otras acciones de una página

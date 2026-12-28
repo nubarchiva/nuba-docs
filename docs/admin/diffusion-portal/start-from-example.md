@@ -53,8 +53,11 @@ Encima de la lista, un mensaje dice cuántas páginas del ejemplo quedan sin pub
 
 - **Publicar todas…** dice antes en qué páginas queda contenido del ejemplo. Puedes publicarlas igualmente. Si el portal
   ya tiene portada o menú, ahí decides si la del ejemplo la sustituye y si las páginas se añaden al menú.
+- Si el ejemplo creó un menú, los visitantes lo ven al publicar sus páginas, en lugar del menú de la aplicación, también en
+  el catálogo público ([Crear el menú del portal](portal-menu.md)). La instalación se puede configurar para que se
+  muestren los dos.
 - **Eliminar las 8 páginas del ejemplo** pide confirmación y no se puede deshacer. Se pierden también los cambios que
-  hayas hecho en ellas.
+  hayas hecho en ellas y el menú del portal, si se creó con el ejemplo.
 
 Si cierras el mensaje, no vuelve a mostrarse y las páginas no cambian. Después puedes publicarlas o eliminarlas desde la
 lista ([Publicar o eliminar varias páginas a la vez](several-pages.md)).
