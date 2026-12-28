@@ -17,8 +17,8 @@ igual](search-syntax.md) que en la búsqueda sencilla.
 |---|---|
 | **Cualquier término:** | En todos los datos de la descripción, como la búsqueda sencilla |
 | **Título:** | Solo en el título |
-| **Persona:**, **Institución:** y **Lugar:** | En las personas, instituciones y lugares relacionados con la descripción, como quien produjo los documentos o de quien tratan |
-| **Materias:** | En los temas con los que el archivo ha clasificado la descripción |
+| **Persona:**, **Institución:** y **Lugar:** | En las personas, instituciones y lugares relacionados con la descripción, como quien produjo los documentos o de quien tratan. Un lugar encuentra también [lo que tiene dentro](search-catalog.md#buscar-una-materia-o-un-lugar) |
+| **Materias:** | En los temas con los que el archivo ha clasificado la descripción, también con [los que tiene dentro](search-catalog.md#buscar-una-materia-o-un-lugar) el que buscas |
 | **Soporte:**, **Número de caja o libro:** y **Número de expediente:** | En esos datos, tal como los registró el archivo |
 
 El archivo elige qué campos tiene su catálogo, así que puede haber otros o faltar alguno de estos.
