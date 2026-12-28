@@ -34,4 +34,4 @@ nombre que tienen las miniaturas en tu instalación, por ejemplo `minfoto.jpg` p
 la imagen se ajusta igual que al ponerla con **Cambiar miniatura…**. Para sustituir la miniatura que ya tiene, elige
 **Sobrescribir**.
 
-En **Imágenes y vídeos del portal** no se puede sobrescribir, y para sustituirla hay que usar **Cambiar miniatura…**.
+En **Ficheros del portal** no se puede sobrescribir, y para sustituirla hay que usar **Cambiar miniatura…**.
