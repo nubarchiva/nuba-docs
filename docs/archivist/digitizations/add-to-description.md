@@ -31,7 +31,7 @@ del formulario sin guardar, siguen en el gestor, aunque no estén en ninguna des
 **Seleccionar del archivo** sirve para los ficheros que ya están en el gestor, por ejemplo porque [se han subido todos
 juntos](upload-to-manager.md). Con **Seleccionar recursos…** se abren sus carpetas, donde marcas los que quieras. Después de
 pulsar **Vincular**, pulsa **Añadir** en el formulario para verlos en la lista. Si no lo haces, se añaden al guardar la
-descripción.
+descripción. La ventana se puede ampliar con **Agrandar**, y la próxima vez se abre como la dejaste.
 
 ![La ventana «Seleccionar recursos» dentro de la carpeta capturas-visitante, con libro-de-cuentas.png marcado, «Seleccionados (1)» y el botón «Vincular (1)».](../../assets/screenshots/es/archivist/digitizations/select-resources.png){ width="739" }
 
