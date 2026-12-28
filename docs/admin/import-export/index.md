@@ -24,6 +24,8 @@ diferencias](spreadsheet-columns.md#fichero-csv) y para los que no hay plantilla
 
 La exportación genera una hoja con todas las descripciones o [con las que encuentra una búsqueda](export-descriptions.md).
 
+Las materias y los lugares, cada uno dentro del que lo contiene, se cargan con [una hoja aparte](import-thesaurus.md).
+
 ## Tareas
 
 Están en **Administración**, apartado **Importación y exportación**. Por defecto, puedes importar y descargar las plantillas
@@ -35,6 +37,7 @@ con el rol **Archivero** o **Administrador**. Preparar plantillas, exportar desc
 - [Cambiar con una hoja descripciones que ya existen](update-descriptions.md)
 - [Resolver los problemas de una importación](import-problems.md)
 - [Exportar descripciones a una hoja de cálculo](export-descriptions.md)
+- [Importar un tesauro](import-thesaurus.md)
 
 ## Consulta
 
