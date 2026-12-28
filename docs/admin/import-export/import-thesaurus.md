@@ -35,9 +35,9 @@ pueden no encontrar lo que has cambiado.
 
 ## Importar la hoja otra vez
 
-Los términos que ya existen conservan sus descripciones. Lo que pongas en una celda sustituye a lo que había en el tesauro, pero una
-celda vacía no borra nada, y los términos que no están en la hoja se quedan donde estaban. Para eliminar un término o vaciar uno de
-sus datos está **Tesauros**, en el menú.
+Los términos que ya existen conservan sus descripciones. Lo que pongas en una celda sustituye a lo que había en el tesauro, salvo las
+formas no preferentes, que se añaden a las que ya tenía el término. Una celda vacía no borra nada, y los términos que no están en la
+hoja se quedan donde estaban. Para eliminar un término, vaciar uno de sus datos o quitarle una forma está **Tesauros**, en el menú.
 
 La importación reconoce los términos por su nombre. Si cambias un nombre, cámbialo primero [en la
 autoridad](../../archivist/authorities/rename-authority.md) y después en todas las celdas de la hoja donde aparezca. Si solo lo
@@ -45,10 +45,6 @@ cambias en la autoridad o solo en la hoja, la importación crea otro término.
 
 ## Lo que no se puede deshacer
 
-Ninguna importación se puede deshacer. Antes de importar, mira los avisos de **Qué conviene revisar**, porque la columna **Formas no
-preferentes** puede cambiar de dos maneras los términos que ya tenías:
-
-- Si una de las formas que escribes es una materia o un lugar que ya existe y está sin situar en el tesauro, se une al término de
-  esa fila, que recibe sus descripciones.
-- Si un término ya tenía formas no preferentes y añades otra, escribe también las anteriores. La que falte en la celda vuelve a ser
-  un término aparte, sin descripciones y sin situar en el tesauro.
+Ninguna importación se puede deshacer. Antes de importar, mira los avisos de **Qué conviene revisar**. Si una de las formas no
+preferentes que escribes es una materia o un lugar que ya existe y está sin situar en el tesauro, se une al término de esa fila, que
+recibe sus descripciones.
