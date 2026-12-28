@@ -32,5 +32,5 @@ El botón para reanudarla está en el aviso que muestran todas las páginas de m
 detenido en un nodo, **Reanudar la medición** la pone en marcha en el momento.
 
 Si se había detenido en toda la instalación, con **Volver a activar la medición** cada nodo empieza a medir en menos de un
-minuto, sin reiniciar. Hasta entonces, la medición de tu nodo aparece como «Apagada» y la página avisa de que la instalación
+minuto, sin reiniciar. Hasta entonces, la medición de tu nodo aparece como «Inactiva» y la página avisa de que la instalación
 no está midiendo.
