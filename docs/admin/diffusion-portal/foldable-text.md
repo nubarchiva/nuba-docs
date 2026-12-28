@@ -11,8 +11,8 @@ En un **Texto enriquecido** largo, como unas preguntas frecuentes, puedes hacer 
 los apartados que les interesen. Se hace con la casilla **Plegar el texto que hay bajo cada título**, debajo del texto.
 
 Cada párrafo con el estilo **Título**, que se elige en [**Estilo del párrafo**](rich-text.md), es la cabecera de un apartado. Los
-que tienen el estilo **Subtítulo** solo se pliegan si en el texto no hay ningún **Título**. Lo que escribas antes del primero se
-ve siempre.
+que tienen el estilo **Subtítulo** solo se pliegan si en el texto no hay ningún **Título**. El texto que haya antes del primer
+apartado se ve siempre.
 
 ## Comprobar cómo queda
 

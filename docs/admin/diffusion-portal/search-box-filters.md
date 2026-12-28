@@ -7,13 +7,13 @@ tags:
 
 # Añadir filtros a la caja de búsqueda
 
-Los filtros de una [**Caja de búsqueda**](search-box.md) son partes del catálogo que preparas tú, como las series o los documentos
-de un lugar, para que el visitante elija en cuál quiere buscar.
+Con los filtros de una [**Caja de búsqueda**](search-box.md), el visitante elige si busca en todo el catálogo o solo, por ejemplo,
+en las series o en los documentos de un lugar.
 
 ## Elegir dónde aparecen
 
-Se elige en el grupo **Filtros** de la caja, en **Cómo elige el visitante**. En la lista que va junto al campo de búsqueda, el
-primer filtro aparece ya elegido.
+Se elige en el grupo **Filtros** de la caja, en **Cómo elige el visitante**. Si eliges la lista que va junto al campo de búsqueda,
+el primer filtro aparece ya elegido.
 
 Si eliges **Sin filtros**, los que ya hubieras creado se conservan y vuelven a aparecer al elegir otra opción.
 
@@ -25,7 +25,7 @@ las series.
 
 ![Buscar por en Nivel de descripción y, debajo, los niveles de descripción del catálogo con Serie marcada.](../../assets/screenshots/es/diffusion-portal/search-box/filters.png){ width="394" }
 
-En algunos datos, el valor tiene algo que conviene saber:
+El valor depende del dato:
 
 | Buscar por | Valor |
 |---|---|
@@ -43,4 +43,5 @@ El orden de los filtros se cambia con **Subir** y **Bajar**, que aparecen al pas
 Un filtro sin **Texto que ve el visitante** no aparece en la caja. Si le falta el valor, aparece, pero no limita la búsqueda. En
 los dos casos se guarda, y el editor [indica qué le falta](missing-data.md) en la lista de filtros y al publicar la página.
 
-Si el valor elegido desaparece después del catálogo, el filtro lo conserva, así que tendrás que cambiarlo tú.
+Si más adelante eliminas del catálogo el valor de un filtro, por ejemplo una materia, el filtro no cambia solo. Tendrás que elegir
+otro.

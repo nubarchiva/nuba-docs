@@ -23,9 +23,8 @@ eliminas de allí, desaparece también de la página.
 
 ## Subir muchos ficheros a la vez
 
-En **Administración**, apartado **Difusión**, pulsa **Ficheros del portal**. Aquí sí puedes subir varias imágenes de una vez.
-También se admiten [vídeos MP4](video.md#un-video-de-la-institucion) y [PDF](link-pdf.md), salvo que la instalación esté
-configurada para no aceptarlos.
+En **Administración**, apartado **Difusión**, pulsa **Ficheros del portal**. Además de imágenes, se admiten [vídeos
+MP4](video.md#un-video-de-la-institucion) y [PDF](link-pdf.md), salvo que la instalación esté configurada para no aceptarlos.
 
 ## Si un fichero no se sube
 
@@ -36,5 +35,4 @@ Una imagen nunca sustituye a otra que se llame igual en la misma carpeta: la nue
 Si tu institución tiene una cuota de espacio, en **Ficheros del portal** puedes ver cuánto queda. Antes de eliminar un fichero
 para hacer sitio, mira en la columna **Se usa en** si lo muestra alguna página.
 
-Los ficheros omitidos al subir una carpeta son los que crea el propio sistema operativo, como `Thumbs.db`, `desktop.ini` o
-`.DS_Store`.
+Al subir una carpeta no se suben los ficheros que crea el propio sistema operativo, como `Thumbs.db`, `desktop.ini` o `.DS_Store`.

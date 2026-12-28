@@ -8,11 +8,11 @@ tags:
 # Organizar la página en secciones, filas y columnas
 
 Los bloques de una página se colocan en columnas, las columnas en filas y las filas en secciones. El ancho de una fila se cuenta
-en doce partes: dos columnas de 6 de 12 ocupan media fila cada una.
+en doce partes: una columna que ocupa seis es media fila.
 
-Las secciones, las filas y las columnas se organizan en la vista **Lienzo**. Cada una tiene su propio menú **Más acciones**, el
-botón de los tres puntos. Solo aparece al pasar el ratón por la columna, por la fila o por la cabecera de la sección, salvo en una
-pantalla táctil, donde se ve siempre.
+Las secciones, las filas y las columnas se organizan en la vista **Lienzo**. Cada una tiene su propio menú **Más acciones**. El
+botón que lo abre, el de los tres puntos, solo aparece al pasar el ratón por la columna, por la fila o por la cabecera de la
+sección, salvo en una pantalla táctil, donde se ve siempre.
 
 ## Cambiar las columnas de una fila
 
@@ -32,8 +32,8 @@ columna vacía en lo que queda libre, al final de la fila.
 **Dividir en dos columnas** reparte el ancho de la columna entre dos y deja todos los bloques en la primera. Cuando juntas dos
 columnas, la que queda tiene el ancho y los bloques de las dos.
 
-Una fila escrita a mano en **Editar YAML** puede pasar de 12. En ese caso aparece marcada en el lienzo, y se corrige con
-**Repartir el ancho por igual**.
+Las columnas de una fila escrita a mano en **Editar YAML** pueden sumar más de 12. En ese caso aparece marcada en el lienzo, y se
+corrige con **Repartir el ancho por igual**.
 
 ## Añadir, mover y quitar
 

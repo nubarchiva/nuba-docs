@@ -16,19 +16,18 @@ En **Administración**, apartado **Difusión**, abre **Páginas del portal** y p
 empieza con las páginas publicadas que van directamente en el portal y, si los visitantes pueden abrirlos, con **Catálogo** y
 **Autoridades**.
 
-Aquí no hay nada que publicar: los visitantes ven el menú en cuanto lo creas, y después cada cambio que hagas.
+El menú no se publica: los visitantes lo ven en cuanto lo creas, y después ven al momento cada cambio que hagas.
 
 ![La vista Menú del portal, con sus opciones en orden.](../../assets/screenshots/es/diffusion-portal/portal-menu/menu.png){ width="638" }
 
 ## Cambiarlo
 
-Puedes ordenar, renombrar y quitar todas las opciones, también **Catálogo**, **Autoridades** y la portada. **Cambiar el texto**
-permite poner en el menú uno más corto que el título de la página, que no cambia. Al quitar una opción se quitan también las
-páginas que tenga debajo en el menú, pero ninguna se elimina del portal.
+Puedes ordenar, renombrar y quitar todas las opciones, también **Catálogo**, **Autoridades** y la portada. Si el título de una
+página es largo, pon uno más corto en el menú con **Cambiar el texto**. El de la página no cambia. Al quitar una opción se quitan
+también las páginas que tenga debajo en el menú, pero ninguna se elimina del portal.
 
-Las páginas que creas después no se añaden solas. Se añaden aquí, con **Añadir al menú**, o desde **Más acciones** de la página,
-con **Añadir al menú del portal**. Además, si una página va directamente en el portal, al publicarla por primera vez se ofrece
-añadirla.
+Las páginas que creas después no se añaden solas. Puedes hacerlo aquí, con **Añadir al menú**, o desde **Más acciones** de la
+página, con **Añadir al menú del portal**.
 
 ## Páginas dentro de otras
 
@@ -39,8 +38,7 @@ portal](manage-pages.md#mover-una-pagina-o-cambiar-su-direccion).
 ## Cuándo no se ve una opción
 
 Puedes añadir al menú una página sin publicar, pero los visitantes no la verán hasta que la publiques, y tampoco las que tenga
-debajo. Si dejas de publicar una página, conserva su sitio y su texto en el menú para cuando la publiques otra vez. Si la
-eliminas, desaparece también del menú.
+debajo. Si dejas de publicar una página, conserva su sitio y su texto en el menú para cuando la publiques otra vez.
 
 Cuando no queda en el menú ninguna página publicada, los visitantes vuelven a ver el de la aplicación.
 

@@ -13,10 +13,11 @@ catálogo, no hace falta subirlo: puedes [enlazar su ficha](catalog-content.md).
 
 ## Subirlo y enlazarlo
 
-Se sube al [elegir el enlace](choose-link.md), en la pestaña **Ficheros del portal**. La instalación puede estar configurada para
-no admitir PDF, y entonces no se pueden subir.
+Se sube al [elegir el enlace](choose-link.md), en la pestaña **Ficheros del portal**. Si la instalación no los admite, el equipo
+técnico tiene que cambiar su configuración.
 
-Antes de subirlo, ponle un nombre claro, porque se ve en su dirección. El nombre no puede tener `#` ni `?`.
+Antes de subirlo, pon al fichero un nombre claro, porque los visitantes lo verán en la dirección del PDF. No puede tener `#` ni
+`?`.
 
 Los visitantes solo pueden abrir un PDF cuando está enlazado en una página publicada.
 
@@ -27,7 +28,7 @@ conserva los enlaces de tus páginas. El PDF anterior se elimina y no se puede r
 momento, sin que publiques nada.
 
 Los enlaces que haya fuera del portal, como en un correo o en otra web, solo siguen funcionando si el PDF nuevo se llama igual que
-el anterior. Si no es así, cambia el nombre al nuevo en tu equipo antes de elegirlo.
+el anterior. Por eso, si hace falta, cambia el nombre del fichero nuevo en tu equipo antes de subirlo.
 
 ## Saber dónde se usa
 

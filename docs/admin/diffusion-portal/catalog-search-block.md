@@ -20,7 +20,8 @@ Después, en la pestaña **Elementos** del bloque, elige **De una búsqueda del 
 
 Lo que hubieras añadido tú al bloque deja de verse, pero se conserva por si vuelves a elegir **Lo añado yo**.
 
-El bloque puede mostrar 30 fichas como máximo, y las toma solo de la primera página de resultados de la búsqueda.
+El bloque puede mostrar 30 fichas como máximo. Si la página de resultados del catálogo tiene menos, solo muestra las de esa
+primera página.
 
 En las **Tarjetas**, lo que ocurre al pulsar la portada se elige para todas a la vez, en la pestaña **Opciones**, grupo **Al
 pulsar una tarjeta**.
@@ -30,5 +31,4 @@ pulsar una tarjeta**.
 Al buscar con tu cuenta también encuentras descripciones que no son públicas, y por eso el bloque puede mostrar menos fichas que
 la búsqueda. En **Vista previa** se ven solo las que verá un visitante.
 
-Si no aparece ninguna, el motivo está debajo del campo donde has elegido la búsqueda. Lo más habitual es que ninguna de las fichas
-sea pública y tenga digitalizaciones.
+Si no aparece ninguna, el motivo está debajo del campo donde has elegido la búsqueda.

@@ -8,7 +8,7 @@ tags:
 # Elegir contenido del catálogo
 
 En una página del portal puedes enlazar una ficha, una búsqueda o un nivel del cuadro de clasificación, y mostrar las imágenes de
-una descripción. Primero copias su referencia desde el catálogo y después la eliges en el editor, en la pestaña **Del catálogo**.
+una descripción. Primero los copias desde el catálogo y después los eliges en el editor, en la pestaña **Del catálogo**.
 
 ## Copiar en el catálogo
 
@@ -31,10 +31,10 @@ una imagen se muestran las fichas y las digitalizaciones. Para un enlace, las fi
 
 ![El diálogo Elegir imagen con la pestaña Del catálogo, todavía vacía.](../../assets/screenshots/es/diffusion-portal/catalog-content/collected-tab.png){ width="739" }
 
-**Quitar** elimina una referencia de la lista sin pedir confirmación, pero no borra nada del catálogo.
+**Quitar** elimina un elemento de la lista sin pedir confirmación, pero no borra nada del catálogo.
 
-Cada usuario tiene su propia lista, con un máximo de 100 elementos. Al llegar a ese número, que se puede cambiar en la
-configuración de la instalación, se elimina el que lleva más tiempo sin usarse.
+Cada usuario tiene su propia lista, con un máximo de 100 elementos. Si copias más, se eliminan los que llevan más tiempo sin
+usarse. Ese máximo se puede cambiar en la configuración de la instalación.
 
 Las búsquedas sirven además para [mostrar las fichas que encuentran](catalog-search-block.md) en un carrusel, una galería o un
 bloque de tarjetas.

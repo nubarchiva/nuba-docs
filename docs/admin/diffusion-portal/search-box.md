@@ -17,7 +17,5 @@ El **Título**, el **Subtítulo** y la **Imagen de fondo** son opcionales. Los d
 Una caja nueva no lo tiene. Se pone en el grupo **Búsqueda avanzada**, en **Al pulsar el enlace**. La búsqueda avanzada y la
 experta se pueden abrir dentro de la propia caja, sin que el visitante salga de la página.
 
-Si prefieres llevarlo a otra página, elige **Ir a otra página** y rellena **Página de búsqueda avanzada**. Mientras ese campo esté
-vacío, los visitantes no ven el enlace.
-
-La búsqueda se puede probar en **Vista previa** antes de publicar la página.
+Si prefieres que el enlace abra otra página, elige **Ir a otra página** y rellena **Página de búsqueda avanzada**. Mientras ese
+campo esté vacío, los visitantes no ven el enlace.

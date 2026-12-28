@@ -16,14 +16,13 @@ En la vista **Lienzo**, cada bloque muestra cuántos datos le faltan, y al pulsa
 completar. En **Visual** hay una marca en el sitio donde falta algo, que también lleva al campo. Con el bloque abierto, la lista
 de todo lo que le falta está encima de las pestañas.
 
-En esa lista están también las tarjetas que llevan a una página o a una ficha del catálogo que los visitantes no pueden ver.
-Mientras no sea pública, la tarjeta tampoco se muestra.
+En esa lista están también las tarjetas que llevan a una página o a una ficha del catálogo que los visitantes no pueden ver. Hasta
+que puedan verla, la tarjeta no se muestra.
 
 ## Antes y después de publicar
 
-Los datos que faltan vuelven a aparecer al pulsar **Publicar**, junto con lo que ya no existe, como una imagen borrada. Aun así,
-puedes [publicar la página](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla).
+Al pulsar **Publicar** se revisa si falta algún dato o algo que ya no existe, como una imagen borrada. Aun así, puedes [publicar
+la página](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla).
 
-A una página ya publicada también le puede faltar algo más adelante, si se borra una imagen o deja de ser pública una ficha que
-muestra. Para encontrarlo, **Comprobar páginas** [revisa todas las páginas
-publicadas](manage-pages.md#comprobar-las-paginas-publicadas).
+Una página completa puede dejar de estarlo después de publicarla, si se borra una de sus imágenes o deja de ser pública una ficha.
+Para encontrarlo, **Comprobar páginas** [revisa todas las páginas publicadas](manage-pages.md#comprobar-las-paginas-publicadas).

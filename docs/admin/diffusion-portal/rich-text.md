@@ -26,12 +26,12 @@ enlace](choose-link.md) a una página, a un PDF, al catálogo o a otra web.
 
 ## Poner una imagen en el texto
 
-Las imágenes se añaden con el botón **Imagen** de la barra y se eligen [igual que en los demás bloques](choose-images.md). Nunca
-se ven más anchas que el texto.
+Las imágenes se añaden con el botón **Imagen** de la barra y se eligen [igual que en los demás bloques](choose-images.md). Una
+imagen más ancha que el bloque se reduce hasta caber en él.
 
 Al pulsar una imagen ya puesta aparecen **Cambiar imagen** y el campo **Descripción para quien no ve la imagen**.
 
 ## Guardar mientras escribes
 
-El texto se guarda solo mientras escribes. Si se corta la conexión, aparece «No se ha guardado» y lo que has escrito sigue en el
-editor. Se guardará cuando vuelva la conexión y sigas escribiendo, así que no cierres ni recargues la pestaña hasta entonces.
+El texto se guarda solo mientras escribes. Si se corta la conexión, aparece «No se ha guardado». No cierres ni recargues la
+pestaña, porque lo que has escrito sigue en el editor y se guardará con lo siguiente que escribas cuando vuelva la conexión.

@@ -19,8 +19,8 @@ que se publica por primera vez, usa [**Dejar de publicar**](#dejar-de-publicar-u
 
 ![El aviso «¡Publicado!», con el texto «Los visitantes ya ven tus cambios».](../../assets/screenshots/es/diffusion-portal/publish/published.png){ width="415" }
 
-Los valores que el editor no ha podido guardar, porque no son válidos, tampoco se publican. El resto de la página sí, así que
-después de corregirlos hay que volver a publicarla.
+Los valores que el editor no ha podido guardar, porque no son válidos, tampoco se publican. Después de corregirlos hay que volver
+a publicar la página.
 
 ## Si hay que revisar la página antes de publicarla
 
@@ -30,8 +30,8 @@ corregir.
 
 ![El diálogo Revisa la página antes de publicarla.](../../assets/screenshots/es/diffusion-portal/publish/missing-content.png){ width="640" }
 
-Un texto se considera del ejemplo mientras siga igual en el mismo campo. Las imágenes del ejemplo se señalan también si las has
-copiado a otro bloque.
+Un texto del ejemplo deja de señalarse en cuanto lo cambias. Las imágenes del ejemplo se señalan aunque las hayas copiado a otro
+bloque.
 
 ## Copiar la dirección pública
 
@@ -46,13 +46,13 @@ en el navegador no sirve para compartir la página.
 
 ## Cambiar una página publicada
 
-Los visitantes siguen viendo la versión anterior hasta que vuelves a publicarla. Si al final no quieres los cambios, [puedes
+Los cambios que hagas después tampoco se ven hasta que vuelvas a publicarla. Si al final no los quieres, [puedes
 descartarlos](versions.md#descartar-los-cambios-sin-publicar).
 
 ## Dejar de publicar una página
 
-**Dejar de publicar** está en **Más acciones** del editor y de la lista **Páginas del portal**. Los visitantes ya no pueden ver la
-página, pero tú puedes seguir editándola y volver a publicarla.
+**Dejar de publicar** está en **Más acciones** del editor y de la lista **Páginas del portal**. La página no se elimina, y puedes
+volver a publicarla.
 
 Los enlaces que llevan a ella desde otras páginas no se quitan. Para encontrarlos, [comprueba las páginas
 publicadas](manage-pages.md#comprobar-las-paginas-publicadas).

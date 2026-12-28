@@ -14,13 +14,13 @@ con ella.
 ## Añadir una plantilla
 
 Una plantilla se hace a partir de una página del portal. En el editor de esa página, pulsa **Más acciones** y **Guardar como
-plantilla…**. También puedes hacerlo en **Plantillas de página**, con **Añadir plantilla**. La plantilla recoge la página como
-está en el editor, con los cambios que aún no has publicado.
+plantilla…**. También puedes hacerlo en **Plantillas de página**, con **Añadir plantilla**. Se guarda lo que hay en el editor,
+también los cambios sin publicar.
 
 ## Saber si la página de una plantilla ha cambiado
 
-Los cambios que hagas en una página no pasan a la plantilla que se hizo con ella, pero en **Plantillas de página** aparece un
-aviso de que ya no son iguales. En la lista **Páginas del portal**, esas páginas llevan la marca **Origen de plantilla**.
+Si cambias una página, la plantilla que se hizo con ella no cambia. En **Plantillas de página** aparece entonces un aviso de que
+ya no son iguales. En la lista **Páginas del portal**, esas páginas llevan la marca **Origen de plantilla**.
 
 ![Una plantilla con el aviso de que su página de origen ha cambiado, y sus acciones a la vista.](../../assets/screenshots/es/diffusion-portal/templates/origin-changed.png){ width="638" }
 
@@ -37,5 +37,4 @@ Si la plantilla no tiene página de origen, o esa página ya no existe, crea una
 
 ## Dejar de ofrecer una plantilla
 
-Si la ocultas, no aparece en **Nueva página**, pero puedes volver a mostrarla cuando quieras. Si la eliminas, no se puede
-recuperar.
+Una plantilla que ya no quieres ofrecer se puede ocultar. Si la eliminas, no se puede recuperar.

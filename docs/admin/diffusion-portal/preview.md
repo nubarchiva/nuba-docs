@@ -10,8 +10,8 @@ tags:
 **Vista previa** abre en otra pestaña la página con los cambios que aún no has publicado. Además de en el editor, está en la lista
 **Páginas del portal**, en **Más acciones** de cada página.
 
-Los botones **Móvil**, **Tableta** y **Escritorio** muestran cómo se ve en cada dispositivo, aunque tu ventana sea más estrecha:
-en ese caso, la página aparece reducida.
+Con **Móvil**, **Tableta** y **Escritorio** ves la página como en cada dispositivo. Si tu ventana es más estrecha, aparece
+reducida.
 
 ![Los botones Móvil, Tableta y Escritorio de la vista previa, con Escritorio activo.](../../assets/screenshots/es/diffusion-portal/publish/device-preview.png){ width="233" }
 

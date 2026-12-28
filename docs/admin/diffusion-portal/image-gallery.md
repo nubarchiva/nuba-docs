@@ -26,5 +26,5 @@ salir de la página. El **Enlace** que escribas en cada imagen solo funciona con
 
 ## Enlazar la galería completa
 
-Cuando la galería es solo una muestra, puedes poner al pie un enlace a la página que tiene todas las imágenes. Esa página [se
-elige](choose-link.md) en **Enlace «Ver más»**.
+En **Enlace «Ver más»** puedes [elegir la página](choose-link.md) que tiene todas las imágenes, y el enlace aparece al pie de la
+galería.

@@ -7,13 +7,12 @@ tags:
 
 # Ver y cambiar las demás opciones de un bloque
 
-Al [seleccionar un bloque](select-block.md), el panel muestra a la vista las opciones que más se usan. Las demás están debajo, en
-grupos plegados.
+Al [seleccionar un bloque](select-block.md), las opciones que más se usan están arriba, y las demás, debajo, en grupos plegados.
 
 ![Los cuatro grupos plegados de una Imagen con pie: Imagen, Textos, Enlace y Otros ajustes.](../../assets/screenshots/es/diffusion-portal/block-options/groups-folded.png){ width="394" }
 
-En un bloque nuevo, abre los grupos aunque no vayas a cambiar nada más, porque algunos tienen textos del ejemplo. Si los dejas,
-aparecerán [en la revisión que se hace al publicar](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla).
+En un bloque nuevo, abre todos los grupos, porque algunos tienen textos del ejemplo que hay que cambiar. Si los dejas, aparecerán
+[en la revisión que se hace al publicar](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla).
 
 ## Opciones que dependen de otra
 
@@ -31,5 +30,5 @@ Un bloque recién añadido ya puede tener grupos con cambios, aunque no hayas to
 
 ## Valores escritos por el equipo técnico
 
-Una opción que se elige de una lista, como **Altura**, puede mostrar **Personalizada**. Quiere decir que el equipo técnico
-escribió a mano un valor que no está en la lista. Si eliges otro, el que había se pierde.
+Una opción que se elige de una lista, como **Altura**, puede mostrar **Personalizada**. Quiere decir que alguien del equipo
+técnico escribió un valor que no está en la lista. Si eliges otro, el que había se pierde.

@@ -15,8 +15,8 @@ tienen imagen. Lo mismo ocurre en las tarjetas con el texto **Sobre la imagen**.
 
 ## Elegir las páginas
 
-Primero crea una página que las reúna, por ejemplo «Noticias», y [dentro de ella](create-page.md), una por cada noticia. El
-título, el resumen, la imagen y la fecha de cada tarjeta son [los de su página](page-details.md).
+Primero crea una página para reunir las noticias, por ejemplo «Noticias», y después [una página dentro de ella](create-page.md)
+por cada noticia. El título, el resumen, la imagen y la fecha de cada tarjeta son [los de su página](page-details.md).
 
 Después, en la pestaña **Elementos** del bloque, elige **De las páginas del portal** en **De dónde sale el contenido**.
 
@@ -41,17 +41,17 @@ Para que las tarjetas formen una lista, con el título, la fecha y el resumen de
 Cuando hay más noticias de las que caben en el bloque, **Permitir pasar a las siguientes**, en la pestaña **Elementos**, añade al
 pie los enlaces para ver las demás.
 
-También puedes agruparlas por año, con la opción **Agrupar** del grupo **Aspecto**. Si has marcado también **Permitir pasar a las
-siguientes**, los años se muestran siempre completos, aunque haya que enseñar más noticias de las que indica **Número de
-páginas**, y un índice lleva a cada año. Sin esa opción no hay índice, y el último año puede quedar incompleto.
+También puedes agruparlas por año, con la opción **Agrupar** del grupo **Aspecto**. Si además permites pasar a las siguientes,
+aparece un índice de años, y cada año se muestra completo aunque tenga más noticias de las que indica **Número de páginas**. Si no
+lo permites, el último año puede quedar incompleto.
 
 Para agrupar por año y para pasar a las siguientes, el texto tiene que ir debajo o al lado de la imagen.
 
 ## Mostrar solo las próximas actividades
 
 En **Fechas**, elige **De hoy en adelante**. Las actividades se ordenan de la más cercana a la más lejana, y cada una deja de
-mostrarse al día siguiente de su fecha. Como una página tiene una sola fecha, una actividad de varios días también desaparece al
-día siguiente de la que le hayas puesto.
+mostrarse al día siguiente de su fecha. Como una página tiene una sola fecha, una actividad que dura varios días desaparece antes
+de terminar si la fecha es la del primero.
 
-Las que ya se han celebrado se pueden mostrar en otro bloque, con **Anteriores a hoy**. Con **El mismo día y mes que hoy, de
-cualquier año** puedes hacer unas efemérides.
+Las que ya se han celebrado se pueden mostrar en otro bloque, con **Anteriores a hoy**. Para mostrar efemérides, elige **El mismo
+día y mes que hoy, de cualquier año**.

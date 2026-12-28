@@ -7,17 +7,16 @@ tags:
 
 # Crear una página
 
-Una página nueva puede empezar en blanco o con el contenido de una plantilla. Los visitantes no la ven hasta que [la
-publicas](publish.md).
+Las páginas se crean en **Administración**, apartado **Difusión**, **Páginas del portal**, con **Nueva página**. Para que los
+visitantes vean la página, después hay que [publicarla](publish.md).
 
 ## Crear la página
 
-En **Administración**, apartado **Difusión**, abre **Páginas del portal** y pulsa **Nueva página**. En **Dentro de** eliges si va
-directamente en el portal o dentro de otra página. También puedes crearla ya dentro de otra con **Añadir página dentro**, que está
-en **Más acciones** de esa otra página, en la lista y en el editor.
+Una página puede ir directamente en el portal o dentro de otra, y se elige en **Dentro de**. También puedes crearla ya dentro de
+otra con **Añadir página dentro**, que está en **Más acciones** de esa otra página, en la lista y en el editor.
 
-La **Dirección** se rellena con el título, y puedes cambiarla. Es solo la última parte de la dirección pública: si la página va
-dentro de otra, delante lleva la de esa otra. Por ejemplo, `fotografos`, dentro de `/galerias`, se abre en `/galerias/fotografos`.
+La **Dirección** es solo la última parte de la dirección pública: si la página va dentro de otra, delante lleva la de esa otra.
+Por ejemplo, `fotografos`, dentro de `/galerias`, se abre en `/galerias/fotografos`.
 
 ## Empezar desde una plantilla
 
@@ -29,8 +28,8 @@ la página.
 La página es una copia: puedes cambiarla sin que cambie la plantilla y, si la plantilla se modifica después, tu página sigue
 igual. Las imágenes y los vídeos son los mismos que usa la plantilla, y están en **Ficheros del portal**.
 
-Una plantilla puede conservar textos o imágenes de ejemplo, y entonces la página también los tendrá. El editor [te avisa al
-publicarla](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla).
+Si la plantilla conserva textos o imágenes de ejemplo, el editor [te avisa al publicar la
+página](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla).
 
 ## Otras formas de empezar
 

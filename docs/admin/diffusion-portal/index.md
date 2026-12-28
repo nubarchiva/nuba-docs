@@ -7,8 +7,8 @@ tags:
 
 # Portal de difusión
 
-El portal de difusión es la web pública de tu archivo. Se edita en **Administración**, apartado **Difusión**, **Páginas del
-portal**, con una cuenta que tenga permiso de administración del portal. Al pulsar una página de la lista se abre su editor.
+El portal de difusión se edita en **Administración**, apartado **Difusión**, **Páginas del portal**, con una cuenta que tenga
+permiso de administración del portal.
 
 Un [portal de ejemplo](start-from-example.md) crea de una vez varias páginas enlazadas entre sí, que después adaptas a tu archivo.
 También puedes [crearlas una a una](create-page.md), en blanco o desde una plantilla. Una página puede ir dentro de otra, como
@@ -16,27 +16,27 @@ cada noticia dentro de «Noticias», y entonces su dirección empieza por la de 
 sitio](manage-pages.md#mover-una-pagina-o-cambiar-su-direccion), la dirección anterior sigue llevando a ella.
 
 El contenido de cada página va en [bloques](blocks.md): un texto, una galería, un vídeo, la caja de búsqueda del catálogo o un
-aviso que solo se muestra unos días. En un bloque de texto caben también tablas, botones y apartados que se pliegan. Todos los
-bloques nuevos llegan con textos e imágenes de ejemplo, que tienes que cambiar por los tuyos.
+aviso que solo se muestra unos días. Un bloque nuevo tiene textos e imágenes de ejemplo, y conviene cambiarlos todos antes de
+publicar la página.
 
 En los carruseles, las galerías y las tarjetas puedes añadir los elementos uno a uno o hacer que salgan de una búsqueda del
 catálogo o de otras páginas del portal, como las últimas noticias. Las tarjetas pueden mostrar además los fondos del archivo.
 
-Los bloques se reparten en secciones, que van una debajo de otra y se dividen en [filas y columnas](page-structure.md). Cada
-sección puede tener [su propio título, fondo y ancho](section-look.md).
+Los bloques se reparten en secciones, que se dividen en [filas y columnas](page-structure.md) y pueden tener [un color de
+fondo](section-look.md) distinto.
 
-El editor tiene dos vistas. Se abre en **Lienzo**, donde cada bloque es una ficha y se ve en qué sección, fila y columna está. En
-**Visual** se ve la página con su aspecto final, y el texto de algunos bloques se escribe directamente sobre ella. En las dos, al
-pulsar un bloque se abren sus opciones, así que los enlaces y las imágenes que se amplían se prueban en **Vista previa**.
+En la vista **Lienzo** del editor se organizan los bloques, y en **Visual** se ve la página con su aspecto final y se puede
+escribir directamente sobre algunos textos. En las dos, al pulsar un bloque se abren sus opciones, así que los enlaces y las
+imágenes que se amplían se prueban en **Vista previa**.
 
 ![El editor de una página sin bloques, con Lienzo y Visual arriba a la derecha.](../../assets/screenshots/es/diffusion-portal/index/page-editor.png){ width="738" }
 
 Los cambios de una página se guardan solos, pero los visitantes no los ven hasta que [la publicas](publish.md). En cambio, ven al
 momento, sin que publiques nada, los cambios del menú, el cambio de portada y un PDF que sustituyas por otro.
 
-El [menú del portal](portal-menu.md) lo creas con las páginas que elijas, y las que añadas después al portal no entran solas en
-él. Se muestra en todo el portal y en el catálogo público, por defecto en lugar del menú de la aplicación. La
-[portada](home-page.md) es la página que se abre al entrar en el portal, y puedes poner otra en su lugar.
+El [menú del portal](portal-menu.md) tiene solo las páginas que tú elijas. Una página nueva no se añade sola. Se muestra en todo
+el portal y en el catálogo público, por defecto en lugar del menú de la aplicación. También puedes [cambiar la
+portada](home-page.md) por otra página.
 
 ## Tareas
 
@@ -49,4 +49,4 @@ El [menú del portal](portal-menu.md) lo creas con las páginas que elijas, y la
 - [Crear el menú del portal](portal-menu.md)
 - [Cambiar la portada del portal](home-page.md)
 
-Lo que se hace con cada tipo de bloque está en [Los bloques del editor](blocks.md).
+Las tareas de cada tipo de bloque están en [Los bloques del editor](blocks.md).
