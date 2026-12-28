@@ -7,27 +7,22 @@ tags:
 
 # Completar lo que le falta a un bloque
 
-Aunque a un bloque le falte un dato obligatorio, los cambios se guardan y puedes completarlo más tarde, antes de publicar. El
-campo vacío queda marcado y, si eso tiene consecuencias en la página, se indican debajo. Por ejemplo, una tarjeta con el texto sobre
-la imagen no se ve si no tiene **Portada**.
+Un bloque se guarda aunque le falte un dato obligatorio, y puedes completarlo más tarde. Debajo del campo vacío se indica si eso
+afecta a lo que verán los visitantes. Por ejemplo, las tarjetas que llevan el texto sobre la imagen no se ven si no tienen imagen.
 
 ## Encontrar lo que falta
 
-En **Lienzo**, la ficha del bloque muestra cuántos datos le faltan, y al pulsar ese número se abre en el primero. En **Visual**
-aparece una marca en el sitio de la página donde falta algo, que también lleva al campo. Los visitantes no ven esas marcas.
+En la vista **Lienzo**, cada bloque muestra cuántos datos le faltan, y al pulsar ese número se abre el primer campo que hay que
+completar. En **Visual** hay una marca en el sitio donde falta algo, que también lleva al campo. Con el bloque abierto, la lista
+de todo lo que le falta está encima de las pestañas.
 
-Con el bloque abierto, encima de las pestañas hay una lista con todo lo que falta. Al pulsar un dato, el editor va a su campo,
-aunque esté en otra pestaña, en un grupo plegado o dentro de una tarjeta.
-
-La lista incluye también las tarjetas que no se muestran a los visitantes porque no pueden ver la página o la ficha a la que llevan.
-En ese caso, encima aparece «Hay 2 datos por corregir en este bloque:», con el número que sea, en lugar de «Faltan 2 datos en este
-bloque:».
+En esa lista están también las tarjetas que llevan a una página o a una ficha del catálogo que los visitantes no pueden ver.
+Mientras no sea pública, la tarjeta tampoco se muestra.
 
 ## Antes y después de publicar
 
-Al pulsar **Publicar**, si a la página le falta algún dato o usa algo que ya no existe, como una imagen borrada, se muestra una
-lista de lo que hay que revisar. Desde ella puedes ir a cada campo o
-[publicar la página de todas formas](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla).
+Los datos que faltan vuelven a aparecer al pulsar **Publicar**, junto con lo que ya no existe, como una imagen borrada. Aun así,
+puedes [publicar la página](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla).
 
 A una página ya publicada también le puede faltar algo más adelante, si se borra una imagen o deja de ser pública una ficha que
 muestra. Para encontrarlo, **Comprobar páginas** [revisa todas las páginas

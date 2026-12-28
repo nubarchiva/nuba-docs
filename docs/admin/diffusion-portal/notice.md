@@ -7,24 +7,22 @@ tags:
 
 # Poner un aviso en una página
 
-El bloque **Aviso** destaca un mensaje breve, como un cierre por vacaciones, y puede mostrarse solo los días que elijas. Se añade con
-**Añadir bloque** en el editor de la página.
-
-Solo se ve en la página en que lo pones. Para que salga en varias, hay que añadirlo en cada una.
+El bloque **Aviso** destaca un mensaje breve, como un cierre por vacaciones, y puede mostrarse solo los días que elijas.
+Únicamente se ve en la página en que lo pones, no en todo el portal.
 
 ## Elegir los días en que se muestra
 
-Se eligen en **Cuándo se muestra**. El aviso se ve desde el **Primer día** hasta el **Último día**, los dos incluidos, y puedes dejar
-vacío cualquiera de ellos.
+En **Cuándo se muestra** puedes elegir el **Primer día** y el **Último día**, los dos incluidos. Si dejas vacío el primero, el
+aviso se ve desde que publicas la página, y si dejas vacío el último, hasta que lo quites.
 
 ![El grupo Cuándo se muestra, con el primer y el último día.](../../assets/screenshots/es/diffusion-portal/notice/days.png){ width="394" }
 
-Después de elegirlos tienes que publicar la página. A partir de ahí, el aviso aparece y desaparece solo, sin que vuelvas a
-publicarla, y los demás días no queda ningún hueco en su lugar.
+Después de elegirlos tienes que publicar la página. A partir de ahí, el aviso aparece y desaparece en sus días sin que vuelvas a
+publicarla.
 
-En **Visual**, el aviso se ve siempre. Cuando no toca mostrarlo, lleva un borde discontinuo y una frase que indica cuándo se
-verá o cuál fue su último día. En **Vista previa** no sale, porque ahí la página se ve como la vería hoy un visitante.
+Los días en que no toca mostrarlo, el aviso sigue viéndose en **Visual**, con un borde discontinuo, pero no en **Vista previa**,
+que enseña la página como la vería hoy un visitante.
 
 ## Usarlo otra vez
 
-El aviso no se borra al pasar su último día. Para volver a usarlo al año siguiente, cambia los días y el texto, y publica la página.
+El aviso no se borra al pasar su último día. Al año siguiente puedes cambiarle los días y volver a publicar la página.

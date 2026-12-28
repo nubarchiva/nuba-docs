@@ -7,12 +7,9 @@ tags:
 
 # Escribir un texto enriquecido
 
-El bloque **Texto enriquecido** admite títulos, listas, citas, enlaces, imágenes y [tablas](text-table.md). También puedes
-[mostrar un enlace como botón](link-button.md) y, si el texto es largo, [plegarlo por apartados](foldable-text.md).
-
-La lista **Páginas del portal** está en **Administración**, apartado **Difusión**, y al pulsar una página se abre su editor. El
-bloque se añade con **Añadir bloque** y se escribe en el panel, en el campo **Texto**, o directamente sobre la página, en
-**Visual**. La barra de formato es la misma en los dos sitios.
+El bloque **Texto enriquecido** se escribe en el panel, en el campo **Texto**, o directamente sobre la página, en la vista
+**Visual**. Además de títulos, listas y citas, puede tener [tablas](text-table.md), [botones](link-button.md) y, si es largo,
+[apartados que se pliegan](foldable-text.md).
 
 ## Dar formato
 
@@ -24,19 +21,17 @@ Al pegar un texto de otro documento se conservan sus títulos, listas, negritas 
 
 ## Poner un enlace
 
-Selecciona las palabras que llevarán el enlace y pulsa **Enlace** en la barra. Puede llevar a una página o un PDF del portal, a
-algo del catálogo o a otra web ([Elegir un enlace](choose-link.md)).
+El botón **Enlace** de la barra abre el mismo diálogo que los campos de enlace de los demás bloques, y en él puedes [elegir un
+enlace](choose-link.md) a una página, a un PDF, al catálogo o a otra web.
 
 ## Poner una imagen en el texto
 
-**Imagen**, en la barra, la añade donde esté el cursor. Se elige [igual que en los demás
-bloques](choose-images.md) y nunca se ve más ancha que el texto.
+Las imágenes se añaden con el botón **Imagen** de la barra y se eligen [igual que en los demás bloques](choose-images.md). Nunca
+se ven más anchas que el texto.
 
-Al pulsar la imagen ya puesta aparecen **Cambiar imagen** y el campo **Descripción para quien no ve la imagen**. Mientras no
-escribas esa descripción, la imagen lleva la marca «Imagen sin descripción».
+Al pulsar una imagen ya puesta aparecen **Cambiar imagen** y el campo **Descripción para quien no ve la imagen**.
 
 ## Guardar mientras escribes
 
-El texto se guarda solo mientras escribes, sin que tengas que salir de él. Si algo no se ha podido guardar, por ejemplo porque se ha
-cortado la conexión, junto al estado de la página aparece «No se ha guardado». Lo que has escrito sigue en el texto y se envía con
-el siguiente guardado. Si antes cierras o recargas la pestaña, el navegador te avisa de que hay algo sin guardar.
+El texto se guarda solo mientras escribes. Si se corta la conexión, aparece «No se ha guardado» y lo que has escrito sigue en el
+editor. Se guardará cuando vuelva la conexión y sigas escribiendo, así que no cierres ni recargues la pestaña hasta entonces.

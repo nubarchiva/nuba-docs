@@ -7,52 +7,51 @@ tags:
 
 # Mostrar páginas del portal en un bloque
 
-Un bloque **Tarjetas** puede mostrar las páginas que están dentro de otra, como las noticias o las actividades del archivo.
-Cuando publicas una página nueva, aparece en el bloque sin tener que cambiarlo.
+Un bloque **Tarjetas** puede mostrar las páginas que están dentro de otra, como las noticias o las actividades del archivo. Cuando
+publicas una página nueva, aparece en el bloque sin tener que cambiarlo.
 
-También se puede hacer con un **Carrusel de imágenes** o una **Galería de imágenes**, pero en ellos solo aparecen las
-páginas que tienen imagen. Lo mismo ocurre en las tarjetas con el texto **Sobre la imagen**.
+También se puede hacer con un **Carrusel de imágenes** o una **Galería de imágenes**, pero en ellos solo aparecen las páginas que
+tienen imagen. Lo mismo ocurre en las tarjetas con el texto **Sobre la imagen**.
 
 ## Elegir las páginas
 
-Primero necesitas una página que las reúna, por ejemplo «Noticias», y [crear dentro de ella](create-page.md) cada noticia. El
+Primero crea una página que las reúna, por ejemplo «Noticias», y [dentro de ella](create-page.md), una por cada noticia. El
 título, el resumen, la imagen y la fecha de cada tarjeta son [los de su página](page-details.md).
 
 Después, en la pestaña **Elementos** del bloque, elige **De las páginas del portal** en **De dónde sale el contenido**.
 
 ![La pestaña Elementos de un bloque Tarjetas, con De las páginas del portal elegido.](../../assets/screenshots/es/diffusion-portal/show-pages/pages-source.png){ width="394" }
 
-El bloque muestra las páginas que están dentro de la página donde lo pones. Si va en otro sitio, como la portada, elige
-«Noticias» en **Qué páginas se muestran**. Solo aparecen las publicadas, y no las que están a su vez dentro de una noticia.
-Puedes limitarlas por **Etiquetas** o por **Fechas**, y mostrar 30 como máximo.
+El bloque muestra las páginas que están dentro de la página donde lo pones. Para mostrar las noticias en otra página, por ejemplo
+en la de inicio, elige «Noticias» en **Qué páginas se muestran**. Solo aparecen las que están publicadas. Las que haya dentro de
+una noticia no se muestran. Puedes limitarlas por **Etiquetas** o por **Fechas**, y mostrar 30 como máximo.
 
 Si ninguna página cumple lo que has elegido, los visitantes no ven el bloque.
 
 ## Cambiar una de las páginas
 
-Al pulsar una tarjeta en la vista **Visual** aparece **Editar esa página**, que la abre en otra pestaña. La tarjeta no cambia
-hasta que publicas la página. Las tarjetas que añades tú y toman sus datos de una página también tienen ese botón.
+Los datos de la tarjeta se cambian en su página, que puedes abrir desde el propio bloque: en la vista **Visual**, pulsa la tarjeta
+y después **Editar esa página**. La tarjeta no cambia hasta que publicas la página.
 
 ## Mostrar una lista de noticias
 
 Para que las tarjetas formen una lista, con el título, la fecha y el resumen de cada noticia, elige **Al lado de la imagen** en
-**Dónde va el texto** y **Una** en **Tarjetas por fila**. Las dos opciones están en la pestaña **Opciones**, grupo
-**Aspecto**.
+**Dónde va el texto** y **Una** en **Tarjetas por fila**. Las dos opciones están en la pestaña **Opciones**, grupo **Aspecto**.
 
-Cuando hay más noticias de las que caben en el bloque, **Permitir pasar a las siguientes**, en la pestaña **Elementos**, añade
-al pie los enlaces para ver las demás.
+Cuando hay más noticias de las que caben en el bloque, **Permitir pasar a las siguientes**, en la pestaña **Elementos**, añade al
+pie los enlaces para ver las demás.
 
-También puedes agruparlas por año, con la opción **Agrupar** del grupo **Aspecto**. Si además se puede pasar a las
-siguientes, los años se muestran completos, aunque se supere el número de páginas elegido, y un índice lleva a cada uno. Si no,
-se muestran solo las del número elegido, sin índice, y el último año puede quedar incompleto.
+También puedes agruparlas por año, con la opción **Agrupar** del grupo **Aspecto**. Si has marcado también **Permitir pasar a las
+siguientes**, los años se muestran siempre completos, aunque haya que enseñar más noticias de las que indica **Número de
+páginas**, y un índice lleva a cada año. Sin esa opción no hay índice, y el último año puede quedar incompleto.
 
 Para agrupar por año y para pasar a las siguientes, el texto tiene que ir debajo o al lado de la imagen.
 
 ## Mostrar solo las próximas actividades
 
 En **Fechas**, elige **De hoy en adelante**. Las actividades se ordenan de la más cercana a la más lejana, y cada una deja de
-mostrarse al día siguiente de su fecha. Como una página tiene una sola fecha, una actividad de varios días también desaparece
-al día siguiente de la que le hayas puesto.
+mostrarse al día siguiente de su fecha. Como una página tiene una sola fecha, una actividad de varios días también desaparece al
+día siguiente de la que le hayas puesto.
 
-Las que ya se han celebrado se pueden mostrar en otro bloque, con **Anteriores a hoy**. Para unas efemérides está **El mismo
-día y mes que hoy, de cualquier año**.
+Las que ya se han celebrado se pueden mostrar en otro bloque, con **Anteriores a hoy**. Con **El mismo día y mes que hoy, de
+cualquier año** puedes hacer unas efemérides.

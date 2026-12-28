@@ -7,7 +7,7 @@ tags:
 
 # Los bloques del editor
 
-Estos son los bloques que puedes poner en una página con **Añadir bloque**. Tu instalación puede tener otros.
+La tabla lleva de cada bloque a las páginas que explican cómo se hace. Tu instalación puede tener además bloques propios.
 
 ![El catálogo de Añadir bloque, con sus categorías arriba y una tarjeta por tipo de bloque.](../../assets/screenshots/es/diffusion-portal/index/block-catalog.png){ width="420" }
 
@@ -17,15 +17,14 @@ Estos son los bloques que puedes poner en una página con **Añadir bloque**. Tu
 | **Aviso** | Un mensaje breve, que puede mostrarse solo unos días. | [Poner un aviso](notice.md)<br>[Mostrar un enlace como botón](link-button.md) |
 | **Texto enriquecido** | Un texto con títulos, listas, tablas, enlaces, botones, citas e imágenes. | [Escribir un texto enriquecido](rich-text.md)<br>[Poner una tabla](text-table.md)<br>[Mostrar un enlace como botón](link-button.md)<br>[Plegar un texto por apartados](foldable-text.md) |
 | **Imagen con pie** | Una imagen que puede ampliarse o llevar a otra página. | [Ampliar una imagen al hacer clic](image-zoom.md) |
-| **Carrusel de imágenes** | Imágenes que se pasan solas o con flechas, de una en una o varias a la vez. | [Montar un carrusel de imágenes](carousel.md) |
+| **Carrusel de imágenes** | Imágenes de una en una o varias a la vez, que pueden cambiar solas. | [Montar un carrusel de imágenes](carousel.md) |
 | **Galería de imágenes** | Imágenes en filas, en cuadrícula o en mosaico, que se amplían al pulsarlas. | [Montar una galería de imágenes](image-gallery.md) |
-| **Tarjetas** | Imágenes con su título, que llevan a una página, a una ficha o a su propia galería. | [Destacar fondos y colecciones](collections.md)<br>[Abrir la galería de una colección](collection-gallery.md) |
-| **Vídeo** | Un vídeo de YouTube, de Vimeo o de la institución, con su título y su pie. | [Poner un vídeo](video.md) |
+| **Tarjetas** | Imágenes con su título, que llevan a una página o a una ficha, o que abren una galería. | [Montar un bloque de tarjetas](collections.md)<br>[Abrir una galería al pulsar una tarjeta](collection-gallery.md) |
+| **Vídeo** | Un vídeo de YouTube, de Vimeo o de un fichero MP4. | [Poner un vídeo](video.md) |
 
-En el carrusel, la galería y las tarjetas, las imágenes se añaden en la pestaña **Elementos**. También pueden salir de
-[una búsqueda del catálogo](catalog-search-block.md) o de [las páginas del portal](show-pages.md) y, en las tarjetas, de
-[los fondos del archivo](show-fonds.md).
+El carrusel, la galería y las tarjetas se rellenan en la pestaña **Elementos**. Puedes añadir las imágenes tú o mostrar el
+resultado de [una búsqueda del catálogo](catalog-search-block.md) o [las páginas que haya dentro de otra](show-pages.md), como las
+noticias. Las tarjetas también pueden mostrar [los fondos del archivo](show-fonds.md).
 
-En todos los bloques, el grupo **Otros ajustes** tiene opciones que prepara el equipo técnico, como **Estilo personalizado**. Puedes
-dejarlas como están. Cómo se organizan las demás se explica en
-[Ver y cambiar las demás opciones de un bloque](block-options.md).
+En el grupo **Otros ajustes** hay opciones que prepara el equipo técnico, como **Estilo personalizado**. El resto de [las opciones
+de un bloque](block-options.md) puedes cambiarlas tú.
