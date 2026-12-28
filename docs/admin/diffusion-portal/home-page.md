@@ -7,27 +7,19 @@ tags:
 
 # Cambiar la portada del portal
 
-La portada es la página que ven los visitantes al entrar en el portal. Puedes usar otra en su lugar, y la anterior se
-conserva completa.
+La portada es la página que se abre al entrar en el portal. Puedes poner otra en su lugar, y la anterior se conserva completa.
 
 ## Usar otra página como portada
 
-La página tiene que estar publicada, ir directamente en el portal y no tener otras dentro.
+En **Administración**, apartado **Difusión**, abre **Páginas del portal**. La acción **Usar como portada…** está en **Más
+acciones** de cada página, si está publicada, va directamente en el portal y no tiene otras dentro.
 
-1. En la lista **Páginas del portal** ([Antes de empezar](index.md#antes-de-empezar)), pulsa **Más acciones** en la fila
-   de la página y **Usar como portada…**.
-2. Lee lo que cambiará y pulsa **Usar como portada**.
-
-Los visitantes la ven desde ese momento al entrar en el portal, sin publicar nada más. Los enlaces que llevan a la
-portada abren la nueva. El aviso que lo confirma permite volver atrás con **Deshacer**.
-
-La portada anterior pasa a ser una página más, en la dirección que indica el diálogo, y sigue publicada si ya lo estaba.
-Para volver a ella más adelante, elige **Usar como portada…** en sus acciones.
+Los visitantes ven la portada nueva desde ese momento, sin que publiques nada, y los enlaces que llevaban a la anterior abren la
+nueva. La anterior pasa a ser una página más, con otra dirección, y sigue publicada si ya lo estaba. Puedes volver a ella con
+**Deshacer**, en el aviso que aparece al terminar, o más adelante, con **Usar como portada…**.
 
 ## Si el portal no tiene portada
 
-Quien entra en un portal sin portada lee que la página no existe. Ocurre si eliminas la portada, y
-el diálogo de eliminarla lo advierte antes. También ocurre mientras la portada no está publicada.
-
-Para evitarlo, usa otra página como portada antes de eliminar la anterior. La nueva ocupa su sitio, y la anterior ya se
-puede eliminar como cualquier página ([Organizar las páginas del portal](manage-pages.md#eliminar-una-pagina)).
+Si eliminas la portada, o mientras no esté publicada, quien entre en el portal verá que la página no existe. Para eliminarla sin
+que eso ocurra, usa antes otra página como portada. La anterior ya se puede [eliminar como cualquier
+otra](manage-pages.md#eliminar-una-pagina).

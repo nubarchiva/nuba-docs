@@ -7,73 +7,48 @@ tags:
 
 # Organizar las páginas del portal
 
-En la lista **Páginas del portal** se buscan, se mueven, se duplican y se eliminan las páginas. Una página puede ir
-dentro de otra, y su dirección empieza entonces por la de esa página.
-
-## Encontrar una página
-
-Las páginas que van dentro de otra salen bajo ella, que dice cuántas tiene, por ejemplo «2 páginas dentro». La
-flecha de su fila las pliega y las vuelve a desplegar.
-
-Para buscar una página, escribe parte de su título o de su dirección en **Título o dirección**. Para ver solo las
-páginas que tiene dentro otra, elígela en **Dentro de**, o pulsa **Ver las páginas de dentro** en **Más acciones** de
-su fila. **Estado** enseña solo las páginas en un estado, como **Con cambios sin publicar** o **Sin publicar**.
-
-Debajo, la lista dice cuántas páginas cumplen los filtros. **Limpiar filtros** vuelve a enseñarlas todas.
-
-**Más acciones** sale al pasar el ratón por la fila o al llegar con Tab.
+Las páginas se mueven, se duplican y se eliminan desde la lista **Páginas del portal**, que está en **Administración**, apartado
+**Difusión**. Cada una tiene sus acciones en **Más acciones**, en su fila. Las que van dentro de otra aparecen debajo de ella.
 
 ![El menú de una página de la lista.](../../assets/screenshots/es/diffusion-portal/templates/page-card-menu.png){ width="636" }
 
 ## Mover una página o cambiar su dirección
 
-1. En la fila de la página, pulsa **Más acciones** y **Mover o cambiar la dirección…**.
-2. En **Dentro de**, elige dónde va, o **Ninguna: directamente en el portal**. En **Dirección**, cambia su última
-   parte si quieres.
-3. Lee lo que dice debajo, tras «Si la mueves:», y pulsa **Mover página**.
+Las dos cosas se hacen con **Mover o cambiar la dirección…**, en la lista o en el editor, porque la dirección de una página
+depende de dónde está: si va dentro de otra, empieza por la de esa otra.
 
-Las páginas que tiene dentro se mueven con ella. Los enlaces que llevan a ellas desde otras páginas del portal se
-corrigen, también en lo que ya ven los visitantes. La dirección anterior sigue llevando a la nueva, para quien la tenga
-guardada o enlazada desde otra web.
+Las páginas que tenga dentro se mueven con ella. Los enlaces que llevan a todas ellas desde otras páginas del portal se corrigen
+solos, también en lo que ya ven los visitantes. Quien tenga guardada la dirección anterior, o la haya enlazado desde otra web,
+llegará a la nueva.
 
-El mismo diálogo está en **Más acciones** del editor. Allí, **Propiedades de la página** cambia su título y
-[sus datos](page-details.md).
+El título no se cambia ahí, sino en el editor, en **Más acciones**, **Propiedades de la página**, junto a [sus demás
+datos](page-details.md).
 
 ## Duplicar una página
 
-En la fila de la página, pulsa **Más acciones** y **Duplicar**. La copia aparece en la lista como borrador, con
-«(copia)» detrás del título y `-copia` al final de la dirección. Cambia los dos antes de publicarla.
+La copia que crea **Duplicar** está sin publicar. Tiene «(copia)» detrás del título y `-copia` al final de la dirección, y
+conviene cambiar los dos antes de publicarla.
 
 ## Eliminar una página
 
-En la fila de la página, pulsa **Más acciones** y **Eliminar**, y confirma con **Eliminar página**. Los visitantes
-dejan de verla y se pierde su historial. No se puede deshacer.
+Al eliminar una página, los visitantes dejan de verla y se pierde su historial de versiones. No se puede deshacer. Si solo quieres
+que no se vea, puedes [dejar de publicarla](publish.md#dejar-de-publicar-una-pagina).
 
-Si tiene páginas dentro, el diálogo las nombra. Marca **Eliminar también las 2 páginas que tiene dentro** y pulsa
-**Eliminar 3 páginas**. Para conservar alguna, cancela y muévela antes.
+Una página que tiene otras dentro solo se puede eliminar con todas ellas. Si quieres conservar alguna, muévela antes.
 
 También puedes [eliminar varias a la vez](several-pages.md).
 
 ## Comprobar las páginas publicadas
 
-Una página publicada puede quedarse sin algo que enseñaba, por ejemplo si se borra una imagen o se retira de
-público una página a la que enlaza.
+A una página publicada le puede faltar algo que antes mostraba, por ejemplo porque se ha borrado una imagen o se ha dejado de
+publicar una página a la que enlazaba. **Comprobar páginas**, en **Más acciones**, al lado de **Nueva página**, revisa todas las
+publicadas. Muestra el contenido que falta en cada una y los enlaces a páginas que los visitantes no pueden ver. Al pulsar una
+línea, la página se abre por el bloque que hay que corregir.
 
-1. Arriba a la derecha de la lista, pulsa **Más acciones** y **Comprobar páginas**.
-2. El diálogo dice cuántas páginas publicadas ha comprobado y, en cada una que lo tiene, el contenido que falta o los
-   enlaces a páginas que los visitantes no pueden ver.
-3. Pulsa una línea para abrir la página en su bloque.
+La marca **Le falta contenido** de la lista no basta para saberlo. Solo aparece en las páginas publicadas y solo por el contenido
+que ya no existe: no señala esos enlaces ni lo que falte en una página que todavía no has publicado.
 
-En la lista, **Le falta contenido** señala las páginas publicadas que enseñan algo que ya no está, como una imagen
-borrada. No señala esos enlaces, ni lo que falta en un borrador que aún no se ha publicado.
-**Comprobar de nuevo** repite la comprobación.
+## Otras acciones
 
-## Otras acciones de una página
-
-En **Más acciones** de la fila están también estas acciones:
-
-- Abrirla en otra pestaña con **Vista previa**.
-- Ver sus versiones publicadas con **Historial de versiones** ([Volver a una versión anterior](versions.md)).
-- Ponerla en el lugar de la portada con **Usar como portada…** ([Cambiar la portada](home-page.md)).
-- Quitarla del portal sin eliminarla con **Dejar de publicar** ([Dejar de publicar una página](publish.md#dejar-de-publicar-una-pagina)).
-- Guardarla en un fichero con **Descargar** ([Descargar páginas](download-pages.md)).
+En **Más acciones** de cada página puedes también [recuperar una versión anterior](versions.md), [usarla como
+portada](home-page.md), [añadirla al menú](portal-menu.md) o [descargarla](download-pages.md).

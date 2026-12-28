@@ -7,40 +7,31 @@ tags:
 
 # Publicar o eliminar varias páginas a la vez
 
-En la lista **Páginas del portal** seleccionas varias páginas y las publicas o las eliminas con una sola acción.
-
-## Seleccionar las páginas
-
-Marca la casilla de cada página. La casilla que está junto al número de páginas selecciona todas las que muestra la
-lista, así que puedes filtrar antes ([Encontrar una página](manage-pages.md#encontrar-una-pagina)).
+En **Administración**, apartado **Difusión**, abre **Páginas del portal** y marca las casillas de las páginas. La que está encima
+de la lista, junto al número de páginas, las selecciona todas. Si antes filtras la lista, selecciona solo las que cumplen el
+filtro.
 
 ![La lista con varias páginas seleccionadas y sus acciones.](../../assets/screenshots/es/diffusion-portal/several-pages/selection.png){ width="636" }
 
-Con alguna marcada, en el lugar del número de páginas aparecen cuántas hay seleccionadas, **Deseleccionar**,
-**Publicar** y **Eliminar**.
-
-Solo se actúa sobre lo que ves. Si buscas, filtras o pliegas una página que tiene otras dentro, las que dejan de verse
-salen de la selección, y un aviso dice cuántas son.
+Solo quedan seleccionadas las páginas que se ven. Si después de marcarlas filtras la lista, o pliegas una página que tiene otras
+dentro, las que dejan de verse ya no se publican ni se eliminan.
 
 ## Publicarlas
 
-1. Pulsa **Publicar**. El número entre paréntesis cuenta solo las páginas que tienen algo que publicar.
-2. Lee lo que verán los visitantes: las páginas que se publican por primera vez y las que cambian. El diálogo señala
-   también el contenido que falta, los textos o las imágenes del ejemplo y los enlaces a páginas sin publicar.
-3. Confirma con el botón que indica cuántas páginas se publican, o con **Publicar igualmente** si hay algo que revisar.
+El número del botón **Publicar** puede ser menor que el de páginas seleccionadas, porque no cuenta las que ya están publicadas y
+sin cambios.
 
-El aviso que lo confirma tiene el botón **Deshacer la publicación**. Los visitantes vuelven a ver lo de antes, y tus
-cambios se conservan. Si una página ha cambiado mientras tanto, la suya no se deshace y el aviso la nombra.
+Antes de confirmar puedes ver qué páginas se publican por primera vez y cuáles cambian. También se señalan el contenido que falta,
+los textos y las imágenes del ejemplo y los enlaces a páginas sin publicar. Nada de eso impide publicarlas.
+
+El aviso que aparece al terminar tiene el botón **Deshacer la publicación**. Los visitantes vuelven a ver lo de antes, y tus
+cambios se conservan sin publicar. Si alguna página ha cambiado mientras tanto, la publicación de esa página no se deshace.
 
 ## Eliminarlas
 
-1. Pulsa **Eliminar**.
-2. Lee la lista de páginas que se eliminarán. Incluye las que están dentro de las seleccionadas y señala las publicadas.
-3. Si hay páginas dentro, marca la casilla para eliminarlas también.
-4. Confirma con el botón que indica cuántas páginas se eliminan.
+Se eliminan también las páginas que estén dentro de las seleccionadas. Aparecen en la lista que se muestra antes de confirmar, que
+indica además cuáles están publicadas.
 
-Los visitantes dejan de verlas y se pierde su historial de versiones. No se puede deshacer. Si está la portada, el
-diálogo advierte de que el portal se quedará sin ella ([Cambiar la portada del portal](home-page.md)).
-
-Para que los visitantes dejen de ver una página sin eliminarla, usa **Dejar de publicar** en sus acciones
-([Dejar de publicar una página](publish.md#dejar-de-publicar-una-pagina)).
+Los visitantes dejan de verlas y se pierde su historial de versiones. No se puede deshacer. Si entre ellas está la portada, el
+portal [se queda sin ella](home-page.md). Si solo quieres que los visitantes no vean una página, puedes [dejar de
+publicarla](publish.md#dejar-de-publicar-una-pagina).
