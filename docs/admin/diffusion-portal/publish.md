@@ -30,8 +30,10 @@ corregir.
 
 ![El diálogo Revisa la página antes de publicarla.](../../assets/screenshots/es/diffusion-portal/publish/missing-content.png){ width="640" }
 
-Un texto del ejemplo deja de señalarse en cuanto lo cambias. Las imágenes del ejemplo se señalan aunque las hayas copiado a otro
-bloque.
+Aunque la lista señale algo, puedes publicar la página con **Publicar igualmente**.
+
+En una página de un [portal de ejemplo](start-from-example.md), un texto largo se señala mientras quede sin cambiar alguno de sus
+párrafos. Las imágenes del ejemplo se señalan aunque las hayas copiado a otro bloque.
 
 ## Copiar la dirección pública
 

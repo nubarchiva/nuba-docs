@@ -18,9 +18,9 @@ sección, salvo en una pantalla táctil, donde se ve siempre.
 
 ![El menú de una fila, con el campo Columnas y sus acciones.](../../assets/screenshots/es/diffusion-portal/page-structure/row-menu.png){ width="634" }
 
-En el menú de la fila, escribe en **Columnas** cuántas quieres, de 1 a 6, y pulsa Intro. Todas pasan a tener el mismo ancho,
-aunque antes fueran distintas. Si pones menos de las que había, no se pierde ningún bloque: los de las columnas que desaparecen
-pasan a la última.
+En el menú de la fila, escribe en **Columnas** cuántas quieres, de 1 a 6, y pulsa Intro. El ancho de la fila se reparte entre
+todas por igual, aunque antes fueran distintas. Si pones menos de las que había, no se pierde ningún bloque: los de las columnas
+que desaparecen pasan a la última.
 
 ## Cambiar el ancho de una columna
 
@@ -31,6 +31,9 @@ columna vacía en lo que queda libre, al final de la fila.
 
 **Dividir en dos columnas** reparte el ancho de la columna entre dos y deja todos los bloques en la primera. Cuando juntas dos
 columnas, la que queda tiene el ancho y los bloques de las dos.
+
+Si una columna solo tiene sentido en una pantalla grande, **Ocultar en móvil** hace que no se vea en los móviles, tampoco sus
+bloques.
 
 Las columnas de una fila escrita a mano en **Editar YAML** pueden sumar más de 12. En ese caso aparece marcada en el lienzo, y se
 corrige con **Repartir el ancho por igual**.

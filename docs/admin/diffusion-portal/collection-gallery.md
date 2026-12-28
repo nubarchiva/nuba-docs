@@ -13,7 +13,7 @@ pantalla completa. En el mismo bloque puede haber tarjetas que abran una galerí
 ## Añadir las imágenes
 
 En la pestaña **Elementos**, abre la tarjeta y elige **Abrir su galería** en **Al pulsar la portada**. Si más adelante cambias de
-opción, las imágenes no se pierden.
+opción, las imágenes no se pierden. Mientras no tenga ninguna, al pulsar la tarjeta no se abre nada.
 
 Las imágenes se añaden con **Editar la galería**, que las muestra en el lugar de la página.
 

@@ -29,10 +29,10 @@ la imagen, se muestran el título, la fecha y el resumen. Si va sobre la imagen,
 portada no se ven.
 
 Con el texto sobre la imagen, el título va en una franja al pie de la portada. Si está activado **Título y capa al pasar el
-ratón**, la portada se oscurece al pasar el ratón y muestra también la **Imagen redonda**, si la has puesto, y un enlace a la
-página, con el texto que escribas en **Texto del enlace de cada tarjeta**. Si lo desactivas, tienes que marcar **Título siempre
-visible** para que el título se siga viendo.
+ratón**, la portada se oscurece al pasar el ratón y muestra también la **Imagen redonda**, si la has puesto, y, en las tarjetas
+que abren una página, un enlace con el texto que escribas en **Texto del enlace de cada tarjeta**. Si no escribes ninguno, no hay
+enlace. Si lo desactivas, tienes que marcar **Título siempre visible** para que el título se siga viendo.
 
-Las portadas se recortan para que todas tengan la proporción que elijas en **Forma de las portadas**.
+Las portadas se recortan según lo que elijas en **Forma de las portadas**.
 
 Lo que se abre al pulsar una tarjeta se comprueba en [**Vista previa**](preview.md).

@@ -19,6 +19,7 @@ Si eliges uno de los dos colores del portal, el fondo cambiará cuando cambie el
 
 ## Ancho
 
-**Fondo a todo el ancho de la pantalla** solo aparece si la sección tiene fondo. Con **Fondo y bloques a todo el ancho de la
-pantalla**, las imágenes y los textos pueden quedar muy grandes en un monitor ancho. En [**Vista previa**](preview.md) puedes ver
-cómo quedan en un escritorio y en un móvil.
+**Fondo a todo el ancho de la pantalla** solo aparece si la sección tiene fondo. La opción que ensancha también los bloques se
+llama **Fondo y bloques a todo el ancho de la pantalla** o, si no hay fondo, **Bloques a todo el ancho de la pantalla**. Con ella,
+en un monitor ancho las imágenes pueden quedar muy grandes y las líneas de texto, muy largas. En [**Vista previa**](preview.md)
+puedes ver cómo quedan en un escritorio y en un móvil.

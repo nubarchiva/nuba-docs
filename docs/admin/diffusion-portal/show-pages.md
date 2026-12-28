@@ -24,7 +24,7 @@ Después, en la pestaña **Elementos** del bloque, elige **De las páginas del p
 
 El bloque muestra las páginas que están dentro de la página donde lo pones. Para mostrar las noticias en otra página, por ejemplo
 en la de inicio, elige «Noticias» en **Qué páginas se muestran**. Solo aparecen las que están publicadas. Las que haya dentro de
-una noticia no se muestran. Puedes limitarlas por **Etiquetas** o por **Fechas**, y mostrar 30 como máximo.
+una noticia no se muestran. Puedes limitarlas por **Etiquetas** o por **Fechas**, y mostrar 30 a la vez como máximo.
 
 Si falta alguna que esperabas, el motivo está en la pestaña **Elementos** del bloque. Cuando no se puede mostrar ninguna, los
 visitantes no ven el bloque.
@@ -43,8 +43,8 @@ Cuando hay más noticias de las que caben en el bloque, **Permitir pasar a las s
 pie los enlaces para ver las demás.
 
 También puedes agruparlas por año, con la opción **Agrupar** del grupo **Aspecto**. Si además permites pasar a las siguientes,
-aparece un índice de años, y cada año se muestra completo aunque tenga más noticias de las que indica **Número de páginas**. Si no
-lo permites, el último año puede quedar incompleto.
+cada año se muestra completo, aunque tenga más noticias de las que indica **Número de páginas**, y si no caben todos los años
+aparece un índice para ir a cada uno. Si no lo permites, el último año puede quedar incompleto.
 
 Para agrupar por año y para pasar a las siguientes, el texto tiene que ir debajo o al lado de la imagen.
 

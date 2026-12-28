@@ -26,7 +26,7 @@ la página.
 ![La ventana Nueva página con una plantilla elegida en Empezar con.](../../assets/screenshots/es/diffusion-portal/templates/new-page-from-template.png){ width="640" }
 
 La página es una copia: puedes cambiarla sin que cambie la plantilla y, si la plantilla se modifica después, tu página sigue
-igual. Las imágenes, los vídeos y los PDF se copian en una carpeta de **Ficheros del portal**.
+igual. Las imágenes, los vídeos y los PDF, en cambio, son los mismos que usa la plantilla: si eliminas uno, desaparece de las dos.
 
 Si la plantilla conserva textos o imágenes de ejemplo, el editor [te avisa al publicar la
 página](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla).

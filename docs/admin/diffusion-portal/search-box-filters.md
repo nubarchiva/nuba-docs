@@ -19,13 +19,13 @@ Si eliges **Sin filtros**, los que ya hubieras creado se conservan y vuelven a a
 
 ## Crear un filtro
 
-Cada filtro tiene tres datos: el **Texto que ve el visitante**, por ejemplo «Series»; **Buscar por**, que es el dato de la ficha
+Un filtro necesita tres datos: el **Texto que ve el visitante**, por ejemplo «Series»; **Buscar por**, que es el dato de la ficha
 en el que se busca, y el valor que tiene que tener. Para el filtro «Series», elige **Nivel de descripción** y marca el nivel de
 las series.
 
 ![Buscar por en Nivel de descripción y, debajo, los niveles de descripción del catálogo con Serie marcada.](../../assets/screenshots/es/diffusion-portal/search-box/filters.png){ width="394" }
 
-El valor depende del dato:
+En estos datos, el valor se elige así:
 
 | Buscar por | Valor |
 |---|---|

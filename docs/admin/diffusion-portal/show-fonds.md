@@ -20,7 +20,7 @@ Si eliges un nivel que está por debajo de otro, como las series, puedes mostrar
 muestra**. También puedes reunir las tarjetas por uno de los niveles superiores, en **Agrupar**. Estos dos campos no aparecen si
 el nivel elegido no tiene ninguno por encima en tu cuadro.
 
-Si hay más de 2000 fichas del nivel elegido, el bloque no se muestra.
+Si hay más de 2000 fichas de ese nivel, el bloque no se muestra. En ese caso, elige otro nivel o solo una parte del cuadro.
 
 ## Escribir otro resumen
 
@@ -31,10 +31,11 @@ fecha se corrigen en el catálogo.
 
 ## Cambiar su aspecto
 
-Para que estas tarjetas tengan imagen, activa **Mostrar la imagen** en la pestaña **Opciones**, grupo **Aspecto**, y después elige
-una imagen para cada tarjeta en **Elementos**.
+Para que estas tarjetas tengan imagen, activa **Mostrar la imagen** en la pestaña **Opciones**, grupo **Aspecto**, y cada una
+mostrará la de su ficha. En **Elementos** puedes elegir otra.
 
-Con **Una** en **Tarjetas por fila** se muestran como una lista, con el nombre de cada grupo a la izquierda.
+Con **Una** en **Tarjetas por fila** se muestran como una lista, con el nombre de cada grupo a la izquierda. Si hay muchos grupos,
+**Mostrar un índice de los grupos al principio** pone un enlace a cada uno.
 
 ## Qué se abre al pulsar una tarjeta
 

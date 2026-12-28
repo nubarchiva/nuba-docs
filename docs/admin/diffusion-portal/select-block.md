@@ -26,8 +26,8 @@ borde de puntos, para que también puedas seleccionarlos.
 Si pulsas el título del bloque, una imagen o el enlace del pie, el panel se abre directamente en el campo donde se cambian. Si
 pulsas una de las imágenes o tarjetas de un bloque que tiene varias, se abren los datos de esa imagen o esa tarjeta.
 
-Con el bloque ya seleccionado, puedes volver a pulsar en los títulos o en el texto de un [**Texto enriquecido**](rich-text.md)
-para escribir sobre la propia página.
+El texto de un [**Texto enriquecido**](rich-text.md) se puede escribir sobre la propia página, pulsando en él. También los títulos
+de los bloques, pero solo cuando el bloque ya está seleccionado.
 
 Los enlaces y las imágenes que se amplían se prueban en [**Vista previa**](preview.md), porque aquí al pulsar se selecciona el
 bloque.

@@ -20,7 +20,8 @@ también los cambios sin publicar.
 ## Saber si la página de una plantilla ha cambiado
 
 Si cambias una página, la plantilla que se hizo con ella no cambia. En **Plantillas de página** aparece entonces un aviso de que
-ya no son iguales. En la lista **Páginas del portal**, esas páginas llevan la marca **Origen de plantilla**.
+ya no son iguales. En la lista **Páginas del portal**, todas las páginas con las que se ha hecho una plantilla llevan la marca
+**Origen de plantilla**.
 
 ![Una plantilla con el aviso de que su página de origen ha cambiado, y sus acciones a la vista.](../../assets/screenshots/es/diffusion-portal/templates/origin-changed.png){ width="638" }
 

@@ -26,8 +26,8 @@ Los bloques se reparten en secciones, que se dividen en [filas y columnas](page-
 fondo](section-look.md) distinto.
 
 En la vista **Lienzo** del editor se organizan los bloques, y en **Visual** se ve la página con su aspecto final y se puede
-escribir directamente sobre algunos textos. En las dos, al pulsar un bloque se abren sus opciones, así que los enlaces y las
-imágenes que se amplían se prueban en **Vista previa**.
+escribir directamente sobre algunos textos. En las dos, al pulsar un bloque se abren sus opciones, así que lo que ocurre al pulsar
+una imagen o una tarjeta se prueba en [**Vista previa**](preview.md).
 
 ![El editor de una página sin bloques, con Lienzo y Visual arriba a la derecha.](../../assets/screenshots/es/diffusion-portal/index/page-editor.png){ width="738" }
 

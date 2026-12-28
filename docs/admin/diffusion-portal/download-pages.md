@@ -15,4 +15,5 @@ Se descarga lo que hay en el editor, también los cambios sin publicar.
 
 De cada página se obtiene un fichero `.yml` con sus textos y sus bloques, pero sin las imágenes, que siguen en el portal. Ese
 fichero se puede [volver a importar](import-page.md). Su nombre se decide al crear la página y no cambia aunque cambies el título.
-Si renombras el fichero, al importarlo no se reconocerá de qué página es.
+Antes de importarlo, comprueba que el fichero se sigue llamando igual. Si se llama de otra forma, por ejemplo «noticias (1).yml»,
+se crea otra página con la misma dirección en lugar de cambiar la que ya tenías.

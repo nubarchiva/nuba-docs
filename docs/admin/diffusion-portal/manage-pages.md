@@ -27,7 +27,8 @@ datos](page-details.md).
 ## Duplicar una página
 
 La copia que crea **Duplicar** está sin publicar. Su título termina en «(copia)» y su dirección, en `-copia`. Conviene cambiar los
-dos antes de publicarla.
+dos antes de publicarla. Si la página original tiene cambios sin publicar, no se copian: la copia se hace con lo que ven los
+visitantes.
 
 ## Eliminar una página
 
@@ -46,7 +47,7 @@ publicadas. Muestra el contenido que falta en cada una y los enlaces a páginas 
 línea se abre el bloque que hay que corregir.
 
 Aunque ninguna página de la lista tenga la marca **Le falta contenido**, puede haber enlaces que los visitantes no puedan abrir,
-porque la marca solo señala el contenido que ya no existe. En las páginas sin publicar no aparece nunca.
+porque la marca no los señala. En las páginas sin publicar no aparece nunca, aunque les falte algo.
 
 ## Otras acciones
 

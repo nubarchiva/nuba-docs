@@ -21,8 +21,8 @@ si en **Al pulsar la imagen** está elegido **Ir a una página**.
 
 ## Saber qué opciones has cambiado
 
-Los grupos aparecen siempre plegados al abrir un bloque, pero la cabecera de cada uno indica qué opciones tienen un valor distinto
-del inicial.
+La cabecera de cada grupo plegado indica qué opciones tienen un valor distinto del inicial. Si son más de tres, solo dice cuántas,
+y para ver sus nombres hay que dejar el ratón encima.
 
 ![Cabecera de un grupo con una opción cambiada: «Con cambios:» y su nombre.](../../assets/screenshots/es/diffusion-portal/block-options/changes-header.png){ width="394" }
 

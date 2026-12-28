@@ -41,5 +41,5 @@ bloque de tarjetas.
 
 ## Si una ficha ya no está en el catálogo
 
-Aparece con su signatura en lugar del título, por ejemplo «Ficha E901: ya no está en el catálogo», tanto en la lista como en los
-bloques donde la hayas elegido.
+Aparece con su signatura en lugar del título, por ejemplo «Ficha E901: ya no está en el catálogo», en la lista y en el campo del
+editor donde la hayas elegido. Los visitantes no ven ese texto. Pulsa **Cambiar** en el campo para elegir otra.

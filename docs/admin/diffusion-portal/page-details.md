@@ -41,4 +41,5 @@ el buscador y pulsa **Usar**.
 ## El aspecto de la página
 
 Para que la fecha se vea también en la propia página, sin escribirla en el texto, marca **Mostrar la fecha debajo del título** en
-**Aspecto de la página**, en las mismas propiedades. Si la página no muestra el título, la fecha tampoco se ve.
+**Aspecto de la página**, en las mismas propiedades. Solo se ve si está marcada también **Mostrar el título en el contenido**. Ahí
+se eligen además el **Ancho de la página** y la **Separación entre columnas**.

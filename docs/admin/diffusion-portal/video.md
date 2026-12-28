@@ -9,8 +9,8 @@ tags:
 
 El bloque **Vídeo** puede mostrar uno de YouTube, uno de Vimeo o un fichero MP4 que tengas en nubarchiva.
 
-El bloque nuevo tiene un vídeo, un título y un pie de ejemplo. Si no cambias alguno de los tres, aparecerá [en la revisión que se
-hace al publicar](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla).
+El bloque nuevo tiene un vídeo, un título y un pie de ejemplo. Cambia los tres. Si se te olvida el título o el pie, aparecerán [en
+la revisión que se hace al publicar](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla), pero el vídeo no.
 
 ## Un vídeo de YouTube
 
@@ -18,7 +18,7 @@ La dirección puede ser la de un vídeo o la de una lista de reproducción. Si c
 lista, debajo del reproductor aparece un enlace para seguir la lista en YouTube.
 
 En **Cómo se ve**, en el grupo **Aspecto**, eliges si el vídeo se reproduce en la página o si solo se muestra una imagen que lo
-abre en YouTube. Con la dirección de una lista de reproducción se muestra siempre el reproductor.
+abre en YouTube. Si la dirección es la de una lista entera, y no la de uno de sus vídeos, se muestra siempre el reproductor.
 
 ## Un vídeo de Vimeo
 

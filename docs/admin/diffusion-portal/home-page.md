@@ -15,8 +15,8 @@ En **Administración**, apartado **Difusión**, abre **Páginas del portal**. La
 acciones** de cada página, si está publicada, va directamente en el portal y no tiene otras dentro.
 
 Los visitantes ven la portada nueva desde ese momento, sin que publiques nada. Un enlace a la portada abrirá la nueva, no la
-anterior, que pasa a ser una página más, con otra dirección, y sigue publicada si ya lo estaba. Para volver a ella, elígela con
-**Usar como portada…**.
+anterior, que pasa a ser una página más, con otra dirección, y sigue publicada si ya lo estaba. Para volver a ella, pulsa
+**Deshacer** en el aviso que aparece al terminar o, más adelante, elígela con **Usar como portada…**.
 
 ## Si el portal no tiene portada
 

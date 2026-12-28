@@ -26,5 +26,5 @@ El carrusel, la galería y las tarjetas se rellenan en la pestaña **Elementos**
 resultado de [una búsqueda del catálogo](catalog-search-block.md) o [las páginas que haya dentro de otra](show-pages.md), como las
 noticias. Las tarjetas también pueden mostrar [los fondos del archivo](show-fonds.md).
 
-El grupo **Otros ajustes**, al final de [las opciones de cada bloque](block-options.md), tiene las que prepara el equipo técnico,
-como **Estilo personalizado**.
+El grupo **Otros ajustes**, al final de [las opciones de cada bloque](block-options.md), tiene algunas que prepara el equipo
+técnico, como **Estilo personalizado**.

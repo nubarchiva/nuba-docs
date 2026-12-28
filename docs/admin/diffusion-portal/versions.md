@@ -7,11 +7,12 @@ tags:
 
 # Volver a una versión anterior
 
-Las versiones que has ido publicando de una página se conservan en **Historial de versiones**, en **Más acciones** del editor o de
-la lista **Páginas del portal**.
+Las cinco últimas versiones que has publicado de una página se conservan en **Historial de versiones**, en **Más acciones** del
+editor o de la lista **Páginas del portal**.
 
-**Ver qué cambió** compara una versión anterior con la que ven ahora los visitantes. Las versiones con el texto «Cambio
-automático» las crea la propia aplicación cuando se mueve o se cambia de nombre un fichero que usa la página.
+**Ver qué cambió** compara una versión anterior con la que ven ahora los visitantes, y **Vista previa** la muestra entera. Las
+versiones con el texto «Cambio automático» las crea la propia aplicación cuando cambia algo que la página usa, por ejemplo al
+mover un fichero o una página que enlaza.
 
 ## Volver a una versión
 
