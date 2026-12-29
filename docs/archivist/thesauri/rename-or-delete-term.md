@@ -16,7 +16,7 @@ como **Forma no preferente** o como **Forma oculta**, las descripciones que se g
 término. Con **No guardarlo**, si alguien vuelve a escribirlo se creará otra vez, como un término sin situar.
 
 **No guardarlo** conviene cuando el nombre anterior vale también para otras cosas. Si cambias «Casa consistorial» por «Casa
-consistorial de Oscaria» y guardas el anterior, las que se guarden con «Casa consistorial» recibirán el término de Oscaria, aunque
+consistorial de Oscaria» y guardas el anterior, las descripciones con «Casa consistorial» recibirán el término de Oscaria, aunque
 traten de la de otro municipio.
 
 ## Eliminar un término

@@ -21,7 +21,7 @@ si escribes una de sus [otras formas](../thesauri/index.md). En la descripción 
 
 Cuando las materias o los lugares están situados en [**Tesauros**](../thesauri/index.md), junto a la caja de **Tema** o de
 **Lugares** hay un botón que abre el árbol. No hace falta añadir también el término general, porque al buscarlo ya se encuentran
-las de sus términos específicos.
+las descripciones de sus términos específicos.
 
 ![La ventana «Elegir materias», con el árbol de las materias y las elegidas para la descripción.](../../assets/screenshots/es/archivist/describe/choose-subjects.png){ width="600" }
 
