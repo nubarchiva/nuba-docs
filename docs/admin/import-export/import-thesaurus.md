@@ -24,9 +24,9 @@ Una importación no se puede deshacer, pero al elegir la hoja todavía no se gua
 
 ![«Qué va a cambiar», con 12 términos nuevos, y «Cómo quedará el tesauro» desplegado, con las materias de la hoja en árbol. Debajo, el botón «Importar hoja».](../../assets/screenshots/es/admin/import-export/import-thesaurus/preview.png){ width="652.5" }
 
-Mira los avisos de **Qué conviene revisar** antes de importar, porque ahí salen los términos que van a dejar de existir. Le pasa a
-una materia o un lugar [sin situar](../../archivist/thesauri/place-terms.md) cuando la hoja lo pone como otra forma de un término:
-se une a ese término, que recibe sus descripciones.
+Mira los avisos de **Qué conviene revisar** antes de importar, porque ahí salen los términos que van a dejar de existir. Si la
+hoja pone como otra forma de un término una materia o un lugar que estaba [sin situar](../../archivist/thesauri/place-terms.md),
+los dos se unen, y el término de la hoja recibe las descripciones del otro.
 
 Con un solo error en una fila no se puede importar ninguna.
 
@@ -46,5 +46,5 @@ las tildes, los espacios o la puntuación del final, el término es el mismo y p
 diferencia se crea un término nuevo.
 
 Por eso, un nombre se cambia primero [en **Tesauros**](../../archivist/thesauri/rename-or-delete-term.md) y después en todas las
-celdas de la hoja en las que aparezca. Si no lo cambias en la hoja, al importarla se crea otro término con el nombre anterior.
-Cuando ese nombre se ha guardado como una forma del término, la fila da un error.
+celdas de la hoja en las que aparezca. Con el nombre anterior en la hoja, la importación crea otro término o, si ese nombre se
+guardó como una forma del término, da un error en la fila.
