@@ -7,21 +7,23 @@ tags:
 
 # Cambiar el nombre de un término o eliminarlo
 
-Las dos cosas se hacen en la ficha del término, en **Tesauros**, con **Editar** y con **Eliminar**.
+En la ficha del término, en **Tesauros**, puedes cambiarle el nombre con **Editar** o borrarlo del tesauro con **Eliminar**.
 
 ## Cambiar el nombre
 
-El nombre se cambia en **Término preferente**, y todas las descripciones que tienen el término pasan a mostrar el nuevo.
+El nombre está en **Término preferente**. Al cambiarlo, cambia en todas las descripciones que lo tienen, y puedes elegir qué se
+hace con el anterior. Si lo guardas como **Forma no preferente** o como **Forma oculta**, las descripciones que lleguen con él
+recibirán este término. Con **No guardarlo**, si alguien vuelve a escribirlo se creará otra vez, como un término sin situar.
 
-Al cambiarlo puedes elegir qué se hace con el anterior. Como **Forma no preferente** o **Forma oculta**, las descripciones que lleguen
-con él tendrán este término. Con **No guardarlo**, si alguien vuelve a escribirlo, se crea otra vez como un término sin situar. Es lo que
-conviene cuando el nombre anterior era demasiado general, como «Casa consistorial» si el nuevo es «Casa consistorial de Oscaria», porque
-guardado llevaría a este término las descripciones de cualquier otra.
+**No guardarlo** conviene cuando el nombre anterior era demasiado general. Si cambias «Casa consistorial» por «Casa consistorial
+de Oscaria» y guardas el anterior, las descripciones que lleguen con «Casa consistorial» recibirán el término de Oscaria, aunque
+traten de la de otro municipio.
 
 ## Eliminar un término
 
-Los términos que tenía dentro pasan a su término general o, si no lo tiene, al primer nivel, y sus otras formas se eliminan con él. No se
-puede deshacer.
+Un término eliminado no se puede recuperar. Sus otras formas se eliminan con él, y los términos que tenía dentro pasan a su
+término general o, si no lo tiene, al primer nivel.
 
-Las descripciones conservan el nombre escrito, pero dejan de estar enlazadas con el tesauro. Al guardar una de ellas, el término se crea
-otra vez, sin situar. Para que pasen a tener otro término, en lugar de eliminarlo [únelo con él](merge-terms.md).
+Las descripciones conservan el nombre escrito, pero ya no están enlazadas con el tesauro, y en cuanto guardes una de ellas el
+término se creará otra vez, sin situar. Para que pasen a tener otro término, [únelo con él](merge-terms.md) en lugar de
+eliminarlo.

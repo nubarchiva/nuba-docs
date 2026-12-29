@@ -7,26 +7,25 @@ tags:
 
 # Tesauros
 
-En **Tesauros**, en el menú, las materias y los lugares forman un árbol en el que cada término puede tener otros dentro. Al buscar
-un término se encuentran también las descripciones de los que tiene dentro, así que el sitio que ocupa cada uno cambia lo que
-encuentra quien consulta.
+Cuando alguien busca una materia o un lugar, encuentra también las descripciones de los términos que tiene dentro. Por eso, al
+cambiar el sitio de un término en **Tesauros**, en el menú, cambian también los resultados de las búsquedas.
 
-Un tesauro se puede cargar [con una hoja de cálculo](../../admin/import-export/import-thesaurus.md) o hacer a mano, con **Añadir
-materia** o **Añadir lugar**. Los nombres que se escriben al describir y que todavía no existen se crean al guardar la descripción, y
-quedan en **Sin situar** hasta que [les das un término general](place-terms.md).
+Un tesauro que ya tengas en una hoja de cálculo [se puede importar](../../admin/import-export/import-thesaurus.md), y también
+puedes crearlo término a término en **Tesauros**. Las materias y los lugares nuevos que se escriben al describir se crean al
+guardar la descripción, y se quedan en **Sin situar** hasta que [los colocas en el tesauro](place-terms.md).
 
 ![El árbol de las materias, con «Agricultura» elegida, y a la derecha su ficha: sus descripciones, su término general, el específico que tiene dentro y sus formas.](../../assets/screenshots/es/archivist/thesauri/term.png){ width="652" }
 
-Un término puede tener otros nombres, y al buscar por cualquiera de ellos se encuentran sus descripciones. Las **Formas no
-preferentes** las ve quien consulta. Las **Formas ocultas** solo se ven en **Tesauros**, y son para los nombres que no conviene
-enseñar, como una errata o el que usa otro catálogo. Si una descripción se guarda o se importa con cualquiera de esos nombres, recibe el
-término al que pertenecen.
+Las descripciones de un término se encuentran también por sus otros nombres. Las **Formas no preferentes** se muestran a quien
+consulta, mientras que las **Formas ocultas** solo se ven en **Tesauros** y sirven para las erratas o para los nombres que usa
+otro catálogo. Si una descripción se guarda o se importa con uno de esos nombres, recibe el término preferente.
 
-Una materia o un lugar que solo cambia en las mayúsculas, las tildes, los espacios o la puntuación del final es el mismo nombre, y no
-hace falta añadirlo como otra forma. La ñ, la ç, los corchetes y las interrogaciones sí distinguen: «¿Oscaria?» no es «Oscaria».
+No hace falta añadir como otra forma un nombre que solo cambia en las mayúsculas, las tildes, los espacios o la puntuación del
+final, porque nubarchiva ya lo reconoce. La ñ, la ç, los corchetes y las interrogaciones sí cuentan: «¿Oscaria?» y «Oscaria» son
+nombres distintos.
 
-Cuando unes un término, lo eliminas o le cambias el nombre, el tesauro cambia al momento, pero sus descripciones lo hacen después. Si
-son muchas puede tardar varios minutos, y hasta que termina no puedes volver a modificar ese término.
+Al unir un término, eliminarlo o cambiarle el nombre, el tesauro se modifica al momento, pero las descripciones se actualizan
+después. Si son muchas, puede tardar varios minutos, y mientras tanto ese término no se puede volver a modificar.
 
 ## Tareas
 

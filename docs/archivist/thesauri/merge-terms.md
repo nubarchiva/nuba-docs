@@ -7,31 +7,32 @@ tags:
 
 # Unir términos repetidos
 
-Cuando la misma materia o el mismo lugar está dos veces con nombres distintos, puedes unir los dos términos. Las descripciones de los
-dos pasan a tener el que queda, que recibe también los términos específicos y los relacionados del otro. Una unión no se puede
-deshacer.
+Cuando una materia o un lugar está dos veces con nombres distintos, puedes unir los dos términos y elegir cuál queda. Las
+descripciones de ambos pasan a tener ese, que recibe también los términos específicos y los relacionados del otro. La unión no se
+puede deshacer.
 
 ## Revisar los nombres que parecen repetidos
 
-Cuando hay nombres que se escriben casi igual, **Sin situar** lo avisa, y si no queda ningún término sin situar, el aviso está al entrar
-en **Tesauros**. **Revisar nombres** los muestra en grupos. En cada grupo se elige el
-nombre que queda o se escribe otro, y **Unir nombres** une todos los grupos marcados de la página.
+Cuando hay nombres que se escriben casi igual, nubarchiva los agrupa en **Revisar nombres**. El botón está en **Sin situar** o, si
+no queda ningún término sin situar, en la página que aparece al entrar en **Tesauros**. En cada grupo eliges el nombre que queda,
+o escribes otro, y **Unir nombres** une de una vez todos los grupos marcados de la página.
 
 ![Un grupo con «Retratos» y «Retrato», las descripciones de cada uno y la casilla «Unir».](../../assets/screenshots/es/archivist/thesauri/repeated-names.png){ width="652" }
 
-No todos los que se parecen son lo mismo, así que conviene mirar las descripciones de cada uno antes de unir. Si le quitas la marca
-**Unir** a un grupo o a un nombre, se guarda en ese momento que es distinto y no se vuelve a proponer, aunque salgas sin unir los demás.
+Si los nombres de un grupo son términos distintos, quita la marca **Unir** al grupo, o solo al nombre que no sea de ese grupo. Se
+guarda en ese momento, aunque salgas sin unir los demás, y no se vuelve a proponer.
 
 ## Unir dos nombres que no se parecen
 
-**Unir**, en la ficha de un término o en su fila de **Sin situar**, sirve para nombres como «Labranza» y «Agricultura». Se elige el otro
-término en el árbol y cuál de los dos queda.
+Los nombres como «Labranza» y «Agricultura» se unen con **Unir**, en la ficha de uno de los dos términos o en su fila de **Sin
+situar**. Da igual por cuál empieces, porque después de elegir el otro en el árbol indicas cuál de los dos queda.
 
 ## Qué pasa con el otro nombre
 
-El nombre que desaparece queda como otra forma del término, para que las descripciones que lleguen con él tengan el término correcto.
-Los que se unen en **Revisar nombres** porque se parecen quedan como formas ocultas, que solo se ven en **Tesauros**. Al unir desde la
-ficha puedes elegir entre **Forma oculta** y **Forma no preferente**, que ve quien consulta. Si los dos nombres
-solo cambian en las mayúsculas, las tildes, los espacios o la puntuación del final, el otro no se guarda, porque se reconoce sin él.
+El otro nombre se conserva como una forma del término que queda, y así las descripciones que lleguen con él reciben el término
+correcto. Al unirlo en **Revisar nombres** pasa a ser una forma oculta, que solo se ve en **Tesauros**. Al unirlo desde la ficha
+puedes elegir entre **Forma oculta** y **Forma no preferente**, que se muestra a quien consulta. Más adelante puedes pasarlo de
+una a otra con **Ocultar** y **Mostrar**, en la ficha del término.
 
-En la ficha del término, **Ocultar** y **Mostrar** pasan un nombre de unas formas a las otras.
+Si los dos nombres solo cambian en las mayúsculas, las tildes, los espacios o la puntuación del final, el otro no se guarda,
+porque nubarchiva lo reconoce igualmente.
