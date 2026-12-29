@@ -7,10 +7,10 @@ tags:
 
 # Publicar una descripción en el OPAC
 
-Una descripción se publica eligiendo **Acceso Libre** en el campo **Visibilidad** de su formulario. Aparece en el OPAC en cuanto
-la guardas, salvo que esté en estado **Eliminada**. Las que se crean a partir de ella con **Guardar y nuevo** son también de
-**Acceso Libre**. Para que una descripción deje de estar en el OPAC, se cambia su visibilidad a **Archivo** o a **Privado**. Con
-cualquiera de las dos, por defecto solo la ve el personal del archivo.
+Una descripción se publica eligiendo **Acceso Libre** en su campo **Visibilidad**. Aparece en el OPAC en cuanto la
+guardas, salvo que esté en estado **Eliminada**. Las que se crean a partir de ella con **Guardar y nuevo** son también
+de **Acceso Libre**. Para que una descripción deje de estar en el OPAC, se cambia su visibilidad a **Archivo** o a
+**Privado**. Con cualquiera de las dos, por defecto solo la ve el personal del archivo.
 
 Para publicar muchas descripciones sin abrirlas una a una, nubarchiva se puede configurar para [cambiar la visibilidad de todos
 los resultados de una búsqueda](../describe/modify-many-descriptions.md).
@@ -23,11 +23,11 @@ indica también si están en ese servidor.
 
 ![La cabecera de la ficha de una descripción, con la marca «En el catálogo público» debajo del nombre y el botón «Editar descripción».](../../assets/screenshots/es/publicar-en-el-opac/marcas-de-la-ficha.png){ width="638" }
 
-## Mostrar el campo Visibilidad en el formulario
+## Mostrar el campo Visibilidad al describir
 
-Por defecto, los formularios no muestran el campo **Visibilidad**. Para activarlo, un administrador tiene que entrar en
+Por defecto, el campo **Visibilidad** no aparece al describir. Para activarlo, un administrador tiene que entrar en
 **Administración**, apartado **Sistema**, **Variables de configuración**, y crear con **Añadir variable** la variable
-`desar.web.forms.hidevisibility`, con el valor `false`. El campo aparece desde ese momento en todos los formularios de
+`desar.web.forms.hidevisibility`, con el valor `false`. El campo aparece desde ese momento en todas las plantillas de
 descripción, y para volver a ocultarlo hay que eliminar la variable.
 
 El campo **Estado de la descripción** se activa de la misma forma, con la variable `desar.web.forms.hidedescriptionstate`.
@@ -38,5 +38,5 @@ Que el público solo vea las descripciones de **Acceso Libre** depende de una b�
 visibilidad FREE», que está en **Administración**, apartado **Difusión**, **Búsquedas fijas**. Si un administrador la elimina o le
 quita la marca de **Activa**, el público ve todas las descripciones, también las de **Privado**.
 
-Con otras búsquedas fijas, nubarchiva se puede configurar para publicar las descripciones según un campo del formulario, como una
-casilla, o para que las que se ofrecen por OAI-PMH no sean las mismas que las del OPAC.
+Con otras búsquedas fijas, nubarchiva se puede configurar para publicar las descripciones según un campo de la
+plantilla, como una casilla, o para que las que se ofrecen por OAI-PMH no sean las mismas que las del OPAC.

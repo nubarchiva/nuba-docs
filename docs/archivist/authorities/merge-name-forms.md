@@ -11,11 +11,11 @@ Cuando una persona, un lugar o una materia está dos veces con nombres distintos
 como forma autorizada y unirle la otra como otra forma de su nombre. Ocurre, por ejemplo, si se guarda una descripción con
 «Matias Corbalan Ortega», sin tildes, y ya existía «Matías Corbalán Ortega».
 
-En la lista de [**Autoridades**](find-authority.md), pulsa **Editar** en la fila de la autoridad que quieres
-conservar. En **Otras formas del nombre**, la lupa de **Añadir forma** abre una ventana con las demás autoridades del
-mismo tipo. Al pulsar una, pasa a la lista de otras formas, pero no queda unida hasta que pulsas **Guardar**.
+En la lista de [**Autoridades**](find-authority.md), pulsa **Editar** en la fila de la autoridad que quieres conservar.
+En **Otras formas del nombre**, el botón **Añadir forma** abre una ventana con las demás autoridades del mismo tipo. Al
+pulsar una, pasa a la lista de otras formas, pero no queda unida hasta que pulsas **Guardar**.
 
-![El campo «Otras formas del nombre:» con «Matias Corbalan Ortega» en su lista, la lupa de «Añadir forma» y «Eliminar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="417" }
+![El campo «Otras formas del nombre» con «Matias Corbalan Ortega» en su lista y los botones «Añadir forma» y «Eliminar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="636" }
 
 Las descripciones que tenían el nombre de la autoridad unida pasan a mostrar la forma autorizada, y lo mismo ocurre si más
 adelante guardas una descripción con ese nombre. Si la autoridad unida ya tenía otras formas del nombre, se añaden a la

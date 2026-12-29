@@ -36,7 +36,7 @@ En **Configuración avanzada**, debajo de **Valores por defecto**, se elige qué
 Solo cambian los campos que tienen columna en la hoja. Los demás se conservan, y también las digitalizaciones si la hoja no
 tiene la columna `attachment`.
 
-Una celda vacía borra ese dato de la descripción. Las excepciones son el formulario, el nivel, el archivo, el estado, la
+Una celda vacía borra ese dato de la descripción. Las excepciones son la plantilla, el nivel, el archivo, el estado, la
 visibilidad y la descripción superior, que se conservan aunque su celda esté vacía.
 
 Cada campo se sustituye entero, con todos sus subcampos, por lo que la hoja tiene que llevar todas las columnas de cada campo

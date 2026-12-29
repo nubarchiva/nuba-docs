@@ -25,4 +25,4 @@ cálculo](../admin/import-export/index.md). La importación se explica en la gu�
 - [Publicación en el OPAC](opac/index.md): qué descripciones ve el público, y la preparación de vídeos y audios.
 - [Mi perfil](profile/index.md): tu nombre y tu contraseña.
 
-Los usuarios, los formularios de descripción y el portal de difusión están en [Administrar](../admin/index.md).
+Los usuarios, las plantillas de descripción y el portal de difusión están en [Administrar](../admin/index.md).
