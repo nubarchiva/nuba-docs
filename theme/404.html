@@ -1,0 +1,13 @@
+{#- La página de una dirección que no existe. La del tema solo dice «404 - Not found». El botón abre el buscador de la cabecera -#}
+{% extends "main.html" %}
+{% block htmltitle %}
+  <title>Esta página no existe - {{ config.site_name }}</title>
+{% endblock %}
+{% block content %}
+  <h1>Esta página no existe</h1>
+  <p>Comprueba que la dirección esté completa y bien escrita, o busca en la documentación lo que necesitas.</p>
+  <p class="guide-not-found">
+    <button type="button" class="md-button" onclick="document.querySelector('.md-search__button').click()">Buscar en la documentación</button>
+    <a href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}" class="md-button">Ir al inicio</a>
+  </p>
+{% endblock %}

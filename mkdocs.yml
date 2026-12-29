@@ -16,7 +16,7 @@ copyright: >-
 theme:
   # El aspecto de siempre de la guía. Sin esta línea, Zensical pone el suyo nuevo
   variant: classic
-  # Las tres plantillas propias. tools/check_theme.py dice qué cambian y qué se mira al subir de versión
+  # Las cuatro plantillas propias. tools/check_theme.py dice qué cambian y qué se mira al subir de versión
   custom_dir: theme
   language: es
   # Navegación por lector: una pestaña por lector y, en la barra lateral, solo las áreas de la pestaña abierta
