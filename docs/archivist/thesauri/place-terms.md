@@ -12,7 +12,8 @@ Al situar un término o moverlo no cambia ninguna descripción, pero sí lo que 
 ## Situar los términos nuevos
 
 Los términos que se han creado al describir o al importar descripciones están en **Sin situar**, en el árbol de **Tesauros**. El
-**Término general** de cada uno queda guardado en cuanto lo eliges, y tiene que ser uno que ya esté situado o **Primer nivel**.
+**Término general** de cada uno queda guardado en cuanto lo eliges, y tiene que ser uno que ya esté situado. Los que no tienen
+término general se sitúan desde su ficha, con **Situar**, que permite elegir **Primer nivel**.
 
 La caja de buscar del árbol filtra también esta lista, de modo que puedes reunir los que van dentro del mismo término general y
 situarlos uno tras otro.
