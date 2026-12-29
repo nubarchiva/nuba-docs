@@ -41,12 +41,12 @@ con ese nombre, queda enlazada con la autoridad. En la lista de **Autoridades** 
 Autorizada**.
 
 Ese otro nombre puede quedar a la vista de quien consulta o como forma oculta. Las formas ocultas sirven para las erratas y los
-nombres que usa otro catálogo. Quien consulta no las ve, pero encuentra las descripciones de la autoridad si escribe una en la
-búsqueda avanzada, con las mismas mayúsculas y tildes.
+nombres que usa otro catálogo. Quien consulta no las ve, pero encuentra las descripciones de la autoridad si escribe una entera en
+los campos **Persona** o **Institución** de la búsqueda avanzada, con las mismas mayúsculas y tildes.
 
 Con **Unir con otra autoridad** eliges cómo queda, salvo que los nombres solo cambien en las mayúsculas, las tildes, los espacios o
-la puntuación del final: entonces queda oculto. En **Nombres que parecen repetidos** lo decide nubarchiva, y cada grupo lo dice
-antes de unir. Después puedes cambiarlo al editar la autoridad, con **Ocultar forma** y **Mostrar**.
+la puntuación del final: entonces queda oculto. En **Nombres que parecen repetidos** también lo eliges en los que se unen por
+separado. En los demás lo decide nubarchiva, y cada grupo lo dice antes de unir. Después puedes cambiarlo al editar la autoridad, con **Ocultar forma** y **Mostrar**.
 
 ![El campo «Otras formas del nombre» con «Matías Corbalán» en su lista y los botones «Añadir forma», «Eliminar forma» y «Ocultar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="636" }
 

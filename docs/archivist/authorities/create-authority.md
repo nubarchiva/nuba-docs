@@ -17,7 +17,8 @@ nombre** no se guardan si el nuevo tipo no es el suyo.
 
 El tipo de una autoridad ya guardada no se puede cambiar: hay que crear otra con el tipo correcto.
 
-Quien consulta el catálogo no ve la autoridad hasta que puede ver alguna descripción que tenga su nombre.
+Quien consulta el catálogo no ve la autoridad hasta que puede ver alguna descripción que tenga su nombre o, si es una materia o un
+lugar, el de otra de las que tiene dentro en el [tesauro](../thesauri/index.md).
 
 ## Nombres repetidos
 
