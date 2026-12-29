@@ -10,7 +10,7 @@
       "Muévete entre los lectores con las flechas arriba y abajo. Pulsa Espacio o Intro para elegir uno."
   };
   // El rótulo de la lista. Si search-worker.js la ha completado con páginas parecidas, no dice cuántas son, y lo cuenta
-  var CLOSEST = "Las páginas que más se parecen a lo que buscas", closest = false;
+  var CLOSEST = "Las páginas que más se parecen a lo que buscas", closest = false, answers = 0;
   function counted(total) {
     return closest ? CLOSEST : total + (total === "1" ? " resultado" : " resultados");
   }
@@ -40,9 +40,10 @@
     // Si dos búsquedas seguidas dan el mismo número, el tema no vuelve a escribir el rótulo, y se cambia aquí
     document.addEventListener("guide:search", function (event) {
       closest = !!event.detail.closest;
-      var total = event.detail.pagination.total;
+      var total = event.detail.pagination.total, answer = ++answers;
       if (!total) return;
       requestAnimationFrame(function () { requestAnimationFrame(function () {
+        if (answer !== answers) return;
         var label = host.shadowRoot.querySelector("[role=status]");
         if (label && label.firstChild) label.firstChild.data = counted(total.toLocaleString("es", {useGrouping: "always"}));
       }); });
