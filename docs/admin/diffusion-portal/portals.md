@@ -18,9 +18,10 @@ Los que [creas desde una búsqueda](create-monograph-portal.md) tienen portada d
 En la portada, y en las páginas que estén dentro de ella, se ven la cabecera y los colores del portal. La caja de búsqueda y los bloques
 que se llenan con una búsqueda, como las tarjetas, las galerías o los carruseles, solo dan resultados de él.
 
-Si en el campo falta un portal, o si no aparece el campo, hay que revisar la **Descripción corta** del portal. Está en
-**Editar portal**, en la lista [**Portales**](create-monograph-portal.md#revisar-los-portales-que-hay), que solo ven las cuentas de
-administrador. Admite letras y cifras, sin tildes, eñes ni espacios, y guiones entre ellas.
+El campo **Portal monográfico** no ofrece los portales que son también reglas de acceso. Si falta otro, o si no aparece el campo, hay que
+revisar su **Descripción corta**. Está en **Editar portal**, en la lista
+[**Portales**](create-monograph-portal.md#revisar-los-portales-que-hay), que solo ven las cuentas de administrador. Admite letras y
+cifras, sin tildes, eñes ni espacios, y guiones entre ellas.
 
 ## Cambiar la dirección
 

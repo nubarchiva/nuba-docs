@@ -29,8 +29,8 @@ el [catálogo público](../../archivist/opac/publish-in-opac.md).
 
 ## Elegir sus páginas
 
-Si en **Empezar con** eliges un [portal de ejemplo](start-from-example.md) que tiene menú, el portal nuevo empieza también con ese menú.
-Las páginas, la portada y el menú que ya tenías se quedan como estaban.
+El [portal de ejemplo](start-from-example.md) que elijas en **Empezar con** se crea dentro del portal nuevo, con sus páginas y su menú, y
+no cambia las páginas, la portada ni el menú que ya tenías.
 
 ## Publicarlo
 
@@ -43,8 +43,8 @@ el portal, sin que tengas que [activarla](portals.md#activar-la-portada).
 En la lista **Portales**, la columna **Qué ven los visitantes** cuenta las descripciones que están en el catálogo público, y por eso puede
 indicar «Ninguna descripción» en un portal en el que tú encuentras varias.
 
-Un portal puede dejar de reunir lo que debía si mueves una serie o eliminas una materia que está en sus condiciones. Cuando eso pasa, en
-la lista aparece con un aviso que dice qué falla, y con **Revisar condiciones**, para corregirlo.
+Un aviso señala los portales que no reúnen lo que deberían, porque no tienen condiciones o porque has movido una serie o eliminado una
+materia que está en ellas. Se corrige con **Revisar condiciones**.
 
 ![La lista Portales, con el aviso de un portal que hay que revisar.](../../assets/screenshots/es/diffusion-portal/create-monograph-portal/portals-list.png){ width="672" }
 
