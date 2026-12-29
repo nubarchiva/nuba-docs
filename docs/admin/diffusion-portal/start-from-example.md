@@ -25,9 +25,10 @@ ejemplo solo se crea si el portal no tiene todavía páginas ni menú.
 Además de los textos y las imágenes, cambia [los PDF de muestra](link-pdf.md). Si el ejemplo tiene un carrusel o una galería con
 fotografías, puedes mostrar en ellos las de tu catálogo con [una búsqueda](catalog-search-block.md).
 
-En la lista, las páginas que conservan textos o imágenes del ejemplo tienen la marca **Contenido del ejemplo**. La marca puede
-desaparecer aunque quede algún dato inventado. Por ejemplo, si corriges una frase y dejas en ella el teléfono del ejemplo. Por
-eso, antes de publicar una página, léela entera y revisa sobre todo el teléfono, el correo, la dirección y los días de los avisos.
+En la lista, las páginas que conservan textos, imágenes o vídeos del ejemplo tienen la marca **Contenido del ejemplo**. La marca
+puede desaparecer aunque quede algún dato inventado. Por ejemplo, si corriges una frase y dejas en ella el teléfono del ejemplo.
+Por eso, antes de publicar una página, léela entera y revisa sobre todo el teléfono, el correo, la dirección y los días de los
+avisos.
 
 ## Publicarlas o eliminarlas
 

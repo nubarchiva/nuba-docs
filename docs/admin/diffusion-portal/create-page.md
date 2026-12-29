@@ -29,7 +29,7 @@ La página es una copia: puedes cambiarla sin que cambie la plantilla y, si la p
 igual. En cambio, pueden usar las mismas imágenes, vídeos y PDF. Antes de eliminar uno de **Ficheros del portal**, mira en la
 columna **Se usa en** dónde se muestra.
 
-Si la plantilla conserva textos o imágenes de ejemplo, el editor [te avisa al publicar la
+Si la plantilla conserva textos, imágenes o vídeos de ejemplo, el editor [te avisa al publicar la
 página](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla).
 
 ## Otras formas de empezar

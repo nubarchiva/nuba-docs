@@ -25,9 +25,9 @@ publicar la página.
 
 ## Si hay que revisar la página antes de publicarla
 
-Al pulsar **Publicar**, la aplicación comprueba si a la página le falta algún dato, si conserva textos o imágenes del ejemplo y si
-usa contenidos o enlaza a páginas que los visitantes no pueden ver. Al pulsar cada línea de la lista se abre el campo o el bloque
-que hay que corregir.
+Al pulsar **Publicar**, la aplicación comprueba si a la página le falta algún dato, si conserva textos, imágenes o vídeos del ejemplo
+y si usa contenidos o enlaza a páginas que los visitantes no pueden ver. Al pulsar cada línea de la lista se abre el campo o el
+bloque que hay que corregir.
 
 ![El diálogo Revisa la página antes de publicarla.](../../assets/screenshots/es/diffusion-portal/publish/missing-content.png){ width="640" }
 

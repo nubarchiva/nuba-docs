@@ -10,8 +10,7 @@ tags:
 Con el bloque **Vídeo** puedes poner en la página un vídeo de YouTube, de Vimeo o de un fichero MP4 que tengas en nubarchiva.
 
 El bloque nuevo tiene un vídeo, un título y un pie de ejemplo. Cambia los tres. [La revisión que se hace al
-publicar](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla) avisa si quedan el título o el pie del ejemplo, pero no si
-queda el vídeo.
+publicar](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla) avisa si queda alguno.
 
 ## Un vídeo de YouTube
 

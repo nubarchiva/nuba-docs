@@ -20,8 +20,8 @@ dentro, las que dejan de verse ya no se publican ni se eliminan.
 El número del botón **Publicar** puede ser menor que el de páginas seleccionadas, porque no cuenta las que ya están publicadas y
 sin cambios.
 
-Antes de confirmar se señalan el contenido que falta, los textos y las imágenes del ejemplo y los enlaces a páginas sin publicar,
-pero nada de eso impide publicarlas.
+Antes de confirmar se señalan el contenido que falta, los textos, las imágenes y los vídeos del ejemplo y los enlaces a páginas
+sin publicar, pero nada de eso impide publicarlas.
 
 Si te has equivocado, pulsa **Deshacer la publicación** en el aviso que aparece al terminar. Los visitantes volverán a ver lo de
 antes, y tus cambios se conservarán sin publicar. Si alguna página ha cambiado mientras tanto, la publicación de esa página no se
