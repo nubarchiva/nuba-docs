@@ -19,8 +19,8 @@ nubarchiva se puede configurar para no guardar los cambios de las autoridades. E
 
 ![El historial de una persona con dos versiones. En la actual cambió la forma autorizada, que ha perdido el apellido «Ortega», y se añadió la actividad.](../../assets/screenshots/es/archivist/authorities/versions.png){ width="654" }
 
-En el historial pueden aparecer datos que no están en el formulario de la autoridad. Los que no tienen nombre en ningún
-formulario se llaman «Otro dato».
+En el historial pueden aparecer datos que no están en la ficha de edición de la autoridad. Los que no tienen nombre en
+ninguna plantilla se llaman «Otro dato».
 
 ## Recuperar datos de una versión
 

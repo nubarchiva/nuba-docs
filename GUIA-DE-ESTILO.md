@@ -256,6 +256,13 @@ La entrada de la página en `nav` de `mkdocs.yml` es su título o una forma más
 
 - Correcto: «Montar un carrusel» en `nav` para la página «Montar un carrusel de imágenes» (`carousel.md`).
 
+Un área con más de diez páginas las reparte en `nav` en grupos de ocho como mucho, con un nombre que diga de qué tratan. El
+grupo solo ordena el menú: no tiene portada ni carpeta, y las direcciones de sus páginas no cambian. `python3 tools/check_nav.py`
+para la construcción si un área o un grupo pasan de su tope.
+
+- Correcto: «Imágenes y vídeos», con «Montar un carrusel» y «Poner un vídeo», dentro de «Portal de difusión».
+- Incorrecto: «Otras tareas».
+
 ## Lo primero, qué se consigue
 
 La página de una tarea empieza por lo que se puede hacer y, si hay más de una forma, cuándo conviene cada una. No empieza

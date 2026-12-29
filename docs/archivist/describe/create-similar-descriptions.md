@@ -13,9 +13,9 @@ descripción que se abre, las casillas vuelven a estar todas marcadas, así que 
 crear la siguiente. Cuando son pocos los campos que se repiten, **Ninguno**, en el desplegable **Seleccionar** de la parte
 superior, quita todas las marcas a la vez.
 
-El archivo, el formulario y la visibilidad se copian siempre. Si la primera descripción es de **Acceso Libre**, las siguientes
-aparecerán en el catálogo público en cuanto las guardes. Los ficheros de **Recursos**, en cambio, no se copian aunque su casilla
-esté marcada.
+El archivo, la plantilla y la visibilidad se copian siempre. Si la primera descripción es de **Acceso Libre**, las
+siguientes aparecerán en el catálogo público en cuanto las guardes. Los ficheros y los enlaces de **Recursos**, en
+cambio, no se copian aunque su casilla esté marcada.
 
 La signatura se copia como cualquier otro campo. Si no la cambias, al guardar aparece el aviso de que
 [ya existe](create-description.md).
