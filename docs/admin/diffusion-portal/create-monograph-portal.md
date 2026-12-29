@@ -21,6 +21,9 @@ adelante aparecerán en él sin que tengas que añadirlas.
 
 ![La ventana Nuevo portal, con lo que reunirá y las páginas con las que puede empezar.](../../assets/screenshots/es/diffusion-portal/create-monograph-portal/new-portal.png){ width="640" }
 
+Decide en la ventana la dirección definitiva del portal, porque si la cambias después [dejan de funcionar los enlaces a
+ella](portals.md#preparar-la-portada).
+
 El número de descripciones que verán los visitantes suele ser menor que el de tus resultados, porque solo se cuentan las que están en
 el [catálogo público](../../archivist/opac/publish-in-opac.md).
 
