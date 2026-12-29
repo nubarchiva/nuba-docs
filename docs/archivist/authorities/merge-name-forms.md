@@ -22,7 +22,7 @@ Antes de pulsar **Unir nombres**, revisa los grupos de la página que tienen mar
 marcados los que solo cambian en la escritura o en el orden, como «Matías Corbalán Ortega» y «Corbalán Ortega, Matías». Si dos
 autoridades tienen datos que no coinciden, como la fecha de nacimiento, se unen por separado, para que elijas qué se conserva.
 
-![Un grupo con dos nombres de la misma persona, con el que queda elegido y «Unir» marcado.](../../assets/screenshots/es/archivist/authorities/repeated-names.png){ width="600" }
+![Un grupo con dos nombres de la misma persona, con el que queda elegido y «Unir» marcado.](../../assets/screenshots/es/archivist/authorities/repeated-names.png){ width="638" }
 
 **No es la misma**, que en los grupos de dos nombres se llama **No son la misma**, se guarda en cuanto lo pulsas, aunque salgas sin
 unir los demás. nubarchiva no vuelve a proponerte esa unión.
