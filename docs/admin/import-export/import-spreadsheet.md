@@ -11,21 +11,21 @@ Se hace en **Administración**, apartado **Importación y exportación**, con **
 
 ## Preparar la hoja
 
-En **Hojas plantilla y cómo rellenarlas** están las que se pueden descargar. No cambies la primera fila ni sus notas, que
-indican en qué campo se guarda [cada columna](spreadsheet-columns.md).
+En **Hojas para importar y cómo rellenarlas** están las que se pueden descargar. No cambies la primera fila ni sus
+notas, que indican en qué campo se guarda [cada columna](spreadsheet-columns.md).
 
-![La parte «Hoja de cálculo» con «Hojas plantilla y cómo rellenarlas (1)» desplegada: la hoja «Descripción de un Expediente» con «Descargar», el enlace «Ver en el catálogo para qué sirve cada una», el aviso de no cambiar la primera fila y, debajo, «Elegir fichero…».](../../assets/screenshots/es/admin/import-export/import-spreadsheet/templates.png){ width="638" }
+![La parte «Hoja de cálculo» con «Hojas para importar y cómo rellenarlas (1)» desplegada: la hoja «Descripción de un Expediente» con «Descargar», el enlace «Ver en el catálogo para qué sirve cada una», el aviso de no cambiar la primera fila y, debajo, «Elegir fichero…».](../../assets/screenshots/es/admin/import-export/import-spreadsheet/templates.png){ width="638" }
 
 Si una fila no indica su descripción superior, o la que indica no existe, la descripción se crea por debajo del **Cuadro de
 clasificación** que elijas en la pantalla y, si no eliges ninguno, en la raíz del cuadro.
 
 ## Elegir los valores por defecto
 
-El **Cuadro de clasificación**, el **Archivo**, el **Nivel de descripción** y el **Formulario de edición** que no estén en la
-hoja se eligen en **Valores por defecto**, y solo se aplican a las descripciones nuevas. Si la fila no tiene un valor propio,
-se usa el de la pestaña «Configuración» de la hoja, y el de la pantalla solo cuando tampoco está ahí.
+El **Cuadro de clasificación**, el **Archivo**, el **Nivel de descripción** y la **Plantilla de descripción** que no
+estén en la hoja se eligen en **Valores por defecto**, y solo se aplican a las descripciones nuevas. Si la fila no tiene
+un valor propio, se usa el de la pestaña «Configuración» de la hoja, y el de la pantalla solo cuando tampoco está ahí.
 
-![Elegido «expedientes.xlsx», el aviso «La pestaña «Configuración» de la hoja fija estos valores, que en las descripciones nuevas prevalecen sobre los elegidos en pantalla:», con el origen de los datos, el archivo, el formulario de edición y el nivel de descripción.](../../assets/screenshots/es/admin/import-export/import-spreadsheet/sheet-values.png){ width="652" }
+![Elegido «expedientes.xlsx», el aviso «La pestaña «Configuración» de la hoja fija estos valores, que en las descripciones nuevas prevalecen sobre los elegidos en pantalla:», con el origen de los datos, el archivo, la plantilla de descripción y el nivel de descripción.](../../assets/screenshots/es/admin/import-export/import-spreadsheet/sheet-values.png){ width="652" }
 
 Los **Valores por defecto** y las opciones de **Configuración avanzada** se guardan al importar, y en tu siguiente
 importación desde el mismo navegador aparecen ya elegidos. Revísalos siempre, porque algunas de esas opciones [cambian
@@ -42,6 +42,6 @@ La importación continúa aunque salgas de la pantalla. Para ver después el res
 
 ## Importar un fichero CSV
 
-En **Importación desde fichero CSV** se hace igual, pero no hay hojas plantilla ni pestaña «Configuración», y el botón para
-revisarlo es **Comprobar fichero**. La primera fila y los datos [se escriben de otra
+En **Importación desde fichero CSV** se hace igual, pero no hay hojas para descargar ni pestaña «Configuración», y el
+botón para revisarlo es **Comprobar fichero**. La primera fila y los datos [se escriben de otra
 forma](spreadsheet-columns.md#fichero-csv).
