@@ -42,7 +42,7 @@ Autorizada**.
 
 Ese otro nombre puede quedar a la vista de quien consulta o como forma oculta. Las formas ocultas sirven para las erratas y los
 nombres que usa otro catálogo. Quien consulta no las ve, pero encuentra las descripciones de la autoridad si escribe una entera en
-los campos **Persona** o **Institución** de la búsqueda avanzada, con las mismas mayúsculas y tildes.
+los campos **Persona:** o **Institución:** de la búsqueda avanzada, con las mismas mayúsculas y tildes.
 
 Con **Unir con otra autoridad** eliges cómo queda, salvo que los nombres solo cambien en las mayúsculas, las tildes, los espacios o
 la puntuación del final: entonces queda oculto. En **Nombres que parecen repetidos** también lo eliges en los que se unen por
