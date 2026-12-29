@@ -20,18 +20,19 @@ autoridades.
 
 Antes de pulsar **Unir nombres**, revisa los grupos de la página que tienen marcado **Unir**, porque se unen todos a la vez. Vienen
 marcados los que solo cambian en la escritura y las personas con los apellidos delante o detrás, como «Matías Corbalán Ortega» y
-«Corbalán Ortega, Matías». Los que pueden ser dos autoridades distintas vienen sin marcar, y no se unen si no los marcas. Si dos
-autoridades tienen datos que no coinciden, como la fecha de nacimiento, se unen por separado, para que elijas qué se conserva.
+«Corbalán Ortega, Matías». Los que pueden ser dos autoridades distintas vienen sin marcar. Si dos autoridades tienen datos que no
+coinciden, como la fecha de nacimiento, se unen por separado, para que elijas qué se conserva.
 
 ![Un grupo con dos nombres de la misma persona, con el que queda elegido y «Unir» marcado.](../../assets/screenshots/es/archivist/authorities/repeated-names.png){ width="638" }
 
-Si son autoridades distintas, desmarca **Unir** o, en los que vienen sin marcar, pulsa **No es la misma** o **No son la misma**. Se
-guarda en ese momento, aunque salgas sin unir los demás, y nubarchiva no vuelve a proponerte esa unión.
+Al desmarcar **Unir**, nubarchiva guarda que son autoridades distintas y no vuelve a proponerte esa unión, aunque salgas sin unir
+los demás grupos. Los que vienen sin marcar tienen para lo mismo el botón **No es la misma**, o **No son la misma** si son dos
+nombres.
 
 ## Unir dos nombres que no se parecen
 
-Dos nombres que no se parecen, como el de una institución y sus siglas, no salen en **Nombres que parecen repetidos**. Se unen al
-editar cualquiera de las dos autoridades, con **Unir con otra autoridad**.
+Dos nombres como el de una institución y sus siglas se unen al editar cualquiera de las dos autoridades, con **Unir con otra
+autoridad**.
 
 ## Qué pasa con el otro nombre
 
@@ -40,17 +41,16 @@ con ese nombre, queda enlazada con la autoridad. En la lista de **Autoridades** 
 Autorizada**.
 
 Ese otro nombre puede quedar a la vista de quien consulta o como forma oculta. Las formas ocultas sirven para las erratas y los
-nombres que usa otro catálogo: quien consulta no las ve, pero si escribe una en la búsqueda avanzada, con las mismas mayúsculas y
-tildes, encuentra las descripciones de la autoridad.
+nombres que usa otro catálogo. Quien consulta no las ve, pero encuentra las descripciones de la autoridad si escribe una en la
+búsqueda avanzada, con las mismas mayúsculas y tildes.
 
-Con **Unir con otra autoridad** lo eliges tú, y en **Nombres que parecen repetidos** suele quedar oculto. Si los dos nombres solo
-cambian en las mayúsculas, las tildes, los espacios o la puntuación del final, queda oculto en los dos casos. Después puedes
-cambiarlo al editar la autoridad, con **Ocultar forma** y **Mostrar**.
+Con **Unir con otra autoridad** eliges cómo queda, salvo que los nombres solo cambien en las mayúsculas, las tildes, los espacios o
+la puntuación del final: entonces queda oculto. En **Nombres que parecen repetidos** lo decide nubarchiva, y cada grupo lo dice
+antes de unir. Después puedes cambiarlo al editar la autoridad, con **Ocultar forma** y **Mostrar**.
 
 ![El campo «Otras formas del nombre» con «Matías Corbalán» en su lista y los botones «Añadir forma», «Eliminar forma» y «Ocultar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="636" }
 
 ## Separar un nombre
 
-Un nombre separado vuelve a ser una autoridad aparte, con **sí** en **Forma Autorizada**. Se separa al editar la autoridad, con
-**Eliminar forma**, que no lo borra a pesar de cómo se llama, y no cambia nada hasta que guardas. Los ocultos se separan con la
-papelera que tienen en **Ver las formas ocultas**.
+Un nombre se separa al editar la autoridad, con **Eliminar forma**. No se borra: cuando guardas, vuelve a ser una autoridad aparte,
+con **sí** en **Forma Autorizada**. Los ocultos se separan con la papelera que tienen en **Ver las formas ocultas**.
