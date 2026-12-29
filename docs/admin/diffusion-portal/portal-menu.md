@@ -39,7 +39,8 @@ publiques. Cuando no queda ninguna página publicada en el menú, los visitantes
 ## Si hay portales monográficos
 
 Cuando algún portal monográfico tiene páginas, **Menú del portal** se llama **Menús**, porque cada uno puede tener [el
-suyo](portals.md#crear-el-menu-del-portal). El que se explica aquí es el de **Portal principal**.
+suyo](portals.md#crear-el-menu-del-portal). El que se explica aquí es el de **Portal principal**, y en **Más acciones** se le añaden
+páginas con **Añadir al menú principal**.
 
 Mientras la portada de un portal monográfico no esté [activada](portals.md#activar-la-portada), no se incluye al crear el menú
 principal.

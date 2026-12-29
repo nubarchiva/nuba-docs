@@ -18,9 +18,12 @@ En la portada, y en las páginas que estén dentro de ella, se ven la cabecera y
 resultados de él. Por eso no hace falta añadir filtros a la caja de búsqueda ni a los bloques que se llenan con una búsqueda, como las
 tarjetas, las galerías o los carruseles.
 
-Si en el campo falta un portal, o si no aparece el campo, revisa la **Descripción corta** del portal en **Administración**, **Portales
-monográficos**. Solo puede tener letras y cifras, sin tildes, eñes, espacios ni guiones. La dirección del portal termina con ella, así
-que, si la cambias, dejan de funcionar los enlaces a la dirección anterior.
+Si en el campo falta un portal, o si no aparece el campo, quien administra la aplicación tiene que revisar la **Descripción corta** del
+portal, en **Administración**, **Portales monográficos**. Solo puede tener letras y cifras, ocho como mucho, sin tildes, eñes, espacios
+ni guiones.
+
+La dirección del portal termina con esa descripción. Si se cambia en un portal que ya tiene portada, dejan de funcionar los enlaces a la
+dirección anterior, y hay que elegir otra vez el portal en la página, activarla y crear de nuevo su menú.
 
 ## Activar la portada
 
@@ -45,9 +48,12 @@ activarla de nuevo.
 
 Hasta que tiene el suyo, un portal monográfico muestra el [menú principal](portal-menu.md), que es el de todo el portal de difusión.
 
-El suyo se crea en la lista **Páginas del portal**, en **Menús**, después de elegir el portal en **Menú de**. Se cambia [igual que el
-principal](portal-menu.md#cambiar-el-menu), pero solo admite páginas de ese portal, sin **Catálogo** ni **Autoridades**. Si quitas
-todas sus opciones, los visitantes vuelven a ver el menú principal.
+El suyo se crea en la lista **Páginas del portal**, en **Menús**, después de elegir el portal en **Menú de**. En el primer nivel tiene
+la portada, con el texto **Inicio**, y las páginas que están directamente dentro de ella.
+
+Se cambia [igual que el principal](portal-menu.md#cambiar-el-menu), pero solo admite páginas de ese portal, sin **Catálogo** ni
+**Autoridades**. Desde una página, en **Más acciones**, se usa **Añadir al menú de este portal**. Si quitas todas las opciones, los
+visitantes vuelven a ver el menú principal.
 
 Mientras la portada no esté activada, los visitantes ven este menú solo en las páginas del portal. En los resultados, las fichas y los
 formularios siguen viendo el principal.
