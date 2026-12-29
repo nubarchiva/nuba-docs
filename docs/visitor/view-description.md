@@ -26,6 +26,7 @@ descripciones en las que aparecen. El archivo puede configurar el catálogo para
 nombre.
 
 En la ficha de una serie o de un fondo, **Consultar descripciones en niveles inferiores**, al final, busca todo lo que hay dentro.
+En un portal dedicado a un tema que tiene sus propias páginas, busca solo lo que es de ese portal.
 
 ## Ver las imágenes y los documentos
 
