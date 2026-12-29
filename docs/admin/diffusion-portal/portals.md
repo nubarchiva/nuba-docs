@@ -19,9 +19,9 @@ En la portada, y en las páginas que estén dentro de ella, se ven la cabecera y
 resultados de él. Por eso no hace falta añadir filtros a la caja de búsqueda ni a los bloques que se llenan con una búsqueda, como las
 tarjetas, las galerías o los carruseles.
 
-Si en el campo falta un portal, o si no aparece el campo, hay que revisar la **Descripción corta** del portal, en **Administración**,
-**Portales monográficos**, que solo puede abrir quien administra la aplicación. Admite letras y cifras, sin tildes, eñes ni espacios, y
-guiones entre ellas.
+Si en el campo falta un portal, o si no aparece el campo, hay que revisar la **Descripción corta** del portal. Está en la
+lista [**Portales**](create-monograph-portal.md#revisar-los-portales-que-hay), en **Editar portal**, y solo puede cambiarla quien
+administra la aplicación. Admite letras y cifras, sin tildes, eñes ni espacios, y guiones entre ellas.
 
 ## Cambiar la dirección
 

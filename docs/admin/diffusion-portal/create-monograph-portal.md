@@ -29,8 +29,8 @@ el [catálogo público](../../archivist/opac/publish-in-opac.md).
 
 ## Elegir sus páginas
 
-Las páginas del [portal de ejemplo](start-from-example.md) que elijas en **Empezar con** se crean dentro del portal nuevo. Las páginas,
-la portada y el menú que ya tenías se quedan como estaban.
+Las páginas del [portal de ejemplo](start-from-example.md) que elijas en **Empezar con**, y su menú si lo tiene, se crean dentro del
+portal nuevo. Las páginas, la portada y el menú que ya tenías se quedan como estaban.
 
 ## Publicarlo
 
@@ -48,5 +48,5 @@ indicar «Ninguna descripción» en un portal en el que tú encuentras varias.
 Si mueves una serie o eliminas una materia que está en las condiciones de un portal, puede dejar de reunir lo que debía, y en la lista
 aparece entre los que hay que revisar.
 
-Algunos de los **Portales para otros usos** son también reglas de acceso: si cambias las condiciones de uno, cambia lo que se puede ver
-en todo el catálogo.
+Algunos de los **Portales para otros usos** son también reglas de acceso: si cambias las condiciones de uno, cambia lo que ven en todo
+el catálogo los usuarios a los que se aplica.
