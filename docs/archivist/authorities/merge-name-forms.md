@@ -7,37 +7,47 @@ tags:
 
 # Unir dos formas de un mismo nombre
 
-Si hay dos autoridades de una misma persona, un lugar o una materia, como «Matías Corbalán Ortega» y «Matias Corbalan
-Ortega», puedes unirlas para que las descripciones muestren un solo nombre.
+Cuando una misma persona, un lugar o una materia tiene dos autoridades, puedes unirlas para que todas sus descripciones
+muestren un solo nombre. Las que guardes más adelante con el otro nombre mostrarán también el que has conservado.
 
-En la lista de [**Autoridades**](find-authority.md), edita la que quieres conservar. En **Otras formas del nombre**,
-pulsa la lupa de **Añadir forma** y elige la otra autoridad.
+## Personas, familias, instituciones y congresos
+
+Edita una de las dos desde la lista de [**Autoridades**](find-authority.md) y pulsa **Unir con otra autoridad**, o
+**Añadir forma** en **Otras formas del nombre**, que abre la misma ventana. Si no aparecen estos botones, es que no tienes
+permiso para modificar y eliminar autoridades, y hacen falta los dos.
 
 ![El campo «Otras formas del nombre:» con «Matias Corbalan Ortega» en su lista, la lupa de «Añadir forma» y «Eliminar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="417" }
 
-En una persona, una familia, una institución o un congreso se abre **Unir con otra autoridad**. Ahí eliges cuál queda y
-qué se conserva si las dos tienen datos distintos, como las fechas. Quedan unidas al pulsar **Unir autoridades**.
+La autoridad que queda recibe las descripciones de la otra, sus notas y los datos que le faltaban. Si las dos tienen un
+dato distinto, como las fechas, eliges cuál se conserva. También eliges si el otro nombre queda a la vista, como otra forma
+del nombre, o como [forma oculta](#ocultar-una-forma). Cuando los dos nombres solo se diferencian en mayúsculas, tildes,
+espacios o puntuación, queda siempre oculto.
 
-En una materia o un lugar, la otra pasa a la lista y no queda unida hasta que pulsas **Guardar**. Sus demás datos, como
-las notas, no se copian.
+La unión se hace al pulsar **Unir autoridades** y no se puede deshacer. Aunque después [separes el
+nombre](#separar-las-dos-formas), sus descripciones y los datos que haya recibido se quedan en la que conservaste.
 
-Las descripciones que tenían el otro nombre pasan a mostrar el que has conservado, y ocurre lo mismo si después
-guardas alguna con el otro. Si la autoridad que has unido ya tenía otras formas del nombre, pasan también a la que
-conservas.
+## Materias y lugares
 
-La autoridad unida no desaparece de la lista de **Autoridades**, donde tiene **no** en la columna **Forma Autorizada**.
+Edita la autoridad que quieres conservar y añade la otra con **Añadir forma**, en **Otras formas del nombre**. No quedan
+unidas hasta que pulsas **Guardar**. Las descripciones pasan a la que conservas, pero las notas y los demás datos de la otra
+no se copian.
+
+## Después de unirlas
+
+El nombre de la autoridad unida sigue en la lista de **Autoridades**, con **no** en la columna **Forma Autorizada**. Si ya
+tenía otras formas del nombre, pasan también a la que has conservado.
 
 ## Ocultar una forma
 
-Una errata o el nombre que usa otro catálogo se puede [conservar como forma oculta](rename-authority.md), para que no
-lo vea quien consulta: se elige en **Otras formas del nombre**, se pulsa **Ocultar forma** y se guarda la autoridad.
-Las descripciones que se guarden o se importen con ese nombre se siguen enlazando con la autoridad.
+Una errata o el nombre que usa otro catálogo se puede [conservar como forma oculta](rename-authority.md), para que no lo vea
+quien consulta. Selecciónalo en **Otras formas del nombre**, pulsa **Ocultar forma** y guarda la autoridad. Las descripciones
+que se guarden o se importen con ese nombre se siguen enlazando con ella.
 
 Para que se vuelva a ver, pulsa **Mostrar** en **Ver las formas ocultas** y guarda.
 
 ## Separar las dos formas
 
-Edita la autoridad que conservaste, selecciona el nombre en **Otras formas del nombre** y pulsa **Eliminar forma**. Si es
-una forma oculta, pulsa la papelera de su fila en **Ver las formas ocultas**. En los dos casos, al guardar, ese nombre no
-se borra, sino que vuelve a ser una autoridad aparte, con **sí** en **Forma Autorizada**. Las descripciones que
-cambiaron al unirlas siguen mostrando la forma autorizada que conservaste.
+Al editar la autoridad que conservaste, selecciona el nombre en **Otras formas del nombre** y pulsa **Eliminar forma**. Si
+está oculto, pulsa la papelera de su fila en **Ver las formas ocultas**. En los dos casos el nombre no se borra: al guardar,
+vuelve a ser una autoridad aparte, con **sí** en **Forma Autorizada**. Las descripciones que cambiaron al unirlas siguen
+mostrando el nombre de la que conservaste.
