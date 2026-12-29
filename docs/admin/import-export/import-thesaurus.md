@@ -39,9 +39,10 @@ Los términos que ya existen conservan sus descripciones. Lo que pongas en una c
 formas no preferentes y las ocultas, que se añaden a las que ya tenía el término. Una celda vacía no borra nada, y los términos que no están en la
 hoja se quedan donde estaban. Para eliminar un término, vaciar uno de sus datos o quitarle una forma está **Tesauros**, en el menú.
 
-La importación reconoce los términos por su nombre. Si cambias un nombre, cámbialo primero [en la
-autoridad](../../archivist/authorities/rename-authority.md) y después en todas las celdas de la hoja donde aparezca. Si solo lo
-cambias en la hoja, la importación crea otro término. Si solo lo cambias en la autoridad, también, salvo que el nombre anterior se haya
+La importación reconoce los términos por su nombre. Si cambias un nombre, cámbialo primero [en
+**Tesauros**](../../archivist/thesauri/rename-or-delete-term.md) y después en todas las celdas de la hoja donde aparezca. Si solo lo
+cambias en la hoja, la importación crea otro término, a no ser que solo cambien las mayúsculas, las tildes, los espacios o la
+puntuación del final: entonces el término toma el nombre de la hoja. Si solo lo cambias en **Tesauros**, también se crea otro, salvo que el nombre anterior se haya
 guardado como una de sus formas: entonces la hoja da un error en esa fila.
 
 ## Lo que no se puede deshacer

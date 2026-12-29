@@ -30,8 +30,8 @@ situar**. Da igual por cuál empieces, porque después de elegir el otro en el �
 ## Qué pasa con el otro nombre
 
 El otro nombre se conserva como una forma del término que queda, y así las descripciones que lleguen con él reciben el término
-correcto. Al unirlo en **Revisar nombres** pasa a ser una forma oculta, que solo se ve en **Tesauros**. Al unirlo desde la ficha
-puedes elegir entre **Forma oculta** y **Forma no preferente**, que se muestra a quien consulta. Más adelante puedes pasarlo de
+correcto. Al unirlo en **Revisar nombres** pasa a ser una forma oculta, que solo se ve en **Tesauros**, o, si no se parece al nombre
+que has dejado, una forma no preferente, que se muestra a quien consulta. Al unirlo desde la ficha eliges tú entre las dos. Más adelante puedes pasarlo de
 una a otra con **Ocultar** y **Mostrar**, en la ficha del término.
 
 Si los dos nombres solo cambian en las mayúsculas, las tildes, los espacios o la puntuación del final, el otro no se guarda,
