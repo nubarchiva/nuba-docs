@@ -58,6 +58,10 @@ class ReadingTest(unittest.TestCase):
         self.assertRegex(self.read("mkdocs.yml"),
                          r"\nextra_javascript:\n(  - \S+\n)*  - assets/javascripts/reading\.js\n")
 
+    def test_groups_of_the_menu_are_buttons(self):
+        self.assertRegex(self.read("mkdocs.yml"),
+                         r"\nextra_javascript:\n(  - \S+\n)*  - assets/javascripts/menu-groups\.js\n")
+
     def test_preview_repeats_the_styles_of_the_site(self):
         """The preview replaces the list of the site instead of adding to it."""
         site = self.styles("mkdocs.yml")

@@ -3,13 +3,14 @@
 
     python3 tools/check_theme.py
 
-Four pieces depend on how that version is made inside, and with another one they may stop working without any error:
+Five pieces depend on how that version is made inside, and with another one they may stop working without any error:
 
 - docs/assets/javascripts/search-es.js translates the search, which the theme only has in English, label by label.
 - docs/assets/javascripts/search-worker.js, which theme/main.html loads in front of the search of the theme, completes a
   short list of results with the closest pages. It speaks the messages of that search and reads its index.
 - docs/assets/stylesheets/reading.css and docs/assets/javascripts/reading.js change the width of the page and fold its
   columns, through the classes and the measures of the layout of the theme.
+- docs/assets/javascripts/menu-groups.js makes a button of each group of the menu, which the theme draws as a label.
 - theme/ replaces three templates: main.html, the title of the home page, what the reader chose and the search;
   partials/content.html, a copy of the one of the theme with the reader tag above the title; and partials/path-item.html,
   a copy in which a group of the menu, which has no page of its own, has no link.
@@ -18,7 +19,8 @@ To take a new version: compare content.html and path-item.html, in theme/partial
 zensical_ui/templates/partials/ of the virtual environment; open the search of the site, with and without results and
 with the filters, and see that no label is in English; search «mover carpeta a otra serie», which has to give the
 closest pages, and «publicar», whose list has to grow when it is scrolled to its end; hide each column and widen the
-text in a window of 1366 px and in one of 1920; then write the version in THEME.
+text in a window of 1366 px and in one of 1920; open and close a group of the menu with
+the space bar; then write the version in THEME.
 
 Exits with 1 and says what to do if the version is another. It runs before the site is built.
 """

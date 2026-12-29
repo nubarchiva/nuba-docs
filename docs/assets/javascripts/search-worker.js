@@ -84,7 +84,25 @@ function closest(input, tags) {
     }).filter(function (m) { return m.value.highlight.ranges.length; })};
   });
 }
-// Los filtros por lector de una lista completada van sin cifra: contaría las páginas parecidas, que no son todas
+// La lista, de lo más parecido a lo menos. Lo que contiene todas las palabras está siempre entre lo primero que se ve: ocupa
+// el puesto de su página, y lo demás se reparte los sitios que deja libres
+function complete(guide, news, near) {
+  var pageOf = function (item) { return sections[item.id].page; };
+  var free = SHOWN - guide.length, left = guide.slice(), items = [], inNews = new Set(news.map(pageOf));
+  near.forEach(function (item) {
+    var exact = left.filter(function (i) { return pageOf(i) === pageOf(item); });
+    if (exact.length) {
+      items = items.concat(exact);
+      left = left.filter(function (i) { return !exact.includes(i); });
+    } else if (free > 0 && !inNews.has(pageOf(item))) {
+      items.push(item);
+      free--;
+    }
+  });
+  return items.concat(left, news);
+}
+// Los filtros por lector de una lista completada: los de todas las páginas parecidas, sin cifra, porque la lista no las
+// enseña todas
 function readersOf(items) {
   var names = new Set(items.flatMap(function (i) { return sections[i.id].tags; }));
   return [{type: "term", data: {field: "tags", value: Array.from(names, function (name) {
@@ -109,16 +127,18 @@ async function search(query) {
     found = found.concat(rest.data.items);
   }
   var isNews = function (item) { return sections[item.id].news; };
-  var guide = found.filter(function (i) { return !isNews(i); }), news = found.filter(isNews), near = [];
+  var guide = found.filter(function (i) { return !isNews(i); }), news = found.filter(isNews);
+  list = {id: Date.now(), items: guide.concat(news), data: data, closest: false};
   if (typeof query.input === "string" && guide.length < ENOUGH) {
     var tags = (query.filter.input.data.operands || []).map(function (o) { return o.data.value; });
-    near = closest(query.input, tags).slice(0, SHOWN);
+    var items = complete(guide, news, closest(query.input, tags));
+    // El rótulo solo habla de páginas parecidas si se ha añadido alguna
+    if (items.length > found.length) {
+      list.items = items;
+      list.closest = true;
+      list.data = Object.assign({}, data, {aggregations: readersOf(closest(query.input, []))});
+    }
   }
-  // Lo que contiene todas las palabras no se pierde: si no está entre lo parecido, va detrás
-  var listed = new Set(near.map(function (i) { return i.id; }));
-  var others = guide.concat(news).filter(function (i) { return !listed.has(i.id); });
-  list = {id: Date.now(), items: near.concat(others), data: data, closest: near.length > 0};
-  if (list.closest) list.data = Object.assign({}, data, {aggregations: readersOf(list.items)});
   return part(0);
 }
 // La lista se enseña de diez en diez: el sitio pide la parte siguiente al llegar al final
