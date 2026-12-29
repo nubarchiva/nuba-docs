@@ -7,16 +7,16 @@ tags:
 
 # Tesauros
 
-Cuando alguien busca una materia o un lugar, encuentra también las descripciones de los términos que tiene dentro. Por eso, al
-cambiar el sitio de un término en **Tesauros**, en el menú, cambian también los resultados de las búsquedas.
+Al buscar una materia o un lugar se encuentran también las descripciones de sus términos específicos. El tesauro se mantiene en
+**Tesauros**, en el menú.
 
 Un tesauro que ya tengas en una hoja de cálculo [se puede importar](../../admin/import-export/import-thesaurus.md), y también
 puedes crearlo término a término en **Tesauros**. Las materias y los lugares nuevos que se escriben al describir se crean al
-guardar la descripción, y se quedan en **Sin situar** hasta que [los colocas en el tesauro](place-terms.md).
+guardar la descripción, como los que llegan al importar descripciones, y se quedan en **Sin situar** hasta que [los colocas en el tesauro](place-terms.md).
 
-![El árbol de las materias, con «Agricultura» elegida, y a la derecha su ficha: sus descripciones, su término general, el específico que tiene dentro y sus formas.](../../assets/screenshots/es/archivist/thesauri/term.png){ width="652" }
+![El árbol de las materias, con «Agricultura» elegida, y a la derecha su ficha: sus descripciones, su término general, su término específico y sus otras formas.](../../assets/screenshots/es/archivist/thesauri/term.png){ width="652" }
 
-Las descripciones de un término se encuentran también por sus otros nombres. Las **Formas no preferentes** se muestran a quien
+Las **Formas no preferentes** se muestran a quien
 consulta, mientras que las **Formas ocultas** solo se ven en **Tesauros** y sirven para las erratas o para los nombres que usa
 otro catálogo. Si una descripción se guarda o se importa con uno de esos nombres, recibe el término preferente.
 

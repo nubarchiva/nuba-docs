@@ -7,15 +7,14 @@ tags:
 
 # Cambiar el nombre de un término o eliminarlo
 
-En la ficha del término, en **Tesauros**, puedes cambiarle el nombre con **Editar** o borrarlo del tesauro con **Eliminar**.
+Las dos cosas se hacen en la ficha del término, en **Tesauros**.
 
 ## Cambiar el nombre
 
-El nombre está en **Término preferente**. Al cambiarlo, cambia en todas las descripciones que lo tienen, y puedes elegir qué se
-hace con el anterior. Si lo guardas como **Forma no preferente** o como **Forma oculta**, las descripciones que lleguen con él
-recibirán este término. Con **No guardarlo**, si alguien vuelve a escribirlo se creará otra vez, como un término sin situar.
+El nombre nuevo pasa a todas las descripciones que tienen el término, y puedes elegir qué se hace con el anterior. Si lo guardas como **Forma no preferente** o como **Forma oculta**, las descripciones que se guarden o se
+importen con él recibirán este término. Con **No guardarlo**, si alguien vuelve a escribirlo se creará otra vez, como un término sin situar.
 
-**No guardarlo** conviene cuando el nombre anterior era demasiado general. Si cambias «Casa consistorial» por «Casa consistorial
+**No guardarlo** conviene cuando el nombre anterior vale también para otras cosas. Si cambias «Casa consistorial» por «Casa consistorial
 de Oscaria» y guardas el anterior, las descripciones que lleguen con «Casa consistorial» recibirán el término de Oscaria, aunque
 traten de la de otro municipio.
 
