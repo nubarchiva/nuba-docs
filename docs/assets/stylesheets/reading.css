@@ -1,0 +1,169 @@
+/* El ancho de la página y las columnas que se pliegan. Las medidas van en rem, que en este tema crecen con la pantalla:
+   la línea tiene siempre las mismas letras. El texto no pasa de --guide-text, unas 88; las tablas llegan hasta donde llega
+   su columna, y las capturas, a su tamaño. Por debajo de 76.25em el menú es un cajón y todo queda como en el tema */
+:root {
+  --guide-page: 61rem;
+  --guide-menu: 12.1rem;
+  --guide-toc: 12.1rem;
+  --guide-text: 34.4rem;
+  --guide-folded: 1.8rem;
+}
+
+.guide-button {
+  display: none;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-content__inner > :where(p, ul, ol, dl, blockquote, h1, h2, h3, h4, h5, h6, details, .admonition, .md-tags) {
+    max-width: var(--guide-text);
+  }
+
+  /* Una captura puede ser más ancha que el texto, también dentro de un paso */
+  .md-content__inner > :is(p, ul, ol):has(img) {
+    max-width: none;
+  }
+
+  .md-content__inner > :is(ul, ol):has(img) > li:not(:has(img)),
+  .md-content__inner > :is(ul, ol):has(img) > li > p:not(:has(img)) {
+    max-width: calc(var(--guide-text) - 1.25em);
+  }
+
+  .md-grid {
+    max-width: var(--guide-page);
+  }
+
+  /* Cada columna trae ya su margen de arriba: con el del tema, entre las pestañas y la página queda una franja vacía */
+  .md-main__inner {
+    margin-top: 0;
+  }
+
+  .md-sidebar--primary {
+    width: var(--guide-menu);
+  }
+
+  .md-sidebar--secondary {
+    width: var(--guide-toc);
+  }
+
+  [dir="ltr"] .md-sidebar__inner {
+    padding-right: .6rem;
+  }
+
+  .guide-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: .2rem;
+    color: var(--md-default-fg-color--light);
+    cursor: pointer;
+  }
+
+  .guide-button:hover {
+    color: var(--md-default-fg-color);
+    background: var(--md-default-fg-color--lightest);
+  }
+
+  .guide-button:focus-visible {
+    outline: .1rem solid var(--md-default-fg-color);
+    outline-offset: -.1rem;
+  }
+
+  .guide-button svg {
+    width: .9rem;
+    height: .9rem;
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  /* El botón de cada columna está en su borde de fuera, que no se mueve al plegarla */
+  .md-sidebar > .guide-button {
+    position: absolute;
+    top: .85rem;
+    z-index: 2;
+  }
+
+  .md-sidebar--primary > .guide-button {
+    left: 0;
+  }
+
+  .md-sidebar--secondary > .guide-button {
+    right: 0;
+  }
+
+  .js .md-nav--lifted > .md-nav__list > .md-nav__item--active > .md-nav__link {
+    padding-left: 1.4rem;
+  }
+
+  .js .md-nav--lifted > .md-nav__list > .md-nav__item > .md-nav:not(.md-nav--secondary) {
+    margin-left: .75rem;
+  }
+
+  /* La portada, sin columnas a los lados, sigue centrada */
+  .md-sidebar--primary[hidden] ~ .md-content {
+    max-width: 61rem;
+    margin: 0 auto;
+  }
+
+  .guide-menu .md-sidebar--primary,
+  .guide-toc .md-sidebar--secondary {
+    width: var(--guide-folded);
+  }
+
+  /* La columna oculta conserva sus medidas: el tema calcula al cargar su alto y hasta dónde se desplaza, y con
+     display: none saldría mal colocada al mostrarla. Los .4rem son los márgenes que le pone el tema. reading.js impide que se entre en ella */
+  .guide-menu .md-sidebar--primary,
+  .guide-toc .md-sidebar--secondary {
+    overflow: clip;
+  }
+
+  .guide-menu .md-sidebar--primary .md-sidebar__scrollwrap,
+  .guide-toc .md-sidebar--secondary .md-sidebar__scrollwrap {
+    opacity: 0;
+  }
+
+  .guide-menu .md-sidebar--primary .md-sidebar__scrollwrap {
+    width: calc(var(--guide-menu) - .4rem);
+  }
+
+  .guide-toc .md-sidebar--secondary .md-sidebar__scrollwrap {
+    width: calc(var(--guide-toc) - .4rem);
+  }
+
+  /* La página que no tiene apartados no guarda el sitio de su tabla de contenidos */
+  .md-sidebar--secondary:not(:has(.md-nav__item)) {
+    display: none;
+  }
+
+  /* Al ocultar una columna, el texto llena la suya, con un tope de unas 128 letras: más allá la línea se pierde */
+  :is(.guide-menu, .guide-toc) .md-content__inner > :where(p, ul, ol, dl, blockquote, h1, h2, h3, h4, h5, h6, details, .admonition, .md-tags),
+  :is(.guide-menu, .guide-toc) .md-content__inner > :is(ul, ol):has(img) > li:not(:has(img)),
+  :is(.guide-menu, .guide-toc) .md-content__inner > :is(ul, ol):has(img) > li > p:not(:has(img)) {
+    max-width: 50rem;
+  }
+
+  /* Sin ninguna de las dos columnas, el texto queda en el centro */
+  .guide-menu.guide-toc .md-sidebar--primary:not([hidden]) ~ .md-content {
+    max-width: 52.4rem;
+    margin: 0 auto;
+  }
+}
+
+/* Con sitio de sobra, el menú crece hasta que sus títulos caben en una línea */
+@media screen and (min-width: 85em) {
+  :root {
+    --guide-page: 78rem;
+    --guide-menu: 14rem;
+  }
+}
+
+@media screen and (min-width: 100em) {
+  :root {
+    --guide-menu: 16rem;
+    --guide-toc: 13rem;
+  }
+}
