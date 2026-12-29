@@ -22,9 +22,8 @@ adelante guardas una descripción con ese nombre. Si la autoridad unida ya tení
 lista de la que has conservado.
 
 La autoridad unida sigue en la lista de **Autoridades**, con **no** en **Forma Autorizada**. Hay una excepción: si es una materia
-o un lugar que solo cambiaba en las mayúsculas, las tildes, los espacios o la puntuación del final, no se guarda, porque nubarchiva
-ya reconoce esos nombres. Los demás datos que
-tuviera, como fechas o notas, no se copian a la que has conservado.
+o un lugar que solo cambiaba en las mayúsculas, las tildes, los espacios o la puntuación del final, no se guarda, porque
+nubarchiva ya reconoce esos nombres. Los demás datos que tuviera, como fechas o notas, no se copian a la que has conservado.
 
 Las materias y los lugares se pueden unir también [en **Tesauros**](../thesauri/merge-terms.md), que propone los que parecen repetidos.
 

@@ -28,10 +28,10 @@ Los términos como «Labranza» y «Agricultura» se unen desde la ficha de cual
 ## Qué pasa con el otro nombre
 
 El otro nombre se conserva como una forma del término que queda, y así las descripciones que se guarden o se importen con él
-reciben el término correcto. En **Revisar nombres** queda como forma oculta, que solo se ve en **Tesauros**, salvo que hayas
-escrito para el grupo un nombre muy distinto: entonces queda como forma no preferente, que se muestra a quien consulta. Al unir
-dos términos desde la ficha o desde **Sin situar**, lo eliges tú. Más adelante puedes pasarlo de una a otra con **Ocultar** y
-**Mostrar**, en la ficha del término.
+reciben el término correcto. En **Revisar nombres** queda como forma oculta, que no ve quien consulta, salvo que hayas escrito
+para el grupo un nombre muy distinto: entonces queda como forma no preferente, que sí se muestra. Al unir dos términos desde la
+ficha o desde **Sin situar**, lo eliges tú. Más adelante puedes pasarlo de una a otra con **Ocultar** y **Mostrar**, en la ficha
+del término.
 
 Si los dos nombres solo cambian en las mayúsculas, las tildes, los espacios o la puntuación del final, el otro no se guarda,
 porque nubarchiva lo reconoce igualmente.

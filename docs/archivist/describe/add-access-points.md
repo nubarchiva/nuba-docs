@@ -12,10 +12,11 @@ materias van en el campo **Tema**. Al guardar la descripción, los nombres que n
 [**Autoridades**](../authorities/find-authority.md) se dan de alta como autoridades nuevas. nubarchiva solo te pregunta antes de
 crearlas si has dejado un nombre escrito sin pulsar **Añadir**.
 
-En las personas y las instituciones basta con que cambie una tilde para que se cree otra autoridad: «Matias Corbalan Ortega» sería
-distinta de «Matías Corbalán Ortega». Si ya existen las dos, [se pueden unir](../authorities/merge-name-forms.md). Las materias y
-los lugares, en cambio, se reconocen aunque cambien las mayúsculas, las tildes, los espacios o la puntuación del final, y también
-si escribes una de sus [otras formas](../thesauri/index.md). En la descripción queda el nombre que tienen en el tesauro.
+En las personas, las instituciones y los congresos basta con que cambie una tilde para que se cree otra autoridad: «Matias
+Corbalan Ortega» sería distinta de «Matías Corbalán Ortega». Si ya existen las dos, [se pueden
+unir](../authorities/merge-name-forms.md). Las materias y los lugares, en cambio, se reconocen aunque cambien las mayúsculas, las
+tildes, los espacios o la puntuación del final, y también si escribes una de sus [otras formas](../thesauri/index.md). En la
+descripción queda el nombre que tienen en el tesauro.
 
 ## Elegir en el árbol
 

@@ -14,8 +14,9 @@ Se hace en **Administración**, apartado **Importación y exportación**, con **
 
 ## Preparar la hoja
 
-Las materias van en un fichero y los lugares en otro, en `.xls` o `.xlsx`. Solo se lee la primera pestaña, con un término en cada
-fila. La pantalla en la que se importa explica las columnas y tiene una hoja de ejemplo para descargar.
+Las materias van en un fichero y los lugares en otro, en `.xls` o `.xlsx`. Solo se lee la primera pestaña, con los títulos de las
+columnas en la primera fila y un término en cada una de las demás. La pantalla en la que se importa explica las columnas y tiene
+una hoja de ejemplo para descargar.
 
 ## Revisar los cambios e importar
 

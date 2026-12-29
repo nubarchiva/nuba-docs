@@ -16,9 +16,9 @@ descripción que los tiene, y se quedan en **Sin situar** hasta que [los colocas
 
 ![A la izquierda, el árbol de las materias con «Agricultura» elegida, dentro de «Actividades económicas». A la derecha, su ficha, con sus formas, su término general y su término específico.](../../assets/screenshots/es/archivist/thesauri/term.png){ width="638" }
 
-Las **Formas no preferentes** se muestran a quien consulta, mientras que las **Formas ocultas** solo se ven en **Tesauros** y
-sirven para las erratas o para los nombres que usa otro catálogo. Si una descripción se guarda o se importa con uno de esos
-nombres, recibe el término preferente.
+Las **Formas no preferentes** se muestran a quien consulta, mientras que las **Formas ocultas** no, y sirven para las erratas o
+para los nombres que usa otro catálogo. Si una descripción se guarda o se importa con uno de esos nombres, recibe el término
+preferente.
 
 No hace falta añadir como otra forma un nombre que solo cambia en las mayúsculas, las tildes, los espacios o la puntuación del
 final, porque nubarchiva ya lo reconoce. La ñ, la ç, los corchetes y las interrogaciones sí cuentan: «¿Oscaria?» y «Oscaria» son

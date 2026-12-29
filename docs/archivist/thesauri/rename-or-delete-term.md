@@ -13,7 +13,9 @@ El nombre de un término se cambia en su ficha, en **Tesauros**, y desde ella ta
 
 El nombre nuevo pasa a todas las descripciones que tienen el término, y puedes elegir qué se hace con el anterior. Si lo guardas
 como **Forma no preferente** o como **Forma oculta**, las descripciones que se guarden o se importen con él recibirán este
-término. Con **No guardarlo**, si alguien vuelve a escribirlo se creará otra vez, como un término sin situar.
+término. Con **No guardarlo**, si alguien vuelve a escribirlo se creará otra vez, como un término sin situar. Si solo cambias las
+mayúsculas, las tildes, los espacios o la puntuación del final, no hay nada que elegir, porque nubarchiva reconoce también el
+nombre anterior.
 
 **No guardarlo** conviene cuando el nombre anterior vale también para otras cosas. Si cambias «Casa consistorial» por «Casa
 consistorial de Oscaria» y guardas el anterior, las descripciones con «Casa consistorial» recibirán el término de Oscaria, aunque

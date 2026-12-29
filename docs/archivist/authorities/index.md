@@ -17,9 +17,9 @@ Cada descripción queda enlazada con sus autoridades, y desde cualquiera de esos
 descripciones](view-authority-descriptions.md) que lo tienen. Por eso, cuando [cambias el nombre de una
 autoridad](rename-authority.md), cambia en todas ellas.
 
-Un nombre escrito de dos maneras da lugar a dos autoridades, y las descripciones se reparten entre ellas. Para
-reunirlas, [se unen las dos formas](merge-name-forms.md): una queda como forma autorizada, que es la que muestran las
-descripciones, y la otra, como otra forma de su nombre.
+Una persona o una institución con el nombre escrito de dos maneras da lugar a dos autoridades, y las descripciones se reparten
+entre ellas. Para reunirlas, [se unen las dos formas](merge-name-forms.md): una queda como forma autorizada, que es la que
+muestran las descripciones, y la otra, como otra forma de su nombre.
 
 Si en lugar de unirla [eliminas una autoridad](delete-authority.md), las descripciones conservan su nombre, y la
 autoridad se crea otra vez al guardar cualquiera de ellas.

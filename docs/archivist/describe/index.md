@@ -19,8 +19,8 @@ Para describir varios expedientes parecidos, **Guardar y nuevo** guarda la descr
 ficheros adjuntos. Las casillas que hay a la izquierda de los campos [indican cuáles se copian](create-similar-descriptions.md). Las descripciones que
 ya tengas en una hoja de cálculo [se pueden importar](../../admin/import-export/import-spreadsheet.md).
 
-Las personas, los lugares y las materias se añaden en el apartado **Autoridades**. Si el nombre de una
-persona no coincide exactamente con el de una autoridad, incluidas las tildes, al guardar [se crea una autoridad
+Las personas, los lugares y las materias se añaden en el apartado **Autoridades**. Si el nombre de una persona o de una
+institución no coincide exactamente con el de una autoridad, incluidas las tildes, al guardar [se crea una autoridad
 nueva](add-access-points.md). Las materias y los lugares se reconocen aunque cambien las tildes o las mayúsculas.
 
 Las descripciones que se crean con **Nueva descripción** son privadas, y las que se crean con **Guardar y nuevo** tienen la
