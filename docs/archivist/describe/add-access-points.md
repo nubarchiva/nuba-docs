@@ -23,7 +23,7 @@ Cuando las materias o los lugares están situados en [**Tesauros**](../thesauri/
 **Lugares** hay un botón que abre el árbol. No hace falta añadir también el término general, porque al buscarlo ya se encuentran
 las descripciones de sus términos específicos.
 
-![La ventana «Elegir materias», con el árbol de las materias y las elegidas para la descripción.](../../assets/screenshots/es/archivist/describe/choose-subjects.png){ width="600" }
+![La ventana «Elegir materias», con el árbol de las materias y las elegidas para la descripción.](../../assets/screenshots/es/archivist/describe/choose-subjects.png){ width="770" }
 
 ## Sugerencias al escribir
 

@@ -14,7 +14,7 @@ Un tesauro que ya tengas en una hoja de cálculo [se puede importar](../../admin
 puedes crearlo término a término en **Tesauros**. Las materias y los lugares nuevos se crean también al guardar o importar una
 descripción que los tiene, y se quedan en **Sin situar** hasta que [los colocas en el tesauro](place-terms.md).
 
-![El árbol de las materias, con «Agricultura» elegida, y a la derecha su ficha: sus descripciones, su término general, su término específico y sus otras formas.](../../assets/screenshots/es/archivist/thesauri/term.png){ width="652" }
+![A la izquierda, el árbol de las materias con «Agricultura» elegida, dentro de «Actividades económicas». A la derecha, su ficha, con sus formas, su término general y su término específico.](../../assets/screenshots/es/archivist/thesauri/term.png){ width="638" }
 
 Las **Formas no preferentes** se muestran a quien consulta, mientras que las **Formas ocultas** solo se ven en **Tesauros** y
 sirven para las erratas o para los nombres que usa otro catálogo. Si una descripción se guarda o se importa con uno de esos

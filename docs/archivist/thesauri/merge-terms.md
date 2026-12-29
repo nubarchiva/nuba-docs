@@ -16,7 +16,7 @@ Cuando hay nombres que se escriben casi igual, nubarchiva los agrupa en **Revisa
 no queda ningún término sin situar, en la página que aparece al entrar en **Tesauros**. En cada grupo eliges el nombre que queda,
 o escribes otro, y **Unir nombres** une de una vez todos los grupos marcados de la página.
 
-![Un grupo con «Retratos» y «Retrato», las descripciones de cada uno y la casilla «Unir».](../../assets/screenshots/es/archivist/thesauri/repeated-names.png){ width="652" }
+![Un grupo con «Retratos», elegido como el nombre que queda, y «Retrato», que quedará como forma oculta.](../../assets/screenshots/es/archivist/thesauri/repeated-names.png){ width="360" }
 
 Si son términos distintos, quita la marca de **Unir**. Cuando hay tres nombres o más, se puede quitar solo a uno. nubarchiva lo
 guarda en ese momento, aunque salgas sin unir los demás, y no vuelve a proponer que los unas.
