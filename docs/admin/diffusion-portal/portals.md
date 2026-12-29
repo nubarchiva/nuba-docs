@@ -8,7 +8,7 @@ tags:
 # Poner portada y menú a un portal monográfico
 
 Puedes hacer que un portal monográfico se abra con una página del portal de difusión, su portada, en lugar del formulario de búsqueda.
-Los que [creas desde una búsqueda](create-monograph-portal.md) ya tienen portada.
+Los que [creas desde una búsqueda](create-monograph-portal.md) tienen portada desde el principio, y solo hay que publicarla.
 
 ## Preparar la portada
 
@@ -19,19 +19,22 @@ En la portada, y en las páginas que estén dentro de ella, se ven la cabecera y
 resultados de él. Por eso no hace falta añadir filtros a la caja de búsqueda ni a los bloques que se llenan con una búsqueda, como las
 tarjetas, las galerías o los carruseles.
 
-Si en el campo falta un portal, o si no aparece el campo, quien administra la aplicación tiene que revisar la **Descripción corta** del
-portal, en **Administración**, **Portales monográficos**. Solo puede tener letras y cifras, sin tildes, eñes ni espacios, y guiones
-entre ellas.
+Si en el campo falta un portal, o si no aparece el campo, hay que revisar la **Descripción corta** del portal, en **Administración**,
+**Portales monográficos**, que solo puede abrir quien administra la aplicación. Admite letras y cifras, sin tildes, eñes ni espacios, y
+guiones entre ellas.
 
-La dirección del portal termina con esa descripción. Si se cambia en un portal que ya tiene portada, dejan de funcionar los enlaces a la
-dirección anterior, y hay que elegir otra vez el portal en la página, publicarla, activarla y crear de nuevo su menú.
+## Cambiar la dirección
+
+La **Descripción corta** es el final de la dirección del portal. Si la cambias, dejan de funcionar los enlaces a la dirección anterior.
+
+Si el portal ya tiene portada, hay que elegirlo otra vez en la página, publicarla, activarla y crear de nuevo su menú.
 
 ## Activar la portada
 
-Publicar la portada no cambia lo que ve quien entra en el portal, aunque la página ya se abre en su dirección pública. La excepción es
-la portada con la que se crea un portal desde una búsqueda, que se ve al entrar en él desde que la publicas.
+Si has creado el portal desde una búsqueda, se abre con su portada en cuanto la publicas.
 
-Para que el portal se abra con ella, publícala y elige **Activar portada del portal monográfico…** en **Más acciones**, en el editor de
+En los demás, publicarla no cambia lo que ve quien entra, aunque la página ya se abre en su dirección pública. Para que el portal se
+abra con ella, publícala y elige **Activar portada del portal monográfico…** en **Más acciones**, en el editor de
 la página o en la lista **Páginas del portal**. Los visitantes pueden seguir usando el formulario: lo abren **Nueva búsqueda**, en los
 resultados, y **Búsqueda sencilla**, en la búsqueda avanzada.
 

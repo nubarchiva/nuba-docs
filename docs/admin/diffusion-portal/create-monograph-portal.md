@@ -21,17 +21,16 @@ adelante aparecerán en él sin que tengas que añadirlas.
 
 ![La ventana Nuevo portal, con lo que reunirá y las páginas con las que puede empezar.](../../assets/screenshots/es/diffusion-portal/create-monograph-portal/new-portal.png){ width="640" }
 
-Decide en la ventana la dirección definitiva del portal, porque si la cambias después [dejan de funcionar los enlaces a
-ella](portals.md#preparar-la-portada).
+Decide en la ventana la **Dirección** definitiva del portal, porque si la cambias después [dejan de funcionar los enlaces a
+ella](portals.md#cambiar-la-direccion).
 
 El número de descripciones que verán los visitantes suele ser menor que el de tus resultados, porque solo se cuentan las que están en
 el [catálogo público](../../archivist/opac/publish-in-opac.md).
 
 ## Elegir sus páginas
 
-Si eliges un [portal de ejemplo](start-from-example.md) en **Empezar con**, [adapta sus
-páginas](start-from-example.md#adaptarlas-a-tu-archivo) antes de publicarlas. Se crean dentro del portal nuevo, y las páginas, la portada
-y el menú que ya tenías se quedan como estaban.
+Las páginas del [portal de ejemplo](start-from-example.md) que elijas en **Empezar con** se crean dentro del portal nuevo. Las páginas,
+la portada y el menú que ya tenías se quedan como estaban.
 
 ## Publicarlo
 
@@ -49,6 +48,5 @@ indicar «Ninguna descripción» en un portal en el que tú encuentras varias.
 Si mueves una serie o eliminas una materia que está en las condiciones de un portal, puede dejar de reunir lo que debía, y en la lista
 aparece entre los que hay que revisar.
 
-En **Portales para otros usos** hay algunos que son también reglas de acceso, y así lo indican debajo de su nombre. Si cambias las
-condiciones de uno de ellos, cambia lo que se puede ver en todo el catálogo. Los demás se utilizan para que otros catálogos recolecten tus
-descripciones.
+Algunos de los **Portales para otros usos** son también reglas de acceso: si cambias las condiciones de uno, cambia lo que se puede ver
+en todo el catálogo.
