@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Checks that the menu of the site and its pages match: Zensical builds without a word a page that the menu leaves out
-and a menu that names a page that does not exist.
+and a menu that names a page that does not exist. It also checks that every level of the menu can be read at a glance.
 
     python3 tools/check_nav.py [mkdocs.yml]
 
 Reads nav from mkdocs.yml and the pages from docs/, next to it. An entry of nav is a page, as a file path inside docs/,
-an address of another site or a list of entries, each alone or under its title.
+an address of another site or a list of entries, each alone or under its title. A list with an index.md is an area, and
+one without it, inside an area, is a group: it only orders the menu. An area has ten entries at most, without its home
+page, and a group eight. An area that passes its limit is split into groups.
 
 Prints one line per problem and exits with 1 if there is any, or with 2 if mkdocs.yml or docs/ cannot be read. It runs
 before the site is built.
@@ -14,6 +16,9 @@ import os
 import sys
 
 import yaml
+
+AREA_ENTRIES = 10
+GROUP_ENTRIES = 8
 
 
 class _ConfigLoader(yaml.SafeLoader):
@@ -60,6 +65,7 @@ def _walk(entry, title, menu, errors):
         if "://" not in entry:
             menu.append(entry)
     elif isinstance(entry, list) and entry:
+        _check_length(entry, title, errors)
         for item in entry:
             _walk(item, title, menu, errors)
     elif isinstance(entry, dict) and entry:
@@ -67,6 +73,18 @@ def _walk(entry, title, menu, errors):
             _walk(value, name, menu, errors)
     else:
         errors.append(f"«{title}»: el menú tiene una entrada que no lleva a ninguna página")
+
+
+def _check_length(entries, title, errors):
+    """Adds to errors the list of entries that passes its limit. The nav itself, whose title is nav, counts as an area."""
+    tasks = [e for e in entries if not (isinstance(e, str) and os.path.basename(e) == "index.md")]
+    if title == "nav" or len(tasks) < len(entries):
+        if len(tasks) > AREA_ENTRIES:
+            errors.append(f"«{title}»: tiene {len(tasks)} entradas seguidas en el menú, y el tope son {AREA_ENTRIES}; "
+                          "reparte sus páginas en grupos en nav, en mkdocs.yml")
+    elif len(tasks) > GROUP_ENTRIES:
+        errors.append(f"«{title}»: tiene {len(tasks)} entradas seguidas en el menú, y el tope de un grupo son "
+                      f"{GROUP_ENTRIES}; repártelas en más grupos en nav, en mkdocs.yml")
 
 
 def main(argv):
