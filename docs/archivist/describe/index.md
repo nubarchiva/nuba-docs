@@ -7,37 +7,35 @@ tags:
 
 # Descripción
 
-El nivel superior de una descripción se elige entre las que ya existen, así que una serie se da de alta antes que sus
-expedientes. [Se puede cambiar más adelante](move-description.md) y, si es el de una serie, sus expedientes siguen dentro de
-ella.
+Para poder elegir el nivel superior de una descripción, ese nivel tiene que estar dado de alta. [Se puede cambiar por otro más
+adelante](move-description.md). Al cambiar el de una serie, sus expedientes siguen dentro de ella.
 
-La **Plantilla** decide qué campos aparecen al describir y cuáles son obligatorios, y [un administrador puede
-cambiarlos](../../admin/description-setup/change-form-field.md). La ayuda de un campo, si la tiene, se abre también con F1
-cuando el cursor está en él.
+Los campos que aparecen al describir, y cuáles son obligatorios, dependen de la **Plantilla**, que [un administrador puede
+modificar](../../admin/description-setup/change-form-field.md). Los campos con un icono de información junto al nombre
+muestran la misma ayuda al pulsar F1.
 
-Puedes cambiar de plantilla en cualquier momento, porque solo cambia lo que ves: la descripción se seguirá abriendo con la
-plantilla con la que se creó. Si prefieres que se abra siempre con la que estás viendo, selecciona **Abrir siempre con «…»**
-en la lista **Plantilla** y guarda la descripción.
+Elegir otra plantilla solo cambia los campos que ves. La descripción se seguirá abriendo con la plantilla con la que se creó,
+salvo que selecciones **Abrir siempre con «…»** en la misma lista y guardes la descripción.
 
 ![La lista «Plantilla» desplegada en un expediente, con las plantillas, «Registro MARC» y, al final, «Abrir siempre con» y el nombre de la plantilla elegida.](../../assets/screenshots/es/archivist/describe/template-list.png){ width="480" }
 
 Los datos de los campos que la nueva plantilla no tiene se conservan. Los que acabas de escribir pasan al final de la página y
 se guardan con los demás. Los que ya estaban guardados no se ven hasta que vuelves a una plantilla que los tenga.
 
-El botón «Edición MARC» es ahora la opción **Registro MARC** de la lista **Plantilla**. Es el último recurso, para corregir
-un dato directamente en su etiqueta MARC cuando no se puede hacer desde ninguna plantilla. nubarchiva se puede configurar para
-que no aparezca.
+En la lista **Plantilla**, **Registro MARC** sustituye al botón «Edición MARC». Sirve para corregir un dato en su
+etiqueta MARC cuando no se puede hacer desde ninguna plantilla. Si no aparece, es que nubarchiva está configurado para
+ocultarlo.
 
-Para describir varios expedientes parecidos, **Duplicar**, en **Más acciones**, abre una descripción nueva con [los campos de
-otra que elijas](create-similar-descriptions.md). Las descripciones que ya tengas en una hoja de cálculo [se pueden
-importar](../../admin/import-export/import-spreadsheet.md).
+En **Más acciones**, **Duplicar** permite [crear varias descripciones parecidas](create-similar-descriptions.md) sin volver a
+escribir lo que se repite. Las descripciones que ya estén en una hoja de cálculo [las puede importar un
+administrador](../../admin/import-export/import-spreadsheet.md).
 
-Las personas, los lugares y las materias se añaden en **Puntos de acceso**. Si un nombre no coincide exactamente con el de una
-autoridad, incluidas las tildes, al guardar [se crea una autoridad nueva](add-access-points.md).
+Si el nombre de una persona, un lugar o una materia no coincide exactamente con el de una autoridad, incluidas las tildes, al
+guardar [se crea una autoridad nueva](add-access-points.md).
 
 Una descripción creada con **Nueva descripción** es privada, y una creada con **Duplicar** tiene la visibilidad de la original.
-En el catálogo público solo aparecen las que tienen [**Acceso Libre**](../opac/publish-in-opac.md) en **Visibilidad**, un campo
-que no se ve al describir hasta que un administrador lo activa.
+Para que aparezca en el catálogo público, su **Visibilidad** tiene que ser [**Acceso Libre**](../opac/publish-in-opac.md). Ese
+campo no se ve al describir hasta que un administrador lo activa.
 
 ## Tareas
 
