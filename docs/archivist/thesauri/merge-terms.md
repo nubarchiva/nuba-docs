@@ -18,20 +18,20 @@ o escribes otro, y **Unir nombres** une de una vez todos los grupos marcados de 
 
 ![Un grupo con «Retratos» y «Retrato», las descripciones de cada uno y la casilla «Unir».](../../assets/screenshots/es/archivist/thesauri/repeated-names.png){ width="652" }
 
-Si son términos distintos, quita la marca de **Unir**. Cuando hay tres nombres o más, se puede quitar solo a uno. El cambio se
-guarda en ese momento, aunque salgas sin unir los demás, y no se vuelve a proponer.
+Si son términos distintos, quita la marca de **Unir**. Cuando hay tres nombres o más, se puede quitar solo a uno. nubarchiva lo
+guarda en ese momento, aunque salgas sin unir los demás, y no vuelve a proponer que los unas.
 
 ## Unir dos nombres que no se parecen
 
-nubarchiva no propone unir nombres como «Labranza» y «Agricultura». Para hacerlo está **Unir**, en la ficha de cualquiera de los
-dos términos o en su fila de **Sin situar**.
+Los términos como «Labranza» y «Agricultura» se unen desde la ficha de cualquiera de los dos o desde su fila de **Sin situar**.
 
 ## Qué pasa con el otro nombre
 
-El otro nombre se conserva como una forma del término que queda, y así las descripciones que se guarden o se importen con él reciben el término
-correcto. En **Revisar nombres** queda como forma oculta, que solo se ve en **Tesauros**, salvo que hayas escrito para el grupo un nombre muy
-distinto: entonces queda como forma no preferente, que se muestra a quien consulta. Con **Unir** lo eliges tú. Más adelante puedes pasarlo de
-una a otra con **Ocultar** y **Mostrar**, en la ficha del término.
+El otro nombre se conserva como una forma del término que queda, y así las descripciones que se guarden o se importen con él
+reciben el término correcto. En **Revisar nombres** queda como forma oculta, que solo se ve en **Tesauros**, salvo que hayas
+escrito para el grupo un nombre muy distinto: entonces queda como forma no preferente, que se muestra a quien consulta. Al unir
+dos términos desde la ficha o desde **Sin situar**, lo eliges tú. Más adelante puedes pasarlo de una a otra con **Ocultar** y
+**Mostrar**, en la ficha del término.
 
 Si los dos nombres solo cambian en las mayúsculas, las tildes, los espacios o la puntuación del final, el otro no se guarda,
 porque nubarchiva lo reconoce igualmente.

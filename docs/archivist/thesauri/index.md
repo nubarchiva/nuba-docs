@@ -7,18 +7,18 @@ tags:
 
 # Tesauros
 
-Al buscar una materia o un lugar se encuentran también las descripciones de sus términos específicos. El tesauro se mantiene en
-**Tesauros**, en el menú.
+Al buscar una materia o un lugar se encuentran también las descripciones de sus términos específicos. Las materias y los lugares
+se mantienen en **Tesauros**, en el menú.
 
 Un tesauro que ya tengas en una hoja de cálculo [se puede importar](../../admin/import-export/import-thesaurus.md), y también
-puedes crearlo término a término en **Tesauros**. Las materias y los lugares nuevos que se escriben al describir se crean al
-guardar la descripción, como los que llegan al importar descripciones, y se quedan en **Sin situar** hasta que [los colocas en el tesauro](place-terms.md).
+puedes crearlo término a término en **Tesauros**. Las materias y los lugares nuevos se crean también al guardar o importar una
+descripción que los tiene, y se quedan en **Sin situar** hasta que [los colocas en el tesauro](place-terms.md).
 
 ![El árbol de las materias, con «Agricultura» elegida, y a la derecha su ficha: sus descripciones, su término general, su término específico y sus otras formas.](../../assets/screenshots/es/archivist/thesauri/term.png){ width="652" }
 
-Las **Formas no preferentes** se muestran a quien
-consulta, mientras que las **Formas ocultas** solo se ven en **Tesauros** y sirven para las erratas o para los nombres que usa
-otro catálogo. Si una descripción se guarda o se importa con uno de esos nombres, recibe el término preferente.
+Las **Formas no preferentes** se muestran a quien consulta, mientras que las **Formas ocultas** solo se ven en **Tesauros** y
+sirven para las erratas o para los nombres que usa otro catálogo. Si una descripción se guarda o se importa con uno de esos
+nombres, recibe el término preferente.
 
 No hace falta añadir como otra forma un nombre que solo cambia en las mayúsculas, las tildes, los espacios o la puntuación del
 final, porque nubarchiva ya lo reconoce. La ñ, la ç, los corchetes y las interrogaciones sí cuentan: «¿Oscaria?» y «Oscaria» son

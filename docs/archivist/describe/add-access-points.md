@@ -13,15 +13,15 @@ materias van en el campo **Tema**. Al guardar la descripción, los nombres que n
 crearlas si has dejado un nombre escrito sin pulsar **Añadir**.
 
 En las personas y las instituciones basta con que cambie una tilde para que se cree otra autoridad: «Matias Corbalan Ortega» sería
-distinta de «Matías Corbalán Ortega». Si ya existen las dos, [se pueden
-unir](../authorities/merge-name-forms.md). Las materias y los lugares, en cambio, se reconocen aunque cambien las mayúsculas,
-las tildes, los espacios o la puntuación del final, y también si escribes una de sus [otras formas](../thesauri/index.md). En la
-descripción queda el nombre que tienen en el tesauro.
+distinta de «Matías Corbalán Ortega». Si ya existen las dos, [se pueden unir](../authorities/merge-name-forms.md). Las materias y
+los lugares, en cambio, se reconocen aunque cambien las mayúsculas, las tildes, los espacios o la puntuación del final, y también
+si escribes una de sus [otras formas](../thesauri/index.md). En la descripción queda el nombre que tienen en el tesauro.
 
 ## Elegir en el árbol
 
 Cuando las materias o los lugares están situados en [**Tesauros**](../thesauri/index.md), junto a la caja de **Tema** o de
-**Lugares** hay un botón que abre el árbol. No hace falta añadir también el término general, porque al buscarlo ya se encuentran las descripciones de los que tiene dentro.
+**Lugares** hay un botón que abre el árbol. No hace falta añadir también el término general, porque al buscarlo ya se encuentran
+las de sus términos específicos.
 
 ![La ventana «Elegir materias», con el árbol de las materias y las elegidas para la descripción.](../../assets/screenshots/es/archivist/describe/choose-subjects.png){ width="600" }
 
