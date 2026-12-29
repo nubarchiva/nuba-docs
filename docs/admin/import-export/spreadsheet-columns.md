@@ -31,7 +31,7 @@ que no existe, como `999$z`.
 | `originParent` | **Origen de los datos de la descripción superior**, si no es el de la propia fila. |
 | `idParentNative` | **Descripción superior**, por su identificador en nubarchiva. |
 | `shortDescriptionLevel` | **Nivel de descripción (abreviatura)**: `GF` Grupo de Fondos, `FO` Fondo, `SC` Sección, `SR` Serie, `CA` Caja, `EX` Expediente, `DO` Documento. |
-| `idForm` | **Formulario de edición**, por su identificador. |
+| `idForm` | **Plantilla de descripción**, por su identificador. |
 | `idArchive` | **Archivo**, por su identificador. |
 | `state` | **Estado**: `D` Remitida, `P` Descrita, `B` Prestada, `E` Expurgada, `N` No devuelta, `T` Transferida, `R` Eliminada. |
 | `visibility` | **Visibilidad**: `F` Acceso Libre, `R` Archivo, `P` Privado. |
@@ -58,8 +58,8 @@ descripciones por `idOriginal`.
 - Las rutas de `attachment` se separan con punto y coma.
 
 La pestaña «Configuración» puede cambiar los dos primeros signos con las filas `repeatedValueSeparator` y
-`repeatedSubfieldSeparator`. Si tiene alguna de las dos, como las hojas generadas desde un formulario, las rutas también se
-separan con el primero.
+`repeatedSubfieldSeparator`. Si tiene alguna de las dos, como las hojas generadas desde una plantilla, las rutas también
+se separan con el primero.
 
 ## Fichero CSV
 

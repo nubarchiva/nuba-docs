@@ -7,10 +7,10 @@ tags:
 
 # Subir digitalizaciones al gestor
 
-En el [gestor de digitalizaciones](index.md#el-gestor-de-digitalizaciones) se suben de una vez muchos ficheros o carpetas
-enteras, que después se asocian a cada descripción [con **Seleccionar del
-archivo**](add-to-description.md#elegir-ficheros-que-ya-estan-subidos). Por defecto solo lo puede usar un administrador; si
-no lo ves en **Administración**, pídele que suba los ficheros o que te dé acceso.
+En el [gestor de digitalizaciones](index.md#el-gestor-de-digitalizaciones) se suben de una vez muchos ficheros o
+carpetas enteras, que después se asocian a cada descripción [con **Elegir ficheros ya
+subidos**](add-to-description.md#elegir-ficheros-que-ya-estan-subidos). Por defecto solo lo puede usar un administrador;
+si no lo ves en **Administración**, pídele que suba los ficheros o que te dé acceso.
 
 Los ficheros se guardan en la carpeta que tengas abierta, y con **Nueva carpeta** puedes crear otra dentro de ella. Pulsa
 **Subir** y arrastra a la ventana los ficheros o las carpetas de tu equipo, o elígelos con **Subir ficheros** o
@@ -36,5 +36,5 @@ Si eliminas uno que está en alguna descripción, aparece el aviso **Recurso vin
 descripción sigue apuntando a un fichero que ya no existe. **Omitir** lo conserva y sigue con el siguiente, y **Cancelar**
 detiene la eliminación.
 
-El aviso **Fichero sin descripción** aparece con los que se subieron desde un formulario que no se ha guardado. Se pueden
-eliminar, pero si alguien tiene todavía abierto ese formulario, su descripción apuntará a un fichero que ya no existe.
+Al eliminar, el aviso **Fichero sin descripción** sale solo con los que se subieron desde un formulario que no se
+guardó, en una versión anterior de nubarchiva. Se pueden eliminar.
