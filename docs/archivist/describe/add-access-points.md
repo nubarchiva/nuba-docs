@@ -9,7 +9,7 @@ tags:
 
 Las personas, los lugares y las materias de una descripción se añaden en el apartado **Autoridades** del formulario, donde las
 materias van en el campo **Tema**. Desde la ficha de la descripción, al pulsar uno de esos nombres se abre la autoridad, y
-**Ver descripciones asociadas** muestra todas las descripciones que llevan ese nombre.
+desde ella [se llega a todas las descripciones](../authorities/view-authority-descriptions.md) que lo llevan.
 
 Al guardar la descripción, los nombres que no estén en la lista de [**Autoridades**](../authorities/find-authority.md) se dan
 de alta como autoridades nuevas. «Matias Corbalan Ortega», sin tildes, sería una autoridad distinta de «Matías Corbalán Ortega».
