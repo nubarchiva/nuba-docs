@@ -7,50 +7,52 @@ tags:
 
 # Poner portada y menú a un portal monográfico
 
-Un portal monográfico se abre con un formulario de búsqueda. Puedes hacer que se abra con una página del portal de difusión, que
-será su portada, y ponerle un menú propio.
+Puedes hacer que un portal monográfico se abra con una página del portal de difusión, su portada, en lugar del formulario de búsqueda.
+También puedes ponerle un menú propio.
 
 ## Preparar la portada
 
 [Crea una página](create-page.md) y, en su editor, elige el portal en el campo **Portal monográfico**, que está en **Más acciones**,
-**Propiedades de la página**. Cada portal solo puede tener una portada.
+**Propiedades de la página**.
 
-La página y las que estén dentro de ella toman la cabecera y los colores del portal. Todo lo que se busca en ellas sale solo de él,
-incluido el contenido de los bloques que se llenan con una búsqueda, como las tarjetas, las galerías o los carruseles, así que no hace
-falta añadir filtros.
+La página y las que estén dentro de ella toman la cabecera y los colores del portal, y solo buscan en él. No hace falta añadir filtros
+a la caja de búsqueda ni a los bloques que se llenan con una búsqueda, como las tarjetas, las galerías o los carruseles.
 
-En el campo solo aparecen los portales cuya **Descripción corta** tiene únicamente letras sin tilde y cifras, sin espacios ni guiones.
-Si ninguno la tiene así, tampoco aparece el campo. La **Descripción corta** es la última parte de la dirección del portal, y está en
-**Administración**, **Portales monográficos**.
+Si en el campo falta un portal, o si no aparece el campo, revisa la **Descripción corta** del portal en **Administración**, **Portales
+monográficos**. Tiene que estar escrita solo con letras sin tilde y cifras, sin espacios ni guiones. La dirección del portal termina
+con ella, así que, si la cambias, dejan de funcionar los enlaces a la dirección anterior.
 
 ## Activar la portada
 
-Aunque publiques la portada, quien entra en el portal sigue viendo el formulario hasta que la activas. Mientras tanto, la página se abre
-en su dirección pública, y puedes enviársela a otras personas para que la vean antes.
+Publicar la portada no cambia lo que ve quien entra en el portal. La página ya se abre en su dirección pública, y puedes enviársela a
+otras personas para que la vean antes.
 
-Se activa con **Activar portada del portal monográfico…**, en **Más acciones**, desde la lista o desde el editor. El cambio se ve al
-momento. A partir de entonces, al formulario se llega con **Nueva búsqueda**, desde los resultados, y con **Búsqueda sencilla**, desde
+Una vez publicada, elige **Activar portada del portal monográfico…** en sus **Más acciones**, en el editor o en la lista **Páginas del
+portal**. A partir de entonces, al formulario se llega con **Nueva búsqueda**, desde los resultados, y con **Búsqueda sencilla**, desde
 la búsqueda avanzada.
 
 ![El menú de una portada publicada, con la acción que la activa.](../../assets/screenshots/es/diffusion-portal/portals/activate-cover.png){ width="636" }
 
 ## Volver al formulario
 
-Con **Desactivar portada del portal monográfico…**, en el mismo menú, el portal vuelve a abrirse con el formulario, y la página sigue
-publicada en su dirección.
+**Desactivar portada del portal monográfico…**, en el mismo menú, no retira la página, que se sigue abriendo en su dirección.
 
-También vuelve el formulario si dejas de publicar una portada activada, pero entonces deja de verse además el menú del portal, y las
-páginas que están dentro de ella ya no pertenecen a él y buscan en todo el catálogo. Al publicarla otra vez, todo queda como estaba y
-no hay que volver a activarla.
+Si dejas de publicar una portada activada, también vuelve el formulario. Además, mientras no la publiques otra vez:
+
+- Los visitantes no ven el menú del portal.
+- Las páginas que están dentro de la portada buscan en todo el catálogo.
+
+Cuando la publiques, no hay que activarla de nuevo.
 
 ## Crear el menú del portal
 
-Si un portal monográfico no tiene menú propio, en él se ve el [menú principal](portal-menu.md), si lo has creado. Para crear el suyo,
-pulsa **Menús** en la lista **Páginas del portal**, elige el portal en **Menú de** y pulsa **Crear el menú**. Contiene ya la portada, con el texto
-**Inicio**, y las páginas publicadas que están directamente dentro de ella.
+Hasta que tiene el suyo, un portal monográfico muestra el [menú principal](portal-menu.md), que es el de todo el portal de difusión.
 
-[Se cambia como el principal](portal-menu.md#cambiar-el-menu), pero solo admite páginas de ese portal, sin **Catálogo** ni
-**Autoridades**. En **Más acciones** de cada página, la opción es **Añadir al menú de este portal**.
+Para crear el suyo, pulsa **Menús** en la lista **Páginas del portal**, elige el portal en **Menú de** y pulsa **Crear el menú**. La
+portada entra con el texto **Inicio**.
 
-Puedes crearlo antes de activar la portada. Los visitantes lo ven al momento en las páginas del portal, en lugar del principal, pero
-en los resultados, las fichas y los formularios a los que llegan desde ellas ven el principal hasta que la activas.
+Se cambia [igual que el principal](portal-menu.md#cambiar-el-menu), pero solo admite páginas de ese portal, sin **Catálogo** ni
+**Autoridades**. Si quitas todas sus opciones, los visitantes vuelven a ver el menú principal.
+
+Mientras la portada no esté activada, los visitantes ven este menú solo en las páginas del portal. En los resultados, las fichas y los
+formularios siguen viendo el principal.
