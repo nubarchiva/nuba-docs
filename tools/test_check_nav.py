@@ -55,6 +55,34 @@ class CheckNavTest(unittest.TestCase):
         self.assertEqual(["«Novedades»: el menú tiene una entrada que no lleva a ninguna página",
                           "«Portal»: el menú tiene una entrada que no lleva a ninguna página"], check(self.config))
 
+    def area(self, loose=0, grouped=0):
+        """An area of the menu with its home page, loose tasks and, if grouped, a group with that many more."""
+        def entries(name, count, indent):
+            for n in range(count):
+                self.write(f"docs/portal/{name}-{n}.md", "# Tarea\n")
+            return "".join(f"{' ' * indent}- Tarea {n}: portal/{name}-{n}.md\n" for n in range(count))
+        self.write("docs/portal/index.md", "# Portal\n")
+        self.nav("  - Portal:\n      - portal/index.md\n" + entries("loose", loose, 6)
+                 + ("      - Imágenes:\n" + entries("grouped", grouped, 10) if grouped else ""))
+
+    def test_area_and_group_at_their_limit_are_right(self):
+        self.area(loose=9, grouped=8)
+        self.assertEqual([], check(self.config))
+
+    def test_area_that_grows_without_groups(self):
+        self.area(loose=11)
+        self.assertEqual(["«Portal»: tiene 11 entradas seguidas en el menú, y el tope son 10; reparte sus páginas en grupos "
+                          "en nav, en mkdocs.yml"], check(self.config))
+
+    def test_a_group_counts_as_an_entry_of_its_area(self):
+        self.area(loose=10, grouped=2)
+        self.assertEqual(1, len(check(self.config)))
+
+    def test_group_that_grows(self):
+        self.area(grouped=9)
+        self.assertEqual(["«Imágenes»: tiene 9 entradas seguidas en el menú, y el tope de un grupo son 8; repártelas en más "
+                          "grupos en nav, en mkdocs.yml"], check(self.config))
+
     def test_configuration_without_menu_is_not_a_clean_one(self):
         self.write("mkdocs.yml", "site_name: Guía\n")
         with self.assertRaises(ValueError):
