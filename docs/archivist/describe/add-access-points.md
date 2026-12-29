@@ -15,7 +15,8 @@ Al guardar la descripción, los nombres que no estén en la lista de [**Autorida
 se dan de alta como autoridades nuevas. «Matias Corbalan Ortega», sin tildes, sería una autoridad distinta de «Matías
 Corbalán Ortega». Si ya hay dos autoridades para un mismo nombre, [se pueden unir](../authorities/merge-name-forms.md).
 
-Antes de guardar, debajo de cada nombre nuevo se lee «Se creará al guardar.».
+Antes de guardar, debajo de cada nombre nuevo se lee «Se creará al guardar.» o, si es de una persona, «Se creará como
+persona al guardar.».
 
 Al pasar el puntero por un nombre aparece al final una papelera para quitarlo. Hasta que guardas o cambias de plantilla, puedes
 recuperarlo con **Deshacer**.
