@@ -44,7 +44,7 @@ un visitante, abre el portal en una ventana privada del navegador.
 
 ## Si hay portales monográficos
 
-Cuando algún portal monográfico tiene páginas, el botón **Menú del portal** se llama **Menús**, porque cada uno de esos portales puede
+Cuando algún [portal monográfico](create-monograph-portal.md) tiene páginas, el botón **Menú del portal** se llama **Menús**, porque cada uno de esos portales puede
 tener [su propio menú](portals.md#crear-el-menu-del-portal). El que se explica en esta página es entonces el de **Portal principal**, que
 se elige en **Menú de**, y la opción de **Más acciones** pasa a ser **Añadir al menú principal**.
 
