@@ -26,10 +26,9 @@ salvo las digitalizaciones. Las casillas que hay a la izquierda de los campos [i
 copian](create-similar-descriptions.md). Las descripciones que ya tengas en una hoja de cálculo [se pueden
 importar](../../admin/import-export/import-spreadsheet.md).
 
-Las personas, los lugares y las materias se añaden en el apartado **Puntos de acceso**. Si el nombre de
-una persona o de una institución no coincide exactamente con el de una autoridad, incluidas las tildes, al guardar [se
-crea una autoridad nueva](add-access-points.md). Las materias y los lugares se reconocen aunque cambien las tildes o las
-mayúsculas.
+Las personas, los lugares y las materias se añaden en el apartado **Puntos de acceso**. Los nombres se
+reconocen aunque cambien las tildes o las mayúsculas. Con cualquier otra diferencia, al guardar [se crea una autoridad
+nueva](add-access-points.md).
 
 Las descripciones que se crean con **Nueva descripción** son privadas, y las que se crean con **Guardar y nuevo** tienen
 la misma visibilidad que la original. Para que aparezcan en el catálogo público, su **Visibilidad** tiene que ser

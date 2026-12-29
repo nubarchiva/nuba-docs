@@ -5,30 +5,50 @@ tags:
   - Trabajar en el archivo
 ---
 
-# Unir dos formas de un mismo nombre
+# Unir autoridades repetidas
 
-Cuando una persona, un lugar o una materia está dos veces con nombres distintos, puedes dejar una de las dos autoridades
-como forma autorizada y unirle la otra como otra forma de su nombre. Ocurre, por ejemplo, si se guarda una descripción con
-«Matias Corbalan Ortega», sin tildes, y ya existía «Matías Corbalán Ortega».
+Cuando una persona, una familia, una institución o un congreso está dos veces, la autoridad que conservas recibe las
+descripciones de la otra, sus notas y los datos que le faltaban. La unión no se puede deshacer: aunque después [separes el
+nombre](#separar-un-nombre), lo que ha pasado se queda en la que conservaste.
 
-En la lista de [**Autoridades**](find-authority.md), pulsa **Editar** en la fila de la autoridad que quieres conservar.
-En **Otras formas del nombre**, el botón **Añadir forma** abre una ventana con las demás autoridades del mismo tipo. Al
-pulsar una, pasa a la lista de otras formas, pero no queda unida hasta que pulsas **Guardar**.
+Las materias y los lugares se unen [en **Tesauros**](../thesauri/merge-terms.md).
 
-![El campo «Otras formas del nombre» con «Matias Corbalan Ortega» en su lista y los botones «Añadir forma» y «Eliminar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="636" }
+## Revisar los nombres que parecen repetidos
 
-Las descripciones que tenían el nombre de la autoridad unida pasan a mostrar la forma autorizada, y lo mismo ocurre si más
-adelante guardas una descripción con ese nombre. Si la autoridad unida ya tenía otras formas del nombre, se añaden a la
-lista de la que has conservado.
+**Nombres que parecen repetidos**, en **Autoridades**, reúne en grupos los nombres que se escriben casi igual. El botón solo
+aparece si tienes permiso para modificar autoridades y para eliminarlas.
 
-La autoridad unida sigue en la lista de **Autoridades**, con **no** en **Forma Autorizada**. Hay una excepción: si es una materia
-o un lugar que solo cambiaba en las mayúsculas, las tildes, los espacios o la puntuación del final, no se guarda, porque
-nubarchiva ya reconoce esos nombres. Los demás datos que tuviera, como fechas o notas, no se copian a la que has conservado.
+Los grupos con **Unir** marcado son el mismo nombre con otra escritura, como «Matías Corbalán Ortega» y «Corbalán Ortega,
+Matías». Los que pueden ser dos autoridades distintas salen sin marcar, con el motivo. **Unir nombres** une de una vez todos los
+grupos marcados de la página.
 
-Las materias y los lugares se pueden unir también [en **Tesauros**](../thesauri/merge-terms.md), que propone los que parecen repetidos.
+![Un grupo con dos nombres de la misma persona, con el que queda elegido y «Unir» marcado.](../../assets/screenshots/es/archivist/authorities/repeated-names.png){ width="600" }
 
-## Separar las dos formas
+Las que tienen datos distintos, como otra fecha de nacimiento, no se unen con las demás del grupo. Llevan su propio botón
+**Unir**, que abre una ventana para elegir qué dato se conserva.
 
-Edita la autoridad que conservaste, selecciona en **Otras formas del nombre** el nombre que quieres separar, pulsa
-**Eliminar forma** y después **Guardar**. Ese nombre no se borra: vuelve a ser una autoridad aparte, con **sí** en **Forma
-Autorizada**. Las descripciones que cambiaron al unirlas no recuperan el nombre que tenían.
+Con **No es la misma**, nubarchiva no vuelve a proponer que unas esos nombres. Se guarda en ese momento, aunque salgas sin unir
+los demás.
+
+## Unir dos nombres que no se parecen
+
+Edita cualquiera de las dos autoridades desde la lista de [**Autoridades**](find-authority.md) y pulsa **Unir con otra
+autoridad**. En la ventana eliges cuál queda y, si las fechas, la actividad o la historia son distintas, cuáles se conservan. Las
+notas se conservan siempre. El identificador de la que desaparece solo se conserva si la otra no tiene.
+
+## Qué pasa con el otro nombre
+
+El nombre que no conservas queda como otra forma del nombre de la autoridad, y así las descripciones que se guarden o se importen
+con él se enlazan con ella. En la lista de **Autoridades** sigue apareciendo, con **no** en la columna **Forma Autorizada**.
+
+Puede quedar a la vista de quien consulta o como forma oculta, que conviene para las erratas y los nombres que usa otro catálogo.
+Si los dos nombres solo cambian en las mayúsculas, las tildes, los espacios o la puntuación, queda siempre oculto. Más adelante
+puedes pasarlo de una a otra al editar la autoridad, con **Ocultar forma** y **Mostrar**.
+
+![El campo «Otras formas del nombre» con «Matías Corbalán» en su lista y los botones «Añadir forma», «Eliminar forma» y «Ocultar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="636" }
+
+## Separar un nombre
+
+Al editar la autoridad, selecciona el nombre en **Otras formas del nombre** y pulsa **Eliminar forma**. Uno oculto se elimina con
+la papelera de **Ver las formas ocultas**. El nombre no se borra: al guardar, vuelve a ser una autoridad aparte, con **sí** en
+**Forma Autorizada**.

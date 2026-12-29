@@ -14,13 +14,13 @@ Las descripciones que la usaban siguen mostrando su nombre. Si después guardas 
 vez como autoridad, igual que cualquier nombre nuevo. Antes de eliminarla puedes [ver qué descripciones la
 usan](view-authority-descriptions.md).
 
-Si lo que ocurre es que el mismo nombre está escrito de dos formas, no la elimines: [únela a la
-correcta](merge-name-forms.md), y sus descripciones pasarán a mostrar la forma autorizada.
+Si la autoridad está repetida, no la elimines: [únela a la correcta](merge-name-forms.md), y sus descripciones pasarán a mostrar
+la forma autorizada.
 
 ## Autoridades unidas a otras
 
 Cuando dos autoridades están unidas, no se puede eliminar ninguna de las dos sin [separarlas
-antes](merge-name-forms.md#separar-las-dos-formas). Si pulsas **Eliminar** en la que tiene **no** en **Forma
+antes](merge-name-forms.md#separar-un-nombre). Si pulsas **Eliminar** en la que tiene **no** en **Forma
 Autorizada**, los datos que se muestran son los de la autoridad a la que está unida.
 
 ## Materias y lugares del tesauro

@@ -11,11 +11,13 @@ Las personas, los lugares y las materias de una descripción se añaden en el ap
 descripción, los nombres que no estén en la lista de [**Autoridades**](../authorities/find-authority.md) se dan de alta como
 autoridades nuevas.
 
-En las personas, las instituciones y los congresos basta con que cambie una tilde para que se cree otra autoridad: «Matias
-Corbalan Ortega» sería distinta de «Matías Corbalán Ortega». Si ya existen las dos, [se pueden
-unir](../authorities/merge-name-forms.md). Las materias y los lugares, en cambio, se reconocen aunque cambien las mayúsculas, las
-tildes, los espacios o la puntuación del final, y también si escribes una de sus [otras formas](../thesauri/index.md). En la
-descripción queda el nombre que tienen en el tesauro.
+Un nombre que solo cambia en las mayúsculas, las tildes, los espacios o la puntuación del final se reconoce, y también una de las
+[otras formas](../authorities/merge-name-forms.md#que-pasa-con-el-otro-nombre) de la autoridad. En la descripción queda entonces
+la forma autorizada. En cambio, «Corbalán Ortega, Matías» y «Matías Corbalán Ortega» serían dos personas distintas. Si ya
+existen las dos, [se pueden unir](../authorities/merge-name-forms.md).
+
+Dos personas pueden llamarse igual. Si hay otra autoridad con el mismo nombre y algo más entre paréntesis, como las fechas,
+aparece un aviso al añadirla, para que compruebes que es la que buscas.
 
 También se guarda lo que hayas escrito en un campo sin pulsar **Añadir**, y solo entonces nubarchiva pregunta antes de crear una
 autoridad nueva. Con **Cancelar** no se guarda la descripción, y puedes corregir el nombre.

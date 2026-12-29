@@ -7,18 +7,24 @@ tags:
 
 # Cambiar el nombre de una autoridad
 
-Al cambiar el nombre de una autoridad, todas las descripciones enlazadas con ella pasan a mostrar el nuevo, sin que
-tengas que editarlas. Una descripción queda enlazada cuando se guarda con ese nombre en su apartado **Puntos de
-acceso**.
+El nombre nuevo de una autoridad pasa a todas las descripciones que la tienen en su apartado **Puntos de acceso**.
 
-[Busca la autoridad](find-authority.md) en la lista de **Autoridades**, pulsa **Editar** en su fila y cambia el nombre en
-**Forma autorizada**. Si en esa columna de la lista pone **no**, lo que se abre es la autoridad a la que está unida. El
-nombre anterior no se conserva entre las otras formas del nombre.
+Se cambia en **Forma autorizada**, al editar la autoridad desde la lista de [**Autoridades**](find-authority.md). Si
+la columna **Forma Autorizada** de la lista dice **no**, ese nombre está [unido a otra autoridad](merge-name-forms.md)
+y **Editar** abre la otra.
 
-Las descripciones cambian después de guardar. Tardan varios minutos si son miles o si antes hay que terminar otro cambio,
-y hasta entonces no puedes modificar la autoridad.
+Al guardar se pregunta qué hacer con el nombre anterior. Si lo conservas como **Otra forma del nombre** o como **Forma
+oculta**, las descripciones que se guarden o se importen con él quedan enlazadas con esta autoridad. La forma oculta
+es para las erratas y los nombres que vienen de otro catálogo, porque no la ve quien consulta. Cuando solo cambian
+mayúsculas, tildes, espacios o la puntuación del final, no se pregunta y el nombre anterior no se guarda como otra
+forma.
 
-El tipo no se puede cambiar. Tampoco puedes ponerle el nombre de otra autoridad del mismo tipo: en ese caso, lo que hay
-que hacer es [unir las dos](merge-name-forms.md).
+Si las descripciones son miles, o si aún no ha terminado el cambio de otra autoridad, tardan varios minutos en mostrar
+el nombre nuevo. Mientras tanto no se puede modificar la autoridad.
 
-Si guardas un nombre equivocado, puedes recuperar el anterior [desde el historial de la autoridad](recover-authority-version.md).
+Si el nombre nuevo ya es el de otra autoridad del mismo tipo, no podrás guardarlo: lo que hay que hacer es [unir las
+dos](merge-name-forms.md).
+
+El tipo de una autoridad no se puede cambiar.
+
+Un nombre cambiado por error se puede recuperar [desde el historial de la autoridad](recover-authority-version.md).

@@ -22,6 +22,5 @@ El tipo de una autoridad ya guardada no se puede cambiar: hay que crear otra con
 No puede haber dos autoridades con el mismo nombre y el mismo tipo, pero un mismo nombre sí puede ser, por ejemplo, una
 persona y una materia.
 
-Basta con que cambien las tildes o las mayúsculas para que nubarchiva considere que son nombres distintos: puede haber
-una autoridad «Matias Corbalan Ortega» y otra «Matías Corbalán Ortega». Cuando ya existen las dos, [se pueden
-unir](merge-name-forms.md).
+Al crear una autoridad desde aquí no se avisa si ya hay otra que solo cambia en las tildes o en las mayúsculas, como «Matias
+Corbalan Ortega» y «Matías Corbalán Ortega». Cuando ya existen las dos, [se pueden unir](merge-name-forms.md).
