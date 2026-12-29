@@ -10,6 +10,9 @@ tags:
 El bloque **Caja de búsqueda** pone en la página un buscador del catálogo del archivo. Puede llevar un enlace a la
 búsqueda avanzada y unos filtros para buscar solo en una parte del catálogo, como las series.
 
+En la portada de un portal monográfico, y en las páginas que estén dentro de ella, la caja busca solo en ese portal, sin añadirle
+ningún filtro ([Poner portada y menú a un portal monográfico](portals.md)).
+
 ## Añadir la caja de búsqueda
 
 1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)).

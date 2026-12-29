@@ -53,3 +53,12 @@ Si no queda ninguna página publicada en el menú, los visitantes ven otra vez e
 
 Quien ha iniciado sesión conserva el menú de la aplicación y, en el portal, ve debajo el del portal. Para verlo como un
 visitante, abre el portal en una ventana privada del navegador.
+
+## Si hay portales monográficos
+
+Cada [portal monográfico con portada](portals.md#hacer-su-menu) puede tener su propio menú, que sustituye a este en sus páginas.
+Mientras alguno tiene páginas, **Menú del portal** se llama **Menús**, y en **Menú de** se elige cuál se cambia. El que explica esta
+página es el de **Portal principal**, y desde una página se añade con **Añadir al menú principal**.
+
+La portada de un portal monográfico no entra en el menú principal al crearlo, ni se ofrece añadirla al publicarla, hasta que está
+[activada](portals.md#activarla).
