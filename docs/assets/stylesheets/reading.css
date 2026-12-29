@@ -48,14 +48,10 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: .3rem;
+    width: 1.6rem;
     height: 1.6rem;
-    min-width: 1.6rem;
-    padding: 0 .3rem;
     border-radius: .2rem;
     color: var(--md-default-fg-color--light);
-    font-size: .7rem;
-    line-height: 1;
     cursor: pointer;
   }
 
@@ -148,14 +144,11 @@
     position: absolute;
     top: .8rem;
     left: calc(1.2rem + min(var(--guide-text), 100% - 2.4rem));
-    width: 8rem;
-    margin-left: -8rem;
-    justify-content: flex-end;
-    white-space: nowrap;
+    margin-left: -1.6rem;
   }
 
   .md-path {
-    max-width: calc(var(--guide-text) - 8.2rem);
+    max-width: calc(var(--guide-text) - 1.8rem);
   }
 
   /* Ensanchado, o al ocultar una columna, el texto llena la suya, con un tope de unas 128 letras: más allá la línea se pierde */
