@@ -8,7 +8,7 @@ tags:
 # Crear un portal monográfico
 
 Con una búsqueda en el catálogo puedes crear un portal que reúna solo las descripciones que encuentra, con su propia dirección y
-sus propias páginas.
+sus propias páginas. Necesitas una cuenta de administrador: con el permiso de administración del portal no basta.
 
 ## Crearlo desde los resultados
 
@@ -19,18 +19,18 @@ lleva a hacer esa búsqueda.
 Lo que se guarda en el portal son las condiciones de la búsqueda, así que las descripciones que las cumplan y se publiquen más
 adelante aparecerán en él sin que tengas que añadirlas.
 
-![La ventana Nuevo portal, con lo que reunirá y las páginas con las que puede empezar.](../../assets/screenshots/es/diffusion-portal/create-monograph-portal/new-portal.png){ width="640" }
+![La ventana Nuevo portal, con lo que reunirá y las páginas con las que puede empezar.](../../assets/screenshots/es/diffusion-portal/create-monograph-portal/new-portal.png){ width="739" }
 
-Decide en la ventana la **Dirección** definitiva del portal, porque si la cambias después [dejan de funcionar los enlaces a
-ella](portals.md#cambiar-la-direccion).
+Decide en la ventana la **Dirección** definitiva del portal. Si la cambias después, dejan de funcionar los enlaces a ella y hay que [poner
+otra vez la portada y el menú](portals.md#cambiar-la-direccion).
 
 El número de descripciones que verán los visitantes suele ser menor que el de tus resultados, porque solo se cuentan las que están en
 el [catálogo público](../../archivist/opac/publish-in-opac.md).
 
 ## Elegir sus páginas
 
-Las páginas del [portal de ejemplo](start-from-example.md) que elijas en **Empezar con**, y su menú si lo tiene, se crean dentro del
-portal nuevo. Las páginas, la portada y el menú que ya tenías se quedan como estaban.
+Si en **Empezar con** eliges un [portal de ejemplo](start-from-example.md) que tiene menú, el portal nuevo empieza también con ese menú.
+Las páginas, la portada y el menú que ya tenías se quedan como estaban.
 
 ## Publicarlo
 
@@ -43,10 +43,10 @@ el portal, sin que tengas que [activarla](portals.md#activar-la-portada).
 En la lista **Portales**, la columna **Qué ven los visitantes** cuenta las descripciones que están en el catálogo público, y por eso puede
 indicar «Ninguna descripción» en un portal en el que tú encuentras varias.
 
-![La lista Portales, con un portal que hay que revisar.](../../assets/screenshots/es/diffusion-portal/create-monograph-portal/portals-list.png){ width="738" }
+Un portal puede dejar de reunir lo que debía si mueves una serie o eliminas una materia que está en sus condiciones. Cuando eso pasa, en
+la lista aparece con un aviso que dice qué falla, y con **Revisar condiciones**, para corregirlo.
 
-Si mueves una serie o eliminas una materia que está en las condiciones de un portal, puede dejar de reunir lo que debía, y en la lista
-aparece entre los que hay que revisar.
+![La lista Portales, con el aviso de un portal que hay que revisar.](../../assets/screenshots/es/diffusion-portal/create-monograph-portal/portals-list.png){ width="672" }
 
-Algunos de los **Portales para otros usos** son también reglas de acceso: si cambias las condiciones de uno, cambia lo que ven en todo
-el catálogo los usuarios a los que se aplica.
+Cuando debajo del nombre de un portal pone «Es también una regla de acceso», al cambiar sus condiciones cambian también las descripciones
+que ven en el catálogo los usuarios a los que se aplica esa regla.

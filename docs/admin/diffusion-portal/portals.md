@@ -7,7 +7,7 @@ tags:
 
 # Poner portada y menú a un portal monográfico
 
-Puedes hacer que un portal monográfico se abra con una página del portal de difusión, su portada, en lugar del formulario de búsqueda.
+Un portal monográfico puede abrirse con una portada, que es una página del portal de difusión, en lugar del formulario de búsqueda.
 Los que [creas desde una búsqueda](create-monograph-portal.md) tienen portada desde el principio, y solo hay que publicarla.
 
 ## Preparar la portada
@@ -15,19 +15,20 @@ Los que [creas desde una búsqueda](create-monograph-portal.md) tienen portada d
 [Crea una página](create-page.md) y, en su editor, elige el portal en el campo **Portal monográfico**, que está en **Más acciones**,
 **Propiedades de la página**.
 
-En la portada, y en las páginas que estén dentro de ella, se ven la cabecera y los colores del portal, y las búsquedas solo dan
-resultados de él. Por eso no hace falta añadir filtros a la caja de búsqueda ni a los bloques que se llenan con una búsqueda, como las
-tarjetas, las galerías o los carruseles.
+En la portada, y en las páginas que estén dentro de ella, se ven la cabecera y los colores del portal. La caja de búsqueda y los bloques
+que se llenan con una búsqueda, como las tarjetas, las galerías o los carruseles, solo dan resultados de él.
 
-Si en el campo falta un portal, o si no aparece el campo, hay que revisar la **Descripción corta** del portal. Está en la
-lista [**Portales**](create-monograph-portal.md#revisar-los-portales-que-hay), en **Editar portal**, y solo puede cambiarla quien
-administra la aplicación. Admite letras y cifras, sin tildes, eñes ni espacios, y guiones entre ellas.
+Si en el campo falta un portal, o si no aparece el campo, hay que revisar la **Descripción corta** del portal. Está en
+**Editar portal**, en la lista [**Portales**](create-monograph-portal.md#revisar-los-portales-que-hay), que solo ven las cuentas de
+administrador. Admite letras y cifras, sin tildes, eñes ni espacios, y guiones entre ellas.
 
 ## Cambiar la dirección
 
-La **Descripción corta** es el final de la dirección del portal. Si la cambias, dejan de funcionar los enlaces a la dirección anterior.
+La dirección de un portal termina con su **Descripción corta**, que es lo que escribes en **Dirección** al crearlo desde una búsqueda. Si
+la cambias, el portal se queda sin portada y sin menú, y los enlaces a la dirección anterior dejan de funcionar.
 
-Si el portal ya tiene portada, hay que elegirlo otra vez en la página, publicarla, activarla y crear de nuevo su menú.
+Para que vuelva a tener portada, elige otra vez el portal en las propiedades de la página, publícala y [actívala](#activar-la-portada),
+también si habías creado el portal desde una búsqueda. Después, [crea de nuevo su menú](#crear-el-menu-del-portal).
 
 ## Activar la portada
 
