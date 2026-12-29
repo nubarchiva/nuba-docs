@@ -7,58 +7,46 @@ tags:
 
 # Crear el menú del portal
 
-El menú del portal lleva a las páginas que elijas. Los visitantes lo ven en todas las páginas del portal y en el
-catálogo público, en lugar del menú de la aplicación. La instalación se puede configurar para que se muestren los dos.
+Puedes sustituir el menú de la aplicación por uno con las páginas que elijas. Los visitantes lo ven en todo el portal y también en el
+catálogo público. La instalación se puede configurar para que se muestren los dos.
 
-## Crearlo
+Se crea en la lista **Páginas del portal** ([Antes de empezar](index.md#antes-de-empezar)), con **Menú del portal** y **Crear el
+menú**. Contiene ya las páginas publicadas que no están dentro de otra y, si los visitantes pueden abrirlos, **Catálogo** y
+**Autoridades**. El menú no se publica: los visitantes lo ven en cuanto lo creas, y también cada cambio que hagas en él.
 
-1. En la lista **Páginas del portal** ([Antes de empezar](index.md#antes-de-empezar)), pulsa **Menú del portal**.
-2. Pulsa **Crear el menú**. Contiene ya las páginas publicadas que van directamente en el portal y, si los visitantes
-   pueden abrirlos, **Catálogo** y **Autoridades**.
+## Cambiar el menú
+
+Las opciones se pueden ordenar, renombrar y quitar, incluidas **Catálogo**, **Autoridades** y la portada. **Cambiar el texto** solo
+afecta al menú, y la página conserva su título. Al quitar una página se quitan también las que tiene debajo en el menú, pero
+ninguna se elimina del portal.
 
 ![La vista Menú del portal, con sus opciones en orden.](../../assets/screenshots/es/diffusion-portal/portal-menu/menu.png){ width="638" }
 
-Los visitantes lo ven al momento. En el menú no hay nada que publicar: cada cambio se guarda y se ve enseguida.
-
-## Cambiarlo
-
-- **Añadir al menú** abre una lista con las páginas que faltan. Escribe para buscar y pulsa la que quieras.
-- **Subir** y **Bajar** cambian el orden.
-- **Cambiar el texto** pone en el menú un texto más corto que el título. El título de la página no cambia.
-- **Quitar del menú** quita la opción y, si tiene debajo páginas de dentro, también esas. La página no se elimina.
-  **Deshacer**, en el aviso, la devuelve.
-
-**Catálogo**, **Autoridades** y la portada se ordenan, se renombran y se quitan igual que las demás.
-
-Una página también se añade desde sus **Más acciones**, en la lista o en su editor, con **Añadir al menú del portal**.
-Si aún no hay menú, la acción es **Crear el menú del portal…**. Si ya lo hay, al publicar por primera vez una página
-que va directamente en el portal, el aviso ofrece añadirla. Ninguna página nueva entra sola en el menú.
+Las páginas nuevas no entran solas en el menú. Se añaden aquí, con **Añadir al menú**, o desde **Más acciones** de la página, con
+**Añadir al menú del portal**. Si la página no está dentro de otra, también lo ofrece el aviso que sale al publicarla por primera vez.
 
 ## Páginas dentro de otras
 
-El menú tiene dos niveles, según qué páginas están dentro de otras. Una página que está dentro de otra se muestra bajo
-ella si las dos están en el menú. Si la de encima no está, se muestra en el primer nivel.
+El menú tiene dos niveles, que dependen de cómo estén organizadas las páginas en el portal. Una página que está dentro de otra
+aparece debajo de ella si las dos están en el menú, y en el primer nivel si la otra no está. Para cambiarla de nivel hay que
+[moverla en el portal](manage-pages.md#mover-una-pagina-o-cambiar-su-direccion).
 
-Para cambiar una página de nivel, muévela en el portal
-([Mover una página o cambiar su dirección](manage-pages.md#mover-una-pagina-o-cambiar-su-direccion)).
+## Páginas sin publicar
 
-## Cuándo no se ve una opción
+Una página sin publicar puede estar en el menú, pero los visitantes no la ven, ni tampoco las que tiene debajo, hasta que la publicas.
+Si dejas de publicarla, conserva su sitio y su texto para cuando la publiques otra vez. Cuando no queda ninguna página publicada en el
+menú, los visitantes ven otra vez el de la aplicación.
 
-- Una página sin publicar no se muestra a los visitantes. Aparece en su sitio cuando la publicas. Tampoco se
-  muestran las que tiene debajo en el menú.
-- Si dejas de publicar una página del menú, conserva su sitio y su texto, y vuelve a verse al publicarla otra vez.
-- Si eliminas una página, sale también del menú.
+## Lo que ves con la sesión iniciada
 
-Si no queda ninguna página publicada en el menú, los visitantes ven otra vez el de la aplicación.
-
-Quien ha iniciado sesión conserva el menú de la aplicación y, en el portal, ve debajo el del portal. Para verlo como un
-visitante, abre el portal en una ventana privada del navegador.
+Con la sesión iniciada se mantiene el menú de la aplicación y, en las páginas del portal, el del portal aparece debajo. Para verlo como
+un visitante, abre el portal en una ventana privada del navegador.
 
 ## Si hay portales monográficos
 
-Cada [portal monográfico con portada](portals.md#hacer-su-menu) puede tener su propio menú, que sustituye a este en sus páginas.
-Mientras alguno tiene páginas, **Menú del portal** se llama **Menús**, y en **Menú de** se elige cuál se cambia. El que explica esta
-página es el de **Portal principal**, y desde una página se añade con **Añadir al menú principal**.
+Cuando algún portal monográfico tiene páginas, el botón **Menú del portal** se llama **Menús**, porque cada uno de esos portales puede
+tener [su propio menú](portals.md#crear-el-menu-del-portal). El que se explica en esta página es entonces el de **Portal principal**, que
+se elige en **Menú de**, y la opción de **Más acciones** pasa a ser **Añadir al menú principal**.
 
-La portada de un portal monográfico no entra en el menú principal al crearlo, ni se ofrece añadirla al publicarla, hasta que está
-[activada](portals.md#activarla).
+La portada de un portal monográfico no entra en el menú principal al crearlo, ni se ofrece añadirla al publicarla por primera vez, si no
+está [activada](portals.md#activar-la-portada).
