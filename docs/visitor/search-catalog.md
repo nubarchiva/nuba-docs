@@ -29,11 +29,13 @@ materia o un lugar se puede buscar por sus otros nombres: «Censos de vecinos» 
 ## Elegir una propuesta
 
 Mientras escribes, la caja puede proponer personas, instituciones, congresos, materias y lugares del catálogo. No hace falta
-escribir el nombre entero ni en su orden: «ortega mat» propone «Matías Corbalán Ortega». También sirven sus otros nombres, y por
-eso «agri» propone «Préstamos de grano», que el archivo ha registrado también como «Préstamos agrícolas».
+escribir el nombre entero ni en su orden: «ortega mat» propone «Matías Corbalán Ortega». También sirven sus otros nombres:
+«préstamos agr» propone «Préstamos de grano», que el archivo ha registrado también como «Préstamos agrícolas».
 
 Al pulsar una propuesta se ven solo las descripciones de esa persona, esa institución o ese congreso. Si es una materia o un
-lugar, se incluye lo que tiene dentro. Con **Buscar**, en cambio, se busca en todos los datos lo que has escrito, y las palabras
-tienen que estar enteras, salvo que [pongas `%`](search-syntax.md#palabras-a-medias).
+lugar, se incluye lo que tiene dentro.
+
+Si en vez de elegir una propuesta pulsas **Buscar**, se busca en todos los datos lo que has escrito. Entonces no sirve una palabra
+a medias, como «agri», salvo que [pongas `%`](search-syntax.md#palabras-a-medias).
 
 ![La caja de búsqueda con «agri» escrito y, debajo, dos materias: «Agricultura» y «Préstamos de grano», que se usa en lugar de «Préstamos agrícolas». Cada una lleva su número de descripciones y las materias dentro de las que está.](../assets/screenshots/es/visitor/suggestions.png){ width="290" }
