@@ -4,7 +4,8 @@ INHERIT: mkdocs.yml
 site_name: Versión en preparación · Documentación de nubarchiva
 site_url: https://docs.nubarchiva.es/preview/
 
-# Las listas no se heredan, se sustituyen: extra.css se repite.
+# Las listas no se heredan, se sustituyen: las hojas de mkdocs.yml se repiten.
 extra_css:
   - assets/stylesheets/extra.css
+  - assets/stylesheets/reading.css
   - assets/stylesheets/preview.css
