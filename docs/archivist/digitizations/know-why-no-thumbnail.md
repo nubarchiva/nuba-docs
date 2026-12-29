@@ -23,7 +23,7 @@ no llevan el aviso, como un JPEG al que le falta el final, que tiene miniatura, 
 ## Resolver el problema
 
 Un fichero dañado o cifrado se sustituye subiendo a la misma carpeta una copia correcta, o sin protección, con el mismo
-nombre, y eligiendo **Sobrescribir**. En **Imágenes y vídeos del portal** no se puede sobrescribir, por lo que hay que
+nombre, y eligiendo **Sobrescribir**. En **Ficheros del portal** no se puede sobrescribir, por lo que hay que
 eliminar el fichero antes de subir la copia.
 
 Si lo descargas y se abre bien, consulta a quien administra el servidor y envíale el **Mensaje del programa**, que aparece

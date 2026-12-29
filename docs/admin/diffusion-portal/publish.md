@@ -22,8 +22,8 @@ previa** ([Ver la página como la verá un visitante](preview.md)).
 El estado de la página pasa a **Publicada** y el botón **Publicar** desaparece hasta que hagas otro cambio.
 
 Si te has equivocado, pulsa **Deshacer la publicación** en el mismo aviso. Los visitantes vuelven a ver la versión
-anterior, y tus cambios siguen como borrador. Solo sale si los visitantes ya veían la página, no en la primera
-publicación ni tras **Dejar de publicar**.
+anterior, y tus cambios siguen como borrador. Solo sale si los visitantes ya veían la página. Si la página ha cambiado
+después de publicarla, no se deshace.
 
 Lo que no se ha guardado, como un valor que no es válido, no se publica. Otro aviso lo dice y pide corregirlo y volver
 a publicar.
@@ -36,7 +36,7 @@ página que los visitantes no pueden ver. El diálogo nombra cada caso, y cada l
 
 ![El diálogo Revisa la página antes de publicarla.](../../assets/screenshots/es/diffusion-portal/publish/missing-content.png){ width="640" }
 
-**Publicar igualmente** publica la página tal como está. **Cancelar** no publica, y lo que habías guardado sigue en el
+**Publicar igualmente** la publica tal como está. **Cancelar** no publica, y lo que habías guardado sigue en el
 borrador.
 
 Cuentan como ejemplo una imagen del ejemplo, aunque la hayas copiado a otro bloque, y un texto igual al del ejemplo en
@@ -71,8 +71,8 @@ publicada, pulsa **Más acciones** y **Descartar cambios sin publicar** ([Volver
 ## Dejar de publicar una página
 
 Para que los visitantes dejen de verla sin eliminarla, pulsa **Más acciones** y **Dejar de publicar**. La página pasa
-a **Sin publicar**: puedes seguir editándola y volver a publicarla. Lo mismo está en **Más acciones** de su fila, en
-la lista **Páginas del portal**.
+a **Sin publicar**: puedes seguir editándola y volver a publicarla. Si está en el menú, antes pide confirmación. Lo
+mismo está en **Más acciones** de su fila, en la lista.
 
 **Comprobar páginas** encuentra los enlaces de otras páginas que llevan a ella
 ([Comprobar las páginas publicadas](manage-pages.md#comprobar-las-paginas-publicadas)).

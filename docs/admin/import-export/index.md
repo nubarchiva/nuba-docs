@@ -26,6 +26,8 @@ diferencias](spreadsheet-columns.md#fichero-csv) y para los que no hay hojas pre
 Al exportar se genera una hoja con todas las descripciones o [con las que encuentra una
 búsqueda](export-descriptions.md).
 
+Las materias y los lugares, cada uno dentro del que lo contiene, se cargan con [una hoja aparte](import-thesaurus.md).
+
 ## Tareas
 
 Están en **Administración**, apartado **Importación y exportación**. Por defecto, puedes descargar las hojas e
@@ -37,6 +39,7 @@ importaciones en **Tareas de larga duración** solo se puede con el rol **Admini
 - [Cambiar con una hoja descripciones que ya existen](update-descriptions.md)
 - [Resolver los problemas de una importación](import-problems.md)
 - [Exportar descripciones a una hoja de cálculo](export-descriptions.md)
+- [Importar un tesauro](import-thesaurus.md)
 
 ## Consulta
 

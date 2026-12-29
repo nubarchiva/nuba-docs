@@ -38,7 +38,7 @@ uno es una imagen, se genera a partir de ella. Si no hay ninguna imagen, como co
 partir del primero, y al regenerar la de uno de ellos, a partir de ese. Si con ese fichero no se puede, se genera a partir de
 otro de ellos.
 
-En **Imágenes y vídeos del portal**, cada fichero tiene la suya.
+En **Ficheros del portal**, cada fichero tiene la suya.
 
 ## Qué miniaturas cambian al regenerarlas
 
