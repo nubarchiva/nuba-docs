@@ -8,7 +8,7 @@ tags:
 # Poner portada y menú a un portal monográfico
 
 Un portal monográfico se abre con un formulario de búsqueda. Puedes hacer que se abra con una página del portal de difusión, que
-será su portada, y ponerle un menú propio.
+será su portada, y ponerle un menú propio. Los que [creas desde una búsqueda](create-monograph-portal.md) ya tienen portada.
 
 ## Preparar la portada
 
@@ -19,14 +19,15 @@ La página y las que estén dentro de ella toman la cabecera y los colores del p
 incluido el contenido de los bloques que se llenan con una búsqueda, como las tarjetas, las galerías o los carruseles, así que no hace
 falta añadir filtros.
 
-En el campo solo aparecen los portales cuya **Descripción corta** tiene únicamente letras sin tilde y cifras, sin espacios ni guiones.
+En el campo solo aparecen los portales cuya **Descripción corta** tiene únicamente letras sin tilde, cifras y guiones, sin espacios.
 Si ninguno la tiene así, tampoco aparece el campo. La **Descripción corta** es la última parte de la dirección del portal, y está en
 **Administración**, **Portales monográficos**.
 
 ## Activar la portada
 
 Aunque publiques la portada, quien entra en el portal sigue viendo el formulario hasta que la activas. Mientras tanto, la página se abre
-en su dirección pública, y puedes enviársela a otras personas para que la vean antes.
+en su dirección pública, y puedes enviársela a otras personas para que la vean antes. La portada con la que se crea un portal desde una
+búsqueda es la excepción: lo abre en cuanto la publicas.
 
 Se activa con **Activar portada del portal monográfico…**, en **Más acciones**, desde la lista o desde el editor. El cambio se ve al
 momento. A partir de entonces, al formulario se llega con **Nueva búsqueda**, desde los resultados, y con **Búsqueda sencilla**, desde

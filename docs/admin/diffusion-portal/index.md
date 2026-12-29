@@ -10,6 +10,8 @@ tags:
 El portal de difusión es la web pública de tu archivo. Sus páginas se montan con bloques en el editor de páginas, sin
 escribir código. Esta sección explica, tarea a tarea, cómo hacerlo.
 
+Además del portal principal, puedes [crear portales monográficos](create-monograph-portal.md), cada uno con una parte del catálogo.
+
 ## Tareas
 
 - [Empezar con un portal de ejemplo](start-from-example.md)
