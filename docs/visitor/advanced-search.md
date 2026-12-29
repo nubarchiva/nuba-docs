@@ -22,7 +22,7 @@ igual](search-syntax.md) que en la búsqueda sencilla.
 | **Soporte:**, **Número de caja o libro:** y **Número de expediente:** | En esos datos, tal como los registró el archivo |
 
 En **Persona:** e **Institución:**, si eliges una de las [propuestas](search-catalog.md#elegir-una-propuesta) que aparecen al
-escribir, se busca ese nombre exacto. Si no eliges ninguna, se encuentran todos los nombres que tienen las palabras que has escrito.
+escribir, se busca ese nombre exacto. En **Persona:** se proponen también las familias. Si no eliges ninguna, se encuentran todos los nombres que tienen las palabras que has escrito.
 
 El archivo elige qué campos tiene su catálogo, así que puede haber otros o faltar alguno de estos.
 
