@@ -22,8 +22,8 @@ descripción tiene imágenes u otros ficheros, al principio se ven los datos pri
 signatura o las condiciones de uso, y los demás se abren con **Más información**.
 
 El nombre de una persona, una institución, un lugar o una materia lleva a su ficha, que puede contar su historia y sus relaciones
-con otras personas o instituciones. Desde ella se llega a todas las descripciones en las que aparece. Algunos nombres llevan
-directamente a esas descripciones.
+con otras personas o instituciones. Desde ella se llega a todas las descripciones en las que aparece. Si un nombre no
+tiene ficha, o si el archivo lo ha configurado así, lleva directamente a esas descripciones.
 
 En la ficha de una serie o de un fondo, **Consultar descripciones en niveles inferiores**, al final, busca todo lo que hay dentro.
 

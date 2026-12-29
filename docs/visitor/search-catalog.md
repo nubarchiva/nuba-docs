@@ -8,8 +8,8 @@ tags:
 # Buscar en el catálogo
 
 El catálogo se abre en la **Búsqueda sencilla**, que encuentra las descripciones que tienen todas las palabras que escribes. Da
-igual el orden, y pueden estar en el título, el código de referencia, las personas, los lugares o las materias, que son los temas con
-los que el archivo ha clasificado cada descripción.
+igual el orden, y pueden estar en cualquiera de sus datos: el título, el código de referencia, las personas, las instituciones, los
+lugares, las materias, que son los temas con los que el archivo ha clasificado cada descripción, o cualquier otro.
 
 Tampoco importan las mayúsculas ni las tildes, y se encuentran otras formas de la misma palabra: con «padrones» sale también
 «padrón». Para buscar una frase exacta, el principio de una palabra o cualquiera de varias palabras, hay
@@ -34,7 +34,8 @@ sus otros nombres: con «préstamos agr» aparece «Préstamos de grano», porqu
 
 ![La caja de búsqueda con «agri» escrito y, debajo, dos materias: «Agricultura» y «Préstamos de grano», que se usa en lugar de «Préstamos agrícolas». Cada una lleva su número de descripciones y las materias dentro de las que está.](../assets/screenshots/es/visitor/suggestions.png){ width="290" }
 
-Si eliges una de las propuestas, se muestran solo las descripciones de esa persona, institución, congreso, materia o lugar.
+Si eliges una de las propuestas, se muestran solo las descripciones de esa persona, institución, congreso, materia o lugar. En las
+materias y los lugares se incluyen también las de los que tienen dentro.
 
 Con **Buscar**, en cambio, se busca en todos los datos lo que has escrito, y las palabras tienen que estar enteras: «agri» no sirve
 para encontrar «agricultura», salvo que [pongas `%`](search-syntax.md#palabras-a-medias).
