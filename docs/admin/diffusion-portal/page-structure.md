@@ -20,7 +20,7 @@ En el lienzo, cada sección, cada fila y cada columna tiene su menú **Más acci
 2. Pulsa el botón. El menú se abre con el nombre de la pieza arriba, por ejemplo «Columna 2 de la fila 1».
 3. Pulsa la acción que quieras. El cambio se guarda solo.
 
-Con el teclado, llega al botón con la tecla Tab y ábrelo con Intro. En una pantalla táctil, los botones se ven siempre.
+Con el teclado, llega al botón con Tab y ábrelo con Intro. En una pantalla táctil, los botones se ven siempre.
 
 ## Cambiar el ancho de una columna
 
@@ -52,8 +52,7 @@ número, los bloques de las columnas que sobran pasan a la última que queda.
 Con **Subir fila** y **Bajar fila** la cambias de sitio dentro de su sección. **Quitar fila** la quita con sus
 columnas y sus bloques.
 
-Una fila de más de 12 solo puede salir de escribirla a mano en **Editar YAML**. El lienzo la marca con «Esta fila
-ocupa 13 de 12, y en la página la última columna baja a otra línea.». Pulsa **Repartir el ancho por igual** para
+Si una fila escrita a mano en **Editar YAML** pasa de 12, el lienzo la marca. Pulsa **Repartir el ancho por igual** para
 arreglarla.
 
 ## Ordenar las secciones
@@ -61,9 +60,10 @@ arreglarla.
 ![El menú de una sección, con sus acciones.](../../assets/screenshots/es/diffusion-portal/page-structure/section-menu.png){ width="646" }
 
 Con **Subir sección** y **Bajar sección** la cambias de sitio en la página. **Añadir fila** pone al final de la sección
-una fila de una sola columna. **Quitar sección** la quita con sus filas y sus bloques.
+una fila de una sola columna. **Quitar sección** la quita con sus filas y sus bloques. **Propiedades de la sección**
+cambia su título, su fondo y su ancho ([Cambiar el aspecto de una sección](section-look.md)).
 
-Para añadir una sección, pulsa **Añadir sección**, debajo de la última.
+Para añadir una, pulsa **Añadir sección**, debajo de la última.
 
 Quitar algo con bloques pregunta antes, y después se puede deshacer
 ([Deshacer lo quitado](save-changes.md#deshacer-lo-quitado)).
