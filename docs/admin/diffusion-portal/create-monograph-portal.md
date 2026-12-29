@@ -26,9 +26,9 @@ el [catálogo público](../../archivist/opac/publish-in-opac.md).
 
 ## Elegir sus páginas
 
-En **Empezar con** eliges entre una sola página, que será la portada, y las de un [portal de ejemplo](start-from-example.md), que hay
-que [adaptar](start-from-example.md#adaptarlas-a-tu-archivo) antes de publicarlas. Se crean dentro del portal nuevo, y las páginas, la
-portada y el menú que ya tenías se quedan como estaban.
+Si eliges un [portal de ejemplo](start-from-example.md) en **Empezar con**, [adapta sus
+páginas](start-from-example.md#adaptarlas-a-tu-archivo) antes de publicarlas. Se crean dentro del portal nuevo, y las páginas, la portada
+y el menú que ya tenías se quedan como estaban.
 
 ## Publicarlo
 
@@ -38,13 +38,14 @@ el portal, sin que tengas que [activarla](portals.md#activar-la-portada).
 
 ## Revisar los portales que hay
 
-En la lista **Portales**, un portal puede tener «Ninguna descripción» en **Qué ven los visitantes** aunque tú encuentres varias en él. Es
-porque ahí también se cuentan solo las que están en el catálogo público.
+En la lista **Portales**, la columna **Qué ven los visitantes** cuenta las descripciones que están en el catálogo público, y por eso puede
+indicar «Ninguna descripción» en un portal en el que tú encuentras varias.
 
 ![La lista Portales, con un portal que hay que revisar.](../../assets/screenshots/es/diffusion-portal/create-monograph-portal/portals-list.png){ width="738" }
 
-Si mueves una serie o eliminas una materia que está en las condiciones de un portal, puede dejar de reunir lo que debía. Con **Solo los
-que hay que revisar** se ven los portales que tienen ese problema u otro en sus condiciones.
+Si mueves una serie o eliminas una materia que está en las condiciones de un portal, puede dejar de reunir lo que debía, y en la lista
+aparece entre los que hay que revisar.
 
-Entre los **Portales para otros usos** hay reglas de acceso, y si cambias las condiciones de una, cambia lo que se puede ver en todo el
-catálogo. Lo indica un texto debajo de su nombre. Los demás se utilizan para que otros catálogos recolecten tus descripciones.
+En **Portales para otros usos** hay algunos que son también reglas de acceso, y así lo indican debajo de su nombre. Si cambias las
+condiciones de uno de ellos, cambia lo que se puede ver en todo el catálogo. Los demás se utilizan para que otros catálogos recolecten tus
+descripciones.
