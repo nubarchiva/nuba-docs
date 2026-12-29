@@ -33,6 +33,11 @@ reparen, la búsqueda puede encontrar los datos anteriores.
 La reparación corrige solo las descripciones que tienen diferencias o cambios sin confirmar: añade al índice las que faltan,
 actualiza las anticuadas y quita las eliminadas. Tampoco cambia la base de datos.
 
+**Comprobar y reparar** repara lo que encuentra en cuanto termina la comprobación, sin que tengas que esperar para pulsar otro
+botón. Si prefieres ver antes las diferencias, elige **Solo comprobar** en el desplegable del botón. El
+botón aparece si nunca se ha comprobado el índice, al terminar de reindexarlo y cuando una comprobación o una reindexación no
+ha podido terminar.
+
 ## Reindexar todo
 
 **Reindexar todo** vuelve a pasar al índice todas las descripciones de la base de datos. Hace falta cuando lo indica una
@@ -41,3 +46,6 @@ tienes permiso para reindexar.
 
 En un archivo grande puede tardar horas. Mientras tanto la búsqueda sigue funcionando. Reindexar no quita del índice las
 descripciones eliminadas: para eso hay que comprobar el índice y repararlo.
+
+Si la reindexación se corta, por ejemplo porque se para la aplicación, normalmente no hace falta empezar de cero: **Comprobar
+y reparar** añade solo las descripciones que faltan. La pantalla avisa de cuándo hay que reindexarlo todo.

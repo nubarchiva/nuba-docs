@@ -18,8 +18,8 @@ nubarchiva se puede configurar para no guardar los cambios de las descripciones.
 
 ![El historial de un expediente con dos versiones. En la actual cambió el título, que ha perdido las palabras «del Pósito», y se añadió una nota.](../../assets/screenshots/es/archivist/describe/versions.png){ width="654" }
 
-En el historial pueden aparecer datos que no están en el formulario de la descripción. Los que no tienen nombre en ningún
-formulario se llaman «Otro dato».
+En el historial pueden aparecer datos que no están en la plantilla de la descripción. Los que no tienen nombre en
+ninguna plantilla se llaman «Otro dato».
 
 ## Recuperar datos de una versión
 

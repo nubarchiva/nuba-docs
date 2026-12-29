@@ -14,7 +14,7 @@ volver a seleccionarla con **Elegir fichero…**.
 
 ## Los tres tipos de problema
 
-- **Error**: la fila no se puede importar, por ejemplo porque indica un formulario de edición que no existe. Si importas la
+- **Error**: la fila no se puede importar, por ejemplo porque indica una plantilla de descripción que no existe. Si importas la
   hoja sin corregirlo, la importación se detiene en esa fila.
 - **Aviso**: la fila se importa, pero el resultado no es el que indica la hoja. Si la descripción superior no existe, por
   ejemplo, la descripción se crea por debajo del **Cuadro de clasificación** elegido en la pantalla o, si no se eligió

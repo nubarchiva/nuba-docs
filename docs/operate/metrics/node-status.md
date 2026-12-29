@@ -21,7 +21,7 @@ Si **Este nodo** ha dejado de medir en las últimas 24 horas, el motivo está en
 |---|---|
 | «En pausa» | Se ha detenido solo en este nodo, hasta el próximo reinicio |
 | «Desactivada» | Se ha detenido en toda la instalación |
-| «Apagada» | La configuración de arranque desactiva la medición, o se acaba de [volver a activar](stop-measurement.md#reanudar-la-medicion) y el nodo todavía no ha empezado |
+| «Inactiva» | La configuración de arranque desactiva la medición, o se acaba de [volver a activar](stop-measurement.md#reanudar-la-medicion) y el nodo todavía no ha empezado |
 
 Los demás nodos aparecen con «Mide» si en los últimos cinco minutos han dejado constancia en la base de datos de que miden,
 aunque no guarden lo medido. Por eso, cuando uno deja de medir, sigue con «Mide» entre cinco y seis minutos más. Después pasa
@@ -30,7 +30,7 @@ propósito.
 
 ## Si guarda lo que mide
 
-Un nodo con el **Almacenamiento** en «Apagado» está midiendo, pero no guarda nada. Si no mide, en esa columna sale «—».
+Un nodo con el **Almacenamiento** en «Desactivado» está midiendo, pero no guarda nada. Si no mide, en esa columna sale «—».
 
 El número de series que guarda un nodo tiene un límite. Las que lo superan se miden, pero no se guardan, y **Descartadas por
 límite** indica cuántas son.
