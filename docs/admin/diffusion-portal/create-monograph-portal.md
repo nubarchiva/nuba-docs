@@ -40,8 +40,8 @@ muestra un formulario que busca solo en lo que reúne el portal. En cuanto la pu
 
 ## Revisar los portales que hay
 
-En la lista **Portales**, la columna **Qué ven los visitantes** puede indicar «Ninguna descripción» en un portal en el que tú sí las
-encuentras. En ese caso, ninguna está en el catálogo público.
+En la lista **Portales**, la columna **Qué ven los visitantes** cuenta también solo las que están en el catálogo público. Por eso puede
+indicar «Ninguna descripción» en un portal en el que tú sí las encuentras.
 
 ![La lista Portales, con un portal que hay que revisar.](../../assets/screenshots/es/diffusion-portal/create-monograph-portal/portals-list.png){ width="738" }
 
