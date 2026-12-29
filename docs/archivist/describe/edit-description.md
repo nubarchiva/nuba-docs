@@ -7,6 +7,8 @@ tags:
 
 # Editar una descripción
 
+Con **Documento** puedes [leer una digitalización al lado del formulario](describe-beside-document.md) mientras escribes.
+
 Al guardar los cambios de una descripción se añade también lo que hayas escrito en un campo sin pulsar su botón **Añadir**. Un aviso indica qué se
 ha añadido, y con **Volver a la ficha** se abre otra vez el formulario para comprobarlo.
 
