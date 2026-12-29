@@ -35,6 +35,13 @@ class SearchScriptTest(unittest.TestCase):
         with open(os.path.join(ROOT, "mkdocs.yml"), encoding="utf-8") as f:
             self.assertRegex(f.read(), rf"\nextra_javascript:\n(  - \S+\n)*  - {re.escape(script)}\n")
 
+    def test_page_puts_the_worker_in_front_of_the_search(self):
+        """Without it the search still works, but it says nothing when a word is not in the guide."""
+        script = "assets/javascripts/search-worker.js"
+        self.assertTrue(os.path.isfile(os.path.join(ROOT, "docs", script)))
+        with open(os.path.join(ROOT, "theme", "main.html"), encoding="utf-8") as f:
+            self.assertIn(f"'{script}' | url", f.read())
+
 
 class ReadingTest(unittest.TestCase):
     """The width of the page and its columns. Read as text, like the search."""
