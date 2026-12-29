@@ -7,33 +7,31 @@ tags:
 
 # Añadir personas, lugares y materias
 
-Las personas, los lugares y las materias de una descripción se añaden en el apartado **Puntos de acceso**. Al guardar la
-descripción, los nombres que no estén en la lista de [**Autoridades**](../authorities/find-authority.md) se dan de alta como
-autoridades nuevas.
+Las personas, los lugares y las materias de una descripción se añaden en el apartado **Puntos de acceso**. Los nombres que no
+estén en la lista de [**Autoridades**](../authorities/find-authority.md) se dan de alta como autoridades nuevas al guardar la
+descripción.
 
-Un nombre que solo cambia en las mayúsculas, las tildes, los espacios o la puntuación del final se reconoce, y también una de las
-[otras formas](../authorities/merge-name-forms.md#que-pasa-con-el-otro-nombre) de la autoridad. En la descripción queda entonces
-la forma autorizada. En cambio, «Corbalán Ortega, Matías» y «Matías Corbalán Ortega» serían dos personas distintas. Si ya
-existen las dos, [se pueden unir](../authorities/merge-name-forms.md).
+Aunque cambien las mayúsculas, las tildes, los espacios o la puntuación del final, nubarchiva reconoce el nombre de una autoridad
+que ya existe, y también cualquiera de sus [otras formas](../authorities/merge-name-forms.md#que-pasa-con-el-otro-nombre). En
+la descripción queda entonces la forma autorizada. En cambio, si cambia el orden, como en «Corbalán Ortega, Matías» y «Matías
+Corbalán Ortega», serían dos personas distintas. Si ya están las dos, [se pueden unir](../authorities/merge-name-forms.md).
 
-Dos personas pueden llamarse igual. Si hay otra autoridad con el mismo nombre y algo más entre paréntesis, como las fechas,
-aparece un aviso al añadirla, para que compruebes que es la que buscas.
+Si hay otra autoridad que se llama igual y solo se distingue por lo que lleva entre paréntesis, como las fechas, al añadir el
+nombre aparece un aviso para que compruebes cuál de las dos corresponde.
 
-También se guarda lo que hayas escrito en un campo sin pulsar **Añadir**, y solo entonces nubarchiva pregunta antes de crear una
-autoridad nueva. Con **Cancelar** no se guarda la descripción, y puedes corregir el nombre.
+Lo que hayas escrito en un campo se guarda aunque no pulses **Añadir**. Solo en ese caso nubarchiva te pregunta antes de crear una
+autoridad nueva, y si pulsas **Cancelar** para corregir el nombre, la descripción se queda sin guardar.
 
-Al pasar el puntero por un nombre añadido aparece al final una papelera para quitarlo. El nombre que quitas vuelve a su campo, por
-si querías corregirlo. Si lo dejas ahí sin cambiarlo, no se guarda, salvo que vuelvas a pulsar **Añadir**.
+Cuando quitas un nombre ya añadido, vuelve a su campo por si quieres corregirlo, y si lo dejas ahí tal como estaba no se
+guarda. Para recuperarlo, vuelve a pulsar **Añadir**.
+
+Se puede configurar que nubarchiva sugiera los nombres ya usados mientras escribes, o que se elijan en una lista que se abre con
+una lupa junto al campo.
 
 ## Elegir en el árbol
 
-Cuando las materias o los lugares están situados en [**Tesauros**](../thesauri/index.md), junto a la caja de **Materias** o de
-**Lugares** hay un botón que abre el árbol. No hace falta añadir también el término general, porque al buscarlo ya se encuentran
-las descripciones de sus términos específicos.
+Cuando las materias o los lugares están situados en [**Tesauros**](../thesauri/index.md), también se pueden elegir en su árbol,
+que se abre con un botón junto a la caja de **Materias** o de **Lugares**. No hace falta añadir el término general, porque al
+buscarlo ya se encuentran las descripciones de sus términos específicos.
 
 ![La ventana «Elegir materias», con el árbol de las materias y las elegidas para la descripción.](../../assets/screenshots/es/archivist/describe/choose-subjects.png){ width="770" }
-
-## Sugerencias al escribir
-
-nubarchiva se puede configurar para que sugiera los nombres ya usados mientras escribes, o para que los elijas en una lista que se
-abre con una lupa junto al campo.
