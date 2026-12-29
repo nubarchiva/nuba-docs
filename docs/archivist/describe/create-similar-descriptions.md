@@ -7,8 +7,8 @@ tags:
 
 # Crear varias descripciones parecidas
 
-**Duplicar** está en el menú **Más acciones** al consultar una descripción, al editarla y también al crearla. Si tiene cambios
-sin guardar, se guardan antes de abrir la copia.
+**Duplicar** está en el menú **Más acciones** al consultar una descripción, al editarla y también al crearla. Si tiene
+cambios sin guardar, se guardan antes de abrir la copia.
 
 ![La ventana «Duplicar descripción» de un expediente, con la lista de los campos que se copian, todos marcados salvo el título, y los botones «Cancelar» y «Duplicar».](../../assets/screenshots/es/archivist/describe/duplicate-window.png){ width="480" }
 

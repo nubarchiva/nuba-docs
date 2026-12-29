@@ -27,8 +27,8 @@ etiqueta MARC cuando no se puede hacer desde ninguna plantilla. Si no aparece, e
 ocultarlo.
 
 En **Más acciones**, **Duplicar** permite [crear varias descripciones parecidas](create-similar-descriptions.md) sin volver a
-escribir lo que se repite. Las descripciones que ya estén en una hoja de cálculo [las puede importar un
-administrador](../../admin/import-export/import-spreadsheet.md).
+escribir lo que se repite. Las descripciones que ya estén en una hoja de cálculo [se pueden
+importar](../../admin/import-export/import-spreadsheet.md).
 
 Si el nombre de una persona, un lugar o una materia no coincide exactamente con el de una autoridad, incluidas las tildes, al
 guardar [se crea una autoridad nueva](add-access-points.md).
