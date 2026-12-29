@@ -274,7 +274,7 @@ extra_css:
 
 # help-fallback.js lleva, en la página de «no encontrada», un identificador de ayuda que help.yml no conoce a la
 # página de su área. search-es.js traduce el buscador, y search-worker.js, que carga theme/main.html, completa sus
-# resultados. reading.js pone los botones que ocultan las columnas y ensanchan el texto, y
+# resultados. reading.js pone los botones que ocultan las columnas, y
 # menu-groups.js hace botones de los grupos del menú
 extra_javascript:
   - assets/javascripts/help-fallback.js
