@@ -7,12 +7,12 @@ tags:
 
 # Descripción
 
-Para poder elegir el nivel superior de una descripción, ese nivel tiene que estar dado de alta. [Se puede cambiar por otro más
-adelante](move-description.md). Al cambiar el de una serie, sus expedientes siguen dentro de ella.
+El nivel superior de una descripción [se puede cambiar después de crearla](move-description.md). Si mueves una serie, sus
+expedientes siguen dentro de ella.
 
 Los campos que aparecen al describir, y cuáles son obligatorios, dependen de la **Plantilla**, que [un administrador puede
-modificar](../../admin/description-setup/change-form-field.md). Los campos con un icono de información junto al nombre
-muestran la misma ayuda al pulsar F1.
+modificar](../../admin/description-setup/change-form-field.md). Si un campo
+tiene ayuda, se muestra con el icono de información que hay junto a su nombre o pulsando F1 con el cursor en el campo.
 
 Elegir otra plantilla solo cambia los campos que ves. La descripción se seguirá abriendo con la plantilla con la que se creó,
 salvo que selecciones **Abrir siempre con «…»** en la misma lista y guardes la descripción.
@@ -22,13 +22,12 @@ salvo que selecciones **Abrir siempre con «…»** en la misma lista y guardes 
 Los datos de los campos que la nueva plantilla no tiene se conservan. Los que acabas de escribir pasan al final de la página y
 se guardan con los demás. Los que ya estaban guardados no se ven hasta que vuelves a una plantilla que los tenga.
 
-En la lista **Plantilla**, **Registro MARC** sustituye al botón «Edición MARC». Sirve para corregir un dato en su
-etiqueta MARC cuando no se puede hacer desde ninguna plantilla. Si no aparece, es que nubarchiva está configurado para
-ocultarlo.
+Lo que antes se hacía con el botón «Edición MARC» está ahora en la lista **Plantilla**, en **Registro MARC**, salvo que
+nubarchiva esté configurado para ocultarlo. Sirve para corregir un dato en su etiqueta MARC cuando no se puede hacer desde
+ninguna plantilla.
 
-En **Más acciones**, **Duplicar** permite [crear varias descripciones parecidas](create-similar-descriptions.md) sin volver a
-escribir lo que se repite. Las descripciones que ya estén en una hoja de cálculo [se pueden
-importar](../../admin/import-export/import-spreadsheet.md).
+Para no empezar desde cero, puedes [duplicar una descripción parecida](create-similar-descriptions.md) o, si ya tienes los
+datos en una hoja de cálculo, [importarla](../../admin/import-export/import-spreadsheet.md).
 
 Si el nombre de una persona, un lugar o una materia no coincide exactamente con el de una autoridad, incluidas las tildes, al
 guardar [se crea una autoridad nueva](add-access-points.md).

@@ -7,8 +7,8 @@ tags:
 
 # Crear varias descripciones parecidas
 
-**Duplicar** está en el menú **Más acciones** al consultar una descripción, al editarla y también al crearla. Si tiene
-cambios sin guardar, se guardan antes de abrir la copia.
+**Duplicar** está en el menú **Más acciones** al consultar una descripción, al editarla y también al crearla. Los cambios que
+no hayas guardado en la descripción se guardan antes de abrir la copia.
 
 ![La ventana «Duplicar descripción» de un expediente, con la lista de los campos que se copian, todos marcados salvo el título, y los botones «Cancelar» y «Duplicar».](../../assets/screenshots/es/archivist/describe/duplicate-window.png){ width="480" }
 
@@ -19,6 +19,6 @@ mismos campos y sin volver a preguntar. Para cambiar los campos cuando ya llevas
 El archivo, la plantilla, el nivel de descripción, el nivel superior y la visibilidad se copian siempre. Por eso, si la
 primera descripción es de **Acceso Libre**, cada copia aparece en el catálogo público en cuanto la guardas.
 
-Los ficheros y los enlaces de **Recursos** no se copian nunca. Los datos que la plantilla no muestra tampoco, salvo que antes
-de pulsar **Duplicar** edites la descripción y elijas en **Plantilla** una que los tenga. En ese caso, la copia se queda con
-la plantilla elegida, aunque la original siga con la suya.
+Los ficheros y los enlaces de **Recursos** no se copian nunca, y tampoco los datos que la plantilla no muestra. Para copiar
+esos datos, edita la descripción, elige en **Plantilla** una que los tenga y pulsa después **Duplicar**. La copia tendrá esa
+plantilla, y la original seguirá con la suya.
