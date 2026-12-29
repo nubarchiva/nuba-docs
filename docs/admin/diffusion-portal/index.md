@@ -16,8 +16,8 @@ cada noticia dentro de «Noticias», y entonces su dirección empieza por la de 
 sitio](manage-pages.md#mover-una-pagina-o-cambiar-su-direccion), la dirección anterior sigue funcionando.
 
 El contenido de cada página va en [bloques](blocks.md): un texto, una galería, un vídeo, la caja de búsqueda del catálogo o un
-aviso que solo se muestra unos días. Un bloque nuevo tiene textos e imágenes de ejemplo, y conviene cambiarlos todos antes de
-publicar la página.
+aviso que solo se muestra unos días. Un bloque nuevo tiene contenido de ejemplo, y conviene cambiarlo todo antes de publicar la
+página.
 
 En los carruseles, las galerías y las tarjetas puedes añadir los elementos uno a uno o hacer que salgan de una búsqueda del
 catálogo o de otras páginas del portal, como las últimas noticias. Las tarjetas pueden mostrar además los fondos del archivo.
