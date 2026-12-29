@@ -19,13 +19,14 @@ El botón **Nombres que parecen repetidos** está en **Autoridades**, y solo lo 
 autoridades.
 
 Antes de pulsar **Unir nombres**, revisa los grupos de la página que tienen marcado **Unir**, porque se unen todos a la vez. Vienen
-marcados los que solo cambian en la escritura o en el orden, como «Matías Corbalán Ortega» y «Corbalán Ortega, Matías». Si dos
+marcados los que solo cambian en la escritura y las personas con los apellidos delante o detrás, como «Matías Corbalán Ortega» y
+«Corbalán Ortega, Matías». Los que pueden ser dos autoridades distintas vienen sin marcar, y no se unen si no los marcas. Si dos
 autoridades tienen datos que no coinciden, como la fecha de nacimiento, se unen por separado, para que elijas qué se conserva.
 
 ![Un grupo con dos nombres de la misma persona, con el que queda elegido y «Unir» marcado.](../../assets/screenshots/es/archivist/authorities/repeated-names.png){ width="638" }
 
-**No es la misma**, que en los grupos de dos nombres se llama **No son la misma**, se guarda en cuanto lo pulsas, aunque salgas sin
-unir los demás. nubarchiva no vuelve a proponerte esa unión.
+Si son autoridades distintas, desmarca **Unir** o, en los que vienen sin marcar, pulsa **No es la misma** o **No son la misma**. Se
+guarda en ese momento, aunque salgas sin unir los demás, y nubarchiva no vuelve a proponerte esa unión.
 
 ## Unir dos nombres que no se parecen
 
@@ -39,8 +40,8 @@ con ese nombre, queda enlazada con la autoridad. En la lista de **Autoridades** 
 Autorizada**.
 
 Ese otro nombre puede quedar a la vista de quien consulta o como forma oculta. Las formas ocultas sirven para las erratas y los
-nombres que usa otro catálogo: quien consulta no las ve, pero si escribe una igual en la búsqueda avanzada encuentra las
-descripciones de la autoridad.
+nombres que usa otro catálogo: quien consulta no las ve, pero si escribe una en la búsqueda avanzada, con las mismas mayúsculas y
+tildes, encuentra las descripciones de la autoridad.
 
 Con **Unir con otra autoridad** lo eliges tú, y en **Nombres que parecen repetidos** suele quedar oculto. Si los dos nombres solo
 cambian en las mayúsculas, las tildes, los espacios o la puntuación del final, queda oculto en los dos casos. Después puedes

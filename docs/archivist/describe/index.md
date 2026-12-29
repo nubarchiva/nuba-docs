@@ -27,7 +27,7 @@ copian](create-similar-descriptions.md). Las descripciones que ya tengas en una 
 importar](../../admin/import-export/import-spreadsheet.md).
 
 Las personas, los lugares y las materias se añaden en el apartado **Puntos de acceso**. Los nombres se
-reconocen aunque cambien las tildes o las mayúsculas. Con cualquier otra diferencia, al guardar [se crea una autoridad
+reconocen aunque cambien las tildes o las mayúsculas. Si cambia el orden o una palabra, al guardar [se crea una autoridad
 nueva](add-access-points.md).
 
 Las descripciones que se crean con **Nueva descripción** son privadas, y las que se crean con **Guardar y nuevo** tienen

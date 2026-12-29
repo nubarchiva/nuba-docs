@@ -17,6 +17,8 @@ nombre** no se guardan si el nuevo tipo no es el suyo.
 
 El tipo de una autoridad ya guardada no se puede cambiar: hay que crear otra con el tipo correcto.
 
+Quien consulta el catálogo no ve la autoridad hasta que puede ver alguna descripción que tenga su nombre.
+
 ## Nombres repetidos
 
 No puede haber dos autoridades con el mismo nombre y el mismo tipo, pero un mismo nombre sí puede ser, por ejemplo, una
