@@ -34,6 +34,12 @@ elige qué pasa:
 Con un enlace aparecen sus opciones: **Texto del enlace**, **Icono**, **Dónde va el enlace** y **Alineación del
 enlace**. Para quitarlo, elige **No hay enlace**.
 
+## Las materias y los lugares que propone
+
+Si el archivo tiene un [tesauro](../../archivist/thesauri/index.md), la caja propone sus materias y sus lugares mientras el visitante
+escribe, también en la búsqueda avanzada que se abre dentro de ella. Para que no lo haga, quita la marca de **Proponer materias y lugares
+al escribir**, en el grupo **Al buscar**.
+
 ## Los filtros
 
 Los filtros limitan la búsqueda a una parte del catálogo, como las series. Una caja nueva no tiene ninguno
