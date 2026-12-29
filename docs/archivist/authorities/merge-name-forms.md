@@ -41,9 +41,10 @@ notas se conservan siempre. El identificador de la que desaparece solo se conser
 El nombre que no conservas queda como otra forma del nombre de la autoridad, y así las descripciones que se guarden o se importen
 con él se enlazan con ella. En la lista de **Autoridades** sigue apareciendo, con **no** en la columna **Forma Autorizada**.
 
-Puede quedar a la vista de quien consulta o como forma oculta, que conviene para las erratas y los nombres que usa otro catálogo.
-Si los dos nombres solo cambian en las mayúsculas, las tildes, los espacios o la puntuación, queda siempre oculto. Más adelante
-puedes pasarlo de una a otra al editar la autoridad, con **Ocultar forma** y **Mostrar**.
+Al unir desde la ficha eliges si queda a la vista de quien consulta o como forma oculta, que sirve para las erratas y los nombres
+que usa otro catálogo. Desde **Nombres que parecen repetidos** queda oculto, salvo que hayas escrito para el grupo un nombre muy
+distinto. También queda oculto siempre que solo cambian las mayúsculas, las tildes, los espacios o la puntuación. Más adelante
+puedes mostrarlo u ocultarlo al editar la autoridad, con **Mostrar** y **Ocultar forma**.
 
 ![El campo «Otras formas del nombre» con «Matías Corbalán» en su lista y los botones «Añadir forma», «Eliminar forma» y «Ocultar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="636" }
 
