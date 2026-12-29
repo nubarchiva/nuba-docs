@@ -16,7 +16,7 @@ copyright: >-
 theme:
   # El aspecto de siempre de la guía. Sin esta línea, Zensical pone el suyo nuevo
   variant: classic
-  # Las dos plantillas propias. tools/check_theme.py dice qué cambian y qué se mira al subir de versión
+  # Las tres plantillas propias. tools/check_theme.py dice qué cambian y qué se mira al subir de versión
   custom_dir: theme
   language: es
   # Navegación por lector: una pestaña por lector y, en la barra lateral, solo las áreas de la pestaña abierta
@@ -83,7 +83,7 @@ markdown_extensions:
       custom_checkbox: true
   - pymdownx.tilde
 
-# Navigation
+# Navigation. Un área con más de diez páginas las reparte en grupos de ocho como mucho, que solo ordenan el menú
 nav:
   - Inicio: index.md
   - Consultar el catálogo:
@@ -147,14 +147,15 @@ nav:
           - Añadir digitalizaciones a una descripción: archivist/digitizations/add-to-description.md
           - Subir digitalizaciones al gestor: archivist/digitizations/upload-to-manager.md
           - Previsualizar un fichero: archivist/digitizations/preview-file.md
-          - Saber por qué no hay miniatura: archivist/digitizations/know-why-no-thumbnail.md
-          - Regenerar la miniatura de un fichero: archivist/digitizations/regenerate-file-thumbnail.md
-          - Cambiar la miniatura de un fichero: archivist/digitizations/change-file-thumbnail.md
           - Ver las estadísticas de una carpeta: archivist/digitizations/folder-statistics.md
-          - Qué miniaturas se generan: archivist/digitizations/regenerate-thumbnails.md
-          - Regenerar desde el gestor: archivist/digitizations/regenerate-thumbnails-from-manager.md
-          - Detener y seguir después: archivist/digitizations/stop-thumbnail-regeneration.md
-          - Ver los ficheros sin miniatura nueva: archivist/digitizations/thumbnail-regeneration-report.md
+          - Miniaturas:
+              - Saber por qué no hay miniatura: archivist/digitizations/know-why-no-thumbnail.md
+              - Cambiar la miniatura de un fichero: archivist/digitizations/change-file-thumbnail.md
+              - Regenerar la miniatura de un fichero: archivist/digitizations/regenerate-file-thumbnail.md
+              - Regenerar desde el gestor: archivist/digitizations/regenerate-thumbnails-from-manager.md
+              - Detener y seguir después: archivist/digitizations/stop-thumbnail-regeneration.md
+              - Ver los ficheros sin miniatura nueva: archivist/digitizations/thumbnail-regeneration-report.md
+              - Qué miniaturas se generan: archivist/digitizations/regenerate-thumbnails.md
       - Publicación en el OPAC:
           - archivist/opac/index.md
           - Publicar una descripción: archivist/opac/publish-in-opac.md
@@ -179,57 +180,65 @@ nav:
           - Añadir un archivo: admin/description-setup/add-archive.md
           - Cambiar los datos de un archivo: admin/description-setup/change-archive.md
           - Eliminar un archivo: admin/description-setup/delete-archive.md
-          - Cambiar un campo de un formulario: admin/description-setup/change-form-field.md
-          - Elegir el formulario de una descripción nueva: admin/description-setup/default-form.md
+          - Cambiar un campo de una plantilla de descripción: admin/description-setup/change-form-field.md
+          - Elegir la plantilla de una descripción nueva: admin/description-setup/default-form.md
           - Añadir un valor a una lista: admin/description-setup/add-list-value.md
       - El índice de búsqueda: admin/check-search-index.md
       - Portal de difusión:
           - admin/diffusion-portal/index.md
-          - Empezar con un portal de ejemplo: admin/diffusion-portal/start-from-example.md
-          - Crear una página: admin/diffusion-portal/create-page.md
-          - Organizar las páginas: admin/diffusion-portal/manage-pages.md
-          - Publicar o eliminar varias páginas: admin/diffusion-portal/several-pages.md
-          - Crear el menú del portal: admin/diffusion-portal/portal-menu.md
-          - Cambiar la portada: admin/diffusion-portal/home-page.md
-          - Poner portada y menú a un portal monográfico: admin/diffusion-portal/portals.md
-          - Completar los datos de una página: admin/diffusion-portal/page-details.md
-          - Organizar secciones, filas y columnas: admin/diffusion-portal/page-structure.md
-          - Cambiar el aspecto de una sección: admin/diffusion-portal/section-look.md
-          - Seleccionar un bloque: admin/diffusion-portal/select-block.md
-          - Ver las demás opciones: admin/diffusion-portal/block-options.md
-          - Los bloques del editor: admin/diffusion-portal/blocks.md
-          - Escribir un texto: admin/diffusion-portal/rich-text.md
-          - Poner una tabla: admin/diffusion-portal/text-table.md
-          - Mostrar un enlace como botón: admin/diffusion-portal/link-button.md
-          - Plegar un texto por apartados: admin/diffusion-portal/foldable-text.md
-          - Poner un aviso: admin/diffusion-portal/notice.md
-          - Ampliar una imagen: admin/diffusion-portal/image-zoom.md
-          - Montar un carrusel: admin/diffusion-portal/carousel.md
-          - Montar una galería: admin/diffusion-portal/image-gallery.md
-          - Destacar fondos y colecciones: admin/diffusion-portal/collections.md
-          - Abrir la galería de una colección: admin/diffusion-portal/collection-gallery.md
-          - Mostrar páginas del portal: admin/diffusion-portal/show-pages.md
-          - Mostrar los fondos del archivo: admin/diffusion-portal/show-fonds.md
-          - Configurar la caja de búsqueda: admin/diffusion-portal/search-box.md
-          - Añadir filtros a la caja de búsqueda: admin/diffusion-portal/search-box-filters.md
-          - Poner un vídeo: admin/diffusion-portal/video.md
-          - Elegir imágenes: admin/diffusion-portal/choose-images.md
-          - Subir imágenes y vídeos: admin/diffusion-portal/upload-images.md
-          - Elegir un enlace: admin/diffusion-portal/choose-link.md
-          - Enlazar un PDF: admin/diffusion-portal/link-pdf.md
-          - Elegir contenido del catálogo: admin/diffusion-portal/catalog-content.md
-          - Llenar un bloque con una búsqueda: admin/diffusion-portal/catalog-search-block.md
-          - Guardar los cambios: admin/diffusion-portal/save-changes.md
-          - Completar lo que falta: admin/diffusion-portal/missing-data.md
-          - Ver la página como un visitante: admin/diffusion-portal/preview.md
-          - Publicar una página: admin/diffusion-portal/publish.md
-          - Volver a una versión anterior: admin/diffusion-portal/versions.md
-          - Importar una página: admin/diffusion-portal/import-page.md
-          - Descargar páginas: admin/diffusion-portal/download-pages.md
-          - Mantener las plantillas: admin/diffusion-portal/maintain-templates.md
+          - Páginas:
+              - Empezar con un portal de ejemplo: admin/diffusion-portal/start-from-example.md
+              - Crear una página: admin/diffusion-portal/create-page.md
+              - Organizar las páginas: admin/diffusion-portal/manage-pages.md
+              - Publicar o eliminar varias páginas: admin/diffusion-portal/several-pages.md
+              - Completar los datos de una página: admin/diffusion-portal/page-details.md
+              - Importar una página: admin/diffusion-portal/import-page.md
+              - Descargar páginas: admin/diffusion-portal/download-pages.md
+              - Mantener las plantillas: admin/diffusion-portal/maintain-templates.md
+          - Bloques y secciones:
+              - Los bloques del editor: admin/diffusion-portal/blocks.md
+              - Organizar secciones, filas y columnas: admin/diffusion-portal/page-structure.md
+              - Cambiar el aspecto de una sección: admin/diffusion-portal/section-look.md
+              - Seleccionar un bloque: admin/diffusion-portal/select-block.md
+              - Ver las demás opciones: admin/diffusion-portal/block-options.md
+          - Textos, avisos y enlaces:
+              - Escribir un texto: admin/diffusion-portal/rich-text.md
+              - Poner una tabla: admin/diffusion-portal/text-table.md
+              - Plegar un texto por apartados: admin/diffusion-portal/foldable-text.md
+              - Poner un aviso: admin/diffusion-portal/notice.md
+              - Mostrar un enlace como botón: admin/diffusion-portal/link-button.md
+              - Elegir un enlace: admin/diffusion-portal/choose-link.md
+              - Enlazar un PDF: admin/diffusion-portal/link-pdf.md
+          - Imágenes y vídeos:
+              - Elegir imágenes: admin/diffusion-portal/choose-images.md
+              - Subir imágenes y vídeos: admin/diffusion-portal/upload-images.md
+              - Ampliar una imagen: admin/diffusion-portal/image-zoom.md
+              - Montar un carrusel: admin/diffusion-portal/carousel.md
+              - Montar una galería: admin/diffusion-portal/image-gallery.md
+              - Poner un vídeo: admin/diffusion-portal/video.md
+          - Tarjetas, fondos y noticias:
+              - Destacar fondos y colecciones: admin/diffusion-portal/collections.md
+              - Abrir la galería de una colección: admin/diffusion-portal/collection-gallery.md
+              - Mostrar páginas del portal: admin/diffusion-portal/show-pages.md
+              - Mostrar los fondos del archivo: admin/diffusion-portal/show-fonds.md
+              - Elegir contenido del catálogo: admin/diffusion-portal/catalog-content.md
+              - Llenar un bloque con una búsqueda: admin/diffusion-portal/catalog-search-block.md
+          - Caja de búsqueda:
+              - Configurar la caja de búsqueda: admin/diffusion-portal/search-box.md
+              - Añadir filtros a la caja de búsqueda: admin/diffusion-portal/search-box-filters.md
+          - Guardar, publicar y recuperar:
+              - Guardar los cambios: admin/diffusion-portal/save-changes.md
+              - Completar lo que falta: admin/diffusion-portal/missing-data.md
+              - Ver la página como un visitante: admin/diffusion-portal/preview.md
+              - Publicar una página: admin/diffusion-portal/publish.md
+              - Volver a una versión anterior: admin/diffusion-portal/versions.md
+          - Menú y portada:
+              - Crear el menú del portal: admin/diffusion-portal/portal-menu.md
+              - Cambiar la portada: admin/diffusion-portal/home-page.md
+              - Poner portada y menú a un portal monográfico: admin/diffusion-portal/portals.md
       - Importación y exportación:
           - admin/import-export/index.md
-          - Preparar la hoja plantilla de un formulario: admin/import-export/prepare-template.md
+          - Preparar la hoja para importar con una plantilla: admin/import-export/prepare-template.md
           - Importar descripciones con una hoja de cálculo: admin/import-export/import-spreadsheet.md
           - Cambiar con una hoja descripciones que ya existen: admin/import-export/update-descriptions.md
           - Resolver los problemas de una importación: admin/import-export/import-problems.md
@@ -259,12 +268,17 @@ extra:
       link: https://github.com/nubarchiva/nuba-docs
       name: nubarchiva en GitHub
 
-# Extra CSS
+# reading.css: el ancho de la página y las columnas que se pliegan
 extra_css:
   - assets/stylesheets/extra.css
+  - assets/stylesheets/reading.css
 
-# help-fallback.js lleva, en la página de «no encontrada», un identificador de ayuda que help.yml no conoce a la página de
-# su área. search-es.js traduce el buscador
+# help-fallback.js lleva, en la página de «no encontrada», un identificador de ayuda que help.yml no conoce a la
+# página de su área. search-es.js traduce el buscador, y search-worker.js, que carga theme/main.html, completa sus
+# resultados. reading.js pone los botones que ocultan las columnas, y
+# menu-groups.js hace botones de los grupos del menú
 extra_javascript:
   - assets/javascripts/help-fallback.js
   - assets/javascripts/search-es.js
+  - assets/javascripts/reading.js
+  - assets/javascripts/menu-groups.js
