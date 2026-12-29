@@ -7,3 +7,26 @@
     <title>{{ page.title | striptags }} - {{ config.site_name }}</title>
   {% endif %}
 {% endblock %}
+{#- Lo que eligió el lector con los botones de reading.js se aplica antes de pintar, para que la página no salte.
+    El buscador del tema se carga a través de search-worker.js, que completa sus resultados; search-es.js pone su rótulo -#}
+{% block extrahead %}
+  <script>
+    try {
+      ["menu", "toc"].forEach(function (key) {
+        if (localStorage.getItem("guide." + key)) document.documentElement.classList.add("guide-" + key);
+      });
+    } catch (e) {}
+    (function (ThemeWorker) {
+      window.Worker = function (url, options) {
+        if (!/workers\/search\./.test(url)) return new ThemeWorker(url, options);
+        var ours = new URL("{{ 'assets/javascripts/search-worker.js' | url }}", location.href);
+        ours.searchParams.set("engine", new URL(url, location.href).href);
+        var worker = new ThemeWorker(ours, options);
+        worker.addEventListener("message", function (event) {
+          if (event.data.type === 3) document.dispatchEvent(new CustomEvent("guide:search", {detail: event.data.data}));
+        });
+        return worker;
+      };
+    })(window.Worker);
+  </script>
+{% endblock %}
