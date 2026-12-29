@@ -32,6 +32,11 @@
     max-width: var(--guide-page);
   }
 
+  /* Cada columna trae ya su margen de arriba: con el del tema, entre las pestañas y la página queda una franja vacía */
+  .md-main__inner {
+    margin-top: 0;
+  }
+
   .md-sidebar--primary {
     width: var(--guide-menu);
   }
@@ -134,27 +139,10 @@
     display: none;
   }
 
-  /* «Ensanchar el texto» va al final de la primera línea, a la altura de la ruta, y no se mueve al pulsarlo */
-  .guide-width-place {
-    position: relative;
-    height: 0;
-  }
-
-  .guide-width {
-    position: absolute;
-    top: .8rem;
-    left: calc(1.2rem + min(var(--guide-text), 100% - 2.4rem));
-    margin-left: -1.6rem;
-  }
-
-  .md-path {
-    max-width: calc(var(--guide-text) - 1.8rem);
-  }
-
-  /* Ensanchado, o al ocultar una columna, el texto llena la suya, con un tope de unas 128 letras: más allá la línea se pierde */
-  :is(.guide-wide, .guide-menu, .guide-toc) .md-content__inner > :where(p, ul, ol, dl, blockquote, h1, h2, h3, h4, h5, h6, details, .admonition, .md-tags),
-  :is(.guide-wide, .guide-menu, .guide-toc) .md-content__inner > :is(ul, ol):has(img) > li:not(:has(img)),
-  :is(.guide-wide, .guide-menu, .guide-toc) .md-content__inner > :is(ul, ol):has(img) > li > p:not(:has(img)) {
+  /* Al ocultar una columna, el texto llena la suya, con un tope de unas 128 letras: más allá la línea se pierde */
+  :is(.guide-menu, .guide-toc) .md-content__inner > :where(p, ul, ol, dl, blockquote, h1, h2, h3, h4, h5, h6, details, .admonition, .md-tags),
+  :is(.guide-menu, .guide-toc) .md-content__inner > :is(ul, ol):has(img) > li:not(:has(img)),
+  :is(.guide-menu, .guide-toc) .md-content__inner > :is(ul, ol):has(img) > li > p:not(:has(img)) {
     max-width: 50rem;
   }
 
@@ -162,18 +150,6 @@
   .guide-menu.guide-toc .md-sidebar--primary:not([hidden]) ~ .md-content {
     max-width: 52.4rem;
     margin: 0 auto;
-  }
-
-  /* Con una columna oculta el texto ya es ancho, y el botón no haría nada */
-  :is(.guide-menu, .guide-toc) .guide-width {
-    display: none;
-  }
-}
-
-/* Con las dos columnas a la vista y la ventana justa, el texto ya llena la suya: ensanchar no haría nada */
-@media screen and (min-width: 76.25em) and (max-width: 84.99em) {
-  .md-sidebar--secondary:has(.md-nav__item) ~ .md-content .guide-width {
-    display: none;
   }
 }
 

@@ -12,7 +12,7 @@
 {% block extrahead %}
   <script>
     try {
-      ["menu", "toc", "wide"].forEach(function (key) {
+      ["menu", "toc"].forEach(function (key) {
         if (localStorage.getItem("guide." + key)) document.documentElement.classList.add("guide-" + key);
       });
     } catch (e) {}

@@ -72,7 +72,7 @@ class ReadingTest(unittest.TestCase):
         """A choice that main.html does not apply is lost when the page changes."""
         saved = re.findall(r'^  (?:if .*\) )?button\("(\w+)"', self.read("docs/assets/javascripts/reading.js"), re.MULTILINE)
         applied = re.search(r"\[([^\]]+)\]\.forEach", self.read("theme/main.html")).group(1)
-        self.assertEqual(["menu", "toc", "wide"], sorted(saved))
+        self.assertEqual(["menu", "toc"], sorted(saved))
         self.assertEqual(sorted(saved), sorted(re.findall(r'"(\w+)"', applied)))
 
 

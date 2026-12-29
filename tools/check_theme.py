@@ -18,9 +18,8 @@ Five pieces depend on how that version is made inside, and with another one they
 To take a new version: compare content.html and path-item.html, in theme/partials/, with the ones of the theme, in
 zensical_ui/templates/partials/ of the virtual environment; open the search of the site, with and without results and
 with the filters, and see that no label is in English; search «mover carpeta a otra serie», which has to give the
-closest pages, and «publicar», whose list has to grow when it is scrolled to its end; hide each column and widen the
-text in a window of 1366 px and in one of 1920; open and close a group of the menu with
-the space bar; then write the version in THEME.
+closest pages, and «publicar», whose list has to grow when it is scrolled to its end; hide each column in a window of
+1366 px and in one of 1920; open and close a group of the menu with the space bar; then write the version in THEME.
 
 Exits with 1 and says what to do if the version is another. It runs before the site is built.
 """
