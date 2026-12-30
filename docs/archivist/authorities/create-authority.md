@@ -7,16 +7,15 @@ tags:
 
 # Crear una autoridad
 
-Las autoridades se crean con **Añadir autoridad**, y su **Tipo** se puede cambiar mientras no las hayas guardado. Después ya
-no: si te has equivocado de tipo, tienes que crear otra con el correcto y [eliminar la primera](delete-authority.md).
+El **Tipo** de una autoridad solo se puede cambiar antes de guardarla por primera vez. Si te das cuenta después de que no era el
+correcto, tienes que crear otra y [eliminar la primera](delete-authority.md).
 
-Al cambiar el tipo no se pierde lo que ya hayas escrito. Los datos que no tienen campo en el nuevo aparecen al final de la
-ficha y se guardan con los demás, salvo que los borres ahí. Cuando vuelvas a editar la autoridad ya no los verás, a no ser que la
-plantilla de ese tipo esté [configurada para mostrarlos](../../admin/description-setup/change-form-field.md). Las autoridades
-elegidas en **Otras formas del nombre** que no sean del nuevo tipo no se guardan.
+Al cambiar el tipo, los datos que no tienen campo en el nuevo aparecen al final de la ficha y se guardan con los demás, salvo que
+los borres ahí. Cuando vuelvas a editar la autoridad ya no los verás, a no ser que la plantilla de ese tipo esté [configurada para
+mostrarlos](../../admin/description-setup/change-form-field.md). Las autoridades elegidas en **Otras formas del nombre** que no
+sean del nuevo tipo no se guardan.
 
-En [Editar una descripción](../describe/edit-description.md) se explica cómo encontrar un campo y guardar sin salir, que en una
-autoridad funciona igual.
+Un campo se encuentra, y los cambios se guardan sin salir, [igual que en una descripción](../describe/edit-description.md).
 
 ## Nombres repetidos
 
