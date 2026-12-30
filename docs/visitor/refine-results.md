@@ -36,7 +36,7 @@ que has elegido. Por ejemplo, «Préstamos de grano» está dentro de «Agricult
 
 **Modificar búsqueda** permite corregir lo que habías escrito, quitar criterios y añadir otros, eligiendo su campo en **Buscar
 por...**, sin empezar de nuevo. En **Cualquier término** aparecen las mismas propuestas que en la caja
-de búsqueda.
+de búsqueda. Al elegir una, pulsa **Buscar**.
 
 ## Ordenar los resultados
 
