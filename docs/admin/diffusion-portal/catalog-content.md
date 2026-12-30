@@ -19,7 +19,7 @@ sitios:
 - En los resultados de búsqueda, como un icono que aparece al pasar el ratón por cada fila. Las filas sin signatura no lo
   tienen.
 - En cada nivel del **Cuadro de fondos**, con el mismo icono.
-- En el visor. Ahí se copia la digitalización, no la ficha.
+- En el visor. Ahí se copia la digitalización, no la ficha. Con el visor del catálogo activado, está en **Más**.
 - En **Gestión de digitalizaciones**, dentro de **Más acciones** de cada fila.
 
 Una búsqueda entera se copia desde la página de resultados, en **Más acciones**, con **Copiar búsqueda para el portal**.
