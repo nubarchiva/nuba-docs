@@ -26,7 +26,7 @@ El icono para plegar un campo no se ve hasta que pasas el ratón por encima. Con
 | Plegar el campo en el que está el cursor | Alt+Intro | Opción+Cmd+Intro |
 | Plegar el área de ese campo | Alt+Mayús+Intro | Opción+Mayús+Cmd+Intro |
 
-![El área «Medio físico», plegada, con el texto «3 campos, sin datos», y debajo el área «Contexto», desplegada, con el icono para plegar su campo «Productor».](../../assets/screenshots/es/archivist/describe/folded-area.png){ width="832" }
+![El área «Medio físico», plegada, con el texto «3 campos, sin datos», y debajo el área «Contexto», desplegada, con el icono para plegar su campo «Productor».](../../assets/screenshots/es/archivist/describe/folded-area.png){ width="640" }
 
 Si marcas **Solo campos con datos**, seguirá marcado cuando abras otras descripciones, aunque tengan otra plantilla.
 
