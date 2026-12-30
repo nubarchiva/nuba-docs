@@ -12,9 +12,8 @@ información**.
 
 ![La ficha del expediente «Nombramiento de escribano del concejo», con la barra «Volver a resultados», «< Anterior», «12 de 15» y «Siguiente >», la ruta «Ayuntamiento de Oscaria › Libros de actas del pleno ›» encima del nombre, «Generar PDF» y la imagen del documento.](../assets/screenshots/es/visitor/item.png){ width="638" }
 
-En [las fotografías](view-photographs.md) y en [los documentos](view-digitized-material.md) puedes copiar la referencia para
-citarlos. En los documentos también puedes buscar una palabra. Si no encuentras estas opciones, es que el archivo usa otro
-visor o ha decidido no ofrecerlas.
+Según el visor que use el archivo, en [las fotografías](view-photographs.md) y en [los documentos](view-digitized-material.md)
+puedes copiar la referencia para citarlos, y en algunos documentos también buscar una palabra.
 
 ## Llegar a otras descripciones
 

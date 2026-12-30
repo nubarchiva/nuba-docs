@@ -17,7 +17,7 @@ descripciones pasarán a mostrar la forma autorizada.
 
 Para eliminar una autoridad unida a otra, sea o no la forma autorizada, primero hay que
 [separarlas](merge-name-forms.md#separar-las-dos-formas). Si pulsas **Eliminar** en una forma no autorizada sin haberla separado,
-aparecen los datos de la autorizada.
+aparecen los datos de la autorizada y no se elimina ninguna de las dos.
 
 ## Materias y lugares de un tesauro
 
