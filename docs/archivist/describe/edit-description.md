@@ -13,7 +13,8 @@ estás creando. La tecla Intro no guarda y, en campos como **Materias**, añade 
 ## Encontrar un campo
 
 **Ir a un campo**, que también se abre con Ctrl+K (Cmd+K en un Mac), busca los campos y las áreas por su nombre. Si un campo tiene
-varias casillas, puedes escribir el nombre de una de ellas: con «depósito» llegas a la de **Signatura**. En las plantillas largas
+varias casillas, puedes escribir el nombre de una de ellas: en un expediente, con «depósito»
+llegas a la de **Signatura**. En las plantillas largas
 hay además un **Índice** de las áreas, salvo si la pantalla es estrecha.
 
 Las áreas y los campos que no uses se pueden plegar. Seguirán plegados, solo para ti, en todas las descripciones que abras con la
@@ -28,7 +29,8 @@ El icono para plegar un campo no se ve hasta que pasas el ratón por encima. Con
 
 ![El área «Medio físico», plegada, con el texto «3 campos, sin datos», y debajo el área «Contexto», desplegada, con el icono para plegar su campo «Productor».](../../assets/screenshots/es/archivist/describe/folded-area.png){ width="640" }
 
-Si marcas **Solo campos con datos**, seguirá marcado cuando abras otras descripciones, aunque tengan otra plantilla.
+Si marcas **Solo campos con datos**, seguirá marcado cuando abras otras descripciones, aunque tengan otra plantilla, hasta que
+lo quites o vayas a un campo vacío desde **Ir a un campo**.
 
 ## Cuando los cambios no se guardan
 
