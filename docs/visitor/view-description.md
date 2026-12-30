@@ -21,9 +21,9 @@ Los datos van en apartados, como **Identificación** o **Contexto**, y cada arch
 descripción tiene imágenes u otros ficheros, al principio se ven los datos principales, como el título, las fechas, la
 signatura o las condiciones de uso, y los demás se abren con **Más información**.
 
-El nombre de una persona, un lugar o una materia lleva a su ficha. En ella, **Ver descripciones asociadas** busca todas las
-descripciones en las que aparece. Si no tiene ficha, el nombre lleva directamente a esas descripciones. El archivo puede configurar el catálogo para que esa búsqueda se haga directamente al pulsar el
-nombre.
+El nombre de una persona, una institución, un lugar o una materia lleva a su ficha, que puede contar su historia y sus relaciones
+con otras personas o instituciones. Desde ella se llega a todas las descripciones en las que aparece. Si un nombre no
+tiene ficha, o si el archivo lo ha configurado así, lleva directamente a esas descripciones.
 
 En la ficha de una serie o de un fondo, **Consultar descripciones en niveles inferiores**, al final, busca todo lo que hay dentro.
 
@@ -41,7 +41,7 @@ resultados** abre la lista por donde la dejaste, y **Nueva búsqueda**, la búsq
 
 ## Generar un PDF o descargar la ficha
 
-**Generar PDF**, a la derecha de la signatura, ofrece la ficha en PDF, para imprimirla o guardarla. El archivo puede tener varios modelos, como **ISAD
+**Generar PDF**, a la derecha de la signatura o, si no la hay, del título, ofrece la ficha en PDF, para imprimirla o guardarla. El archivo puede tener varios modelos, como **ISAD
 Completo**, y el PDF de cada uno se abre con **(versión PDF)**. En una pantalla estrecha,
 **Generar PDF** puede estar en **Más acciones** (⋮).
 

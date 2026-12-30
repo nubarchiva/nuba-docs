@@ -7,28 +7,35 @@ tags:
 
 # Buscar en el catálogo
 
-La búsqueda sencilla encuentra las descripciones que tienen todas las palabras que escribes, en cualquier orden y en cualquiera de
-sus datos: el título, el código de referencia, las personas, los lugares o las materias, que son los temas con los que el archivo
-las ha clasificado. Es la pantalla con la que se abre el catálogo, y debajo del título se llama **Búsqueda sencilla**.
+El catálogo se abre en la **Búsqueda sencilla**, que encuentra las descripciones que tienen todas las palabras que escribes. Da
+igual el orden, y pueden estar en cualquiera de sus datos, como el título, el código de referencia, las personas, las instituciones,
+los lugares o las materias, que son los temas con los que el archivo ha clasificado cada descripción.
 
-No distingue mayúsculas ni tildes, y tiene en cuenta otras formas de la misma palabra, de modo que «padrones» encuentra también
-«padrón». Para buscar una frase exacta, el principio de una palabra o una palabra u otra hay [otras formas de escribir la
-búsqueda](search-syntax.md).
-
-Si el catálogo reúne varios archivos, puedes quitar la marca de los que no te interesen en **Archivos sobre los que se realizará
-la búsqueda**.
+Tampoco importan las mayúsculas ni las tildes, y se encuentran otras formas de la misma palabra: con «padrones» sale también
+«padrón». Para buscar una frase exacta, el principio de una palabra o cualquiera de varias palabras, hay
+[otras formas de escribir la búsqueda](search-syntax.md).
 
 Para buscar solo en un dato, como el título o las fechas, está la [búsqueda avanzada](advanced-search.md).
 
 ## Buscar una materia o un lugar
 
-En algunos catálogos, unas materias o unos lugares están dentro de otros, como «Préstamos de grano» dentro de «Agricultura». Al
-buscar «Agricultura» se encuentran también las descripciones sobre préstamos de grano, aunque no digan «agricultura». Además, una
-materia o un lugar se puede buscar por sus otros nombres: «Censos de vecinos» encuentra lo que el archivo describe como «Padrones».
+En algunos catálogos, una materia o un lugar puede tener otros dentro, como «Agricultura», que tiene «Préstamos de grano». Al buscar
+«Agricultura» salen también las descripciones sobre préstamos de grano, aunque no digan «agricultura».
 
-En esos catálogos, la caja puede proponer materias y lugares mientras escribes, aunque la palabra esté a medias. Si pulsas
-una propuesta, verás solo las descripciones de esa materia o ese lugar, con las de los que tiene dentro. Con **Buscar**, en cambio,
-se busca en todos los datos lo que has escrito, y las palabras tienen que estar enteras, salvo que [pongas
-`%`](search-syntax.md#palabras-a-medias).
+Una materia o un lugar se encuentra también por sus otros nombres: con «Censos de vecinos» sale lo que el archivo describe como
+«Padrones».
+
+## Elegir una propuesta
+
+Mientras escribes, debajo de la caja pueden aparecer personas, familias, instituciones, congresos, materias y lugares del catálogo.
+Basta con el principio de algunas palabras de su nombre, en cualquier orden: con «ortega mat» aparece «Matías Corbalán Ortega». También valen
+sus otros nombres: con «préstamos agr» aparece «Préstamos de grano», porque el archivo ha registrado esa materia también como
+«Préstamos agrícolas».
 
 ![La caja de búsqueda con «agri» escrito y, debajo, dos materias: «Agricultura» y «Préstamos de grano», que se usa en lugar de «Préstamos agrícolas». Cada una lleva su número de descripciones y las materias dentro de las que está.](../assets/screenshots/es/visitor/suggestions.png){ width="290" }
+
+Si eliges una de las propuestas, se muestran solo las descripciones de esa persona, familia, institución, congreso, materia o
+lugar. Si es una materia o un lugar, salen también las descripciones de las materias o los lugares que tiene dentro.
+
+Con **Buscar**, en cambio, se busca en todos los datos lo que has escrito, y las palabras tienen que estar enteras: «agri» no sirve
+para encontrar «agricultura», salvo que [pongas `%`](search-syntax.md#palabras-a-medias).

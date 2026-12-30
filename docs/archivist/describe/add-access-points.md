@@ -7,9 +7,7 @@ tags:
 
 # Añadir personas, lugares y materias
 
-Las personas, los lugares y las materias de una descripción se añaden en el apartado **Puntos de acceso**. En la ficha
-de la descripción, al pulsar uno de esos nombres se abre su autoridad, y desde ella **Ver descripciones asociadas**
-muestra todas las descripciones que llevan ese nombre.
+Las personas, los lugares y las materias de una descripción se añaden en el apartado **Puntos de acceso**.
 
 Al guardar la descripción, los nombres que no estén en la lista de [**Autoridades**](../authorities/find-authority.md)
 se dan de alta como autoridades nuevas. «Matias Corbalan Ortega», sin tildes, sería una autoridad distinta de «Matías
