@@ -5,28 +5,41 @@ tags:
   - Administrar
 ---
 
-# Cambiar un campo de una plantilla de descripción
+# Cambiar los campos de una plantilla
 
-Lo que cambies en un campo se aplica a todas las descripciones que usan esa plantilla, también a las que ya existen.
+Lo que cambies en una plantilla se aplica a todas las descripciones que la usan, también a las que ya existen, pero no borra
+nada de lo que tienen escrito.
 
-Los campos se cambian en **Administración**, apartado **Configuración de la descripción**, **Plantillas de
-descripción**. Al editar la plantilla, están en **Contenidos de la plantilla**. Cuando cierres la ventana del campo con
-**Guardar**, pulsa también el **Guardar** que está debajo de la lista de campos. Si no, el cambio se pierde.
+En **Administración**, apartado **Configuración de la descripción**, pulsa **Plantillas de descripción** y elige la
+plantilla. Los ajustes de cada campo aparecen al lado de la lista.
 
-| Dato | Efecto al describir |
-|---|---|
-| **Título** | Es el nombre del campo |
-| **Orden** | Los campos van de menor a mayor. Para poner uno entre el 10 y el 20, dale un número intermedio, como el 15 |
-| **Obligatorio** | No se puede guardar la descripción sin ese dato |
-| **Editable** | Si lo desmarcas, el campo se ve con su dato, pero no se puede cambiar |
-| **Visible** | Si lo desmarcas, el campo no aparece. Las descripciones que ya tienen ese dato lo conservan y lo siguen mostrando en su ficha |
-| **Ayuda** | Es el texto que muestra el icono de información que hay junto al nombre del campo |
+![Una plantilla con la lista de sus campos y, al lado, los ajustes del campo elegido.](../../assets/screenshots/es/admin/description-setup/field-settings.png){ width="819" }
+
+En **En la ficha** se elige qué se puede hacer con el campo al describir. Con **Solo se lee** se ve su dato, pero no se
+puede cambiar. Con **No se muestra**, el campo no aparece, aunque las descripciones que ya tienen ese dato lo siguen mostrando
+al consultarlas. Lo mismo pasa si lo quitas, con la diferencia de que, para volver a tenerlo, hay que configurarlo otra vez
+desde el principio. Por eso, si es posible que se vuelva a usar, conviene que elijas **No se muestra**.
+
+Los demás ajustes dependen del campo. En los que tienen **Valor por defecto**, como **Nivel de Descripción**, ese valor se
+pone solo en las descripciones nuevas, y se guarda aunque el campo no se muestre. Así, una plantilla para series puede dar a
+todas el nivel «Serie» sin que nadie tenga que elegirlo.
 
 Los campos más comunes, como **Título** o **Alcance y contenido**, ya tienen una ayuda de nubarchiva. Si escribes otra en
-**Ayuda**, la sustituye solo en esa plantilla, y si la borras, vuelve la de nubarchiva. Los demás campos no tienen icono
-hasta que escribes su ayuda.
+**Ayuda**, la sustituye solo en esa plantilla, y si la borras, vuelve la de nubarchiva.
 
-No cambies **Tipo**, **Valor por defecto** ni **Configuración**, que dependen de cómo está programado el campo. Si el
-**Tipo** o la **Configuración** no son correctos, al describir aparece «Este campo no se puede mostrar.» en el lugar del
-campo. Las descripciones conservan los datos que ya tenían en él, y se pueden seguir rellenando y guardando los demás
-campos.
+## Campos con varios datos
+
+Los campos marcados como **Grupo**, como las fechas, reúnen varios datos. Al elegir uno aparece la lista de esos datos, y cada
+uno tiene sus propios ajustes. Los que valen para el campo completo, como **Obligatorio**, están en **Todo el grupo**.
+
+## Plantillas de autoridades
+
+Las personas, las instituciones, los congresos, los lugares y las materias tienen cada uno su plantilla, en **Plantillas de
+autoridades**, debajo de las de descripción. Sus campos se cambian de la misma forma, pero el del nombre de la autoridad
+siempre se muestra y es obligatorio.
+
+## Campos que no se pueden mostrar
+
+Si al describir aparece «Este campo no se puede mostrar.» en el lugar de un campo, es que está mal configurado. En la plantilla
+lleva la marca **Revisar**, y al elegirlo se ve qué le pasa. Mientras no se corrija, las descripciones conservan los datos
+que ya tenían en él, y se pueden seguir rellenando y guardando los demás campos.
