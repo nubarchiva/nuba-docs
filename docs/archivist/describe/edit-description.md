@@ -7,35 +7,35 @@ tags:
 
 # Editar una descripción
 
-**Guardar** guarda los cambios y sale de la descripción. Con **Guardar y seguir** se guardan sin salir, y el cursor se queda
-en el campo en el que estabas. También puedes pulsar Ctrl+S o, en un Mac, Cmd+S. La tecla Intro no guarda: en una lista de
-nombres, como **Materias**, abre una fila para añadir otro.
+Al crear o editar una descripción puedes ir guardando los cambios sin salir de ella, con **Guardar y seguir** o pulsando
+Ctrl+S (Cmd+S en un Mac). El cursor se queda en el campo en el que estabas. **Guardar**, en cambio, los guarda y sale.
 
-Para salir sin guardar, pulsa **Descartar**, que pide antes confirmación. Si no has cambiado nada, el botón se llama
-**Cerrar**.
+La tecla Intro no guarda. En una lista de nombres, como **Materias**, abre una fila para añadir otro.
 
-## Si hay algo que corregir
+El botón para salir sin guardar se llama **Cerrar** mientras no hayas cambiado nada. Si hay cambios, se llama **Descartar** y
+pide confirmación.
 
-Cuando falta un dato obligatorio o hay uno mal escrito, no se guarda ningún cambio. Debajo de cada campo se lee qué hay que
-corregir, y arriba, un aviso con el nombre de esos campos. Al pulsar uno, el cursor pasa a él.
+## Cuando los cambios no se guardan
 
-En **Fecha(s) de producción** no se puede guardar un día o un mes que no existen, como 31/04/1928, ni un periodo que termina antes de
-empezar. Una fecha aproximada, como «Hacia 1930», sí se admite.
+Si falta un dato obligatorio o hay alguno mal escrito, no se guarda ningún cambio, tampoco los que están bien. Cada error se
+explica debajo de su campo, y en el aviso de arriba están los nombres de todos los campos que hay que corregir. Pulsa uno para
+ir directamente a él.
+
+Las fechas de **Fecha(s) de producción** tienen que existir, así que 31/04/1928 no se admite, y un periodo no puede terminar
+antes de empezar. Sí puedes escribir una fecha aproximada, como «Hacia 1930».
 
 ![El campo «Fecha(s) de producción» de un expediente, con un periodo de 1748 a 1740 y, debajo, el error «La fecha final es anterior a la inicial. Corrígela.».](../../assets/screenshots/es/archivist/describe/field-error.png){ width="631" }
 
-## Si otra persona edita la misma descripción
+Cuando dos personas editan a la vez la misma descripción, solo se guardan los cambios de la primera que pulsa **Guardar**. La
+otra tiene que volver a abrirla, ya con esos cambios, y repetir los suyos.
 
-Si dos personas editan a la vez la misma descripción, solo se guardan los cambios de la primera que pulsa **Guardar**. La
-segunda tiene que volver a abrir la descripción, que ya tendrá esos cambios, y repetir los suyos.
+## Otras formas de cambiar una descripción
 
-## Lo que no hay que cambiar a mano
+El estado **Prestada** lo pone nubarchiva al [registrar el préstamo](../requests/handle-request.md), y al [registrar la
+devolución](../requests/register-return.md) lo cambia por **Descrita**, así que no hace falta que lo hagas a mano.
 
-El estado **Prestada** no hace falta ponerlo a mano. nubarchiva lo pone al [registrar el préstamo](../requests/handle-request.md)
-y, al [registrar la devolución](../requests/register-return.md), la descripción pasa a **Descrita**.
+Los datos que había antes de un cambio ya guardado se pueden recuperar [desde el historial de la
+descripción](recover-version.md).
 
-Los datos que tenía una descripción antes de un cambio ya guardado se pueden recuperar [desde su
-historial](recover-version.md).
-
-nubarchiva se puede configurar para [cambiar un campo en todas las descripciones de una
-búsqueda](modify-many-descriptions.md) sin abrirlas una a una.
+También se puede configurar nubarchiva para [cambiar un campo en todas las descripciones de una
+búsqueda](modify-many-descriptions.md), sin abrirlas una a una.
