@@ -7,24 +7,25 @@ tags:
 
 # Eliminar una autoridad
 
-En la lista de [**Autoridades**](find-authority.md), el icono **Eliminar** de cada fila muestra los datos de la
-autoridad antes de que confirmes que quieres eliminarla, porque después no se puede recuperar.
+Se hace en la lista de [**Autoridades**](find-authority.md), con el icono **Eliminar** de su fila. Antes verás sus datos, para que
+te asegures de que es la correcta, porque una vez eliminada no se puede recuperar.
 
-Las descripciones que la usaban siguen mostrando su nombre. Si después guardas una de ellas, ese nombre se da de alta otra
-vez como autoridad, igual que cualquier nombre nuevo. Antes de eliminarla puedes [ver qué descripciones la
-usan](view-authority-descriptions.md).
+Las descripciones que la usaban siguen mostrando su nombre, y al guardar cualquiera de ellas la autoridad se crea otra vez. Antes
+de eliminarla puedes [ver qué descripciones la usan](view-authority-descriptions.md).
 
-Si lo que ocurre es que el mismo nombre está escrito de dos formas, no la elimines: [únela a la
-correcta](merge-name-forms.md), y sus descripciones pasarán a mostrar la forma autorizada.
+Cuando un mismo nombre está escrito de dos formas, no elimines la incorrecta: [únela a la correcta](merge-name-forms.md), y sus
+descripciones pasarán a mostrar la forma autorizada.
 
 ## Autoridades unidas a otras
 
-Cuando dos autoridades están unidas, no se puede eliminar ninguna de las dos sin [separarlas
-antes](merge-name-forms.md#separar-las-dos-formas). Si pulsas **Eliminar** en la que tiene **no** en **Forma
-Autorizada**, los datos que se muestran son los de la autoridad a la que está unida.
+En la lista de **Autoridades** no se puede eliminar ninguna de dos autoridades unidas sin [separarlas
+antes](merge-name-forms.md#separar-las-dos-formas). Si pulsas **Eliminar** en la que tiene **no** en **Forma Autorizada**, los
+datos que verás son los de la autoridad a la que está unida.
 
-## Materias y lugares del tesauro
+## Materias y lugares de un tesauro
 
-Desde **Autoridades** no se puede eliminar una materia o un lugar que en el [tesauro](index.md) tiene un término general, términos
-específicos o términos relacionados. Se hace en **Tesauros**, en el menú. Sus términos específicos pasan a su término general o, si
-no lo tiene, al primer nivel. Si está unido a otras formas del nombre, allí no hace falta separarlas, porque se eliminan con él.
+Una materia o un lugar que en el [tesauro](index.md) tiene un término general, términos específicos o términos relacionados no se
+puede eliminar en **Autoridades**, sino en **Tesauros**, en el menú.
+
+Al eliminar allí un término, sus términos específicos se conservan y pasan a su término general o, si no lo tiene, al primer
+nivel. En cambio, sus otras formas del nombre se eliminan con él, sin que haya que separarlas antes.

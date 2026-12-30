@@ -7,45 +7,37 @@ tags:
 
 # El índice de búsqueda
 
-La búsqueda no consulta la base de datos, sino el índice, una copia que se actualiza cada vez que se guarda o se elimina una
+La búsqueda no consulta la base de datos, sino una copia, el índice, que se actualiza cada vez que se guarda o se elimina una
 descripción. Si no encuentra una descripción que acabas de guardar, o encuentra una que ya has eliminado, es que el índice no
 coincide con la base de datos.
 
-Se comprueba y se repara en **Administración**, apartado **Operaciones sobre los datos**, con **Índice de búsqueda**.
-
-Comprobar, reparar y reindexar no se pueden hacer a la vez. Mientras una de estas tareas está en marcha no aparece ningún
-botón, tampoco a los demás administradores, que ven la misma tarea y su avance. Aunque salgas de la pantalla, la tarea
-continúa.
+Se comprueba y se repara en **Administración**, apartado **Operaciones sobre los datos**, con **Índice de búsqueda**. Mientras se
+está comprobando, reparando o reindexando no aparece ningún botón, aunque la tarea la haya empezado otro administrador, porque no
+se puede hacer más de una a la vez.
 
 ## Comprobar el índice
 
-La comprobación compara el índice con la base de datos y no cambia ninguno de los dos. Encuentra las descripciones que no
-están en el índice, las que siguen en él después de eliminarlas y las anticuadas, es decir, las que están en el índice con
-los datos de antes del último cambio. **Ver cuáles** abre la lista, que se puede descargar para abrirla con una hoja de
-cálculo. Su ventana se puede ampliar con **Agrandar**, y la próxima vez se abre como la dejaste.
+La comprobación solo busca las diferencias: no cambia ni el índice ni la base de datos.
 
-La misma pantalla muestra, aunque no se haga una comprobación, los cambios sin confirmar. Son los de las descripciones que se
-han guardado sin que el índice haya confirmado el cambio, por ejemplo porque el motor de búsqueda ha fallado. Hasta que se
-reparen, la búsqueda puede encontrar los datos anteriores.
+Los cambios sin confirmar aparecen aunque no hayas comprobado el índice. Son de descripciones que se guardaron sin que el índice
+llegara a actualizarse, por ejemplo porque falló el motor de búsqueda. Hasta que se reparen, la búsqueda puede encontrar los datos
+anteriores.
 
 ## Reparar
 
-La reparación corrige solo las descripciones que tienen diferencias o cambios sin confirmar: añade al índice las que faltan,
-actualiza las anticuadas y quita las eliminadas. Tampoco cambia la base de datos.
+La reparación corrige en el índice las descripciones que tienen diferencias o cambios sin confirmar, y no cambia la base de datos.
 
-**Comprobar y reparar** repara lo que encuentra en cuanto termina la comprobación, sin que tengas que esperar para pulsar otro
-botón. Si prefieres ver antes las diferencias, elige **Solo comprobar** en el desplegable del botón. El
-botón aparece si nunca se ha comprobado el índice, al terminar de reindexarlo y cuando una comprobación o una reindexación no
-ha podido terminar.
+**Comprobar y reparar** corrige las diferencias en cuanto termina la comprobación, sin mostrártelas antes. Para verlas primero,
+elige **Solo comprobar** en el desplegable del botón. Este botón solo aparece si el índice no se ha comprobado nunca, después de
+reindexarlo o cuando una comprobación o una reindexación no ha podido terminar.
 
 ## Reindexar todo
 
-**Reindexar todo** vuelve a pasar al índice todas las descripciones de la base de datos. Hace falta cuando lo indica una
-actualización del programa; para corregir unas pocas descripciones basta con comprobar y reparar. El botón solo aparece si
-tienes permiso para reindexar.
+Solo hace falta reindexar todas las descripciones cuando lo indica una actualización del programa. Para corregir unas pocas basta
+con comprobar y reparar. El botón **Reindexar todo** aparece si tienes permiso para reindexar.
 
-En un archivo grande puede tardar horas. Mientras tanto la búsqueda sigue funcionando. Reindexar no quita del índice las
-descripciones eliminadas: para eso hay que comprobar el índice y repararlo.
+En un archivo grande puede tardar horas, aunque la búsqueda sigue funcionando mientras tanto. Las descripciones eliminadas que
+queden en el índice no se quitan al reindexar, sino al comprobarlo y repararlo.
 
-Si la reindexación se corta, por ejemplo porque se para la aplicación, normalmente no hace falta empezar de cero: **Comprobar
-y reparar** añade solo las descripciones que faltan. La pantalla avisa de cuándo hay que reindexarlo todo.
+Si la reindexación se corta, por ejemplo porque se para la aplicación, normalmente basta con **Comprobar y reparar**, que añade
+solo las descripciones que faltan. Cuando haya que reindexarlo todo otra vez, la pantalla lo indicará.

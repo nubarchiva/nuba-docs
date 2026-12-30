@@ -7,19 +7,20 @@ tags:
 
 # Previsualizar un fichero
 
-La previsualización muestra un fichero del [gestor](index.md#el-gestor-de-digitalizaciones) sin descargarlo, junto a sus
-datos y sus acciones. Se abre al pulsar el nombre del fichero o, en la vista de mosaico, su miniatura.
+Los ficheros del [gestor](index.md#el-gestor-de-digitalizaciones) se pueden ver sin descargarlos, pulsando su nombre o, en la
+vista de mosaico, su miniatura.
 
 ![La ventana de nombramiento-con-sello.png, con la imagen a la izquierda y, a la derecha, Ubicación, Tipo, Tamaño, Modificado, Descargar y Más acciones; en la cabecera, los botones para pasar al fichero anterior y al siguiente.](../../assets/screenshots/es/previsualizar-un-fichero/ventana.png){ width="736" }
 
-Los TIFF solo se pueden previsualizar en Safari o en un iPhone o un iPad. En los demás navegadores hay que descargarlos,
-igual que los DjVu, los documentos de texto, las hojas de cálculo y los audios en un formato que el navegador no reproduzca.
+Los TIFF y los DjVu se ven en cualquier navegador si nubarchiva está configurado para usar el [visor de
+documentos](../../visitor/view-digitized-material.md). Sin el visor, los TIFF solo se ven en Safari o en un iPhone o un iPad, y
+los DjVu hay que descargarlos.
 
-Con **‹** y **›**, o con las flechas izquierda y derecha del teclado, se pasa al fichero anterior y al siguiente. Siguen el
-orden de la lista y el filtro que tenga puesto, y llegan hasta el último fichero aunque la lista no lo haya cargado todavía.
+Los documentos de texto y las hojas de cálculo hay que descargarlos siempre, y también los audios en un formato que el navegador
+no reproduzca.
 
-Si nubarchiva está configurado para usar el [visor de documentos](../../visitor/view-digitized-material.md), los PDF, los DjVu y
-los TIFF se abren con él en cualquier navegador.
+Las flechas izquierda y derecha del teclado pasan de un fichero a otro, igual que **‹** y **›**. Si la lista tiene puesto un
+filtro, solo pasan por los ficheros que lo cumplen, y llegan hasta el último aunque la lista no lo haya cargado todavía.
 
-La previsualización se abre del mismo modo cuando eliges una imagen o un vídeo desde otra pantalla, por ejemplo para un
-bloque del portal. En ese caso, **Vincular este** elige el fichero que estás viendo.
+También se pueden previsualizar los ficheros al elegir una imagen o un vídeo desde otra pantalla, por ejemplo para un bloque del
+portal. **Vincular este** elige el que estás viendo.
