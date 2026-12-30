@@ -7,29 +7,30 @@ tags:
 
 # Crear una autoridad
 
-El **Tipo** de una autoridad solo se puede cambiar antes de guardarla por primera vez. Si te das cuenta después de que no era el
-correcto, tienes que crear otra y [eliminar la primera](delete-authority.md).
+El **Tipo** de una autoridad solo se puede cambiar antes de guardarla por primera vez. Después, si no era el correcto, hay que crear
+otra y [eliminar la primera](delete-authority.md).
 
-Al cambiar el tipo, los datos que no tienen campo en el nuevo aparecen al final de la ficha y se guardan con los demás, salvo que
-los borres ahí. Cuando vuelvas a editar la autoridad ya no los verás, a no ser que la plantilla de ese tipo esté [configurada para
-mostrarlos](../../admin/description-setup/change-form-field.md). Las autoridades elegidas en **Otras formas del nombre** que no
-sean del nuevo tipo no se guardan.
+Si cambias el tipo cuando ya has escrito algo, los datos que no tienen campo en el nuevo pasan al final de la ficha y se guardan con
+los demás. Los que no quieras tienes que borrarlos ahí, porque al volver a editar la autoridad ya no se ven, salvo que la plantilla
+del nuevo tipo esté [configurada para mostrarlos](../../admin/description-setup/change-form-field.md). Las autoridades que hayas
+elegido en **Otras formas del nombre** no se guardan si no son del nuevo tipo.
 
-Un campo se encuentra, y los cambios se guardan sin salir, [igual que en una descripción](../describe/edit-description.md).
+**Ir a un campo** y **Guardar y seguir** funcionan igual que [al editar una descripción](../describe/edit-description.md).
 
-Quien consulta el catálogo no ve la autoridad hasta que puede ver alguna descripción que tenga su nombre o, si es una materia o un
-lugar, el de otra de las que tiene dentro en el [tesauro](../thesauri/index.md).
+Quien consulta el catálogo no ve una autoridad mientras no esté en alguna descripción que pueda ver. En el caso de una materia o un
+lugar, basta con que lo esté otro de los que tiene por debajo en el [tesauro](../thesauri/index.md).
 
 ## Familias
 
-Una familia se escribe en las descripciones en los mismos campos que las personas. Conviene darla de alta antes, con el tipo
-**Familia**, porque un nombre nuevo escrito en **Personas** se crea como persona, y el tipo no se puede cambiar después. Si la
-familia ya existe, la descripción se enlaza con ella.
+En las descripciones, las familias se escriben en los mismos campos que las personas. Si la familia ya está dada de alta con el tipo
+**Familia**, la descripción se enlaza con ella. En cambio, un nombre nuevo escrito en **Personas** se crea como persona, y ese tipo
+ya no se puede cambiar, por lo que conviene dar de alta la familia antes de describir.
 
 ## Nombres repetidos
 
-Dos autoridades pueden tener el mismo nombre si son de tipos distintos, como una persona y una materia, pero no si son del
-mismo tipo. Tampoco pueden llamarse igual una persona y una familia.
+Dos autoridades del mismo tipo no pueden llamarse igual, y tampoco una persona y una familia. En los demás casos sí, por ejemplo una
+persona y una materia.
 
-Al crear una autoridad desde aquí no se avisa si ya hay otra que solo cambia en las tildes o en las mayúsculas, como «Matias
-Corbalan Ortega» y «Matías Corbalán Ortega». Cuando ya existen las dos, [se pueden unir](merge-name-forms.md).
+Si creas la autoridad desde **Autoridades** y ya hay otra que solo se diferencia en las tildes o en las mayúsculas, como «Matias
+Corbalan Ortega» y «Matías Corbalán Ortega», no aparece ningún aviso y te quedas con las dos. Después [se pueden
+unir](merge-name-forms.md).
