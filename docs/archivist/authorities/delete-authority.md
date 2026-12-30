@@ -7,25 +7,22 @@ tags:
 
 # Eliminar una autoridad
 
-Se hace en la lista de [**Autoridades**](find-authority.md), con el icono **Eliminar** de su fila. Antes verás sus datos, para que
-te asegures de que es la correcta, porque una vez eliminada no se puede recuperar.
-
-Las descripciones que la usaban siguen mostrando su nombre, y al guardar cualquiera de ellas la autoridad se crea otra vez. Antes
-de eliminarla puedes [ver qué descripciones la usan](view-authority-descriptions.md).
+Una autoridad que se elimina de la lista de [**Autoridades**](find-authority.md) no se puede recuperar. [Las descripciones que la
+usaban](view-authority-descriptions.md) siguen mostrando su nombre, y al guardar cualquiera de ellas la autoridad se crea otra vez.
 
 Cuando un mismo nombre está escrito de dos formas, no elimines la incorrecta: [únela a la correcta](merge-name-forms.md), y sus
 descripciones pasarán a mostrar la forma autorizada.
 
 ## Autoridades unidas a otras
 
-En la lista de **Autoridades** no se puede eliminar ninguna de dos autoridades unidas sin [separarlas
-antes](merge-name-forms.md#separar-las-dos-formas). Si pulsas **Eliminar** en la que tiene **no** en **Forma Autorizada**, los
-datos que verás son los de la autoridad a la que está unida.
+Para eliminar una autoridad unida a otra, sea o no la forma autorizada, primero hay que
+[separarlas](merge-name-forms.md#separar-las-dos-formas). Si pulsas **Eliminar** en una forma no autorizada sin haberla separado,
+aparecen los datos de la autorizada.
 
 ## Materias y lugares de un tesauro
 
-Una materia o un lugar que en el [tesauro](index.md) tiene un término general, términos específicos o términos relacionados no se
-puede eliminar en **Autoridades**, sino en **Tesauros**, en el menú.
+Cuando una materia o un lugar tiene en el [tesauro](index.md) un término general, términos específicos o términos relacionados, solo se
+puede eliminar en **Tesauros**.
 
 Al eliminar allí un término, sus términos específicos se conservan y pasan a su término general o, si no lo tiene, al primer
-nivel. En cambio, sus otras formas del nombre se eliminan con él, sin que haya que separarlas antes.
+nivel. Las formas no preferentes que tenga unidas se eliminan con él, sin que haya que separarlas antes.
