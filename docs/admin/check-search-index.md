@@ -22,7 +22,7 @@ continúa.
 La comprobación compara el índice con la base de datos y no cambia ninguno de los dos. Encuentra las descripciones que no
 están en el índice, las que siguen en él después de eliminarlas y las anticuadas, es decir, las que están en el índice con
 los datos de antes del último cambio. **Ver cuáles** abre la lista, que se puede descargar para abrirla con una hoja de
-cálculo.
+cálculo. Su ventana se puede ampliar con **Agrandar**, y la próxima vez se abre como la dejaste.
 
 La misma pantalla muestra, aunque no se haga una comprobación, los cambios sin confirmar. Son los de las descripciones que se
 han guardado sin que el índice haya confirmado el cambio, por ejemplo porque el motor de búsqueda ha fallado. Hasta que se
