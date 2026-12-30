@@ -16,8 +16,8 @@ archivo que tiene descripciones [no se puede eliminar](delete-archive.md).
 
 En **Plantillas de descripción** se eligen [los campos](change-form-field.md) que aparecen al describir y [su
 orden](arrange-form-fields.md). Un cambio en una plantilla afecta también a las descripciones que ya existen. Si solo lo
-necesitas en algunas, [duplica la plantilla](create-form.md) y cambia la copia. Las descripciones nuevas se abren con [la
-primera plantilla de la lista](default-form.md).
+necesitas en algunas, [duplica la plantilla](create-form.md), cambia la copia y elígela en esas descripciones. Las descripciones
+nuevas se abren con [la primera plantilla de la lista](default-form.md).
 
 En **Listas de valores** se [añaden opciones](add-list-value.md) a algunas listas de la aplicación, como la de prioridades de
 una solicitud.
