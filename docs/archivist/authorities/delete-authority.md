@@ -17,8 +17,9 @@ Al eliminarla, [las descripciones que la usan](view-authority-descriptions.md) s
 ellas, la autoridad se crea otra vez, como con cualquier nombre nuevo.
 
 Los [cargos y las relaciones](write-offices-and-relations.md) que se escribieron en su ficha se pierden, y dejan de aparecer también
-en las de las otras autoridades. Si un cargo se escribió en la ficha de la otra autoridad, se conserva allí, pero el
-nombre de la que has eliminado ya no tiene enlace.
+en las de las otras autoridades. Los que se escribieron en la ficha de la otra autoridad se conservan allí, aunque el
+nombre de la que has eliminado ya no tiene enlace. Antes de confirmar se ve con qué autoridades se pierden y con cuáles se
+conservan.
 
 ## Autoridades unidas a otras
 

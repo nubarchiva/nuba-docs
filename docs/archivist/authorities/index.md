@@ -7,7 +7,7 @@ tags:
 
 # Autoridades
 
-La mayoría de las autoridades se crean solas. Al guardar una descripción, los nombres nuevos de su apartado **Puntos de
+Al guardar una descripción, los nombres nuevos de su apartado **Puntos de
 acceso** [se dan de alta](../describe/add-access-points.md) como autoridades, cada uno con el tipo que corresponde a su
 campo: **Lugar**, **Persona**, **Institución**, **Congreso** o, si se ha escrito en **Materias**, **Materia**. También
 puedes [crear una autoridad](create-authority.md) antes de usarla, para completar sus datos, y conviene hacerlo con [las
@@ -27,8 +27,7 @@ entre las dos. Después [se pueden unir](merge-name-forms.md), y **Autoridades**
 Si en lugar de unirla [eliminas una autoridad](delete-authority.md), las descripciones conservan su nombre, y la
 autoridad se crea otra vez al guardar cualquiera de ellas.
 
-Las materias y los lugares tienen además su propia página, [**Tesauros**](../thesauri/index.md), donde se ordenan unos dentro de
-otros, se unen y se les cambia el nombre.
+Las materias y los lugares tienen además su propia página, [**Tesauros**](../thesauri/index.md), donde se ordenan por términos generales y específicos, se unen y se les cambia el nombre.
 
 ## Tareas
 
