@@ -7,28 +7,26 @@ tags:
 
 # Descripción
 
-El nivel superior de una descripción [se puede cambiar después de crearla](move-description.md). Si mueves una serie, sus
-expedientes siguen dentro de ella.
+El nivel superior de una descripción [se puede cambiar después de crearla](move-description.md).
 
 Los campos que aparecen al describir, y cuáles son obligatorios, dependen de la **Plantilla**, que [un administrador puede
-modificar](../../admin/description-setup/change-form-field.md). Si un campo tiene ayuda, se muestra con el icono de
-información que hay junto a su nombre o pulsando F1 con el cursor en el campo.
+modificar](../../admin/description-setup/change-form-field.md). La ayuda de un campo, si la tiene, se abre también pulsando
+F1 con el cursor en él.
 
 Elegir otra plantilla solo cambia los campos que ves. La descripción se seguirá abriendo con la plantilla que tenía, salvo
 que selecciones **Abrir siempre con «…»** en la misma lista y guardes la descripción.
 
 ![La lista «Plantilla» desplegada en un expediente, con las plantillas, «Registro MARC» y, al final, «Abrir siempre con» y el nombre de la plantilla elegida.](../../assets/screenshots/es/archivist/describe/template-list.png){ width="439" }
 
-Los datos de los campos que la nueva plantilla no tiene se conservan. Los que acabas de escribir pasan al final de la página y
-se guardan con los demás. Los que ya estaban guardados no se ven hasta que eliges una plantilla que los tenga o el
+Al cambiar de plantilla no se pierde ningún dato. Lo que acabas de escribir en un campo que la nueva no tiene pasa al final
+de la página y se guarda con lo demás. Lo que ya estaba guardado no se ve hasta que eliges una plantilla que lo tenga o el
 **Registro MARC**.
 
-Lo que antes se hacía con el botón «Edición MARC» está ahora en la lista **Plantilla**, en **Registro MARC**, salvo que
-nubarchiva esté configurado para ocultarlo. Sirve para corregir un dato en su etiqueta MARC cuando no se puede hacer desde
-ninguna plantilla.
+El **Registro MARC**, en la misma lista, es lo que antes abría el botón «Edición MARC». Sirve para corregir un dato en su
+etiqueta MARC cuando no se puede hacer desde ninguna plantilla. Si no aparece, es que nubarchiva está configurado para
+ocultarlo.
 
-Para no empezar desde cero, puedes [duplicar una descripción parecida](create-similar-descriptions.md) o, si ya tienes los
-datos en una hoja de cálculo, [importarla](../../admin/import-export/import-spreadsheet.md).
+Si ya tienes los datos en una hoja de cálculo, puedes [importarla](../../admin/import-export/import-spreadsheet.md).
 
 Si el nombre de una persona, un lugar o una materia no coincide exactamente con el de una autoridad, incluidas las tildes, al
 guardar [se crea una autoridad nueva](add-access-points.md).
