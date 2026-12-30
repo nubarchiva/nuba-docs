@@ -12,8 +12,8 @@ otra y [eliminar la primera](delete-authority.md).
 
 Si cambias el tipo cuando ya has escrito algo, los datos que no tienen campo en el nuevo pasan al final de la ficha y se guardan con
 los demás. Los que no quieras tienes que borrarlos ahí, porque al volver a editar la autoridad ya no se ven, salvo que la plantilla
-del nuevo tipo esté [configurada para mostrarlos](../../admin/description-setup/change-form-field.md). Las autoridades que hayas
-elegido en **Otras formas del nombre** no se guardan si no son del nuevo tipo.
+del nuevo tipo esté [configurada para mostrarlos](../../admin/description-setup/change-form-field.md). En cambio, lo que
+hayas escrito en **Otras formas del nombre**, **Cargos** y **Relaciones** no se guarda con el nuevo tipo.
 
 **Ir a un campo** y **Guardar y seguir** funcionan igual que [al editar una descripción](../describe/edit-description.md).
 

@@ -18,7 +18,7 @@ ellas, la autoridad se crea otra vez, como con cualquier nombre nuevo.
 
 Los [cargos y las relaciones](write-offices-and-relations.md) que se escribieron en su ficha se pierden, y dejan de aparecer también
 en las de las otras autoridades. Los que se escribieron en las otras se conservan en ellas, con el nombre de la eliminada sin
-enlace. Antes de que confirmes se indica con qué autoridades son unos y otros.
+enlace.
 
 ## Autoridades unidas a otras
 
