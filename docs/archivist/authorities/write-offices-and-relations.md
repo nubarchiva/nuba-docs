@@ -18,22 +18,23 @@ familia.
 ## Relaciones
 
 En **Relaciones** se escriben los parentescos de una persona. En una institución se escribe cuál es su superior y a cuál
-sustituyó. También basta con escribirlas en una de las dos fichas. Si en la de una persona eliges **Hijo o hija de**, en la de su
-padre o su madre aparece ya **Padre o madre de**.
+sustituyó. También basta con hacerlo en una de las dos fichas. En la otra aparece la relación contraria: quien es **Hijo o hija
+de** en una es **Padre o madre de** en la otra.
 
 Para cualquier otra relación, también con un congreso, está **Tiene relación con**. En este caso la otra autoridad no se crea al
 guardar, porque podría ser de cualquier tipo, y hay que [darla de alta antes](create-authority.md).
 
 ## Familias
 
-Los miembros de una familia se escriben en su ficha, en **Miembros**, o en la de cada persona, con la relación **Miembro de**. Al
-editar la familia solo se ven sus miembros. Si tiene relación con otra autoridad, se escribe y se quita en la ficha de la otra.
+Los miembros de una familia se escriben en su ficha, en **Miembros**, o en la de cada persona, con la relación **Miembro de**. Las
+demás relaciones de una familia, como la que tiene con una institución, no se ven al editarla. Se escriben y se quitan en la ficha
+de la institución.
 
 ## Qué ve quien consulta el catálogo
 
 En la ficha pública de un ayuntamiento no aparecen todos los alcaldes que hayas escrito, sino solo los que están en alguna
-descripción que se pueda consultar. Lo mismo ocurre con cualquier otro cargo o relación. En cambio, el nombre de una
-[autoridad eliminada](delete-authority.md) sí aparece.
+descripción que se pueda consultar. Lo mismo ocurre con cualquier otro cargo o relación. Pero si eliminas la autoridad de uno de
+esos alcaldes, [su nombre puede quedar a la vista](delete-authority.md).
 
 ## Elegir el cargo al describir
 

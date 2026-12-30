@@ -21,9 +21,9 @@ Los datos van en apartados, como **Identificación** o **Contexto**, y cada arch
 descripción tiene imágenes u otros ficheros, al principio se ven los datos principales, como el título, las fechas, la
 signatura o las condiciones de uso, y los demás se abren con **Más información**.
 
-El nombre de una persona, una familia, una institución, un lugar o una materia lleva a su ficha, que puede contar su historia, los
-cargos que tuvo y sus relaciones con otras personas o instituciones. Desde ella se llega a todas las descripciones en las que aparece. Si un nombre no
-tiene ficha, o si el archivo lo ha configurado así, lleva directamente a esas descripciones.
+El nombre de una persona, una familia, una institución, un lugar o una materia lleva a su ficha. En la de una persona, por
+ejemplo, puedes encontrar su historia, los cargos que tuvo y su familia. Desde ella se llega a todas las descripciones en las que
+aparece. Si un nombre no tiene ficha, o si el archivo lo ha configurado así, lleva directamente a esas descripciones.
 
 En la ficha de una serie o de un fondo, **Consultar descripciones en niveles inferiores**, al final, busca todo lo que hay dentro.
 

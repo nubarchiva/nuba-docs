@@ -7,8 +7,8 @@ tags:
 
 # Ver y recuperar versiones de una autoridad
 
-Quien puede editar las autoridades puede ver quién ha cambiado cada una y cuándo, y recuperar los datos que tenía
-antes de un cambio.
+Si tienes permiso para editar las autoridades, puedes ver los cambios de cada una, con su autor y su fecha, y recuperar los datos
+que tenía antes de un cambio.
 
 ## Ver qué cambió
 
@@ -31,9 +31,9 @@ Para dejarlos como quedaron con el cambio, pulsa el mismo botón debajo de **Des
 
 ## Recuperar el nombre
 
-Un nombre anterior se puede recuperar aunque la autoridad lo conserve como otra forma del nombre o como forma oculta.
-El nombre al que sustituye queda en el historial, pero no entre las otras formas. El recuperado pasa a todas las
-descripciones enlazadas con la autoridad.
+Un nombre anterior se puede recuperar aunque la autoridad lo conserve como otra forma del nombre o como forma oculta. El nombre
+que tenía hasta entonces queda en el historial, pero no entre las otras formas. El recuperado pasa a todas las descripciones
+enlazadas con la autoridad.
 
 No se puede recuperar si ahora lo tiene otra autoridad del mismo tipo, como nombre o como una de sus otras formas. Tampoco si es el
 de una persona y ahora lo tiene una familia, o al revés.
@@ -45,8 +45,8 @@ o las quitó.
 
 De una autoridad que está unida a otra puedes ver el historial, pero no recuperar datos.
 
-Un [cargo o una relación](write-offices-and-relations.md) solo consta en el historial de la ficha donde se escribió, aunque se haya
-quitado desde la otra. Si no está en el de una, búscalo en el de la otra.
+Un [cargo o una relación](write-offices-and-relations.md) solo consta en el historial de la ficha donde se escribió, aunque se
+haya quitado desde la otra.
 
 ## Versiones incompletas o sin autor
 
@@ -54,4 +54,4 @@ La versión más antigua se llama «Primera versión guardada» si la autoridad 
 guardar los cambios. Sus datos son los que había antes del primer cambio guardado o, si la autoridad no ha cambiado
 desde entonces, los actuales, que pueden no ser los originales.
 
-Un «Cambio sin autor ni fecha» se hizo fuera de nubarchiva: consta qué cambió, pero no quién ni cuándo.
+Un «Cambio sin autor ni fecha» se hizo fuera de nubarchiva.

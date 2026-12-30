@@ -7,8 +7,8 @@ tags:
 
 # Eliminar una autoridad
 
-Las autoridades se eliminan en la lista de [**Autoridades**](find-authority.md), con el icono **Eliminar** de su fila. Antes verás
-sus datos, para que te asegures de que es la correcta, porque una vez eliminada no se puede recuperar.
+Las autoridades se eliminan en la lista de [**Autoridades**](find-authority.md), con el icono **Eliminar** de su fila. Una
+autoridad eliminada no se puede recuperar.
 
 Si la autoridad está repetida, no la elimines: [únela a la correcta](merge-name-forms.md), y sus descripciones pasarán a mostrar la
 forma autorizada.
@@ -16,11 +16,11 @@ forma autorizada.
 Al eliminarla, [las descripciones que la usan](view-authority-descriptions.md) siguen mostrando su nombre. Si después guardas una de
 ellas, la autoridad se crea otra vez, como con cualquier nombre nuevo.
 
-Los [cargos y las relaciones](write-offices-and-relations.md) que se escribieron en su ficha se pierden, y dejan de aparecer también
-en las de las otras autoridades. Los que se escribieron en la ficha de la otra autoridad se conservan allí, aunque el
-nombre de la que has eliminado ya no tiene enlace. Ese nombre lo ve también quien consulta el catálogo, incluso si antes no lo veía,
-así que si no debe verlo, quita la relación antes de eliminarla. Antes de confirmar se ve con qué autoridades se pierden y con cuáles se
-conservan.
+Los [cargos y las relaciones](write-offices-and-relations.md) que se escribieron en su ficha se pierden, y dejan de aparecer
+también en las de las otras autoridades. Los que se escribieron en la ficha de la otra autoridad se conservan allí, aunque el
+nombre de la que has eliminado ya no tiene enlace. Además, queda a la vista de quien consulta el catálogo, aunque la autoridad no
+lo estuviera. Para evitarlo, quita la relación antes de eliminarla. La ventana que pide confirmar dice qué cargos y relaciones se
+pierden y cuáles se conservan.
 
 ## Autoridades unidas a otras
 
