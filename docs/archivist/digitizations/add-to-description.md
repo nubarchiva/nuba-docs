@@ -33,7 +33,8 @@ solo lectura, el botón **Subir ficheros** no aparece, y **Elegir ficheros ya su
 
 Con **Elegir ficheros ya subidos** se añaden los que ya están en el gestor, por ejemplo porque [se han subido todos
 juntos](upload-to-manager.md). Los que marcas en una carpeta siguen marcados al pasar a otra, así que puedes elegir
-ficheros de varias antes de pulsar **Vincular**.
+ficheros de varias antes de pulsar **Vincular**. La ventana se puede ampliar con **Agrandar**, y la próxima vez se abre
+como la dejaste.
 
 ![La ventana «Elegir ficheros ya subidos» dentro de la carpeta capturas-visitante, con libro-de-cuentas.png marcado, «Seleccionados (1)» y el botón «Vincular (1)».](../../assets/screenshots/es/archivist/digitizations/select-resources.png){ width="739" }
 
