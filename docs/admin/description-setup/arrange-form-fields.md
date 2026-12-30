@@ -8,7 +8,7 @@ tags:
 # Ordenar los campos y agruparlos en áreas
 
 Abre la plantilla en **Administración**, apartado **Configuración de la descripción**, **Plantillas de descripción**, y arrastra
-cada campo a su sitio. En una plantilla larga es más cómodo usar **Mover**.
+cada campo a su sitio.
 
 Para crear un área, marca los campos que vaya a tener y pulsa **Añadir área**. Si después quitas el área, sus campos se quedan en
 la plantilla.

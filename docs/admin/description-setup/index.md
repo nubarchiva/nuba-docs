@@ -7,12 +7,11 @@ tags:
 
 # Configuración de la descripción
 
-Los cambios que haces en **Administración**, apartado **Configuración de la descripción**, afectan a todos los usuarios desde que
-los guardas.
+En **Administración**, apartado **Configuración de la descripción**, se decide qué se puede rellenar y elegir al describir.
 
-En **Archivos** están los centros que se pueden elegir al describir y al buscar. Puedes [añadir otro](add-archive.md) o [cambiar
-su imagen, su web y sus notas](change-archive.md), que aparecen en la ficha de todas sus descripciones. Un archivo que tiene
-descripciones [no se puede eliminar](delete-archive.md).
+En **Archivos** están los centros que se pueden elegir al describir y al buscar. Se pueden
+[añadir](add-archive.md) y [cambiar](change-archive.md). La imagen, la web y las notas de un archivo aparecen en la ficha de todas
+sus descripciones. Si tiene alguna, [no se puede eliminar](delete-archive.md).
 
 En **Plantillas de descripción** se eligen [los campos](change-form-field.md) que aparecen al describir y [su
 orden](arrange-form-fields.md). Un cambio en una plantilla afecta también a las descripciones que ya existen. Si solo lo necesitas
