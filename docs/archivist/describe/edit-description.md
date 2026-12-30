@@ -7,51 +7,48 @@ tags:
 
 # Editar una descripción
 
-Al crear o editar una descripción puedes ir guardando los cambios sin salir de ella, con **Guardar y seguir** o pulsando
-Ctrl+S (Cmd+S en un Mac).
+Con **Guardar y seguir**, o con Ctrl+S (Cmd+S en un Mac), guardas los cambios y sigues en la descripción, también mientras la
+estás creando. La tecla Intro no guarda y, en una lista de nombres como **Materias**, añade una fila para escribir otro.
 
-La tecla Intro no guarda. En una lista de nombres, como **Materias**, abre una fila para añadir otro.
-
-Con cambios sin guardar, el botón **Cerrar** pasa a llamarse **Descartar**.
+El botón **Cerrar** sale de la descripción. Con cambios sin guardar se llama **Descartar**, y los pierdes al confirmarlo.
 
 ## Encontrar un campo
 
-En **Ir a un campo**, o pulsando Ctrl+K (Cmd+K en un Mac), se busca por el nombre del campo, por el de una de sus casillas o por
-el de un área. Después, lo primero de esa lista permite volver al campo en el que estabas.
+**Ir a un campo**, que también se abre con Ctrl+K (Cmd+K en un Mac), busca por el nombre de los campos, de sus casillas y de las
+áreas. Una vez que has ido a un campo, lo primero que aparece en esa lista es el campo en el que estabas antes, por si quieres
+volver a él. Las plantillas que tienen al menos cinco áreas y más de quince campos llevan además un **Índice** de las áreas, que no
+aparece si la pantalla es estrecha.
 
-Si la plantilla tiene cinco áreas o más y más de quince campos, también hay un **Índice** de las áreas, salvo en una pantalla
-estrecha.
+Las áreas y los campos que no uses se pueden plegar. Seguirán plegados, solo para ti, en todas las descripciones que abras con la
+misma plantilla, y sus datos se guardan igual que los demás. Si vas a uno de ellos desde **Ir a un campo**, se despliega, pero la
+próxima vez volverá a estar plegado. Los campos obligatorios no se pueden plegar mientras estén vacíos.
 
-Las áreas y los campos que no usas se pueden plegar, y sus datos se guardan igual que los demás. El icono para plegar un campo
-solo aparece al pasar el ratón por encima. Con el teclado, Alt+Intro pliega el campo en el que está el cursor, y
-Alt+Mayús+Intro, su área. En un Mac son Opción+Cmd+Intro y Opción+Mayús+Cmd+Intro. Un campo obligatorio no se puede plegar
-mientras esté vacío.
+El icono para plegar un campo no se ve hasta que pasas el ratón por encima. Con el teclado, el campo en el que está el cursor se
+pliega con Alt+Intro, y su área, con Alt+Mayús+Intro. En un Mac se hace con Opción+Cmd+Intro y con Opción+Mayús+Cmd+Intro.
 
-![Un área plegada, «Medio físico», con el número de campos que tiene, y otra desplegada, «Contexto», con el icono para plegar uno de sus campos.](../../assets/screenshots/es/archivist/describe/folded-area.png){ width="832" }
+![El área «Medio físico», plegada, con el texto «3 campos, sin datos», y debajo el área «Contexto», desplegada, con el icono para plegar su campo «Productor».](../../assets/screenshots/es/archivist/describe/folded-area.png){ width="832" }
 
-Lo que pliegas queda así, solo para ti, en todas las descripciones que se abren con esa plantilla. Si llegas a un campo plegado
-desde **Ir a un campo**, se despliega solo esa vez. nubarchiva recuerda también si has marcado **Solo campos con datos** y dónde
-has dejado el índice, pero en todas las plantillas.
+Si marcas **Solo campos con datos**, seguirá marcado cuando abras otras descripciones, aunque tengan otra plantilla. El índice
+también se queda donde lo hayas puesto.
 
 ## Cuando los cambios no se guardan
 
-Si falta un dato obligatorio o hay alguno mal escrito, no se guarda ningún cambio, tampoco los que están bien. En el aviso de
-arriba están los campos que hay que corregir, y al pulsar uno vas directamente a él.
+Si falta un dato obligatorio o hay alguno mal escrito, no se guarda ningún cambio, tampoco los que están bien. Para ir a cada
+campo que hay que corregir, pulsa su nombre en el aviso de arriba. Las fechas que no se conocen con exactitud se pueden escribir
+de forma aproximada, como «Hacia 1930».
 
 ![El campo «Fecha(s) de producción» de un expediente, con un periodo de 1748 a 1740 y, debajo, el error «La fecha final es anterior a la inicial. Corrígela.».](../../assets/screenshots/es/archivist/describe/field-error.png){ width="631" }
 
-Si no conoces la fecha exacta, puedes escribirla de forma aproximada, como «Hacia 1930».
-
-Cuando dos personas editan a la vez la misma descripción, solo valen los cambios de la primera que guarda. Al guardar, la
-segunda recibe un aviso, y tiene que volver a abrir la descripción y repetir los suyos.
+Si dos personas editan a la vez la misma descripción, solo valen los cambios de la primera que guarda. A la segunda le
+aparece un aviso al guardar, y tiene que volver a abrir la descripción y repetir los suyos.
 
 ## Otras formas de cambiar una descripción
 
-La descripción pasa sola al estado **Prestada** al [registrar el préstamo](../requests/handle-request.md), y a **Descrita** al
-[registrar la devolución](../requests/register-return.md).
+El estado **Prestada** se pone solo al [registrar el préstamo](../requests/handle-request.md) y, al [registrar la
+devolución](../requests/register-return.md), la descripción pasa a **Descrita**.
 
-Si te equivocas en un cambio que ya has guardado, puedes [recuperar los datos anteriores](recover-version.md) desde el
-historial de la descripción.
+Después de guardar un cambio, los datos que había antes [se pueden recuperar](recover-version.md) desde el historial de la
+descripción.
 
-También se puede configurar nubarchiva para [cambiar un campo en todas las descripciones de una
-búsqueda](modify-many-descriptions.md), sin abrirlas una a una.
+nubarchiva también se puede configurar para [cambiar un campo en todas las descripciones de una
+búsqueda](modify-many-descriptions.md) sin abrirlas una a una.
