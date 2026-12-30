@@ -36,6 +36,8 @@ Una descripción creada con **Nueva descripción** es privada, y una creada con 
 Para que aparezca en el catálogo público, su **Visibilidad** tiene que ser [**Acceso Libre**](../opac/publish-in-opac.md). Ese
 campo no se ve al describir hasta que un administrador lo activa.
 
+Mientras describes, puedes guardar [sin salir de la descripción](edit-description.md), con **Guardar y seguir** o Ctrl+S.
+
 ## Tareas
 
 Puedes hacerlas con el rol **Archivero** o **Administrador**.

@@ -15,6 +15,9 @@ en el nuevo tipo pasan al final de la ficha. Si no los quieres, bórralos antes 
 demás y al editar la autoridad ya no se muestran. En cambio, las autoridades que hayas elegido en **Otras formas del
 nombre** no se guardan si el nuevo tipo no es el suyo.
 
+Una autoridad se guarda, y se corrige lo que esté mal, [como una descripción](../describe/edit-description.md): **Guardar y
+seguir** la guarda sin salir de ella.
+
 El tipo de una autoridad ya guardada no se puede cambiar: hay que crear otra con el tipo correcto.
 
 ## Nombres repetidos
