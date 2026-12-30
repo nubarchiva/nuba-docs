@@ -14,8 +14,8 @@ Al cambiar el tipo se conserva lo que hayas escrito, y los datos que no tienen c
 Borra ahí los que no quieras. Los demás se guardan, aunque no se vean cuando vuelvas a editar la autoridad. Lo que hayas elegido
 en **Otras formas del nombre** solo se guarda si es del mismo tipo que la autoridad.
 
-**Guardar y seguir**, o Ctrl+S, guarda la autoridad sin salir de ella. La tecla Intro no la guarda. Es igual que [al editar una
-descripción](../describe/edit-description.md).
+**Guardar y seguir**, o Ctrl+S, guarda la autoridad sin salir de ella. La tecla Intro no la guarda. Si falta un dato
+obligatorio o hay alguno mal escrito, se corrige [como en una descripción](../describe/edit-description.md).
 
 ## Nombres repetidos
 
