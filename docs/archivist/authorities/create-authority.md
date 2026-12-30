@@ -7,19 +7,15 @@ tags:
 
 # Crear una autoridad
 
-Las autoridades se crean en **Autoridades**, con **Añadir autoridad**. Lo primero es elegir el **Tipo**, porque de él dependen
-los demás campos: una persona, por ejemplo, tiene **Fecha de nacimiento** y **Fecha de fallecimiento**.
+Al crear una autoridad con **Añadir autoridad**, su **Tipo** solo se puede cambiar hasta que la guardas por primera vez. Si ya
+está guardada con un tipo equivocado, crea otra con el correcto y [elimina la primera](delete-authority.md).
 
-El tipo solo se puede cambiar antes de guardar la autoridad por primera vez. Si te equivocas y ya está guardada, hay que crear
-otra con el tipo correcto.
+Al cambiar el tipo se conserva lo que hayas escrito, y los datos que no tienen campo en el nuevo pasan al final de la ficha.
+Borra ahí los que no quieras. Los demás se guardan, aunque no se vean cuando vuelvas a editar la autoridad. Lo que hayas elegido
+en **Otras formas del nombre** solo se guarda si es del mismo tipo que la autoridad.
 
-Al cambiar el tipo se conserva lo que hayas escrito, y los datos que no tienen campo en el nuevo pasan al final de la ficha. Si no
-los quieres, bórralos antes de guardar, porque se guardan con los demás y después, al editar la autoridad, ya no se ven. En
-cambio, las autoridades que hayas elegido en **Otras formas del nombre** no se guardan si son de un tipo distinto del nuevo.
-
-La autoridad se guarda [igual que una descripción](../describe/edit-description.md): con **Guardar y seguir** o Ctrl+S
-guardas sin salir de la ficha, Intro no guarda, **Cerrar** sale cuando no hay cambios y, si hay algún error, no se guarda nada
-hasta que lo corriges.
+**Guardar y seguir**, o Ctrl+S, guarda la autoridad sin salir de ella. La tecla Intro no la guarda. Es igual que [al editar una
+descripción](../describe/edit-description.md).
 
 ## Nombres repetidos
 
