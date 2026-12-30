@@ -18,9 +18,8 @@ elige los de su catálogo. En el móvil, los filtros están en **Filtrar**.
 
 ![Los resultados de buscar «Oscaria», con la etiqueta «Cualquier término contiene Oscaria» y, a la izquierda, los filtros «Personas», «Archivo» y «Nivel de descripción».](../assets/screenshots/es/visitor/results.png){ width="652" }
 
-Los filtros de personas e instituciones empiezan por los nombres con más descripciones. Si hay muchos, al pasar el ratón por el
-filtro sale **Buscar**, que encuentra los demás por cualquiera de sus palabras, como el segundo apellido. En el móvil se ve
-siempre.
+Los filtros de personas e instituciones empiezan por los nombres con más descripciones. Si hay muchos, al pasar el ratón sale
+**Buscar**, que encuentra los demás por cualquiera de sus palabras, como el segundo apellido. En el móvil siempre se ve.
 
 ## Filtrar por materias y lugares
 
