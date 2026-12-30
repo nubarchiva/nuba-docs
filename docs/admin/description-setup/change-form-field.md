@@ -23,6 +23,6 @@ Las autoridades también tienen plantillas, una para cada tipo, y sus campos se 
 
 ## Campos que no se pueden mostrar
 
-Si al describir aparece «Este campo no se puede mostrar.», es que el campo está mal configurado. El motivo se
-ve en la plantilla, al elegir el campo, que lleva la marca **Revisar**. Lo que ya tenía escrito se conserva, y los demás campos se pueden seguir
-rellenando y guardando.
+Si al describir aparece «Este campo no se puede mostrar.», es que el campo está mal configurado. El motivo se ve en la
+plantilla, al elegir el campo, que lleva la marca **Revisar**. Lo que ya tenía escrito se conserva, y los demás campos se
+pueden seguir rellenando y guardando.
