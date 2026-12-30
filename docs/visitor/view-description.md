@@ -41,7 +41,7 @@ resultados** abre la lista por donde la dejaste, y **Nueva búsqueda**, la búsq
 
 ## Generar un PDF o descargar la ficha
 
-**Generar PDF**, a la derecha de la signatura, ofrece la ficha en PDF, para imprimirla o guardarla. El archivo puede tener varios modelos, como **ISAD
+**Generar PDF**, a la derecha de la signatura o, si no la hay, del título, ofrece la ficha en PDF, para imprimirla o guardarla. El archivo puede tener varios modelos, como **ISAD
 Completo**, y el PDF de cada uno se abre con **(versión PDF)**. En una pantalla estrecha,
 **Generar PDF** puede estar en **Más acciones** (⋮).
 
