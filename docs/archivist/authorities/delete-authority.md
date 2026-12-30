@@ -17,17 +17,17 @@ Al eliminarla, [las descripciones que la usan](view-authority-descriptions.md) s
 ellas, la autoridad se crea otra vez, como con cualquier nombre nuevo.
 
 Los [cargos y las relaciones](write-offices-and-relations.md) que se escribieron en su ficha se pierden, y dejan de aparecer también
-en las de las otras autoridades. Los que se escribieron en las otras se conservan en ellas, con el nombre de la eliminada sin
-enlace.
+en las de las otras autoridades. Si un cargo se escribió en la ficha de la otra autoridad, se conserva allí, pero el
+nombre de la que has eliminado ya no tiene enlace.
 
 ## Autoridades unidas a otras
 
-Cuando dos autoridades están unidas, no se puede eliminar ninguna hasta que [las separes](merge-name-forms.md#separar-un-nombre). Si
-pulsas **Eliminar** en la que tiene **no** en **Forma Autorizada**, los datos que aparecen son los de la otra.
+Cuando dos autoridades están unidas, no se puede eliminar ninguna hasta que [las separes](merge-name-forms.md#separar-un-nombre). Aunque
+pulses **Eliminar** en la fila de la forma no autorizada, los datos que aparecen son los de la autorizada.
 
 ## Materias y lugares del tesauro
 
 Una materia o un lugar que en el [tesauro](../thesauri/index.md) tiene un término general, términos específicos o términos
 relacionados no se puede eliminar desde **Autoridades**, sino en **Tesauros**, en el menú. Sus términos específicos pasan a su
-término general o, si no lo tiene, al primer nivel. Si está unido a otras formas del nombre, allí no hace falta separarlas, porque
-se eliminan con él.
+término general o, si no lo tiene, al primer nivel. En **Tesauros** no hace falta separar antes las otras formas del nombre, porque se
+eliminan con el término.
