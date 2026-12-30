@@ -8,8 +8,9 @@ tags:
 # Unir autoridades repetidas
 
 Al unir dos personas, familias, instituciones o congresos, la autoridad que conservas recibe las descripciones de la otra, sus
-cargos y relaciones, sus notas y los datos que le faltaban. Si las dos tienen identificador, el de la que desaparece se pierde. La unión no se puede
-deshacer: aunque después [separes el nombre](#separar-un-nombre), las descripciones y los datos se quedan en la que conservaste.
+cargos y relaciones, sus notas y los datos que le faltaban. Si las dos tienen identificador, el de la que desaparece se pierde. La
+unión no se puede deshacer: aunque después [separes el nombre](#separar-un-nombre), las descripciones y los datos se quedan en la
+que conservaste.
 
 Las materias y los lugares se unen [en **Tesauros**](../thesauri/merge-terms.md).
 
@@ -46,11 +47,12 @@ los campos **Persona:** o **Institución:** de la búsqueda avanzada, con las mi
 
 Con **Unir con otra autoridad** eliges cómo queda, salvo que los nombres solo cambien en las mayúsculas, las tildes, los espacios o
 la puntuación del final: entonces queda oculto. En **Nombres que parecen repetidos** también lo eliges en los que se unen por
-separado. En los demás lo decide nubarchiva, y cada grupo lo dice antes de unir. Después puedes cambiarlo al editar la autoridad, con **Ocultar forma** y **Mostrar**.
+separado. En los demás lo decide nubarchiva, y cada grupo lo dice antes de unir. Después puedes cambiarlo al editar la autoridad,
+con **Ocultar forma** y **Mostrar**.
 
 ![El campo «Otras formas del nombre» con «Matías Corbalán» en su fila, el botón «Ocultar forma» y «Añadir otra forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="636" }
 
 ## Separar un nombre
 
-Un nombre se separa al editar la autoridad, con la papelera de su fila en **Otras formas del nombre**. No se borra: cuando guardas, vuelve a ser una autoridad aparte,
-con **sí** en **Forma Autorizada**. Los ocultos se separan con la papelera que tienen en **Ver las formas ocultas**.
+Un nombre se separa al editar la autoridad, con la papelera de su fila en **Otras formas del nombre**. No se borra: cuando guardas,
+vuelve a ser una autoridad aparte, con **sí** en **Forma Autorizada**. Los ocultos se separan con la papelera que tienen en **Ver las formas ocultas**.
