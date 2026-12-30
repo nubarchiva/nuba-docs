@@ -17,11 +17,11 @@ En **Nivel Superior** puedes escribir cualquier dato de la descripción que busc
 
 ![El campo «Nivel Superior» con «saldaña» escrito y, debajo, la lista de lo encontrado: el fondo «Estudio fotográfico Saldaña» y el expediente «Libro registro de retratos», cada uno con su nivel y sus fechas.](../../assets/screenshots/es/archivist/describe/superior-level-suggestions.png){ width="653" }
 
-![La ventana «Cuadro de clasificación» dentro de un fondo, con el campo «Título, signatura o fecha», el botón «Buscar», la ruta «Raíz > Ayuntamiento de Oscaria» y las series del fondo, cada una con un círculo para marcarla.](../../assets/screenshots/es/archivist/describe/superior-level.png){ width="640" }
-
 En el **Cuadro de clasificación**, que se abre con la lupa, **Buscar** muestra solo los resultados que están por debajo del nivel
 en el que has entrado. Los de otros fondos aparecen si en ese nivel no se encuentra ninguno. Para buscar en todos a la vez hay que
 volver antes a **Raíz**.
+
+![La ventana «Cuadro de clasificación» dentro de un fondo, con el campo «Título, signatura o fecha», el botón «Buscar», la ruta «Raíz > Ayuntamiento de Oscaria» y las series del fondo, cada una con un círculo para marcarla.](../../assets/screenshots/es/archivist/describe/superior-level.png){ width="640" }
 
 ## Enlazar otra descripción
 
