@@ -7,13 +7,14 @@ tags:
 
 # Editar una descripción
 
-Al guardar los cambios de una descripción se añade también lo que hayas escrito en un campo sin pulsar su botón **Añadir**. Un aviso indica qué se
-ha añadido, y con **Volver a la ficha** se abre otra vez el formulario para comprobarlo.
+Al guardar los cambios de una descripción se añade también lo que hayas escrito en un campo sin pulsar su botón
+**Añadir**. Un aviso indica qué se ha añadido, y con **Volver a la ficha** se abre otra vez la descripción para
+comprobarlo.
 
 Si dos personas editan a la vez la misma descripción, solo se guardan los cambios de la primera que pulsa **Guardar**. La
 segunda tiene que volver a abrir la descripción, que ya tendrá esos cambios, y repetir los suyos.
 
-Si sales del formulario con cambios sin guardar, el navegador te pide antes que lo confirmes.
+Si sales con cambios sin guardar, el navegador te pide antes que lo confirmes.
 
 El estado **Prestada** no hace falta ponerlo a mano. nubarchiva lo pone al [registrar el préstamo](../requests/handle-request.md)
 y, al [registrar la devolución](../requests/register-return.md), la descripción pasa a **Descrita**.

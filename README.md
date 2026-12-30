@@ -25,7 +25,7 @@ existe.
    buscadores.
 
 Las dos ramas se construyen en modo estricto en cada push y en cada pull request. Hacen fallar la construcción un
-enlace roto, una página que falta en la navegación, una cabecera o un tope que no siguen la
+enlace roto, una página que falta en la navegación, un área del menú con demasiadas páginas sin agrupar, una cabecera o un tope que no siguen la
 [guía de estilo](GUIA-DE-ESTILO.md#la-cabecera-de-la-página) y una dirección publicada que ya no responde
 ([Dónde va cada página](GUIA-DE-ESTILO.md#dónde-va-cada-página)).
 
@@ -69,7 +69,7 @@ nuba-docs/
 │   ├── assets/                Logos, hojas de estilos y scripts, como el que traduce el buscador
 │   └── CNAME                  Dominio del sitio
 ├── GUIA-DE-ESTILO.md          Cómo se escribe una página
-├── theme/                     Las dos plantillas del tema que la guía cambia
+├── theme/                     Las cuatro plantillas del tema que la guía cambia
 ├── mkdocs.yml                 Configuración del sitio y navegación
 ├── mkdocs-preview.yml         Lo que cambia en la vista previa de develop
 ├── redirects.yml              Adónde lleva cada dirección que ya no tiene página
@@ -95,8 +95,9 @@ printf 'zensical\npyyaml\n' \
 ```
 
 Si cambia la versión de `zensical-ui`, que es el tema, la construcción falla hasta que se revisan las piezas propias que
-dependen de ella: la traducción del buscador (`docs/assets/javascripts/search-es.js`) y las plantillas de `theme/`. Los
-pasos están al principio de `tools/check_theme.py`.
+dependen de ella: la traducción del buscador (`docs/assets/javascripts/search-es.js`), la lista que lo
+completa con las páginas más parecidas (`search-worker.js`), el ancho de la página y sus
+columnas (`reading.css` y `reading.js`), los grupos del menú (`menu-groups.js`) y las plantillas de `theme/`. Los pasos están al principio de `tools/check_theme.py`.
 
 ## Licencia
 
