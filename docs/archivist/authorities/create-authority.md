@@ -15,7 +15,8 @@ Borra ahí los que no quieras. Los demás se guardan, aunque no se vean cuando v
 en **Otras formas del nombre** solo se guarda si es del mismo tipo que la autoridad.
 
 **Guardar y seguir**, o Ctrl+S, guarda la autoridad sin salir de ella. La tecla Intro no la guarda. Si falta un dato
-obligatorio o hay alguno mal escrito, se corrige [como en una descripción](../describe/edit-description.md).
+obligatorio o hay alguno mal escrito, se corrige [como en una descripción](../describe/edit-description.md). También se
+[buscan y se pliegan los campos](../describe/edit-description.md#encontrar-un-campo) de la misma forma.
 
 ## Nombres repetidos
 

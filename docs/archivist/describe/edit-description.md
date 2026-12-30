@@ -14,6 +14,25 @@ La tecla Intro no guarda. En una lista de nombres, como **Materias**, abre una f
 
 Con cambios sin guardar, el botón **Cerrar** pasa a llamarse **Descartar**.
 
+## Encontrar un campo
+
+En **Ir a un campo**, o pulsando Ctrl+K (Cmd+K en un Mac), se busca por el nombre del campo, por el de una de sus casillas o por
+el de un área. Después, lo primero de esa lista permite volver al campo en el que estabas.
+
+Si la plantilla tiene cinco áreas o más y más de quince campos, también hay un **Índice** de las áreas, salvo en una pantalla
+estrecha.
+
+Las áreas y los campos que no usas se pueden plegar, y sus datos se guardan igual que los demás. El icono para plegar un campo
+solo aparece al pasar el ratón por encima. Con el teclado, Alt+Intro pliega el campo en el que está el cursor, y
+Alt+Mayús+Intro, su área. En un Mac son Opción+Cmd+Intro y Opción+Mayús+Cmd+Intro. Un campo obligatorio no se puede plegar
+mientras esté vacío.
+
+![Un área plegada, «Medio físico», con el número de campos que tiene, y otra desplegada, «Contexto», con el icono para plegar uno de sus campos.](../../assets/screenshots/es/archivist/describe/folded-area.png){ width="832" }
+
+Lo que pliegas queda así, solo para ti, en todas las descripciones que se abren con esa plantilla. Si llegas a un campo plegado
+desde **Ir a un campo**, se despliega solo esa vez. nubarchiva recuerda también si has marcado **Solo campos con datos** y dónde
+has dejado el índice, pero en todas las plantillas.
+
 ## Cuando los cambios no se guardan
 
 Si falta un dato obligatorio o hay alguno mal escrito, no se guarda ningún cambio, tampoco los que están bien. En el aviso de

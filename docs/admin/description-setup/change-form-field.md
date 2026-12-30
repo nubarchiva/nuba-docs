@@ -16,6 +16,10 @@ descripción**.
 Con la opción **No se muestra**, el campo desaparece al describir, pero el dato se sigue viendo al consultar las descripciones
 que ya lo tenían. Con **Quitar** pasa lo mismo, pero para recuperar el campo hay que configurarlo otra vez desde el principio.
 
+Los datos de los campos que no están en la plantilla se pueden consultar también al describir, al final de la página, si marcas
+**Mostrar los datos que no están en la plantilla** en **Ajustes de la plantilla**. Los de un campo con **No se muestra** no
+aparecen nunca ahí.
+
 Algunos campos, como **Nivel de Descripción**, tienen un **Valor por defecto**, que se guarda en las descripciones nuevas aunque
 el campo no se muestre.
 
