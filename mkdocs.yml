@@ -117,10 +117,15 @@ nav:
           - Buscar una autoridad: archivist/authorities/find-authority.md
           - Crear una autoridad: archivist/authorities/create-authority.md
           - Cambiar el nombre: archivist/authorities/rename-authority.md
-          - Unir dos formas de un nombre: archivist/authorities/merge-name-forms.md
+          - Unir autoridades repetidas: archivist/authorities/merge-name-forms.md
           - Ver y recuperar versiones: archivist/authorities/recover-authority-version.md
           - Ver sus descripciones: archivist/authorities/view-authority-descriptions.md
           - Eliminar una autoridad: archivist/authorities/delete-authority.md
+          - Tesauros:
+              - archivist/thesauri/index.md
+              - Situar y mover términos: archivist/thesauri/place-terms.md
+              - Unir términos repetidos: archivist/thesauri/merge-terms.md
+              - Cambiar el nombre o eliminar: archivist/thesauri/rename-or-delete-term.md
       - Solicitudes y préstamos:
           - archivist/requests/index.md
           - Pedir desde la búsqueda: archivist/requests/request-from-search.md
