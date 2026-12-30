@@ -35,8 +35,7 @@ que has elegido. Por ejemplo, «Préstamos de grano» está dentro de «Agricult
 ## Cambiar la búsqueda
 
 **Modificar búsqueda** permite corregir lo que habías escrito, quitar criterios y añadir otros, eligiendo su campo en **Buscar
-por...**, sin empezar de nuevo. En **Cualquier término** aparecen las mismas propuestas que en la caja
-de búsqueda. Al elegir una, pulsa **Buscar**.
+por...**. En **Cualquier término** aparecen las propuestas de la caja de búsqueda. Al elegir una, pulsa **Buscar**.
 
 ## Ordenar los resultados
 
@@ -46,7 +45,7 @@ En el móvil, el botón está dentro de **Resultados**.
 
 ![El menú «Ordenar» abierto, con «Fecha desde», «Signatura», «Título» y «Relevancia».](../assets/screenshots/es/visitor/sort-menu.png){ width="176" }
 
-Si eliges otra vez el mismo orden, se invierte: por ejemplo, de la fecha más antigua a la más moderna y al revés. El orden se
+Si eliges otra vez el mismo orden, se invierte: por ejemplo, de la fecha más antigua a la más moderna. El orden se
 mantiene en las búsquedas siguientes.
 
 ## Ver las imágenes en mosaico
