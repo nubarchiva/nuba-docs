@@ -26,7 +26,7 @@ En algunos catálogos, unas materias o unos lugares están dentro de otros, como
 buscar «Agricultura» se encuentran también las descripciones sobre préstamos de grano, aunque no digan «agricultura». Además, una
 materia o un lugar se puede buscar por sus otros nombres: «Censos de vecinos» encuentra lo que el archivo describe como «Padrones».
 
-En esos catálogos, mientras escribes se proponen materias y lugares debajo de la caja, aunque la palabra esté a medias. Si pulsas
+En esos catálogos, la caja puede proponer materias y lugares mientras escribes, aunque la palabra esté a medias. Si pulsas
 una propuesta, verás solo las descripciones de esa materia o ese lugar, con las de los que tiene dentro. Con **Buscar**, en cambio,
 se busca en todos los datos lo que has escrito, y las palabras tienen que estar enteras, salvo que [pongas
 `%`](search-syntax.md#palabras-a-medias).
