@@ -26,16 +26,17 @@ guardar, porque podría ser de cualquier tipo, y hay que [darla de alta antes](c
 
 ## Familias
 
-Los miembros de una familia se escriben en su ficha, en **Miembros**, o en la de cada persona, con la relación **Miembro de**.
+Los miembros de una familia se escriben en su ficha, en **Miembros**, o en la de cada persona, con la relación **Miembro de**. Al
+editar la familia solo se ven sus miembros. Si tiene relación con otra autoridad, se escribe y se quita en la ficha de la otra.
 
 ## Qué ve quien consulta el catálogo
 
 En la ficha pública de un ayuntamiento no aparecen todos los alcaldes que hayas escrito, sino solo los que están en alguna
-descripción que se pueda consultar. Lo mismo ocurre con cualquier otro cargo o relación.
+descripción que se pueda consultar. Lo mismo ocurre con cualquier otro cargo o relación. En cambio, el nombre de una
+[autoridad eliminada](delete-authority.md) sí aparece.
 
 ## Elegir el cargo al describir
 
-nubarchiva se puede [configurar](../../admin/description-setup/change-form-field.md) para que en las descripciones se indique el
-cargo de cada persona. En ese caso, en **Cargo** se
-proponen los que tiene en su ficha de autoridad, además de los que se le han puesto en otras descripciones. El que elijas se copia en
-la descripción, así que no cambia si después lo corriges en la ficha.
+Si en las descripciones de tu archivo se indica el cargo de cada persona, en **Cargo** se proponen los que tiene en su ficha de
+autoridad, además de los que se le han puesto en otras descripciones. El que elijas se copia en la descripción, así que no cambia si
+después lo corriges en la ficha.

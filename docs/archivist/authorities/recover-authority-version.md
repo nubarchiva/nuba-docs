@@ -35,7 +35,8 @@ Un nombre anterior se puede recuperar aunque la autoridad lo conserve como otra 
 El nombre al que sustituye queda en el historial, pero no entre las otras formas. El recuperado pasa a todas las
 descripciones enlazadas con la autoridad.
 
-No se puede recuperar si ahora lo tiene otra autoridad del mismo tipo, como nombre o como una de sus otras formas.
+No se puede recuperar si ahora lo tiene otra autoridad del mismo tipo, como nombre o como una de sus otras formas. Tampoco si es el
+de una persona y ahora lo tiene una familia, o al revés.
 
 ## Lo que no se puede recuperar
 
@@ -43,6 +44,9 @@ El historial no guarda qué [otras formas del nombre](merge-name-forms.md) ha te
 o las quitó.
 
 De una autoridad que está unida a otra puedes ver el historial, pero no recuperar datos.
+
+Un [cargo o una relación](write-offices-and-relations.md) solo consta en el historial de la ficha donde se escribió, aunque se haya
+quitado desde la otra. Si no está en el de una, búscalo en el de la otra.
 
 ## Versiones incompletas o sin autor
 

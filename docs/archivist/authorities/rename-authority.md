@@ -24,7 +24,7 @@ Si las descripciones son miles, o si aún no ha terminado el cambio de otra auto
 el nombre nuevo. Mientras tanto no se puede modificar la autoridad.
 
 Si el nombre nuevo ya es el de otra autoridad del mismo tipo, no podrás guardarlo: lo que hay que hacer es [unir las
-dos](merge-name-forms.md).
+dos](merge-name-forms.md). Una persona tampoco puede tomar el nombre de una familia, ni al revés, y en ese caso no se pueden unir.
 
 El tipo de una autoridad no se puede cambiar.
 
