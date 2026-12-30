@@ -11,13 +11,13 @@ El nivel superior de una descripción [se puede cambiar después de crearla](mov
 expedientes siguen dentro de ella.
 
 Los campos que aparecen al describir, y cuáles son obligatorios, dependen de la **Plantilla**, que [un administrador puede
-modificar](../../admin/description-setup/change-form-field.md). Si un campo
-tiene ayuda, se muestra con el icono de información que hay junto a su nombre o pulsando F1 con el cursor en el campo.
+modificar](../../admin/description-setup/change-form-field.md). Si un campo tiene ayuda,
+se muestra con el icono de información que hay junto a su nombre o pulsando F1 con el cursor en el campo.
 
 Elegir otra plantilla solo cambia los campos que ves. La descripción se seguirá abriendo con la plantilla con la que se creó,
 salvo que selecciones **Abrir siempre con «…»** en la misma lista y guardes la descripción.
 
-![La lista «Plantilla» desplegada en un expediente, con las plantillas, «Registro MARC» y, al final, «Abrir siempre con» y el nombre de la plantilla elegida.](../../assets/screenshots/es/archivist/describe/template-list.png){ width="480" }
+![La lista «Plantilla» desplegada en un expediente, con las plantillas, «Registro MARC» y, al final, «Abrir siempre con» y el nombre de la plantilla elegida.](../../assets/screenshots/es/archivist/describe/template-list.png){ width="439" }
 
 Los datos de los campos que la nueva plantilla no tiene se conservan. Los que acabas de escribir pasan al final de la página y
 se guardan con los demás. Los que ya estaban guardados no se ven hasta que vuelves a una plantilla que los tenga.

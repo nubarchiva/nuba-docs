@@ -10,7 +10,7 @@ tags:
 **Duplicar** está en el menú **Más acciones** al consultar una descripción, al editarla y también al crearla. Los cambios que
 no hayas guardado en la descripción se guardan antes de abrir la copia.
 
-![La ventana «Duplicar descripción» de un expediente, con la lista de los campos que se copian, todos marcados salvo el título, y los botones «Cancelar» y «Duplicar».](../../assets/screenshots/es/archivist/describe/duplicate-window.png){ width="480" }
+![La ventana «Duplicar descripción» de un expediente, con la lista de los campos que se copian, todos marcados salvo el título, y los botones «Cancelar» y «Duplicar».](../../assets/screenshots/es/archivist/describe/duplicate-window.png){ width="640" }
 
 Si vas a describir varios expedientes seguidos, guarda cada copia con **Guardar y duplicar**, que abre la siguiente con los
 mismos campos y sin volver a preguntar. Para cambiar los campos cuando ya llevas varias, pulsa otra vez **Duplicar** en
