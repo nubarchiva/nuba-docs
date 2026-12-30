@@ -27,7 +27,8 @@ entre las dos. Después [se pueden unir](merge-name-forms.md), y **Autoridades**
 Si en lugar de unirla [eliminas una autoridad](delete-authority.md), las descripciones conservan su nombre, y la
 autoridad se crea otra vez al guardar cualquiera de ellas.
 
-Las materias y los lugares tienen además su propia página, [**Tesauros**](../thesauri/index.md), donde se ordenan por términos generales y específicos, se unen y se les cambia el nombre.
+Las materias y los lugares tienen además su propia página, [**Tesauros**](../thesauri/index.md), donde se ordenan por términos generales y
+específicos, se unen y se les cambia el nombre.
 
 ## Tareas
 

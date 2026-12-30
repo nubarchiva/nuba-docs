@@ -18,8 +18,8 @@ elige los de su catálogo. En el móvil, los filtros están en **Filtrar**.
 
 ![Los resultados de buscar «Oscaria», con la etiqueta «Cualquier término contiene Oscaria» y, a la izquierda, los filtros «Personas», «Archivo» y «Nivel de descripción».](../assets/screenshots/es/visitor/results.png){ width="652" }
 
-En los filtros de personas e instituciones se ven al principio los nombres con más descripciones. Cuando hay muchos, **Buscar**, junto al
-título del filtro, encuentra también los demás por el principio de cualquiera de sus palabras, como el segundo apellido.
+En los filtros de personas e instituciones se ven al principio los nombres con más descripciones. Cuando hay muchos, **Buscar**, junto
+al título del filtro, encuentra también los demás por el principio de cualquiera de sus palabras, como el segundo apellido.
 
 ## Filtrar por materias y lugares
 
@@ -35,8 +35,7 @@ que has elegido. Por ejemplo, «Préstamos de grano» está dentro de «Agricult
 ## Cambiar la búsqueda
 
 **Modificar búsqueda** permite corregir lo que habías escrito, quitar criterios y añadir otros, eligiendo su campo en **Buscar
-por...**, sin empezar de nuevo. En los catálogos que tienen unas materias o unos lugares dentro de otros, **Materia** y **Lugar**
-proponen los que coinciden con lo que escribes, y el que eliges se busca con todo lo que tiene dentro.
+por...**, sin empezar de nuevo.
 
 ## Ordenar los resultados
 
