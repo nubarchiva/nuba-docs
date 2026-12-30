@@ -26,9 +26,9 @@ diferencias solo se encuentran al comprobarlo.
 La reparación corrige en el índice las descripciones que tienen diferencias o cambios sin confirmar, y no cambia la base de datos.
 
 **Comprobar y reparar** corrige las diferencias en cuanto termina la comprobación, sin mostrártelas antes. Para verlas primero,
-elige **Solo comprobar** en su desplegable. Este desplegable no está siempre. Si el índice ya se ha
-comprobado, el botón solo comprueba, y se repara después, cuando hay diferencias. **Comprobar y reparar** vuelve a aparecer al
-terminar de reindexar, o si una comprobación o una reindexación no ha podido terminar.
+elige **Solo comprobar** en su desplegable. Este desplegable no está siempre. Si el índice ya se ha comprobado,
+el botón solo comprueba, y se repara después, cuando hay diferencias. **Comprobar y reparar** vuelve a aparecer al terminar de
+reindexar, o si una comprobación o una reindexación no ha podido terminar.
 
 ## Reindexar todo
 
