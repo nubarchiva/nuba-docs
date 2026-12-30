@@ -7,8 +7,7 @@ tags:
 
 # Mover una descripción a otra serie o fondo
 
-Una descripción se mueve cambiando su [**Nivel Superior**](create-description.md#elegir-el-nivel-superior) y guardándola. No se
-puede elegir como nivel superior la propia descripción ni una de las que tiene por debajo.
+Una descripción se mueve cambiando su [**Nivel Superior**](create-description.md#elegir-el-nivel-superior) y guardándola.
 
-Para mover varias descripciones al mismo sitio, nubarchiva se puede configurar para [cambiarles el nivel superior a todas a la
-vez](modify-many-descriptions.md) desde los resultados de una búsqueda.
+Las que van al mismo sitio se pueden mover todas a la vez desde los resultados de una búsqueda, si nubarchiva está configurado
+para [cambiar varias descripciones](modify-many-descriptions.md).
