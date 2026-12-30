@@ -11,11 +11,12 @@ Las autoridades se crean con **Añadir autoridad**, y su **Tipo** se puede cambi
 no: si te has equivocado de tipo, tienes que crear otra con el correcto y [eliminar la primera](delete-authority.md).
 
 Al cambiar el tipo no se pierde lo que ya hayas escrito. Los datos que no tienen campo en el nuevo aparecen al final de la
-ficha y se guardan con los demás, salvo que los borres ahí. Una vez guardados, solo se ven al editar la autoridad si la
-plantilla de su tipo está [configurada para mostrarlos](../../admin/description-setup/change-form-field.md). En cambio, de las
-autoridades que hayas elegido en **Otras formas del nombre** solo se guardan las que son del nuevo tipo.
+ficha y se guardan con los demás, salvo que los borres ahí. Cuando vuelvas a editar la autoridad ya no los verás, a no ser que la
+plantilla de ese tipo esté [configurada para mostrarlos](../../admin/description-setup/change-form-field.md). Las autoridades
+elegidas en **Otras formas del nombre** que no sean del nuevo tipo no se guardan.
 
-Los campos se buscan y se pliegan, y los cambios se guardan, [igual que en una descripción](../describe/edit-description.md).
+En [Editar una descripción](../describe/edit-description.md) se explica cómo encontrar un campo y guardar sin salir, que en una
+autoridad funciona igual.
 
 ## Nombres repetidos
 
