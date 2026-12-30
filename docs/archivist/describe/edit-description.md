@@ -8,18 +8,18 @@ tags:
 # Editar una descripción
 
 Con **Guardar y seguir**, o con Ctrl+S (Cmd+S en un Mac), guardas los cambios y sigues en la descripción, también mientras la
-estás creando. La tecla Intro no guarda y, en una lista de nombres como **Materias**, añade una fila para escribir otro.
+estás creando. La tecla Intro no guarda y, en campos como **Materias**, añade una fila para escribir otra.
 
 ## Encontrar un campo
 
-**Ir a un campo**, que también se abre con Ctrl+K (Cmd+K en un Mac), busca los campos y las áreas por su nombre. También encuentra
-un campo por el nombre de uno de sus datos, así que con «depósito» aparece **Signatura**. Las plantillas que tienen al menos cinco
-áreas y más de quince campos llevan además un **Índice** de las áreas, que no aparece si la pantalla es estrecha.
+**Ir a un campo**, que también se abre con Ctrl+K (Cmd+K en un Mac), busca los campos y las áreas por su nombre. Si un campo tiene
+varias casillas, puedes escribir el nombre de una de ellas: con «depósito» llegas a la de **Signatura**. En las plantillas largas
+hay además un **Índice** de las áreas, salvo si la pantalla es estrecha.
 
 Las áreas y los campos que no uses se pueden plegar. Seguirán plegados, solo para ti, en todas las descripciones que abras con la
 misma plantilla, y sus datos se guardan igual que los demás. Los campos obligatorios no se pueden plegar mientras estén vacíos.
 
-El icono para plegar un campo no se ve hasta que pasas el ratón por encima. También se puede hacer con el teclado:
+El icono para plegar un campo no se ve hasta que pasas el ratón por encima. Con el teclado se pliegan así:
 
 | | Windows y Linux | Mac |
 |---|---|---|
