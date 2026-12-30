@@ -8,7 +8,7 @@ tags:
 # Unir autoridades repetidas
 
 Al unir dos personas, familias, instituciones o congresos, la autoridad que conservas recibe las descripciones de la otra, sus
-notas y los datos que le faltaban. Si las dos tienen identificador, el de la que desaparece se pierde. La unión no se puede
+cargos y relaciones, sus notas y los datos que le faltaban. Si las dos tienen identificador, el de la que desaparece se pierde. La unión no se puede
 deshacer: aunque después [separes el nombre](#separar-un-nombre), las descripciones y los datos se quedan en la que conservaste.
 
 Las materias y los lugares se unen [en **Tesauros**](../thesauri/merge-terms.md).

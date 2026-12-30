@@ -7,7 +7,8 @@ tags:
 
 # Cambiar el nombre de una autoridad
 
-El nombre nuevo de una autoridad pasa a todas las descripciones que la tienen en su apartado **Puntos de acceso**.
+El nombre nuevo de una autoridad pasa a todas las descripciones que la tienen en su apartado **Puntos de acceso**, y a las fichas de
+las autoridades con las que tiene [cargos o relaciones](write-offices-and-relations.md).
 
 Se cambia en **Forma autorizada**, al editar la autoridad desde la lista de [**Autoridades**](find-authority.md). Si
 la columna **Forma Autorizada** de la lista dice **no**, ese nombre está [unido a otra autoridad](merge-name-forms.md)

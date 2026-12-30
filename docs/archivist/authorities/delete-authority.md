@@ -17,6 +17,10 @@ usan](view-authority-descriptions.md).
 Si la autoridad está repetida, no la elimines: [únela a la correcta](merge-name-forms.md), y sus descripciones pasarán a mostrar
 la forma autorizada.
 
+Al eliminarla se pierden los [cargos y las relaciones](write-offices-and-relations.md) escritos en su ficha, que dejan de aparecer
+también en las de las otras autoridades. Los que se escribieron en las otras se quedan allí, con su nombre sin enlace. La ventana
+dice cuáles son unos y otros.
+
 ## Autoridades unidas a otras
 
 Cuando dos autoridades están unidas, no se puede eliminar ninguna de las dos sin [separarlas

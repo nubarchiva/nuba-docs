@@ -20,10 +20,16 @@ Un campo se encuentra, y los cambios se guardan sin salir, [igual que en una des
 Quien consulta el catálogo no ve la autoridad hasta que puede ver alguna descripción que tenga su nombre o, si es una materia o un
 lugar, el de otra de las que tiene dentro en el [tesauro](../thesauri/index.md).
 
+## Familias
+
+Una familia se escribe en las descripciones en los mismos campos que las personas. Conviene darla de alta antes, con el tipo
+**Familia**, porque un nombre nuevo escrito en **Personas** se crea como persona, y el tipo no se puede cambiar después. Si la
+familia ya existe, la descripción se enlaza con ella.
+
 ## Nombres repetidos
 
 Dos autoridades pueden tener el mismo nombre si son de tipos distintos, como una persona y una materia, pero no si son del
-mismo tipo.
+mismo tipo. Tampoco pueden llamarse igual una persona y una familia.
 
 Al crear una autoridad desde aquí no se avisa si ya hay otra que solo cambia en las tildes o en las mayúsculas, como «Matias
 Corbalan Ortega» y «Matías Corbalán Ortega». Cuando ya existen las dos, [se pueden unir](merge-name-forms.md).

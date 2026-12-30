@@ -116,6 +116,7 @@ nav:
           - archivist/authorities/index.md
           - Buscar una autoridad: archivist/authorities/find-authority.md
           - Crear una autoridad: archivist/authorities/create-authority.md
+          - Cargos y relaciones: archivist/authorities/write-offices-and-relations.md
           - Cambiar el nombre: archivist/authorities/rename-authority.md
           - Unir autoridades repetidas: archivist/authorities/merge-name-forms.md
           - Ver y recuperar versiones: archivist/authorities/recover-authority-version.md
