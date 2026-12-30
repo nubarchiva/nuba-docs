@@ -8,7 +8,8 @@ tags:
 # Elegir la plantilla de una descripción nueva
 
 **Nueva descripción** se abre con la primera plantilla de la lista que hay en **Administración**, apartado **Configuración de la
-descripción**, **Plantillas de descripción**. Para que se abra con otra, arrastra esa otra hasta el primer puesto.
+descripción**, **Plantillas de descripción**. Para que se abra con otra, pasa el ratón por encima de esa otra y arrástrala por
+el icono **Mover a otra posición** hasta el primer puesto. También puedes pulsar el icono y escribir un 1.
 
-El cambio no afecta a las descripciones que ya existen. Su plantilla [se elige al editar cada
-una](../../archivist/describe/index.md).
+Las descripciones que ya existen no cambian de plantilla. Para cambiársela, consulta [Crear una plantilla a partir de
+otra](create-form.md).

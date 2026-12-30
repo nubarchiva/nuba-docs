@@ -7,19 +7,20 @@ tags:
 
 # Configuración de la descripción
 
-En **Administración**, apartado **Configuración de la descripción**, se decide qué se puede rellenar y elegir al describir.
+**Archivos**, **Plantillas de descripción** y **Listas de valores** están en **Administración**, apartado **Configuración de la
+descripción**.
 
-En **Archivos** están los centros que se pueden elegir al describir y al buscar. Se pueden
-[añadir](add-archive.md) y [cambiar](change-archive.md). La imagen, la web y las notas de un archivo aparecen en la ficha de todas
-sus descripciones. Si tiene alguna, [no se puede eliminar](delete-archive.md).
+En **Archivos** están los centros que se pueden elegir al describir y al buscar. Se pueden [añadir](add-archive.md) y
+[cambiar](change-archive.md). La imagen, la web y las notas de un archivo aparecen en la ficha de todas sus descripciones. Un
+archivo que tiene descripciones [no se puede eliminar](delete-archive.md).
 
 En **Plantillas de descripción** se eligen [los campos](change-form-field.md) que aparecen al describir y [su
-orden](arrange-form-fields.md). Un cambio en una plantilla afecta también a las descripciones que ya existen. Si solo lo necesitas
-en algunas, [duplica la plantilla](create-form.md) y cambia la copia. Las descripciones nuevas se abren con [la primera plantilla
-de la lista](default-form.md).
+orden](arrange-form-fields.md). Un cambio en una plantilla afecta también a las descripciones que ya existen. Si solo lo
+necesitas en algunas, [duplica la plantilla](create-form.md) y cambia la copia. Las descripciones nuevas se abren con [la
+primera plantilla de la lista](default-form.md).
 
-En **Listas de valores** se [añaden opciones](add-list-value.md) a algunas listas de la aplicación, como la de prioridades de una
-solicitud.
+En **Listas de valores** se [añaden opciones](add-list-value.md) a algunas listas de la aplicación, como la de prioridades de
+una solicitud.
 
 ## Tareas
 
