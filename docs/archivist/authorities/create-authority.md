@@ -17,8 +17,8 @@ que la plantilla esté [configurada para mostrarlos](../../admin/description-set
 
 **Ir a un campo** y **Guardar y seguir** funcionan igual que [al editar una descripción](../describe/edit-description.md).
 
-Quien consulta el catálogo no ve una autoridad mientras no esté en alguna descripción que pueda ver. Una materia que no está en
-ninguna se ve también si lo está uno de sus términos específicos del [tesauro](../thesauri/index.md), y lo mismo un lugar.
+Quien consulta el catálogo no ve una autoridad mientras no esté en alguna descripción que pueda ver. En el caso de una materia o
+un lugar, basta con que esa descripción tenga uno de sus términos específicos del [tesauro](../thesauri/index.md).
 
 ## Familias
 

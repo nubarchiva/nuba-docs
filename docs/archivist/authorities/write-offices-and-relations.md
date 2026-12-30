@@ -18,17 +18,17 @@ familia.
 ## Relaciones
 
 En **Relaciones** se escriben los parentescos de una persona. En una institución se escribe cuál es su superior y a cuál
-sustituyó. También basta con hacerlo en una de las dos fichas. En la otra aparece la relación contraria: quien es **Hijo o hija
-de** en una es **Padre o madre de** en la otra.
+sustituyó. También basta con hacerlo en una de las dos fichas. En la otra aparece la relación inversa, como **Padre o madre de**
+cuando has elegido **Hijo o hija de**.
 
-Para cualquier otra relación, también con un congreso, está **Tiene relación con**. En este caso la otra autoridad no se crea al
-guardar, porque podría ser de cualquier tipo, y hay que [darla de alta antes](create-authority.md).
+Para cualquier otra relación está **Tiene relación con**, que sirve también para los congresos. En este caso la otra autoridad no
+se crea al guardar, porque podría ser de cualquier tipo, y hay que [darla de alta antes](create-authority.md).
 
 ## Familias
 
 Los miembros de una familia se escriben en su ficha, en **Miembros**, o en la de cada persona, con la relación **Miembro de**. Las
 demás relaciones de una familia, como la que tiene con una institución, no se ven al editarla. Se escriben y se quitan en la ficha
-de la institución.
+de la otra autoridad.
 
 ## Qué ve quien consulta el catálogo
 

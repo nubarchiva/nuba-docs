@@ -8,9 +8,9 @@ tags:
 # Unir autoridades repetidas
 
 Al unir dos personas, familias, instituciones o congresos, la autoridad que conservas recibe las descripciones de la otra, sus
-cargos y relaciones, sus notas y los datos que le faltaban. Si las dos tienen identificador, el de la que desaparece se pierde. La
-unión no se puede deshacer: aunque después [separes el nombre](#separar-un-nombre), las descripciones y los datos se quedan en la
-que conservaste.
+cargos y relaciones, sus notas y los datos que le faltaban. Si las dos tienen identificador, solo se guarda el de la que
+conservas. La unión no se puede deshacer: aunque después [separes el nombre](#separar-un-nombre), las descripciones y los datos se
+quedan en la que conservaste.
 
 Las materias y los lugares se unen [en **Tesauros**](../thesauri/merge-terms.md).
 
@@ -20,15 +20,16 @@ El botón **Nombres que parecen repetidos** está en **Autoridades**, y solo lo 
 autoridades.
 
 Antes de pulsar **Unir nombres**, revisa los grupos de la página que tienen marcado **Unir**, porque se unen todos a la vez.
-Vienen marcados los que solo cambian en las tildes, las mayúsculas o la puntuación y las personas con los apellidos delante o
-detrás, como «Matías Corbalán Ortega» y «Corbalán Ortega, Matías». Los que pueden ser dos autoridades distintas vienen sin marcar.
-Si dos autoridades tienen datos que no coinciden, como la fecha de nacimiento, se unen por separado, para que elijas qué se
-conserva.
+Vienen marcados los que solo cambian en las mayúsculas, las tildes, los espacios o la puntuación del final, y las personas con los
+apellidos delante o detrás, como «Matías Corbalán Ortega» y «Corbalán Ortega, Matías». Los que pueden ser dos autoridades
+distintas vienen sin marcar. Si dos autoridades tienen datos que no coinciden, como la fecha de nacimiento, se unen por separado,
+para que elijas qué se conserva.
 
 ![Un grupo con dos nombres de la misma persona, con el que queda elegido y «Unir» marcado.](../../assets/screenshots/es/archivist/authorities/repeated-names.png){ width="638" }
 
 Al desmarcar **Unir**, nubarchiva guarda que son autoridades distintas y no vuelve a proponerte esa unión, aunque salgas sin unir
-los demás grupos. En los grupos que vienen sin marcar se hace con **No es la misma** o **No son la misma**.
+los demás grupos. En los grupos que vienen sin marcar, pulsa **No es la misma** o **No son la misma** para que no se vuelvan a
+proponer.
 
 ## Unir dos nombres que no se parecen
 

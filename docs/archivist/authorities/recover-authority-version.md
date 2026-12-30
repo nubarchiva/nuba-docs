@@ -35,8 +35,8 @@ Un nombre anterior se puede recuperar aunque la autoridad lo conserve como otra 
 que tenía hasta entonces queda en el historial, pero no entre las otras formas. El recuperado pasa a todas las descripciones
 enlazadas con la autoridad.
 
-No se puede recuperar si ahora lo tiene otra autoridad del mismo tipo, como nombre o como una de sus otras formas. Tampoco si es el
-de una persona y ahora lo tiene una familia, o al revés.
+No se puede recuperar si ahora lo tiene otra autoridad del mismo tipo, como nombre o como una de sus otras formas. Tampoco se
+puede recuperar el nombre de una persona si ahora se llama así una familia, ni el de una familia si se llama así una persona.
 
 ## Lo que no se puede recuperar
 
