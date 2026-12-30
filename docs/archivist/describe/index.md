@@ -10,11 +10,11 @@ tags:
 El nivel superior de una descripción [se puede cambiar después de crearla](move-description.md).
 
 Los campos que aparecen al describir, y cuáles son obligatorios, dependen de la **Plantilla**, que [un administrador puede
-modificar](../../admin/description-setup/change-form-field.md). La ayuda de un campo, si la tiene, se abre también pulsando
-F1 con el cursor en él.
+modificar](../../admin/description-setup/change-form-field.md). La ayuda de un campo, si la tiene, se abre con el icono de
+información o pulsando F1 con el cursor en él.
 
-Elegir otra plantilla solo cambia los campos que ves. La descripción se seguirá abriendo con la plantilla que tenía, salvo
-que selecciones **Abrir siempre con «…»** en la misma lista y guardes la descripción.
+Una descripción nueva se abrirá después con la plantilla que tenga elegida al guardarla. Si al editarla eliges otra, solo
+cambian los campos que ves, salvo que selecciones **Abrir siempre con «…»** en la misma lista y guardes la descripción.
 
 ![La lista «Plantilla» desplegada en un expediente, con las plantillas, «Registro MARC» y, al final, «Abrir siempre con» y el nombre de la plantilla elegida.](../../assets/screenshots/es/archivist/describe/template-list.png){ width="439" }
 
@@ -26,7 +26,8 @@ El **Registro MARC**, en la misma lista, es lo que antes abría el botón «Edic
 etiqueta MARC cuando no se puede hacer desde ninguna plantilla. Si no aparece, es que nubarchiva está configurado para
 ocultarlo.
 
-Si ya tienes los datos en una hoja de cálculo, puedes [importarla](../../admin/import-export/import-spreadsheet.md).
+Si ya tienes los datos en una hoja de cálculo, puedes [importarla](../../admin/import-export/import-spreadsheet.md), y si vas
+a describir varios expedientes parecidos, [duplicar el primero](create-similar-descriptions.md).
 
 Si el nombre de una persona, un lugar o una materia no coincide exactamente con el de una autoridad, incluidas las tildes, al
 guardar [se crea una autoridad nueva](add-access-points.md).
