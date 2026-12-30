@@ -19,7 +19,9 @@ tendrás dos personas. Después [se pueden unir](../authorities/merge-name-forms
 Dos personas que se llaman igual necesitan nombres distintos, por ejemplo con las fechas de cada una entre paréntesis. Si no, sus
 descripciones quedan enlazadas con la misma autoridad.
 
-Antes de guardar, debajo de cada nombre nuevo se lee «Se creará al guardar.».
+Antes de guardar, debajo de cada nombre nuevo se lee «Se creará al guardar.» o, si es de una persona, «Se creará como
+persona al guardar.». Si acabas de poner ese nombre en el productor como «Familia», se lee «Se creará como familia al
+guardar.».
 
 Al pasar el puntero por un nombre aparece al final una papelera para quitarlo. Hasta que guardas o cambias de plantilla, puedes
 recuperarlo con **Deshacer**.
