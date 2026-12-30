@@ -8,7 +8,7 @@ tags:
 # Escribir los cargos y las relaciones de una autoridad
 
 Los cargos de una persona se escriben en **Cargos**, en su ficha o en la de la institución donde los tuvo. Basta con hacerlo en una
-de las dos, porque aparecen en ambas, y lo que corrijas o quites en una cambia también en la otra. 
+de las dos, porque aparecen en ambas, y lo que corrijas o quites en una cambia también en la otra.
 
 ![El campo «Cargos» de una institución, con «Matías Corbalán Ortega», su cargo y las fechas en que lo tuvo.](../../assets/screenshots/es/archivist/authorities/offices.png){ width="640" }
 

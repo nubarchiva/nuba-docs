@@ -28,7 +28,8 @@ ya no se puede cambiar, por lo que conviene dar de alta la familia antes de desc
 
 ## Nombres repetidos
 
-Dos autoridades del mismo tipo no pueden llamarse igual, y tampoco una persona y una familia.  Una persona y una materia, en cambio, sí pueden.
+Dos autoridades del mismo tipo no pueden llamarse igual, y tampoco una persona y una familia. Una persona y una
+materia, en cambio, sí pueden.
 
 Si creas la autoridad desde **Autoridades** y ya hay otra que solo se diferencia en las tildes o en las mayúsculas, como «Matias
 Corbalan Ortega» y «Matías Corbalán Ortega», no aparece ningún aviso y te quedas con las dos. Después [se pueden
