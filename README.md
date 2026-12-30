@@ -69,7 +69,7 @@ nuba-docs/
 │   ├── assets/                Logos, hojas de estilos y scripts, como el que traduce el buscador
 │   └── CNAME                  Dominio del sitio
 ├── GUIA-DE-ESTILO.md          Cómo se escribe una página
-├── theme/                     Las tres plantillas del tema que la guía cambia
+├── theme/                     Las cuatro plantillas del tema que la guía cambia
 ├── mkdocs.yml                 Configuración del sitio y navegación
 ├── mkdocs-preview.yml         Lo que cambia en la vista previa de develop
 ├── redirects.yml              Adónde lleva cada dirección que ya no tiene página
