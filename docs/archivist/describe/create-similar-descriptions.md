@@ -17,7 +17,8 @@ mismos campos y sin volver a preguntar. Para cambiar los campos cuando ya llevas
 acciones**. La copia que tenías abierta se guarda entera, y los campos que elijas se aplican a la que se abre después.
 
 El archivo, la plantilla, el nivel superior y la visibilidad se copian siempre. Por eso, si la primera descripción es de
-**Acceso Libre**, cada copia aparece en el catálogo público en cuanto la guardas.
+**Acceso Libre**, cada copia aparece en el catálogo público en cuanto la guardas. El nivel de descripción también se copia,
+salvo que la ventana lo ofrezca entre los campos y lo desmarques.
 
 Los ficheros y los enlaces de **Recursos** no se copian nunca. Al elegir los campos puede salir el aviso «Hay datos que esta
 plantilla no muestra y no se copian.». Para copiarlos, edita la descripción, elige en **Plantilla** una que los tenga y pulsa
