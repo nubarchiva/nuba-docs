@@ -7,18 +7,19 @@ tags:
 
 # Configuración de la descripción
 
-Lo que se cambia en **Administración**, apartado **Configuración de la descripción**, vale al momento para todos los usuarios.
+Los cambios que haces en **Administración**, apartado **Configuración de la descripción**, afectan a todos los usuarios desde que
+los guardas.
 
-En **Archivos** se [añaden](add-archive.md) los archivos que se pueden elegir al describir y al buscar. [La imagen, la web y las
-notas](change-archive.md) de cada uno aparecen en la ficha de todas sus descripciones, y mientras le quede alguna [no se puede
-eliminar](delete-archive.md).
+En **Archivos** están los centros que se pueden elegir al describir y al buscar. Puedes [añadir otro](add-archive.md) o [cambiar
+su imagen, su web y sus notas](change-archive.md), que aparecen en la ficha de todas sus descripciones. Un archivo que tiene
+descripciones [no se puede eliminar](delete-archive.md).
 
-En **Plantillas de descripción** se cambian [los campos de cada plantilla](change-form-field.md) y [su
-orden](arrange-form-fields.md). El cambio afecta también a las descripciones que ya existen, aunque no borra nada de lo que
-tienen escrito. Si solo lo necesitas en algunas, [duplica la plantilla](create-form.md) y cambia la copia. Las descripciones
-nuevas se abren con [la primera plantilla de la lista](default-form.md).
+En **Plantillas de descripción** se eligen [los campos](change-form-field.md) que aparecen al describir y [su
+orden](arrange-form-fields.md). Un cambio en una plantilla afecta también a las descripciones que ya existen. Si solo lo necesitas
+en algunas, [duplica la plantilla](create-form.md) y cambia la copia. Las descripciones nuevas se abren con [la primera plantilla
+de la lista](default-form.md).
 
-En **Listas de valores** se [añaden los valores](add-list-value.md) que se eligen en algunos campos, como la prioridad de una
+En **Listas de valores** se [añaden opciones](add-list-value.md) a algunas listas de la aplicación, como la de prioridades de una
 solicitud.
 
 ## Tareas
