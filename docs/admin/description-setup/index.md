@@ -7,20 +7,19 @@ tags:
 
 # Configuración de la descripción
 
-Los cambios que se hacen en **Administración**, apartado **Configuración de la descripción**, valen al momento para todos los
-usuarios.
+Lo que se cambia en **Administración**, apartado **Configuración de la descripción**, vale al momento para todos los usuarios.
 
-Los archivos que [se añaden](add-archive.md) en **Archivos** se pueden elegir desde ese momento al describir y al buscar. [La
-imagen, la web y las notas](change-archive.md) de un archivo aparecen en la ficha de cada descripción que le pertenece, y
-mientras tenga alguna [no se puede eliminar](delete-archive.md).
+En **Archivos** se [añaden](add-archive.md) los archivos que se pueden elegir al describir y al buscar. [La imagen, la web y las
+notas](change-archive.md) de cada uno aparecen en la ficha de todas sus descripciones, y mientras le quede alguna [no se puede
+eliminar](delete-archive.md).
 
-Los [campos de cada plantilla](change-form-field.md), y [su orden](arrange-form-fields.md), se cambian en **Plantillas de
-descripción**, y el cambio afecta también a las descripciones que ya existen, aunque no borra nada de lo que tienen escrito.
-Si solo necesitas algo distinto para algunas, [duplica la plantilla](create-form.md) y cambia la copia. Al crear una
-descripción se abre [la primera de la lista](default-form.md).
+En **Plantillas de descripción** se cambian [los campos de cada plantilla](change-form-field.md) y [su
+orden](arrange-form-fields.md). El cambio afecta también a las descripciones que ya existen, aunque no borra nada de lo que
+tienen escrito. Si solo lo necesitas en algunas, [duplica la plantilla](create-form.md) y cambia la copia. Las descripciones
+nuevas se abren con [la primera plantilla de la lista](default-form.md).
 
-Algunos campos se rellenan eligiendo un valor de una lista, como la prioridad de una solicitud. [Esos valores se
-añaden](add-list-value.md) en **Listas de valores**.
+En **Listas de valores** se [añaden los valores](add-list-value.md) que se eligen en algunos campos, como la prioridad de una
+solicitud.
 
 ## Tareas
 
