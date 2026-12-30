@@ -48,9 +48,9 @@ Con **Unir con otra autoridad** eliges cómo queda, salvo que los nombres solo c
 la puntuación del final: entonces queda oculto. En **Nombres que parecen repetidos** también lo eliges en los que se unen por
 separado. En los demás lo decide nubarchiva, y cada grupo lo dice antes de unir. Después puedes cambiarlo al editar la autoridad, con **Ocultar forma** y **Mostrar**.
 
-![El campo «Otras formas del nombre» con «Matías Corbalán» en su lista y los botones «Añadir forma», «Eliminar forma» y «Ocultar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="636" }
+![El campo «Otras formas del nombre» con «Matías Corbalán» en su fila, el botón «Ocultar forma» y «Añadir otra forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="636" }
 
 ## Separar un nombre
 
-Un nombre se separa al editar la autoridad, con **Eliminar forma**. No se borra: cuando guardas, vuelve a ser una autoridad aparte,
+Un nombre se separa al editar la autoridad, con la papelera de su fila en **Otras formas del nombre**. No se borra: cuando guardas, vuelve a ser una autoridad aparte,
 con **sí** en **Forma Autorizada**. Los ocultos se separan con la papelera que tienen en **Ver las formas ocultas**.
