@@ -13,8 +13,8 @@ la estás creando. Intro no guarda: en campos como **Materias**, añade una fila
 ## Encontrar un campo
 
 En **Ir a un campo**, que también se abre con Ctrl+K (Cmd+K en un Mac), puedes escribir el nombre de un campo, el de un área o el de
-una casilla. En un expediente, por ejemplo, con «depósito» llegas a **Signatura**. El **Índice** de las áreas, que tienen las
-plantillas largas, no aparece si la pantalla es estrecha.
+una casilla. En un expediente, por ejemplo, con «depósito» llegas a **Signatura**. En las plantillas largas hay además un **Índice** de
+las áreas, salvo si la pantalla es estrecha.
 
 Las áreas y los campos que no uses se pueden plegar. Seguirán plegados, solo para ti, en todas las descripciones que abras con la
 misma plantilla, y sus datos se guardan igual que los demás. Un campo obligatorio no se puede plegar mientras esté vacío.
@@ -53,8 +53,8 @@ conocen con exactitud se pueden escribir de forma aproximada, como «Hacia 1930�
 
 ![El campo «Fecha(s) de producción» de un expediente, con un periodo de 1748 a 1740 y, debajo, el error «La fecha final es anterior a la inicial. Corrígela.».](../../assets/screenshots/es/archivist/describe/field-error.png){ width="631" }
 
-Si dos personas editan a la vez la misma descripción, solo valen los cambios de la primera que guarda. La segunda
-tiene que volver a abrir la descripción y repetir los suyos.
+Si dos personas editan a la vez la misma descripción, solo valen los cambios de la primera que guarda. La segunda recibe un aviso al
+guardar y tiene que volver a abrir la descripción y repetir los suyos.
 
 ## Otras formas de cambiar una descripción
 
