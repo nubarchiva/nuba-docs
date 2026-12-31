@@ -5,28 +5,24 @@ tags:
   - Administrar
 ---
 
-# Cambiar un campo de una plantilla de descripción
+# Cambiar los campos de una plantilla
 
-Lo que cambies en un campo se aplica a todas las descripciones que usan esa plantilla, también a las que ya existen.
+Los cambios en una plantilla afectan a todas las descripciones que la usan, también a las que ya existen. Lo que tienen escrito
+no se borra. Las plantillas están en **Administración**, apartado **Configuración de la descripción**, **Plantillas de
+descripción**.
 
-Los campos se cambian en **Administración**, apartado **Configuración de la descripción**, **Plantillas de
-descripción**. Al editar la plantilla, están en **Contenidos de la plantilla**. Cuando cierres la ventana del campo con
-**Guardar**, pulsa también el **Guardar** que está debajo de la lista de campos. Si no, el cambio se pierde.
+![Una plantilla con la lista de sus campos y, al lado, los ajustes del campo elegido.](../../assets/screenshots/es/admin/description-setup/field-settings.png){ width="819" }
 
-| Dato | Efecto al describir |
-|---|---|
-| **Título** | Es el nombre del campo |
-| **Orden** | Los campos van de menor a mayor. Para poner uno entre el 10 y el 20, dale un número intermedio, como el 15 |
-| **Obligatorio** | No se puede guardar la descripción sin ese dato |
-| **Editable** | Si lo desmarcas, el campo se ve con su dato, pero no se puede cambiar |
-| **Visible** | Si lo desmarcas, el campo no aparece. Las descripciones que ya tienen ese dato lo conservan y lo siguen mostrando en su ficha |
-| **Ayuda** | Es el texto que muestra el icono de información que hay junto al nombre del campo |
+Con la opción **No se muestra**, el campo desaparece al describir, pero el dato se sigue viendo al consultar las descripciones
+que ya lo tenían. Con **Quitar** pasa lo mismo, pero para recuperar el campo hay que configurarlo otra vez desde el principio.
 
-Los campos más comunes, como **Título** o **Alcance y contenido**, ya tienen una ayuda de nubarchiva. Si escribes otra en
-**Ayuda**, la sustituye solo en esa plantilla, y si la borras, vuelve la de nubarchiva. Los demás campos no tienen icono
-hasta que escribes su ayuda.
+Algunos campos, como **Nivel de Descripción**, tienen un **Valor por defecto**, que se guarda en las descripciones nuevas aunque
+el campo no se muestre.
 
-No cambies **Tipo**, **Valor por defecto** ni **Configuración**, que dependen de cómo está programado el campo. Si el
-**Tipo** o la **Configuración** no son correctos, al describir aparece «Este campo no se puede mostrar.» en el lugar del
-campo. Las descripciones conservan los datos que ya tenían en él, y se pueden seguir rellenando y guardando los demás
-campos.
+Las autoridades también tienen plantillas, una para cada tipo, y sus campos se cambian de la misma forma.
+
+## Campos que no se pueden mostrar
+
+Si al describir aparece «Este campo no se puede mostrar.», es que el campo está mal configurado. Busca en la plantilla el que
+lleva la marca **Revisar** y elígelo para ver el motivo. Lo que ya tenía escrito se conserva, y los demás campos se pueden
+seguir rellenando y guardando.
