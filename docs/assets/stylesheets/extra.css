@@ -15,6 +15,25 @@
   background-color: var(--md-primary-fg-color--dark);
 }
 
+/* Las pestañas: texto oscuro, porque el blanco apenas se lee sobre este azul. Las no elegidas pierden menos opacidad que
+   en el tema (0,7), que las deja por debajo de 4,5:1; la elegida se distingue por la negrita */
+.md-tabs {
+  color: #1f2933;
+}
+
+.md-tabs__link {
+  opacity: .85;
+}
+
+.md-tabs__item--active .md-tabs__link {
+  font-weight: 700;
+}
+
+.md-tabs__item--active .md-tabs__link,
+.md-tabs__link:is(:focus, :hover) {
+  opacity: 1;
+}
+
 /* Zensical pinta el selector de colores aunque solo haya uno: no se ve, pero el tabulador se para en él */
 [data-md-component="palette"] {
   display: none;
