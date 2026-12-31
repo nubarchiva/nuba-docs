@@ -7,34 +7,30 @@ tags:
 
 # Enlazar un PDF
 
-Un enlace, un botón o una tarjeta pueden llevar a un PDF subido al portal, como una solicitud o las normas de la sala. La
-página añade junto al enlace su formato y su tamaño, por ejemplo «(PDF, 1,2 MB)».
-
-Un documento descrito en el catálogo no necesita subirse: enlaza su ficha
-([Elegir contenido del catálogo](catalog-content.md)).
+Los enlaces, los botones y las tarjetas pueden llevar a un PDF subido al portal, como una solicitud o las normas de la sala. Junto
+al enlace, los visitantes ven el formato y el tamaño, por ejemplo «(PDF, 1,2 MB)». Si el documento ya está digitalizado en el
+catálogo, no hace falta subirlo: puedes [enlazar su ficha](catalog-content.md).
 
 ## Subirlo y enlazarlo
 
-1. Abre **Elegir enlace** desde el campo, el texto o el botón que llevará al PDF ([Elegir un enlace](choose-link.md)).
-2. Pulsa la pestaña **Ficheros del portal**.
-3. Elige el PDF en la lista. Si aún no está, pulsa **Subir PDF** y elígelo en tu equipo.
-4. Publica la página. Los visitantes solo pueden abrir los PDF enlazados en páginas publicadas.
+Se sube al [elegir el enlace](choose-link.md), en la pestaña **Ficheros del portal**. Si la instalación no los admite, el equipo
+técnico tiene que cambiar su configuración.
 
-El nombre del fichero se ve en su dirección: ponle uno claro antes de subirlo, sin `#` ni `?`.
+Antes de subirlo, pon al fichero un nombre claro, porque los visitantes lo verán en la dirección del PDF. No puede tener `#` ni
+`?`.
+
+Los visitantes solo pueden abrir un PDF cuando está enlazado en una página publicada.
 
 ## Sustituirlo por una versión nueva
 
-1. En **Administración**, apartado **Difusión**, pulsa **Ficheros del portal**.
-2. En **Más acciones** del PDF, pulsa **Sustituir…** y elige el nuevo.
-3. Lee qué páginas lo usan y pulsa **Sustituir fichero**.
+En **Administración**, apartado **Difusión**, pulsa **Ficheros del portal**. En **Más acciones** del PDF está **Sustituir…**, que
+conserva los enlaces de tus páginas. El PDF anterior se elimina y no se puede recuperar. Los visitantes ven el nuevo desde ese
+momento, sin que publiques nada.
 
-Los enlaces de tus páginas se conservan. Los visitantes descargan el nuevo desde ese momento, sin que publiques nada. El
-anterior se elimina y no se puede recuperar.
-
-Si el nuevo tiene otro nombre, dejan de funcionar los enlaces al anterior que haya fuera del portal, como en un correo o
-en otra web. Para conservarlos, dale el mismo nombre antes de elegirlo.
+Los enlaces que haya fuera del portal, como en un correo o en otra web, solo siguen funcionando si el PDF nuevo se llama igual que
+el anterior. Por eso, si hace falta, cambia el nombre del fichero nuevo en tu equipo antes de subirlo.
 
 ## Saber dónde se usa
 
-En **Ficheros del portal**, la columna **Se usa en** indica las páginas que usan cada fichero, también las imágenes y los
-vídeos. Míralo antes de eliminar uno: si eliminas un PDF en uso, los visitantes ven el texto sin enlace.
+En **Ficheros del portal**, la columna **Se usa en** indica en qué páginas está cada fichero, también las imágenes y los vídeos.
+Si eliminas un PDF que está en uso, en esas páginas queda el texto sin enlace.
