@@ -17,11 +17,11 @@ unir](../authorities/merge-name-forms.md). Las materias y los lugares, en cambio
 tildes, los espacios o la puntuación del final, y también si escribes una de sus [otras formas](../thesauri/index.md). En la
 descripción queda el nombre que tienen en el tesauro.
 
-También se guarda lo que hayas escrito en un campo sin pulsar **Añadir**, y solo entonces nubarchiva pregunta antes de crear una
-autoridad nueva. Con **Cancelar** no se guarda la descripción, y puedes corregir el nombre.
+Antes de guardar, debajo de cada nombre nuevo se lee «Se creará al guardar.». Si una materia o un lugar está en el tesauro con otra
+escritura, se lee cuál es.
 
-Al pasar el puntero por un nombre añadido aparece al final una papelera para quitarlo. El nombre que quitas vuelve a su campo, por
-si querías corregirlo. Si lo dejas ahí sin cambiarlo, no se guarda, salvo que vuelvas a pulsar **Añadir**.
+Al pasar el puntero por un nombre aparece al final una papelera para quitarlo. Hasta que guardas o cambias de plantilla, puedes
+recuperarlo con **Deshacer**.
 
 ## Elegir en el árbol
 

@@ -72,3 +72,15 @@
   position: absolute;
   inset: 0;
 }
+
+/* La página que no existe (theme/404.html). El azul del tema apenas se lee en un botón: el texto va en el color de la página */
+.md-typeset .guide-not-found .md-button {
+  margin: 0 .4rem .4rem 0;
+  line-height: 1.6;
+  color: var(--md-default-fg-color);
+}
+
+/* Sin JavaScript no hay buscador que abrir */
+.no-js .guide-not-found button {
+  display: none;
+}
