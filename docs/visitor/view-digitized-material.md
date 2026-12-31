@@ -26,7 +26,8 @@ En el móvil, toca el documento para esconder los botones y verlo a toda la pant
 En una pantalla ancha puedes ver dos páginas a la vez con **Dos páginas**, en **Vista**. Si no salen juntas las que van enfrentadas
 en el original, quita ahí mismo la marca de **Primera página sola**.
 
-Con el visor encima de la página, las flechas de los lados pasan al documento siguiente de la ficha, no a la página siguiente. Para elegir otro, pulsa el número del que estás viendo, como **1 de 5**. Si has entrado desde los
+Con el visor encima de la página, las flechas de los lados, que en una tableta pequeña están abajo, pasan al
+documento siguiente de la ficha, no a la página siguiente. Para elegir otro, pulsa el número del que estás viendo, como **1 de 5**. Si has entrado desde los
 resultados y las fotografías se abren en este mismo visor, las flechas [pasan a la ficha
 siguiente](view-photographs.md#recorrer-los-resultados-de-una-busqueda).
 

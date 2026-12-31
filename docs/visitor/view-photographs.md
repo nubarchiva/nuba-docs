@@ -22,7 +22,7 @@ En el móvil, un solo toque esconde los botones y otro los recupera.
 
 Cuando la fotografía se ve entera, se pasa a la siguiente con las flechas de los lados, con las del teclado o, en el móvil,
 deslizando el dedo. Si la has ampliado y no cabe a lo ancho, las del teclado y el dedo la mueven, y para pasar a otra hay que usar las
-de los lados. Al pulsar el número de la que ves, como **2 de 9**, puedes elegir otra por su miniatura.
+de los lados, que en una tableta pequeña están abajo. Al pulsar el número de la que ves, como **2 de 9**, puedes elegir otra por su miniatura.
 
 Entre las fotografías puede haber documentos. Mientras ves uno, las flechas del teclado pasan sus páginas. Para pasar a la
 fotografía siguiente, usa las de los lados.
