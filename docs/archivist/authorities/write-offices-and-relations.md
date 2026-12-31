@@ -33,8 +33,7 @@ de la otra autoridad.
 ## Qué ve quien consulta el catálogo
 
 En la ficha pública de un ayuntamiento no aparecen todos los alcaldes que hayas escrito, sino solo los que están en alguna
-descripción que se pueda consultar. Lo mismo ocurre con cualquier otro cargo o relación. Pero si eliminas la autoridad de uno de
-esos alcaldes, [su nombre puede quedar a la vista](delete-authority.md).
+descripción que se pueda consultar. Lo mismo ocurre con cualquier otro cargo o relación.
 
 ## Elegir el cargo al describir
 
