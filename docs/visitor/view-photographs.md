@@ -25,7 +25,7 @@ deslizando el dedo. Si la has ampliado y no cabe a lo ancho, las del teclado y e
 de los lados, que en una tableta pequeña están abajo. Al pulsar el número de la que ves, como **2 de 9**, puedes elegir otra por su miniatura.
 
 Entre las fotografías puede haber documentos. Mientras ves uno, las flechas del teclado pasan sus páginas. Para pasar a la
-fotografía siguiente, usa las de los lados.
+fotografía siguiente, usa las de los lados, o las de abajo en una tableta pequeña.
 
 ## Recorrer los resultados de una búsqueda
 
