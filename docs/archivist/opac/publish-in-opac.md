@@ -8,7 +8,7 @@ tags:
 # Publicar una descripción en el OPAC
 
 Una descripción se publica eligiendo **Acceso Libre** en su campo **Visibilidad**. Aparece en el OPAC en cuanto la
-guardas, salvo que esté en estado **Eliminada**. Las que se crean a partir de ella con **Guardar y nuevo** son también
+guardas, salvo que esté en estado **Eliminada**. Las que se crean a partir de ella con **Duplicar** son también
 de **Acceso Libre**. Para que una descripción deje de estar en el OPAC, se cambia su visibilidad a **Archivo** o a
 **Privado**. Con cualquiera de las dos, por defecto solo la ve el personal del archivo.
 
