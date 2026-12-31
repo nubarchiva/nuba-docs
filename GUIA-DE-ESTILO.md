@@ -25,9 +25,9 @@ Se explica a una archivera, que sabe su oficio y no conoce nubarchiva, cómo fun
 principio a fin: un párrafo por asunto, en el orden en que se trabaja, y cada uno sigue al anterior. No es una lista de respuestas
 ni de casos: «si quieres esto, haz esto; si quieres esto otro, haz lo otro» cansa, y solo sirve a quien ya sabe qué buscar.
 
-- Correcto: «Para describir varios expedientes parecidos, **Guardar y nuevo** guarda la descripción y abre otra con los mismos
-  datos. Las casillas que hay a la izquierda de los campos indican cuáles se copian.».
-- Incorrecto: «Si quieres crear otra parecida, pulsa **Guardar y nuevo**. Si no quieres copiar un campo, quita su marca.».
+- Correcto: «Para describir varios expedientes seguidos, **Guardar y duplicar** guarda la copia y abre la siguiente con los
+  mismos campos. Cuáles se copian se elige antes, en la ventana de **Duplicar**.».
+- Incorrecto: «Si quieres crear otra parecida, pulsa **Guardar y duplicar**. Si no quieres copiar un campo, quita su marca.».
 
 Lo que se consulta y no se lee, como las columnas de una hoja de importación o la forma de escribir una búsqueda, va en una tabla
 o una lista.

@@ -32,6 +32,21 @@ El icono para plegar un campo no se ve hasta que pasas el ratón por encima. Con
 Si marcas **Solo campos con datos**, seguirá marcado cuando abras otras descripciones, aunque tengan otra plantilla, hasta que
 lo quites o vayas a un campo vacío desde **Ir a un campo**.
 
+## Cambiar el orden de los valores
+
+En un campo con varios valores, como **Materias**, cada uno tiene junto a la papelera un icono para moverlo. Puedes arrastrarlo o
+pulsarlo y escribir la posición. Con el teclado, el valor en el que está el cursor se mueve así:
+
+| | Windows y Linux | Mac |
+|---|---|---|
+| Subirlo un puesto | Ctrl+Mayús+Flecha arriba | Opción+Cmd+Flecha arriba |
+| Bajarlo un puesto | Ctrl+Mayús+Flecha abajo | Opción+Cmd+Flecha abajo |
+
+![Las personas de un expediente mientras se mueve una, con la casilla para escribir la posición y un hueco donde quedará.](../../assets/screenshots/es/archivist/describe/move-value.png){ width="640" }
+
+Si un campo está configurado para que lo hereden las descripciones que hay por debajo, heredan el primero de sus valores. Al poner
+otro en primer lugar, cambia también lo que heredan. El historial no recoge los cambios que son solo de orden.
+
 ## Cuando los cambios no se guardan
 
 Si falta un dato obligatorio o hay alguno mal escrito, no se guarda ningún cambio, tampoco los que están bien. Las
