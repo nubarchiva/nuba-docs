@@ -10,7 +10,7 @@ tags:
 **Comprobar hoja** muestra los problemas antes de importar, cada uno con cómo corregirlo. Después de corregir la hoja hay que
 volver a seleccionarla con **Elegir fichero…**.
 
-![«Comprobación de la hoja» con «2 filas correctas, 3 con problemas, 1 autoridad nueva.», los filtros «Todos», «Errores», «Avisos» e «Información», el botón «Descargar el informe» y la tabla con un error en la fila 5, dos avisos en las filas 3 y 4 y una información en la fila 6.](../../assets/screenshots/es/admin/import-export/import-problems/check-report.png){ width="638" }
+![«Comprobación de la hoja» con «Sin contar las filas con errores, esta hoja creará 4 descripciones y no actualizará ninguna.», «2 filas correctas, 3 con problemas, 1 autoridad nueva.», los filtros «Todos», «Errores», «Avisos» e «Información», el botón «Descargar el informe» y la tabla con un error en la fila 5, dos avisos en las filas 3 y 4 y una información en la fila 6.](../../assets/screenshots/es/admin/import-export/import-problems/check-report.png){ width="638" }
 
 ## Los tres tipos de problema
 
@@ -33,7 +33,7 @@ hoja](update-descriptions.md#como-reconoce-una-descripcion-que-ya-existe).
 
 Cuando la hoja tiene 2000 filas o menos, no se guarda ninguna. Corrige el error y vuelve a importarla entera.
 
-![«Resultado de la importación» con «La importación se detuvo en la fila 5.» y «No se guardó ninguna fila.».](../../assets/screenshots/es/admin/import-export/import-problems/stopped.png){ width="652" }
+![«Resultado de la importación» con «La importación no creó ninguna descripción y no actualizó ninguna.», «La importación se detuvo en la fila 5.» y «No se guardó ninguna fila.».](../../assets/screenshots/es/admin/import-export/import-problems/stopped.png){ width="652" }
 
 Una hoja más larga se guarda por partes, de 2000 en 2000 filas, y el resultado indica hasta cuál se ha guardado. Lo que hay
 que hacer después depende de si las filas llevan [su origen y su identificador en el
