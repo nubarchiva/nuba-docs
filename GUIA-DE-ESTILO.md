@@ -211,7 +211,8 @@ explica en el pull request por qué hace falta.
 La portada de un lector lista sus áreas, o sus tareas si no tiene áreas, y es el `index.md` de su carpeta. «Novedades»
 tiene una entrada por versión, con lo que cambia para quien usa nubarchiva, y el portal de difusión tiene la suya en
 `news/diffusion-portal.md`. El título de cada entrada acaba en su dirección fija, la versión: `{ #2.26.18 }`. El
-changelog de cada instalación remite a ella, así que no se cambia. Dentro de Añadido, Cambiado y Corregido, lo de cada
+changelog de cada instalación remite a ella, así que no se cambia. Una corrección urgente, con cuatro números como la
+2.26.19.1, tiene también su entrada, aunque solo diga qué versión corrige. Dentro de Añadido, Cambiado y Corregido, lo de cada
 versión va agrupado por el área de la guía de la que trata, en su orden, y lo que no es de ninguna, al final, en
 «Otros cambios». El título de cada área lleva a su portada en la guía, y el de un área sin portada, como las del
 portal, y «Otros cambios» van sin enlace. Debajo de la introducción, un índice lleva a cada versión. Todo ello lo

@@ -160,6 +160,12 @@ class CheckPagesTest(unittest.TestCase):
                    "diciembre de 2026 { #2.26.18 }\n\n### Añadido\n\n- Algo.\n")
         self.assertEqual([], self.errors())
 
+    def test_urgent_correction_is_not_the_version_it_corrects(self):
+        entry = "## 2.26.18{0} · 3 de diciembre de 2026 {{ #2.26.18{0} }}\n\n- Algo.\n\n"
+        self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n" + NEWS_INDEX.replace(
+            "[2.26.18](", "[2.26.18.1](#2.26.18.1) · [2.26.18](") + entry.format(".1") + entry.format(""))
+        self.assertEqual([], self.errors())
+
     def test_news_entry_without_its_fixed_address_fails(self):
         # The changelog of each installation links to news/#2.26.18: an entry without it leaves that link dead.
         self.write("news/index.md", "---\ntype: news\n---\n\n# Novedades\n\n## 2.26.18 · 3 de diciembre de 2026\n")
