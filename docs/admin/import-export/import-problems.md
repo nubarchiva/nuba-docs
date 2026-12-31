@@ -41,7 +41,7 @@ origen](update-descriptions.md#como-reconoce-una-descripcion-que-ya-existe). Si 
 vez la hoja entera, con **Aplicar cambios**. Si no los llevan, quita antes de la hoja las filas guardadas, porque se crearían
 otra vez.
 
-Si quitas filas, desmarca **Marcar como eliminadas descripciones no importadas** antes de importar. Si no, [quedarían
+Si quitas filas, no marques **Marcar como eliminadas descripciones no importadas** al importar. Si la marcas, [quedarían
 marcadas](update-descriptions.md#marcar-como-eliminadas-las-que-faltan) las descripciones que ya se habían guardado.
 
 ## Deshacer una importación
