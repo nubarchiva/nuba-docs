@@ -224,8 +224,8 @@ nav:
               - Montar una galería: admin/diffusion-portal/image-gallery.md
               - Poner un vídeo: admin/diffusion-portal/video.md
           - Tarjetas, fondos y noticias:
-              - Destacar fondos y colecciones: admin/diffusion-portal/collections.md
-              - Abrir la galería de una colección: admin/diffusion-portal/collection-gallery.md
+              - Montar un bloque de tarjetas: admin/diffusion-portal/collections.md
+              - Abrir una galería al pulsar una tarjeta: admin/diffusion-portal/collection-gallery.md
               - Mostrar páginas del portal: admin/diffusion-portal/show-pages.md
               - Mostrar los fondos del archivo: admin/diffusion-portal/show-fonds.md
               - Elegir contenido del catálogo: admin/diffusion-portal/catalog-content.md

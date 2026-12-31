@@ -7,43 +7,23 @@ tags:
 
 # Ver una descripción
 
-La ficha de una descripción se abre desde los resultados. Además de leer sus datos y ver sus imágenes, desde ella se llega a otras
-descripciones relacionadas y se puede guardar en PDF.
+Si una descripción tiene imágenes u otros ficheros, su ficha no muestra todos los datos al principio. Los que faltan están en **Más
+información**.
 
 ![La ficha del expediente «Nombramiento de escribano del concejo», con la barra «Volver a resultados», «< Anterior», «12 de 15» y «Siguiente >», la ruta «Ayuntamiento de Oscaria › Libros de actas del pleno ›» encima del nombre, «Generar PDF» y la imagen del documento.](../assets/screenshots/es/visitor/item.png){ width="638" }
 
-## Lo que dice la ficha
+Según el visor que use el archivo, en [las fotografías](view-photographs.md) y en [los documentos](view-digitized-material.md)
+puedes copiar la referencia para citarlos, y en algunos documentos también buscar una palabra.
 
-Encima del nombre, una ruta indica en qué parte del archivo está la descripción: el fondo y la serie a los que pertenece. Cada
-uno lleva a su ficha. Debajo del nombre está la signatura.
+## Llegar a otras descripciones
 
-Los datos van en apartados, como **Identificación** o **Contexto**, y cada archivo rellena los que conoce. Cuando la
-descripción tiene imágenes u otros ficheros, al principio se ven los datos principales, como el título, las fechas, la
-signatura o las condiciones de uso, y los demás se abren con **Más información**.
+Todo lo que hay dentro de un fondo o de una serie se busca con **Consultar descripciones en niveles inferiores**, al final de su
+ficha.
 
-Las personas, los lugares y las materias tienen su propia ficha. En ella, **Ver descripciones asociadas** busca todas las
-descripciones en las que aparecen. El archivo puede configurar el catálogo para que esa búsqueda se haga directamente al pulsar el
-nombre.
+Desde el nombre de una persona, un lugar o una materia se llega a todas las descripciones en las que aparece. En unos catálogos salen
+al pulsarlo; en otros se abre antes la ficha de ese nombre, y se buscan con **Ver descripciones asociadas**.
 
-En la ficha de una serie o de un fondo, **Consultar descripciones en niveles inferiores**, al final, busca todo lo que hay dentro.
+## Guardar la ficha
 
-## Ver las imágenes y los documentos
-
-Al pulsar la miniatura de una imagen se ve grande, y se puede [ampliar y mover](view-photographs.md). Los documentos, los vídeos y los
-audios se abren sobre la ficha o en otra ventana, según lo haya decidido el archivo. Si el archivo ha activado su visor, en los
-documentos se puede también [buscar en su texto y copiar la cita de una página](view-digitized-material.md). Los vídeos que no se
-pueden ver en el navegador tienen el botón **Descargar el vídeo**, para verlos con un programa de tu equipo.
-
-## Moverte entre los resultados
-
-**< Anterior** y **Siguiente >** recorren las fichas de los resultados sin volver a la lista, en el mismo orden. **Volver a
-resultados** abre la lista por donde la dejaste, y **Nueva búsqueda**, la búsqueda vacía.
-
-## Generar un PDF o descargar la ficha
-
-**Generar PDF**, a la derecha de la signatura o, si no la hay, del título, ofrece la ficha en PDF, para imprimirla o guardarla. El archivo puede tener varios modelos, como **ISAD
-Completo**, y el PDF de cada uno se abre con **(versión PDF)**. En una pantalla estrecha,
-**Generar PDF** puede estar en **Más acciones** (⋮).
-
-**Descargar en formato archivístico**, al final de los datos o dentro de **Más información**, descarga sus datos para usarlos
-en otros programas de archivos y bibliotecas. Para leerla no hace falta.
+Para leer la ficha más tarde o imprimirla, usa **Generar PDF**, que en una pantalla estrecha puede estar en **Más acciones** (⋮). El
+fichero de **Descargar en formato archivístico** es para programas de archivos y bibliotecas.

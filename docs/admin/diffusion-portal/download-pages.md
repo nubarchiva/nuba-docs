@@ -7,34 +7,13 @@ tags:
 
 # Descargar páginas
 
-Puedes bajar a tu ordenador una página del portal, o todas a la vez, para guardar una copia o revisarla fuera de
-la aplicación. Las tres descargas dan lo mismo que ves en el editor: los cambios sin publicar, si
-los hay, y si no, la versión publicada. También sirven para una página que nunca has publicado o que has retirado de
-público.
+Para descargar una sola página, pulsa **Descargar** en **Más acciones**, en su fila de la lista **Páginas del portal**. En el
+editor se llama **Descargar YAML**. Para descargar todas en un ZIP, pulsa **Descargar todo como ZIP** en el menú **Más acciones**
+que hay al lado de **Nueva página**.
 
-## Descargar una página
+Se descarga lo que hay en el editor, también los cambios sin publicar.
 
-Hay dos sitios:
-
-- En la lista **Páginas del portal** ([Antes de empezar](index.md#antes-de-empezar)), abre **Más acciones** en la fila de la
-  página y pulsa **Descargar**.
-- En el editor de la página, abre **Más acciones** y pulsa **Descargar YAML**. Antes de descargar, la aplicación guarda
-  lo que tengas a medias en el panel de propiedades, así que el fichero lo incluye.
-
-El fichero se llama como la clave que se dio a la página al crearla, que no cambia si cambias su título, y tiene la extensión `.yml`.
-
-## Descargar todas las páginas
-
-En la lista **Páginas del portal**, abre **Más acciones**, arriba a la derecha, y pulsa **Descargar todo como ZIP**. El ZIP lleva un fichero por página, también de las que
-solo tienen borrador.
-
-## Si la página ya no existe
-
-Si alguien ha borrado la página en otra pestaña o desde otro ordenador, la aplicación avisa de que ya no existe y no
-descarga nada. Recarga la lista **Páginas del portal** para ver las que quedan.
-
-## Volver a usar un fichero descargado
-
-Un fichero descargado se vuelve a importar tal cual, sin avisos nuevos
-([Importar una página](import-page.md)). Si la página sigue existiendo en el portal, el fichero pasa a ser su edición. Si la página tiene cambios sin
-publicar, antes de sustituirlos se muestran las diferencias.
+De cada página se obtiene un fichero `.yml` con sus textos y sus bloques, pero sin las imágenes, que siguen en el portal. Ese
+fichero se puede [volver a importar](import-page.md). El nombre del fichero es siempre el mismo, aunque cambies el título de la
+página. No lo cambies: si importas la página «noticias.yml» con otro nombre, por ejemplo «noticias (1).yml», se crea otra página
+con la misma dirección en lugar de cambiar la que ya tenías.

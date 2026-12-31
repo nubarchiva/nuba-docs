@@ -7,45 +7,38 @@ tags:
 
 # Completar los datos de una página
 
-Cada página tiene un resumen, una imagen, una fecha y unas etiquetas. Los usan los bloques que muestran páginas del
-portal, como una lista de noticias ([Mostrar páginas del portal en un bloque](show-pages.md)).
+Cada página tiene un resumen, una imagen, una fecha y unas etiquetas, que utilizan los bloques que [muestran páginas del
+portal](show-pages.md), como una lista de noticias. Todos son opcionales. Se cambian en el editor de la página, en **Más
+acciones**, **Propiedades de la página**, dentro de **Resumen, imagen, fecha y etiquetas**. Para que los visitantes vean los
+cambios hay que publicar la página.
 
-## Cambiar los datos
+![El resumen y la imagen de una página, en sus propiedades.](../../assets/screenshots/es/diffusion-portal/page-details/details.png){ width="394" }
 
-1. En el editor de la página, pulsa **Más acciones** y **Propiedades de la página**.
-2. Despliega **Resumen, imagen, fecha y etiquetas**.
+## El resumen y la imagen
 
-    ![El resumen y la imagen de una página, en sus propiedades.](../../assets/screenshots/es/diffusion-portal/page-details/details.png){ width="394" }
+Si no los cambias, el resumen es el primer párrafo de la página, abreviado si es largo, y la imagen, la primera que tenga. Si
+escribes otro resumen, se muestra el tuyo hasta que pulses **Usar el primer párrafo de la página**.
 
-3. Cambia lo que necesites. Se guarda solo, y los visitantes lo ven cuando publicas la página.
+El fondo de una **Caja de búsqueda**, los vídeos y las imágenes que salen de una búsqueda del catálogo no cuentan como primera
+imagen. Lo que haya en un **Aviso** que solo se muestra unos días no se usa para la imagen ni para el resumen.
 
-Todos son opcionales:
+## La fecha
 
-- El **Resumen** es el primer párrafo de la página, abreviado si es largo, y cambia con él. Si escribes otro, se muestra el tuyo. **Usar el
-  primer párrafo de la página** lo devuelve.
-- La **Imagen** es la primera de la página. Con **Otra imagen** eliges la que quieras y con **Ninguna** se muestra sin
-  imagen. No cuentan como primera imagen el fondo de una **Caja de búsqueda**, un vídeo ni lo que sale de una búsqueda
-  del catálogo.
-- La **Fecha** puede ser un día (12/06/1931), un mes (06/1931) o un año (1931). El botón del calendario permite elegir
-  un día.
-- Las **Etiquetas** agrupan páginas de un mismo tema. Marca las que quieras. Para crear una, escríbela en el buscador y
-  pulsa **Usar**.
+La fecha puede ser un día (12/06/1931), un mes (06/1931) o un año (1931). Si está vacía cuando publicas la página por primera vez,
+se pone la de ese día, y no cambia al publicarla de nuevo.
 
-Lo que contiene un **Aviso** que solo se muestra unos días no cuenta para el resumen ni para la imagen.
-
-## Qué fecha tiene una página
-
-Si la fecha está vacía al publicar la página por primera vez, se asigna la de ese día. Publicarla otra vez no la cambia.
-
-Para un acto, escribe el día en que se celebra. Así puedes mostrar solo los próximos. La fecha no decide cuándo se ve la
-página: los visitantes la ven desde que la publicas.
+En la página de un acto, escribe el día en que se celebra, y así un bloque podrá [mostrar solo los próximos actos](show-pages.md).
+Aunque la fecha sea futura, los visitantes ven la página desde que la publicas.
 
 Al duplicar una página se copian el resumen, la imagen y las etiquetas, pero no la fecha.
 
-## Mostrar la fecha en la página
+## Las etiquetas
 
-En las propiedades de la página, despliega **Aspecto de la página** y marca **Mostrar la fecha debajo del título**. No
-hace falta escribirla otra vez en el texto. Si la página no tiene fecha o su título no se muestra en el contenido, la
-casilla lo indica.
+Un bloque puede mostrar solo las páginas que tengan una etiqueta, como las noticias de un mismo tema. Para crear una, escríbela en
+el buscador y pulsa **Usar**.
 
-En el mismo grupo están el **Ancho de la página** y la **Separación entre columnas**.
+## El aspecto de la página
+
+Para que la fecha se vea también en la propia página, sin escribirla en el texto, marca **Mostrar la fecha debajo del título** en
+**Aspecto de la página**, en las mismas propiedades. La fecha solo se ve si está marcada también **Mostrar el título en el
+contenido**. Ahí se eligen además el **Ancho de la página** y la **Separación entre columnas**.
