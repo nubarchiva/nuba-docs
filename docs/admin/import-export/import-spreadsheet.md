@@ -29,12 +29,17 @@ un valor propio, se usa el de la pestaña «Configuración» de la hoja, y el de
 
 Los **Valores por defecto** y las opciones de **Configuración avanzada** se guardan al importar, y en tu siguiente
 importación desde el mismo navegador aparecen ya elegidos. Revísalos siempre, porque algunas de esas opciones [cambian
-descripciones que ya existen](update-descriptions.md). **Restablecer** vuelve a poner los que trae nubarchiva, pero tampoco
+descripciones que ya existen](update-descriptions.md). La única que no se guarda es **Marcar como eliminadas descripciones
+no importadas**. **Restablecer** vuelve a poner los que trae nubarchiva, pero tampoco
 se guardan hasta que importas: si sales antes, la próxima vez volverán a aparecer los anteriores.
 
 ## Comprobar e importar
 
-**Comprobar hoja** no guarda nada. Si [encuentra problemas](import-problems.md), corrígelos en la hoja y vuelve a
+**Comprobar hoja** no guarda nada y dice cuántas descripciones creará la hoja y cuántas actualizará. Si esperabas solo
+cambios y anuncia descripciones nuevas, revisa [cómo se identifica cada fila](update-descriptions.md#como-reconoce-una-descripcion-que-ya-existe).
+Al terminar la importación, el resultado da las mismas cifras con lo que se ha hecho.
+
+Si [encuentra problemas](import-problems.md), corrígelos en la hoja y vuelve a
 seleccionarla antes de importar.
 
 La importación continúa aunque salgas de la pantalla. Para ver después el resultado, busca «Importación de descripciones» en
