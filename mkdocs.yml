@@ -180,7 +180,9 @@ nav:
           - Añadir un archivo: admin/description-setup/add-archive.md
           - Cambiar los datos de un archivo: admin/description-setup/change-archive.md
           - Eliminar un archivo: admin/description-setup/delete-archive.md
-          - Cambiar un campo de una plantilla de descripción: admin/description-setup/change-form-field.md
+          - Cambiar los campos de una plantilla: admin/description-setup/change-form-field.md
+          - Ordenar los campos y agruparlos en áreas: admin/description-setup/arrange-form-fields.md
+          - Crear una plantilla a partir de otra: admin/description-setup/create-form.md
           - Elegir la plantilla de una descripción nueva: admin/description-setup/default-form.md
           - Añadir un valor a una lista: admin/description-setup/add-list-value.md
       - El índice de búsqueda: admin/check-search-index.md
