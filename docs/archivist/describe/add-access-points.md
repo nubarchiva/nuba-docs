@@ -7,32 +7,31 @@ tags:
 
 # Añadir personas, lugares y materias
 
-Las personas, los lugares y las materias de una descripción se añaden en el apartado **Puntos de acceso**. Al guardarla, los
-nombres que no estén en la lista de [**Autoridades**](../authorities/find-authority.md) se dan de alta como autoridades nuevas.
-Hasta entonces, debajo de cada uno se lee «Se creará al guardar.».
+Las personas, los lugares y las materias se añaden en **Puntos de acceso**. Los nombres que no estén en la lista de
+[**Autoridades**](../authorities/find-authority.md) se dan de alta como autoridades nuevas al guardar la descripción.
 
-Mientras escribes se proponen los nombres que ya existen, aunque no estén todavía en ninguna descripción. Se buscan por
-palabras, en cualquier orden y enteras o a medias, así que con «ortega mat» aparece «Matías Corbalán Ortega». Intro pone el que está
-marcado. Para dejar lo que has escrito, pulsa Esc o pasa a otro campo con Tab.
+Para que no se repitan, mientras escribes un nombre se proponen los que ya existen, aunque ninguna descripción los tenga todavía.
+Da igual el orden de las palabras y basta con el principio de cada una: con «ortega mat» aparece «Matías Corbalán Ortega». Si
+pasas al campo siguiente con Tab sin elegir ninguno, se queda lo que has escrito.
 
-«Matias Corbalan Ortega», sin tildes, sería una autoridad distinta de «Matías Corbalán Ortega». Cuando un nombre nuevo se parece a
-uno que ya existe, debajo aparece **Usar «Matías Corbalán Ortega»**, que lo sustituye por ese. Si las dos autoridades ya están
-creadas, [se pueden unir](../authorities/merge-name-forms.md).
+Dos nombres que solo se diferencian en las tildes son dos autoridades distintas. Por eso, si el que has escrito es nuevo pero se
+parece a otro que ya existe, debajo aparece **Usar «Matías Corbalán Ortega»**, que lo cambia por ese. Cuando las dos autoridades ya
+están creadas, [se pueden unir](../authorities/merge-name-forms.md).
 
-![El campo «Personas» con «Matias Corbalan Ortega» escrito y, debajo, «Usar «Matías Corbalán Ortega», que ya existe».](../../assets/screenshots/es/archivist/describe/known-name.png){ width="640" }
+![El campo «Personas» con «Matias Corbalan Ortega», sin tildes, y debajo «Usar «Matías Corbalán Ortega», que ya existe».](../../assets/screenshots/es/archivist/describe/known-name.png){ width="640" }
 
-Con **Elegir personas**, **Elegir lugares** o **Elegir materias** puedes añadir varios nombres a la vez. Los lugares y las materias
-que estén ordenados en un tesauro se eligen en su árbol, y los demás nombres, en una lista. Si los lugares no están en un tesauro, su
-campo tiene además una lupa, que muestra también los que se escribieron en alguna descripción y no tienen autoridad.
+Con **Elegir personas**, **Elegir lugares** o **Elegir materias** puedes añadir varios nombres a la vez. Se eligen en una lista o,
+si los lugares o las materias están ordenados en un tesauro, en su árbol. Cuando no hay tesauro de lugares, su campo tiene además
+una lupa, donde aparecen también los que están escritos en alguna descripción y no tienen autoridad.
 
-Al pasar el puntero por un nombre aparece al final una papelera para quitarlo. Hasta que guardas o cambias de plantilla, puedes
-recuperarlo con **Deshacer**.
+Los nombres se quitan con la papelera que aparece al pasar el ratón por encima. Con **Deshacer** los recuperas, pero solo hasta que
+guardes la descripción o cambies de plantilla.
 
 ## La función de una persona
 
-Una plantilla se puede configurar para que cada persona lleve su cargo, su institución y las fechas en que lo tuvo. Al llegar a
-**Cargo** se proponen las funciones con las que esa persona consta en otras descripciones, siempre que tengas permiso para
-consultarlas. La primera es la que coincide con la fecha de la descripción. Al elegir una se rellenan las casillas vacías, y lo que
-ya habías escrito no cambia.
+Una plantilla se puede configurar para que cada persona tenga, además del nombre, **Cargo**, **Institución** y **Fechas**, que son
+las del cargo. Al llegar a **Cargo** se proponen las funciones con las que esa persona consta en otras descripciones, y primero van
+las que coinciden con la fecha de la que estás editando. Las que solo consten en descripciones que no puedes consultar no aparecen.
 
-Si una persona tuvo dos funciones, puedes añadirla dos veces, cada una con la suya.
+La función que elijas rellena las casillas vacías y no cambia lo que ya hayas escrito. Si una persona tuvo dos, puedes añadirla dos
+veces, cada una con la suya.
