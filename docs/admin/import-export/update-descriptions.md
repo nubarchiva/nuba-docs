@@ -25,7 +25,8 @@ Una fila sin ninguno de los dos crea siempre una descripción nueva.
 
 En **Configuración avanzada**, debajo de **Valores por defecto**, se elige qué pasa **Si la descripción ya existe**:
 
-- **Aplicar cambios**, la opción por defecto, cambia la descripción.
+- **Aplicar cambios**, la opción por defecto, cambia la descripción. Una fila igual que en su última importación se salta,
+  y la descripción conserva lo que se haya editado a mano desde entonces.
 - **No importar** se salta la fila.
 - **Crear una nueva** crea otra descripción y conserva la que ya había.
 
