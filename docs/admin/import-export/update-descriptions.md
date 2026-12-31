@@ -15,7 +15,8 @@ descripción que cambia.
 Puede ser de dos formas:
 
 - Con el **Identificador de la descripción** en nubarchiva, en la columna `idItem`. Si un número no existe, se crea una
-  descripción nueva con él, y la comprobación no lo avisa.
+  descripción nueva. El resumen de la comprobación dice cuántas filas están en ese caso, y el informe que se descarga, cuáles
+  son.
 - Con el **Origen de los datos** y el **Identificador en el origen de los datos** con los que se importó, en las columnas
   `origin` e `idOriginal`. El origen puede ir también en la pestaña «Configuración».
 
@@ -57,6 +58,9 @@ quedan marcadas como eliminadas. Úsala solo si la hoja tiene la lista completa 
 cambios**, porque con **No importar** pueden quedar marcadas también descripciones que sí están en la hoja. No se borran:
 quedan igual que [las que se marcan a mano](../../archivist/describe/delete-description.md#eliminar-muchas-descripciones), a
 la espera del borrado definitivo.
+
+La casilla sale siempre sin marcar, aunque la marcaras en la importación anterior. **Comprobar hoja** dice cuántas
+descripciones quedarían marcadas.
 
 El origen tiene que estar en la pestaña «Configuración». Si solo está en una columna, no se marca ninguna.
 
