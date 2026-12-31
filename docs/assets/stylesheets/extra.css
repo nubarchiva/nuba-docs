@@ -29,11 +29,6 @@
   font-weight: 700;
 }
 
-.md-tabs__item--active .md-tabs__link,
-.md-tabs__link:is(:focus, :hover) {
-  opacity: 1;
-}
-
 /* Zensical pinta el selector de colores aunque solo haya uno: no se ve, pero el tabulador se para en él */
 [data-md-component="palette"] {
   display: none;
