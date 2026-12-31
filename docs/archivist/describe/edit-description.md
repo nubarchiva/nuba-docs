@@ -13,8 +13,8 @@ la estás creando. Intro no guarda: en campos como **Materias**, añade una fila
 ## Encontrar un campo
 
 En **Ir a un campo**, que también se abre con Ctrl+K (Cmd+K en un Mac), puedes escribir el nombre de un campo, el de un área o el de
-una casilla. En un expediente, por ejemplo, con «depósito» llegas a **Signatura**. Las plantillas largas tienen además un **Índice**
-de las áreas, que no aparece si la pantalla es estrecha.
+una casilla. En un expediente, por ejemplo, con «depósito» llegas a **Signatura**. El **Índice** de las áreas, que tienen las
+plantillas largas, no aparece si la pantalla es estrecha.
 
 Las áreas y los campos que no uses se pueden plegar. Seguirán plegados, solo para ti, en todas las descripciones que abras con la
 misma plantilla, y sus datos se guardan igual que los demás. Un campo obligatorio no se puede plegar mientras esté vacío.
@@ -43,8 +43,8 @@ moverlo. Puedes arrastrarlo, o pulsarlo y escribir la posición. Con el teclado,
 
 ![El campo «Personas» de un expediente mientras se mueve un nombre, con la posición escrita y el hueco donde quedará.](../../assets/screenshots/es/archivist/describe/move-value.png){ width="640" }
 
-El orden importa en los campos configurados para que los hereden las descripciones que hay por debajo, porque solo se hereda el
-primer valor: si pones otro delante, pasan a heredar ese. Un cambio que sea solo de orden no aparece en el historial.
+Algunos campos pueden estar configurados para que los hereden los niveles inferiores. En ellos solo se hereda el primer valor, así
+que al poner otro delante cambia también lo que heredan. Un cambio que sea solo de orden no aparece en el historial.
 
 ## Cuando los cambios no se guardan
 
@@ -53,13 +53,13 @@ conocen con exactitud se pueden escribir de forma aproximada, como «Hacia 1930�
 
 ![El campo «Fecha(s) de producción» de un expediente, con un periodo de 1748 a 1740 y, debajo, el error «La fecha final es anterior a la inicial. Corrígela.».](../../assets/screenshots/es/archivist/describe/field-error.png){ width="631" }
 
-Si dos personas editan a la vez la misma descripción, solo valen los cambios de la primera que guarda. A la segunda le aparece un
-aviso al guardar, y tiene que volver a abrir la descripción y repetir los suyos.
+Si dos personas editan a la vez la misma descripción, solo valen los cambios de la primera que guarda. La segunda
+tiene que volver a abrir la descripción y repetir los suyos.
 
 ## Otras formas de cambiar una descripción
 
-El estado **Prestada** se pone solo al [registrar el préstamo](../requests/handle-request.md). Al [registrar la
-devolución](../requests/register-return.md), la descripción pasa a **Descrita**.
+Al [registrar un préstamo](../requests/handle-request.md), la descripción pasa a **Prestada** sin que la edites. Al [registrar la
+devolución](../requests/register-return.md), pasa a **Descrita**.
 
 Los datos que había antes de un cambio [se pueden recuperar](recover-version.md) desde el historial de la descripción.
 
