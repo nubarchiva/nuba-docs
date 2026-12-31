@@ -15,7 +15,7 @@ descripción que cambia.
 Puede ser de dos formas:
 
 - Con el **Identificador de la descripción** en nubarchiva, en la columna `idItem`. Si un número no existe, se crea una
-  descripción nueva con él, y la comprobación no lo avisa.
+  descripción nueva. **Comprobar hoja** dice cuántas filas están en ese caso, y el informe que se descarga, cuáles son.
 - Con el **Origen de los datos** y el **Identificador en el origen de los datos** con los que se importó, en las columnas
   `origin` e `idOriginal`. El origen puede ir también en la pestaña «Configuración».
 
@@ -25,7 +25,8 @@ Una fila sin ninguno de los dos crea siempre una descripción nueva.
 
 En **Configuración avanzada**, debajo de **Valores por defecto**, se elige qué pasa **Si la descripción ya existe**:
 
-- **Aplicar cambios**, la opción por defecto, cambia la descripción.
+- **Aplicar cambios**, la opción por defecto, cambia la descripción. Una fila igual que en su última importación se salta,
+  y la descripción conserva lo que se haya editado a mano desde entonces.
 - **No importar** se salta la fila.
 - **Crear una nueva** crea otra descripción y conserva la que ya había.
 
@@ -58,7 +59,7 @@ cambios**, porque con **No importar** pueden quedar marcadas también descripcio
 quedan igual que [las que se marcan a mano](../../archivist/describe/delete-description.md#eliminar-muchas-descripciones), a
 la espera del borrado definitivo.
 
-El origen tiene que estar en la pestaña «Configuración». Si solo está en una columna, no se marca ninguna.
+La casilla sale siempre sin marcar, aunque la marcaras en la importación anterior. Si la hoja no tiene errores,
+**Comprobar hoja** dice cuántas descripciones quedarían marcadas.
 
-Si importas con esta casilla marcada, en tu siguiente importación [aparecerá marcada otra
-vez](import-spreadsheet.md#elegir-los-valores-por-defecto). Compruébala siempre antes de importar.
+El origen tiene que estar en la pestaña «Configuración». Si solo está en una columna, no se marca ninguna.
