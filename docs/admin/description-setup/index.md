@@ -7,19 +7,20 @@ tags:
 
 # Configuración de la descripción
 
-Los cambios que se hacen en **Administración**, apartado **Configuración de la descripción**, valen al momento para todos los
-usuarios.
+**Archivos**, **Plantillas de descripción** y **Listas de valores** están en **Administración**, apartado **Configuración de la
+descripción**.
 
-Los archivos que [se añaden](add-archive.md) en **Archivos** se pueden elegir desde ese momento al describir y al buscar. [La
-imagen, la web y las notas](change-archive.md) de un archivo aparecen en la ficha de cada descripción que le pertenece, y
-mientras tenga alguna [no se puede eliminar](delete-archive.md).
+En **Archivos** están los centros que se pueden elegir al describir y al buscar. Se pueden [añadir](add-archive.md) y
+[cambiar](change-archive.md). La imagen, la web y las notas de un archivo aparecen en la ficha de todas sus descripciones. Un
+archivo que tiene descripciones [no se puede eliminar](delete-archive.md).
 
-Los [campos de cada plantilla](change-form-field.md) se cambian en **Plantillas de descripción**, y el cambio afecta
-también a las descripciones que ya existen. Ocultar un campo no borra lo que ya se había escrito en él. Al crear una
-descripción se abre la plantilla que tiene [el **Orden** más bajo](default-form.md).
+En **Plantillas de descripción** se eligen [los campos](change-form-field.md) que aparecen al describir y [su
+orden](arrange-form-fields.md). Un cambio en una plantilla afecta también a las descripciones que ya existen. Si solo lo
+necesitas en algunas, [duplica la plantilla](create-form.md), cambia la copia y elígela en esas descripciones. Las descripciones
+nuevas se abren con [la primera plantilla de la lista](default-form.md).
 
-Algunos campos se rellenan eligiendo un valor de una lista, como la prioridad de una solicitud. [Esos valores se
-añaden](add-list-value.md) en **Listas de valores**.
+En **Listas de valores** se [añaden opciones](add-list-value.md) a algunas listas de la aplicación, como la de prioridades de
+una solicitud.
 
 ## Tareas
 
@@ -28,6 +29,8 @@ Por defecto, solo puedes hacerlas con el rol **Administrador**.
 - [Añadir un archivo](add-archive.md)
 - [Cambiar los datos de un archivo](change-archive.md)
 - [Eliminar un archivo](delete-archive.md)
-- [Cambiar un campo de una plantilla de descripción](change-form-field.md)
+- [Cambiar los campos de una plantilla](change-form-field.md)
+- [Ordenar los campos y agruparlos en áreas](arrange-form-fields.md)
+- [Crear una plantilla a partir de otra](create-form.md)
 - [Elegir la plantilla de una descripción nueva](default-form.md)
 - [Añadir un valor a una lista](add-list-value.md)
