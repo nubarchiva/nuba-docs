@@ -25,7 +25,7 @@ La autoridad unida no desaparece de la lista de **Autoridades**, donde tiene **n
 ## Ocultar una forma
 
 Una errata o el nombre que usa otro catálogo se puede [conservar como forma oculta](rename-authority.md), para que no
-lo vea quien consulta: se elige en **Otras formas del nombre**, se pulsa **Ocultar forma** y se guarda la autoridad.
+lo vea quien consulta: en **Otras formas del nombre**, pulsa **Ocultar forma** en su fila y guarda la autoridad.
 Las descripciones que se guarden o se importen con ese nombre se siguen enlazando con la autoridad.
 
 Para que se vuelva a ver, pulsa **Mostrar** en **Ver las formas ocultas** y guarda.
