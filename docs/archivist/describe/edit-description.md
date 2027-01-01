@@ -10,6 +10,8 @@ tags:
 Con **Guardar y seguir**, o con Ctrl+S (Cmd+S en un Mac), guardas los cambios y sigues en la descripción, también mientras la
 estás creando. La tecla Intro no guarda y, en campos como **Materias**, añade una fila para escribir otra.
 
+Con **Documento** puedes [leer una digitalización al lado del formulario](describe-beside-document.md) mientras escribes.
+
 ## Encontrar un campo
 
 **Ir a un campo**, que también se abre con Ctrl+K (Cmd+K en un Mac), busca los campos y las áreas por su nombre. Si un campo tiene

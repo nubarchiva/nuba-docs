@@ -11,7 +11,7 @@ Los resultados de una búsqueda se exportan con **Exportar PDF**, en **Más acci
 solo se exportan esas. Por defecto se pueden exportar hasta 300 de una vez, un límite que se puede
 configurar. Si hay más, un aviso lo indica y no se exporta ninguna.
 
-En **Seleccione el documento a exportar:** están los documentos de la tabla, de los que el público solo tiene los dos primeros. Se
+En **Elige el documento que quieres exportar:** están los documentos de la tabla, de los que el público solo tiene los dos primeros. Se
 puede configurar cuáles aparecen.
 
 | Documento | Qué lleva |
