@@ -7,62 +7,33 @@ tags:
 
 # Poner un vídeo
 
-El bloque **Vídeo** pone en la página un vídeo de YouTube, de Vimeo o de los almacenes de tu institución.
+Con el bloque **Vídeo** puedes poner en la página un vídeo de YouTube, de Vimeo o de un fichero MP4 que tengas en nubarchiva.
 
-Pulsa **Añadir bloque** y elige **Vídeo** ([Antes de empezar](index.md#antes-de-empezar)). Llega con un vídeo de
-ejemplo de YouTube, con su título y su pie. Para poner el tuyo, elige en **De dónde sale** dónde está publicado. Las
-opciones de abajo cambian según lo elegido.
-
-![Los campos De dónde sale, con los tres orígenes del vídeo, y Vídeo, que avisa «Es un dato obligatorio: sin él, el bloque no se ve en la página.» mientras está vacío.](../../assets/screenshots/es/diffusion-portal/video/platform.png){ width="394" }
+El bloque nuevo tiene un vídeo, un título y un pie de ejemplo. Cambia los tres. [La revisión que se hace al
+publicar](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla) avisa si queda alguno.
 
 ## Un vídeo de YouTube
 
-Con **YouTube**, pega en **Dirección en YouTube** la dirección del vídeo o de la lista de reproducción tal como la ves
-en el navegador, por ejemplo `https://www.youtube.com/watch?v=XrlM27h8yqA`. Si es un vídeo dentro de una lista, la
-dirección lleva los dos, y el enlace a YouTube bajo el reproductor lo abre en su posición de la lista. Una dirección que
-no es de YouTube no se guarda, y el campo dice «Esta dirección no es de YouTube.».
+La dirección puede ser la de un vídeo o la de una lista de reproducción. Si copias la de un vídeo que estabas viendo dentro de una
+lista, debajo del reproductor aparece un enlace para seguir la lista en YouTube.
 
-Con **Cómo se ve**, el vídeo se reproduce en la página (**El reproductor en la página**) o se muestra como una imagen
-que lo abre en YouTube al pulsarla (**Una imagen que abre YouTube**). La imagen es la del vídeo: si la dirección es
-de una lista sin vídeo, la página muestra el reproductor de la lista.
+En **Cómo se ve**, en el grupo **Aspecto**, eliges si el vídeo se reproduce en la página o si solo se muestra una imagen que lo
+abre en YouTube. Si la dirección es la de una lista entera, y no la de uno de sus vídeos, se muestra siempre el reproductor.
 
 ## Un vídeo de Vimeo
 
-Con **Vimeo**, copia la dirección del vídeo en **Dirección del vídeo en Vimeo**, por ejemplo
-`https://vimeo.com/76979871`. Si el vídeo se comparte con un enlace privado, copia ese enlace entero.
+Si el vídeo se comparte con un enlace privado, tienes que copiar ese enlace entero.
 
 ## Un vídeo de la institución
 
-Con **Un vídeo de la institución**, el campo **Vídeo** muestra el botón **Elegir vídeo…**. El diálogo **Elegir
-vídeo** tiene las pestañas **Digitalizaciones** y **Ficheros del portal**. El vídeo ha de ser un MP4. Mientras
-el campo está vacío, avisa «Es un dato obligatorio: sin él, el bloque no se ve en la página.».
+El vídeo tiene que ser un MP4 y estar en **Digitalizaciones** o en **Ficheros del portal**, las dos pestañas que aparecen al
+pulsar **Elegir vídeo…**. Los que tengas en tu equipo se suben desde **Ficheros del portal**, [igual que las
+imágenes](upload-images.md). Si en lugar de **Subir** aparece un aviso, la instalación no admite vídeos, y tendrás que pedir al
+equipo técnico que lo cambie.
 
-![El diálogo Elegir vídeo, con la pestaña Ficheros del portal activa.](../../assets/screenshots/es/diffusion-portal/video/choose-video.png){ width="739" }
-
-Para subir un vídeo de tu equipo:
-
-1. En el diálogo, abre la pestaña **Ficheros del portal** y entra en la carpeta donde quieres guardarlo.
-2. Pulsa **Subir**. Si la instalación fija un tamaño máximo, la ayuda de la subida lo dice, por ejemplo: «Vídeo MP4 de
-   hasta 100 MB.».
-
-Subir funciona como con las imágenes
-([Subir imágenes y vídeos al portal](upload-images.md)).
-
-Si la pestaña no ofrece **Subir** y avisa «Este almacén no admite subir vídeos MP4. Para subir uno, pide a quien
-administra el portal que lo permita.», la instalación no admite vídeos MP4 en ese almacén.
-
-Si el vídeo no se reproduce, expórtalo de nuevo como MP4 (H.264). Un vídeo largo va mejor en YouTube o Vimeo.
+Un MP4 puede subirse bien y no reproducirse después. En ese caso, expórtalo de nuevo como MP4 (H.264).
 
 ## Al abrir la página
 
-En el grupo **Al abrir la página**, **El vídeo** elige si **Espera a que el visitante lo reproduzca** o **Empieza
-solo**. Un vídeo que empieza solo va siempre sin sonido, porque los navegadores no dejan que un vídeo suene solo; el
-visitante puede activar el sonido. Cuando el vídeo espera al visitante, sale además **Sin sonido**, que hace que
-empiece sin sonido al reproducirlo. Con YouTube, estas opciones solo salen con **El reproductor en la página**.
-
-## Comprobar el resultado
-
-Pulsa **Vista previa** y reproduce el vídeo antes de publicar la página ([Publicar una página](publish.md)).
-
-Los textos del ejemplo cuentan como contenido de ejemplo al publicar: cambia el **Título** y el **Pie del vídeo**
-([Si hay que revisar la página antes de publicarla](publish.md#si-hay-que-revisar-la-pagina-antes-de-publicarla)).
+En el grupo **Al abrir la página** puedes hacer que el vídeo empiece solo. Empezará siempre sin sonido, porque los navegadores no
+permiten otra cosa, pero el visitante podrá activarlo. Este grupo no aparece si has elegido que el vídeo se abra en YouTube.

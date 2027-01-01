@@ -7,52 +7,46 @@ tags:
 
 # Portal de difusión
 
-El portal de difusión es la web pública de tu archivo. Sus páginas se montan con bloques en el editor de páginas, sin
-escribir código. Esta sección explica, tarea a tarea, cómo hacerlo.
+El portal de difusión se edita en **Administración**, apartado **Difusión**, **Páginas del portal**, con una cuenta que tenga
+permiso de administración del portal.
+
+Un [portal de ejemplo](start-from-example.md) crea de una vez varias páginas enlazadas entre sí, que después adaptas a tu archivo.
+También puedes [crearlas una a una](create-page.md), en blanco o desde una plantilla. Una página puede ir dentro de otra, como
+cada noticia dentro de «Noticias», y entonces su dirección empieza por la de esa página. Si más adelante [la cambias de
+sitio](manage-pages.md#mover-una-pagina-o-cambiar-su-direccion), la dirección anterior sigue funcionando.
+
+El contenido de cada página va en [bloques](blocks.md): un texto, una galería, un vídeo, la caja de búsqueda del catálogo o un
+aviso que solo se muestra unos días. Un bloque nuevo tiene contenido de ejemplo, y conviene cambiarlo todo antes de publicar la
+página.
+
+En los carruseles, las galerías y las tarjetas puedes añadir los elementos uno a uno o hacer que salgan de una búsqueda del
+catálogo o de otras páginas del portal, como las últimas noticias. Las tarjetas pueden mostrar además los fondos del archivo.
+
+Los bloques se reparten en secciones, que se dividen en [filas y columnas](page-structure.md) y pueden tener [un color de
+fondo](section-look.md) distinto.
+
+En la vista **Lienzo** del editor se organizan los bloques, y en **Visual** se ve la página con su aspecto final y se puede
+escribir directamente sobre algunos textos. En las dos, al pulsar un bloque se abren sus opciones, y por eso lo que verá un
+visitante al pulsar una imagen o una tarjeta se prueba en **Vista previa**.
+
+![El editor de una página sin bloques, con Lienzo y Visual arriba a la derecha.](../../assets/screenshots/es/diffusion-portal/index/page-editor.png){ width="738" }
+
+Los cambios de una página se guardan solos, pero los visitantes no los ven hasta que [la publicas](publish.md). En cambio, si
+modificas el menú, eliges otra portada o sustituyes un PDF, lo ven al momento, sin que publiques nada.
+
+El [menú del portal](portal-menu.md) tiene solo las páginas que tú elijas. Una página nueva no se añade sola. El menú se muestra
+en todo el portal y en el catálogo público, por defecto en lugar del menú de la aplicación. La portada, que es la página que se
+abre al entrar en el portal, [se puede cambiar](home-page.md) por otra.
 
 ## Tareas
 
 - [Empezar con un portal de ejemplo](start-from-example.md)
 - [Crear una página](create-page.md)
 - [Organizar las páginas del portal](manage-pages.md)
-- [Crear el menú del portal](portal-menu.md)
 - [Organizar la página en secciones, filas y columnas](page-structure.md)
-- [Elegir las imágenes de un bloque](choose-images.md)
-- [Guardar los cambios y entender sus avisos](save-changes.md)
+- [Cambiar el aspecto de una sección](section-look.md)
 - [Publicar una página](publish.md)
+- [Crear el menú del portal](portal-menu.md)
+- [Cambiar la portada del portal](home-page.md)
 
-Lo que hace cada tipo de bloque, y la página que explica cómo montarlo, está en
-[Los bloques del editor](blocks.md).
-
-## Antes de empezar
-
-Para editar el portal necesitas una cuenta con permiso de administración del portal.
-
-1. En **Administración**, apartado **Difusión**, pulsa **Páginas del portal**. Se abre la lista **Páginas del portal**.
-
-    ![El apartado Difusión del menú de Administración, con las opciones del portal.](../../assets/screenshots/es/diffusion-portal/index/admin-menu.png){ width="330" }
-
-    ![La pantalla Páginas del portal, con Nueva página a la derecha del título y la lista debajo.](../../assets/screenshots/es/diffusion-portal/index/pages-list.png){ width="636" }
-
-2. Pulsa el título de una página para abrir su editor. Arriba, **Páginas del portal** te devuelve a la lista.
-
-    ![El editor de una página sin bloques, con la ruta y el nombre de la página arriba.](../../assets/screenshots/es/diffusion-portal/index/page-editor.png){ width="738" }
-
-## Cómo funciona el editor
-
-- Pulsa **Añadir bloque** y elige el tipo en el catálogo. El bloque llega con un ejemplo: textos e imágenes que
-  muestran cómo queda en la página. Sus opciones se abren en el panel de la derecha con los valores del ejemplo.
-- Cambia cada texto del ejemplo en su campo y cada imagen con **Cambiar**. En los bloques con varias imágenes o
-  tarjetas, cada una se cambia o se quita en la pestaña **Elementos**.
-- Para volver a cambiar un bloque, pulsa en cualquier punto de él.
-- Cada cambio se guarda solo. El aviso «Guardado» lo confirma.
-- **Vista previa** abre en otra pestaña la página con tus cambios, como la verá un visitante.
-- Los visitantes no ven nada hasta que pulsas **Publicar**.
-
-El editor tiene dos vistas. **Lienzo**, la vista con que se abre, enseña cada bloque como una ficha dentro de su
-sección, su fila y su columna. **Visual** enseña la página con su aspecto final. En **Visual** se escribe directamente
-sobre la página el texto de algunos bloques.
-
-!!! tip "Prueba los clics en la vista previa"
-    En el editor, un clic sobre un bloque lo selecciona para editarlo. Lo que hace un clic del visitante, como abrir
-    una imagen ampliada, se prueba en **Vista previa**.
+Las tareas de cada tipo de bloque están en [Los bloques del editor](blocks.md).

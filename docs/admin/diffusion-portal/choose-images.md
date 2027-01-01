@@ -7,62 +7,35 @@ tags:
 
 # Elegir las imágenes de un bloque
 
-Cada campo de imagen de un bloque, como **Imagen** o **Imagen de fondo**, se rellena desde el diálogo **Elegir
-imagen**. Sus pestañas son **Del catálogo**, con lo que has copiado en el catálogo
-([Elegir contenido del catálogo](catalog-content.md)), **Digitalizaciones**, **Ficheros del portal** y
-**Dirección web**.
+Las imágenes de un bloque se eligen en la ventana **Elegir imagen**, que se abre desde el campo de la imagen.
 
-Lo que preparas solo para el portal, como un recorte, va mejor en **Ficheros del portal**, para no mezclarlo con los
-originales del archivo. Una imagen nueva se sube desde el mismo diálogo
-([Subir imágenes y vídeos al portal](upload-images.md)).
+![El diálogo Elegir imagen con la pestaña Ficheros del portal activa y sus imágenes.](../../assets/screenshots/es/diffusion-portal/choose-images/select-resource.png){ width="739" }
 
-## Elegir una imagen
+En **Del catálogo** está lo que hayas [copiado antes en el catálogo](catalog-content.md). Si eliges una ficha, los visitantes solo
+verán la imagen si la ficha es pública y tiene alguna.
 
-1. En las opciones del bloque, busca el campo de imagen. Si está vacío, muestra el botón **Elegir imagen…**.
-2. Pulsa **Elegir imagen…**. Se abre el diálogo **Elegir imagen**.
-3. Pulsa la pestaña del origen, por ejemplo **Ficheros del portal**. La pestaña muestra sus carpetas a la izquierda
-   y su contenido a la derecha.
+En **Digitalizaciones** están las imágenes del archivo y en **Ficheros del portal**, las que se han subido para la web. Si la que
+quieres está en tu equipo, [súbela antes](upload-images.md). Lo que prepares solo para el portal, como un recorte, va mejor en
+**Ficheros del portal**, para no mezclarlo con los originales del archivo.
 
-    ![El diálogo Elegir imagen con la pestaña Ficheros del portal activa y sus imágenes.](../../assets/screenshots/es/diffusion-portal/choose-images/select-resource.png){ width="739" }
-
-4. Entra en la carpeta de la imagen y marca su botón redondo. Abajo aparece «Seleccionado:» con su nombre.
-5. Pulsa **Vincular**. El diálogo se cierra y el campo muestra la imagen en miniatura.
-
-En **Del catálogo**, pulsa la fila de la ficha. En **Dirección web**, escribe la dirección y pulsa **Usar esta
-dirección**: la imagen deja de verse si la otra web la mueve o la borra.
-
-![La pestaña Dirección web, con su campo y su ayuda.](../../assets/screenshots/es/diffusion-portal/choose-images/web-address.png){ width="739" }
+En **Dirección web** puedes usar una imagen que esté en otra web, pero dejará de verse en tu página si allí la mueven o la borran.
 
 ## Elegir varias imágenes a la vez
 
-En los bloques con elementos, cada imagen elegida se convierte en un elemento.
+En los bloques con varias imágenes, como el carrusel, pulsa **Añadir varias imágenes** en la pestaña **Elementos**. Se añaden al
+final, en el orden en que las marcas en la ventana, y sin título.
 
-1. Selecciona el bloque y pasa a la pestaña **Elementos**.
-2. Pulsa **Añadir varias imágenes**. Se abre el diálogo **Elegir imágenes**.
-3. Entra en la carpeta y marca la casilla de cada imagen, en el orden en que quieres verlas.
-4. Pulsa **Vincular**, que lleva entre paréntesis cuántas has marcado, por ejemplo **Vincular (3)**.
-
-En la pestaña **Del catálogo**, marca cada ficha o digitalización y pulsa **Añadir las marcadas**. Aquí no sale la
-pestaña **Dirección web**: para usar una, pulsa **Añadir imagen** y escríbela en su elemento.
-
-Las imágenes se añaden al final de la lista, sin título. El título de cada una se escribe en su elemento.
+Las imágenes de otra web no se pueden elegir de esta forma: hay que añadirlas de una en una, con **Añadir imagen**.
 
 ## Cambiar o quitar la imagen
 
-Con una imagen elegida, el campo muestra **Cambiar**, que abre el diálogo para elegir otra, y **Quitar**, que deja el
-campo vacío. Una imagen del ejemplo de un bloque nuevo se cambia igual.
+Las imágenes que ya están puestas, como las de ejemplo de un bloque nuevo, se sustituyen con **Cambiar**. Si quitas una y el
+bloque la necesita, el cambio se guarda, pero el campo queda marcado como [dato que falta](missing-data.md).
 
-Si el bloque necesita la imagen, al quitarla el cambio se guarda y el campo queda marcado como dato que falta
-([Completar lo que le falta a un bloque](missing-data.md)).
+## Ancho recomendado
 
-## Ver el nombre y el tamaño de la imagen
-
-Bajo la miniatura, el campo muestra el nombre del fichero y su tamaño en píxeles, por ejemplo «640 × 300 píxeles».
-
-Dos avisos, que dejan guardar, dicen si se verá mal:
-
-- «Es más estrecha de lo que necesita el bloque (1140 píxeles de ancho) y puede verse borrosa.».
-- «Los visitantes no verán esta imagen: la ficha no tiene ninguna o no es pública. Puedes elegir otra.».
+Una imagen demasiado estrecha para el bloque puede verse borrosa. El editor te avisa debajo de la miniatura. Estos son los anchos
+recomendados, en píxeles:
 
 | Bloque | Campo | Ancho |
 |---|---|---|
@@ -71,4 +44,4 @@ Dos avisos, que dejan guardar, dicen si se verá mal:
 | **Galería de imágenes** | **Imagen** | 480 |
 | **Tarjetas** | **Portada** | 380 |
 | **Tarjetas** | **Imagen redonda** | 140 |
-| **Tarjetas** | **Fichero** de cada imagen de la galería | 1080 |
+| **Tarjetas** | Las imágenes de su galería | 1080 |
