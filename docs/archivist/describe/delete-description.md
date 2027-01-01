@@ -24,7 +24,8 @@ activa](../opac/publish-in-opac.md#mostrar-el-campo-visibilidad-al-describir). T
 
 Las descripciones marcadas todavía no se han borrado, aunque dejarás de verlas en tus búsquedas. Las que eran de **Acceso
 Libre** tampoco aparecen ya en el catálogo público. Por defecto, solo las ven los administradores, con la etiqueta «Borrada», y
-pueden revisarlas y cambiar el estado de las que se hayan marcado por error.
+pueden revisarlas y cambiar el estado de las que se hayan marcado por error. Si la búsqueda
+avanzada tiene el campo **Estado**, al elegir **Descripciones marcadas para borrar** se ven todas juntas.
 
 Una vez revisadas, un administrador hace el borrado definitivo en **Administración**, apartado **Operaciones sobre los
 datos**, con **Eliminación definitiva de descripciones**. Se borran todas las que estén marcadas, también las que haya marcado
