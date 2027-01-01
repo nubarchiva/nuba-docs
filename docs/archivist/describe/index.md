@@ -24,6 +24,9 @@ no muestra», si la plantilla está [configurada para mostrarlo](../../admin/des
 que sigue a cada dato, como **En «Completo»**, abre la descripción con una plantilla que lo incluye. Si tu rol solo te
 permite usar algunas plantillas, esos datos no te salen.
 
+Ahí no están los campos que la plantilla tiene ocultos: para verlos, elige otra que los muestre. Un dato que no tiene ninguna
+plantilla ni la ficha de consulta solo lo ve un administrador, en el **Registro MARC**.
+
 El **Registro MARC**, en la misma lista, solo les sale a los administradores, salvo que nubarchiva esté configurado para
 mostrárselo a otro rol o para ocultarlo. Sirve para corregir un dato en su etiqueta MARC cuando no se puede hacer desde
 ninguna plantilla.
