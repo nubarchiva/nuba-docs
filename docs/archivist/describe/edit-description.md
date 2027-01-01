@@ -10,6 +10,8 @@ tags:
 Al crear o editar una descripción puedes ir guardando los cambios sin salir de ella, con **Guardar y seguir** o pulsando
 Ctrl+S (Cmd+S en un Mac).
 
+Con **Documento** puedes [leer una digitalización al lado del formulario](describe-beside-document.md) mientras escribes.
+
 La tecla Intro no guarda. En una lista de nombres, como **Materias**, abre una fila para añadir otro.
 
 Con cambios sin guardar, el botón **Cerrar** pasa a llamarse **Descartar**.
