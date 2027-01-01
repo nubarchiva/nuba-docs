@@ -41,7 +41,7 @@ moverlo. Puedes arrastrarlo, o pulsarlo y escribir la posición. Con el teclado,
 | Subirlo un puesto | Ctrl+Mayús+Flecha arriba | Opción+Cmd+Flecha arriba |
 | Bajarlo un puesto | Ctrl+Mayús+Flecha abajo | Opción+Cmd+Flecha abajo |
 
-![El campo «Personas» de un expediente mientras se mueve un nombre, con la posición escrita y el hueco donde quedará.](../../assets/screenshots/es/archivist/describe/move-value.png){ width="640" }
+![El campo «Personas» de un expediente mientras se mueve un nombre, con la posición escrita y el hueco donde quedará.](../../assets/screenshots/es/archivist/describe/move-value.png){ width="448" }
 
 Algunos campos pueden estar configurados para que los hereden los niveles inferiores. En ellos solo se hereda el primer valor, así
 que al poner otro delante cambia también lo que heredan. Un cambio que sea solo de orden no aparece en el historial.

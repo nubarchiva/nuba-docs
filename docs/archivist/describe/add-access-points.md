@@ -18,11 +18,14 @@ Dos nombres que solo se diferencian en las tildes son dos autoridades distintas.
 Corbalán Ortega»**, ya existe una autoridad con un nombre parecido, y al pulsarlo evitas crear otra. Cuando las dos ya están creadas,
 [se pueden unir](../authorities/merge-name-forms.md).
 
-![El campo «Personas» con «Matias Corbalan Ortega», sin tildes, y debajo «Usar «Matías Corbalán Ortega», que ya existe».](../../assets/screenshots/es/archivist/describe/known-name.png){ width="640" }
+![El campo «Personas» con «Matias Corbalan Ortega», sin tildes, y debajo «Usar «Matías Corbalán Ortega», que ya existe».](../../assets/screenshots/es/archivist/describe/known-name.png){ width="297" }
 
-Con **Elegir personas**, **Elegir lugares** o **Elegir materias** puedes añadir varios nombres a la vez. Las materias y los lugares que
-estén ordenados en un tesauro se eligen en su árbol. Si los lugares no están en un tesauro, en **Lugares** hay también una lupa. En
-ella aparecen, además de las autoridades, los nombres de lugar que solo están escritos en alguna descripción.
+Las materias y los lugares que estén ordenados en un tesauro se pueden elegir en su árbol, varios a la vez, con **Elegir materias** o
+**Elegir lugares**.
+
+nubarchiva se puede configurar para que los demás nombres se elijan también en una lista, con botones como **Elegir personas**.
+Con esa configuración, si los lugares no están en un tesauro, en **Lugares** hay además una lupa. En ella aparecen también los
+nombres de lugar que solo están escritos en alguna descripción.
 
 Los nombres se quitan con la papelera que aparece al pasar el ratón por encima. Con **Deshacer** los recuperas, pero solo hasta que
 guardes la descripción o cambies de plantilla.
