@@ -19,13 +19,14 @@ cambian los campos que ves, salvo que selecciones **Abrir siempre con «…»** 
 ![La lista «Plantilla» desplegada en un expediente, con las plantillas, «Registro MARC» y, al final, «Abrir siempre con» y el nombre de la plantilla elegida.](../../assets/screenshots/es/archivist/describe/template-list.png){ width="439" }
 
 Al cambiar de plantilla no se pierde ningún dato. Lo que acabas de escribir en un campo que la nueva no tiene pasa al final
-de la página y se guarda con lo demás. Lo que ya estaba guardado no se ve hasta que eliges una plantilla que lo tenga o el
-**Registro MARC**, salvo que la plantilla esté [configurada para mostrarlo](../../admin/description-setup/change-form-field.md) al
-final de la página.
+de la página y se guarda con lo demás. Lo que ya estaba guardado se lee también al final, en «Otros datos que esta plantilla
+no muestra», si la plantilla está [configurada para mostrarlo](../../admin/description-setup/change-form-field.md). El botón
+que sigue a cada dato, como **En «Completo»**, abre la descripción con una plantilla que lo incluye. Si tu rol solo te
+permite usar algunas plantillas, esos datos no te salen.
 
-El **Registro MARC**, en la misma lista, es lo que antes abría el botón «Edición MARC». Sirve para corregir un dato en su
-etiqueta MARC cuando no se puede hacer desde ninguna plantilla. Si no aparece, es que nubarchiva está configurado para
-ocultarlo.
+El **Registro MARC**, en la misma lista, solo les sale a los administradores, salvo que nubarchiva esté configurado para
+mostrárselo a otro rol o para ocultarlo. Sirve para corregir un dato en su etiqueta MARC cuando no se puede hacer desde
+ninguna plantilla.
 
 Si ya tienes los datos en una hoja de cálculo, puedes [importarla](../../admin/import-export/import-spreadsheet.md), y si vas
 a describir varios expedientes parecidos, [duplicar el primero](create-similar-descriptions.md).
