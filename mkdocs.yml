@@ -60,6 +60,7 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
+      permalink_title: Enlace a este apartado
       toc_depth: 3
   - pymdownx.betterem:
       smart_enable: all
@@ -107,6 +108,7 @@ nav:
           - Crear una descripción: archivist/describe/create-description.md
           - Crear varias parecidas: archivist/describe/create-similar-descriptions.md
           - Editar una descripción: archivist/describe/edit-description.md
+          - Describir con el documento al lado: archivist/describe/describe-beside-document.md
           - Ver y recuperar versiones: archivist/describe/recover-version.md
           - Cambiar varias a la vez: archivist/describe/modify-many-descriptions.md
           - Mover a otra serie o fondo: archivist/describe/move-description.md

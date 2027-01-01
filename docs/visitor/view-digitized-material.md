@@ -20,11 +20,14 @@ viendo la ficha, pulsa **Más** y **Abrir en otra pestaña**.
 **Ficha** está siempre en **Más**. **Índice** solo aparece si el documento tiene apartados, y en el móvil también está en **Más**.
 **Girar** cambia solo la página que estás leyendo.
 
+En el móvil, toca el documento para esconder los botones y verlo a toda la pantalla, y vuelve a tocarlo para recuperarlos.
+**Ampliar**, **Reducir** y **Girar** están ahí en **Más**.
+
 En una pantalla ancha puedes ver dos páginas a la vez con **Dos páginas**, en **Vista**. Si no salen juntas las que van enfrentadas
 en el original, quita ahí mismo la marca de **Primera página sola**.
 
-Con el visor encima de la página, las flechas de los lados, que en el móvil están abajo, pasan al documento siguiente de la ficha,
-no a la página siguiente. Para elegir otro, pulsa el número del que estás viendo, como **1 de 5**. Si has entrado desde los
+Con el visor encima de la página, las flechas de los lados, que en una tableta pequeña están abajo, pasan al
+documento siguiente de la ficha, no a la página siguiente. Para elegir otro, pulsa el número del que estás viendo, como **1 de 5**. Si has entrado desde los
 resultados y las fotografías se abren en este mismo visor, las flechas [pasan a la ficha
 siguiente](view-photographs.md#recorrer-los-resultados-de-una-busqueda).
 
