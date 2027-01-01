@@ -60,6 +60,7 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
+      permalink_title: Enlace a este apartado
       toc_depth: 3
   - pymdownx.betterem:
       smart_enable: all
