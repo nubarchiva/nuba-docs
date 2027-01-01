@@ -20,6 +20,9 @@ hay además un **Índice** de las áreas, salvo si la pantalla es estrecha.
 Las áreas y los campos que no uses se pueden plegar. Seguirán plegados, solo para ti, en todas las descripciones que abras con la
 misma plantilla, y sus datos se guardan igual que los demás. Los campos obligatorios no se pueden plegar mientras estén vacíos.
 
+Para plegarlo todo de una vez, pulsa **Plegar todo**, y abre después solo el área que necesites. Si no es lo que querías,
+**Deshacer**, en el mismo botón, recupera lo que tenías plegado. **Desplegar todo** abre todas las áreas y los campos.
+
 El icono para plegar un campo no se ve hasta que pasas el ratón por encima. Con el teclado se pliegan así:
 
 | | Windows y Linux | Mac |
