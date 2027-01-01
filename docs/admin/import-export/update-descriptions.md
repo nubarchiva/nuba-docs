@@ -19,7 +19,8 @@ Puede ser de dos formas:
 - Con el **Origen de los datos** y el **Identificador en el origen de los datos** con los que se importó, en las columnas
   `origin` e `idOriginal`. El origen puede ir también en la pestaña «Configuración».
   Las versiones anteriores podían guardarlos cortados, y entonces la descripción no se reconoce: **Comprobar hoja** dice
-  cuántas filas nuevas quizá estén en ese caso, y el informe, cuáles son y qué escribir para actualizarlas.
+  cuántas filas nuevas quizá estén en ese caso, y el informe, cuáles son y qué hacer para no duplicarlas. Si quitas filas,
+  [no marques las que faltan como eliminadas](import-problems.md#si-la-importacion-se-detiene).
 
 Una fila sin ninguno de los dos crea siempre una descripción nueva.
 
