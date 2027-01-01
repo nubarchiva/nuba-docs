@@ -18,6 +18,8 @@ Puede ser de dos formas:
   descripción nueva. **Comprobar hoja** dice cuántas filas están en ese caso, y el informe que se descarga, cuáles son.
 - Con el **Origen de los datos** y el **Identificador en el origen de los datos** con los que se importó, en las columnas
   `origin` e `idOriginal`. El origen puede ir también en la pestaña «Configuración».
+  Las versiones anteriores podían guardarlos cortados, y entonces la descripción no se reconoce: **Comprobar hoja** dice
+  cuántas filas nuevas quizá estén en ese caso, y el informe, cuáles son y qué escribir para actualizarlas.
 
 Una fila sin ninguno de los dos crea siempre una descripción nueva.
 
