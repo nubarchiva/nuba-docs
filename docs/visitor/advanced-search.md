@@ -24,6 +24,9 @@ igual](search-syntax.md) que en la búsqueda sencilla.
 En **Persona:** e **Institución:**, si eliges una de las [propuestas](search-catalog.md#elegir-una-propuesta) que aparecen al
 escribir, se busca ese nombre exacto. En **Persona:** se proponen también las familias. Si no eliges ninguna, se encuentran todos los nombres que tienen las palabras que has escrito.
 
+Mientras escribes en **Lugar:** o en **Materia:**, pueden aparecer debajo los que tiene el catálogo. Si eliges uno, se buscan solo sus
+descripciones y las de los que tiene dentro; si no, se busca el texto que has escrito.
+
 El archivo elige qué campos tiene su catálogo, así que puede haber otros o faltar alguno de estos.
 
 En **Cuadro de clasificación:** no se escribe: con su lupa se elige un fondo o una serie, y la búsqueda se limita a las

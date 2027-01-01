@@ -35,7 +35,9 @@ que has elegido. Por ejemplo, «Préstamos de grano» está dentro de «Agricult
 ## Cambiar la búsqueda
 
 **Modificar búsqueda** permite corregir lo que habías escrito, quitar criterios y añadir otros, eligiendo su campo en **Buscar
-por...**. En **Cualquier término** aparecen las propuestas de la caja de búsqueda. Al elegir una, pulsa **Buscar**.
+por...**, sin empezar de nuevo. En los catálogos que tienen unas materias o unos lugares dentro de otros, **Materia** y **Lugar**
+proponen los que coinciden con lo que escribes, y el que eliges se busca con todo lo que tiene dentro.
+En **Cualquier término** aparecen las propuestas de la caja de búsqueda. Al elegir una, pulsa **Buscar**.
 
 ## Ordenar los resultados
 

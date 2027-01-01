@@ -243,6 +243,13 @@ Ir a una versión:
 - A un vídeo o una imagen sin miniatura se le puede poner una subiendo una imagen con el nombre que le corresponde, como
   `clip.mp4.thumbnail.jpg` para `clip.mp4`. Ahora esa imagen se reduce si es mayor que las demás miniaturas, y un aviso
   te lo indica.
+- En los gestores de imágenes y vídeos del portal y de las plantillas, la previsualización de un fichero es una ventana
+  grande con sus datos, «Descargar» y «Más acciones». Con «‹ ›» o las flechas del teclado pasas al fichero anterior o
+  siguiente. Al cerrarla, la lista muestra marcado el último que has visto.
+- En esos dos gestores ya no está el panel «Detalles». Un clic en la fila o en la tarjeta solo la marca. Para abrir un
+  fichero o entrar en una carpeta, pulsa su nombre o, en el mosaico, su miniatura. El doble clic ya no abre nada.
+- Las estadísticas de una carpeta, con sus ficheros, sus subcarpetas y el tamaño total, se abren con «Ver estadísticas»,
+  en su menú «⋮». Ese menú está siempre a la vista en cada fila.
 
 #### Plantillas
 

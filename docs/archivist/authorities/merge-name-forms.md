@@ -18,9 +18,13 @@ el botón **Añadir forma** permite elegir otra autoridad del mismo tipo, que no
 
 Las descripciones que tenían el otro nombre pasan a mostrar el que has conservado, y ocurre lo mismo si después
 guardas alguna con el otro. Si la autoridad que has unido ya tenía otras formas del nombre, pasan también a la que
-conservas. En cambio, sus demás datos, como las fechas o las notas, no se copian.
+conservas.
 
-La autoridad unida no desaparece de la lista de **Autoridades**, donde tiene **no** en la columna **Forma Autorizada**.
+La autoridad unida sigue en la lista de **Autoridades**, con **no** en **Forma Autorizada**. Hay una excepción: si es una materia
+o un lugar que solo cambiaba en las mayúsculas, las tildes, los espacios o la puntuación del final, no se guarda, porque
+nubarchiva ya reconoce esos nombres. Los demás datos que tuviera, como fechas o notas, no se copian a la que has conservado.
+
+Las materias y los lugares se pueden unir también [en **Tesauros**](../thesauri/merge-terms.md), que propone los que parecen repetidos.
 
 ## Ocultar una forma
 

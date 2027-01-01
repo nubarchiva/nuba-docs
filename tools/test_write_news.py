@@ -95,6 +95,54 @@ class StripKeysTest(unittest.TestCase):
         self.assertEqual("- Texto en UTF-8 e ISO-8859-1, con CVE-2026-1234.\n", strip_keys(text))
 
 
+class UrgentCorrectionTest(unittest.TestCase):
+    """A correction of a published version, 2.26.18.1: the changelog of its installation links to news/#2.26.18.1."""
+
+    CORRECTED = CHANGELOG.replace("## 2.26.18 - 2026-12-03", "## 2.26.18.1 - 2026-12-05\n\n### Corregido\n\n"
+                                  "- Lo urgente. ABC-10800\n\n## 2.26.18 - 2026-12-03")
+
+    def run_main(self, changelog, version, page):
+        with tempfile.TemporaryDirectory() as folder:
+            paths = [os.path.join(folder, name) for name in ("CHANGELOG.md", "index.md", "mkdocs.yml")]
+            for path, text in zip(paths, (changelog, page, "nav:\n")):
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(text)
+            out, err = io.StringIO(), io.StringIO()
+            with redirect_stdout(out), redirect_stderr(err):
+                code = main(["write_news.py", "--changelog", paths[0], "--version", version, "--page", paths[1],
+                             "--guide", paths[2]])
+            with open(paths[1], encoding="utf-8") as f:
+                return code, err.getvalue(), f.read()
+
+    def test_it_has_its_own_entry_and_address_over_the_version_it_corrects(self):
+        _, _, page = self.run_main(self.CORRECTED, "2.26.18", PAGE)
+        code, _, page = self.run_main(self.CORRECTED, "2.26.18.1", page)
+        self.assertEqual(code, 0)
+        self.assertIn("- **2026**: [2.26.18.1](#2.26.18.1) · [2.26.18](#2.26.18)\n", page)
+        self.assertIn("## 2.26.18.1 · 5 de diciembre de 2026 { #2.26.18.1 }\n\n### Corregido\n", page)
+        self.assertLess(page.index("## 2.26.18.1 ·"), page.index("## 2.26.18 ·"))
+        self.assertEqual(page.count("Lo urgente."), 1)
+
+    def test_the_corrected_version_is_still_written_when_the_correction_is_there(self):
+        _, _, page = self.run_main(self.CORRECTED, "2.26.18.1", PAGE)
+        code, _, page = self.run_main(self.CORRECTED, "2.26.18", page)
+        self.assertEqual(code, 0)
+        self.assertLess(page.index("## 2.26.18.1 ·"), page.index("## 2.26.18 ·"))
+
+    def test_without_its_section_nothing_is_written_and_it_says_what_to_write_by_hand(self):
+        code, err, page = self.run_main(CHANGELOG, "2.26.18.1", PAGE)
+        self.assertEqual((code, page), (1, PAGE))
+        self.assertIn("{ #2.26.18.1 }", err)
+        self.assertIn("Corrección urgente de la [2.26.18](#2.26.18).", err)
+
+    def test_with_only_what_is_left_out_nothing_is_written_either(self):
+        code, err, page = self.run_main(self.CORRECTED.replace("### Corregido\n\n- Lo urgente", "### Seguridad\n\n"
+                                                               "- Lo urgente"), "2.26.18.1", PAGE)
+        self.assertEqual((code, page), (1, PAGE))
+        self.assertIn("no queda nada que publicar", err)
+        self.assertNotIn("Lo urgente", err)
+
+
 class NewsEntryTest(unittest.TestCase):
 
     def test_entry_has_the_date_in_spanish_and_its_sections_in_order(self):

@@ -21,8 +21,8 @@ aparecen los datos de la autorizada y no se elimina ninguna de las dos.
 
 ## Materias y lugares de un tesauro
 
-Cuando una materia o un lugar tiene en el [tesauro](index.md) un término general, términos específicos o términos relacionados, solo se
-puede eliminar en **Tesauros**.
+Cuando una materia o un lugar tiene en el [tesauro](../thesauri/index.md) un término general, términos específicos o términos
+relacionados, solo se puede eliminar en **Tesauros**.
 
 Al eliminar allí un término, sus términos específicos se conservan y pasan a su término general o, si no lo tiene, al primer
 nivel. Las formas no preferentes que tenga unidas se eliminan con él, sin que haya que separarlas antes.

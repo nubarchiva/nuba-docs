@@ -16,7 +16,7 @@ Lo que cambia en el portal de difusión, con el que un archivo publica sus propi
 
 Ir a una versión:
 
-- **2026**: [2.26.20](#2.26.20) · [2.26.19](#2.26.19) · [2.26.18](#2.26.18)
+- **2026**: [2.26.20](#2.26.20) · [2.26.19.1](#2.26.19.1) · [2.26.19](#2.26.19) · [2.26.18](#2.26.18)
 
 <!-- versions:end -->
 
@@ -73,6 +73,10 @@ Ir a una versión:
   cargaba una parte. Ahora la aplicación incluye esa parte.
 - Al pulsar algunos botones, al abrir su menú o cuando estaban desactivados, salían en azul, verde o rojo en lugar de
   con los colores del tema. Ahora los respetan, igual que la paginación, las listas y las etiquetas.
+
+## 2.26.19.1 · 14 de diciembre de 2026 { #2.26.19.1 }
+
+Corrección urgente de la [2.26.19](#2.26.19), sin cambios en el uso.
 
 ## 2.26.19 · 13 de diciembre de 2026 { #2.26.19 }
 
