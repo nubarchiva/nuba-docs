@@ -18,7 +18,8 @@ mostrando al consultarlas.
 
 Si marcas **Mostrar los datos que no están en la plantilla**, en **Ajustes de la plantilla**, quien describe verá al final de la
 página, sin poder cambiarlos, los datos guardados en campos que la plantilla no tiene. Los campos con **No se muestra** tampoco
-aparecen ahí. A quien por su rol solo puede usar algunas plantillas no le salen esos datos.
+aparecen ahí. Un dato que no está en ninguna plantilla ni en la
+ficha de consulta solo se ve en el **Registro MARC**. A quien por su rol solo puede usar algunas plantillas no le salen esos datos.
 
 El **Valor por defecto** de un campo, como el de **Nivel de Descripción**, se guarda en las descripciones nuevas aunque elijas
 **No se muestra**.

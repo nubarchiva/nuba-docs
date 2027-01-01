@@ -12,7 +12,7 @@ datos que ya tengas o, si varios expedientes se parecen, [duplicar el primero](c
 superior que elijas para una descripción [se puede cambiar después](move-description.md).
 
 Los campos que aparecen al describir, y cuáles son obligatorios, dependen de la **Plantilla**, que [un administrador puede
-modificar](../../admin/description-setup/change-form-field.md). La ayuda de un campo también se abre pulsando F1 con el
+modificar](../../admin/description-setup/change-form-field.md). La ayuda de un campo, si la tiene, también se abre pulsando F1 con el
 cursor en él.
 
 Una descripción nueva se volverá a abrir con la plantilla que tenía al guardarla. Si al editarla eliges otra en la lista
@@ -24,7 +24,7 @@ selecciona **Abrir siempre con «…»**, al final de la lista, y guarda.
 Al cambiar de plantilla no se pierde ningún dato. Lo que acabas de escribir en un campo que la nueva no tiene pasa al final
 de la página y se guarda con lo demás. Si la plantilla está [configurada para
 mostrarlos](../../admin/description-setup/change-form-field.md), al final salen también los datos ya guardados que no tienen
-campo en ella, en «Otros datos que esta plantilla no muestra». Para cambiar uno, pulsa el botón que lo sigue, como
+campo en ella, en «Otros datos que esta plantilla no muestra». Para cambiar uno que esté en otra plantilla, pulsa el botón que lo sigue, como
 **En «Completo»**: abre la descripción con una plantilla que tiene ese campo.
 
 Ahí no salen todos los datos:
@@ -34,7 +34,7 @@ Ahí no salen todos los datos:
   un administrador que los corrija o que añada el campo a una plantilla.
 - Si tu rol solo te deja usar algunas plantillas, ese apartado no aparece.
 
-El **Registro MARC** se elige en la lista **Plantilla** y permite corregir un dato directamente en su etiqueta MARC cuando no
+El **Registro MARC** se elige en la lista **Plantilla**, es lo que antes abría el botón «Edición MARC» y permite corregir un dato directamente en su etiqueta MARC cuando no
 se puede desde ninguna plantilla. Solo les sale a los administradores, salvo que nubarchiva esté configurado para dárselo a
 otro rol o para ocultarlo a todos.
 
@@ -42,7 +42,7 @@ Si el nombre que escribes de una persona, un lugar o una materia no coincide exa
 tildes, al guardar [se crea una autoridad nueva](add-access-points.md).
 
 Una descripción creada con **Nueva descripción** es privada, y una creada con **Duplicar** tiene la visibilidad de la original.
-Para que aparezca en el catálogo público hay que ponerle [**Acceso Libre**](../opac/publish-in-opac.md) en **Visibilidad**, un
+Para que aparezca en el catálogo público tiene que tener [**Acceso Libre**](../opac/publish-in-opac.md) en **Visibilidad**, un
 campo que no se ve al describir hasta que un administrador lo activa.
 
 ## Tareas
