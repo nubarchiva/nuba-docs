@@ -24,8 +24,8 @@ Las materias y los lugares que estén ordenados en un tesauro se pueden elegir e
 **Elegir lugares**.
 
 nubarchiva se puede configurar para que los demás nombres se elijan también en una lista, con botones como **Elegir personas**.
-Con esa configuración, si los lugares no están en un tesauro, en **Lugares** hay además una lupa. En ella aparecen también los
-nombres de lugar que solo están escritos en alguna descripción.
+Con esa configuración, si los lugares no están en un tesauro, en **Lugares** hay además una lupa. En ella aparecen los nombres de
+lugar que ya están en alguna descripción, también los que no tienen autoridad.
 
 Los nombres se quitan con la papelera que aparece al pasar el ratón por encima. Con **Deshacer** los recuperas, pero solo hasta que
 guardes la descripción o cambies de plantilla.
@@ -34,7 +34,8 @@ guardes la descripción o cambies de plantilla.
 
 Una plantilla se puede configurar para que cada persona tenga, además del nombre, **Cargo**, **Institución** y **Fechas**, que son
 las del cargo. En **Cargo** se proponen los que esa persona tiene en otras descripciones. Los primeros son los que coinciden con la
-fecha de la descripción que estás editando, y los que solo estén en descripciones que no puedes consultar no aparecen.
+fecha de la descripción que estás editando. Si ya has escrito la institución o las fechas, solo aparecen los cargos que encajan con
+ellas, y los que solo estén en descripciones que no puedes consultar no aparecen nunca.
 
 Al elegir un cargo se rellenan las casillas vacías, y no cambia lo que ya hayas escrito. Si una persona tuvo dos, puedes añadirla dos
 veces, cada una con el suyo.
