@@ -14,3 +14,8 @@
 .md-tabs {
   background-color: var(--preview-header-color);
 }
+
+/* Sobre la barra oscura, las pestañas van en blanco, y no en el color oscuro de extra.css */
+.md-tabs {
+  color: #fff;
+}

@@ -53,8 +53,9 @@ TITLE = re.compile(r"^# (.+)$|^(\S.*)\n=+[ \t]*$", re.MULTILINE)
 FENCE = re.compile(r"^(`{3,}|~{3,}).*?^\1[ \t]*$", re.MULTILINE | re.DOTALL)
 FIRST_WORD = re.compile(r"[^\W\d_]+")
 # The title of an entry of a news page: «## 2.26.18 · 3 de diciembre de 2026 { #2.26.18 }».
+# An urgent correction has four numbers, «2.26.19.1», and an entry of its own.
 # Also an entry written by hand with another title, such as «## 2.26.18», so that it does not go without its address.
-NEWS_ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)\b(.*)$", re.MULTILINE)
+NEWS_ENTRY = re.compile(r"^## (\d+\.\d+\.\d+(?:\.\d+)?)(?=[ \t]|$)(.*)$", re.MULTILINE)
 # The index of versions of a news page, as tools/write_news.py writes it.
 NEWS_INDEX = re.compile(r"<!-- versions:begin -->(.*?)<!-- versions:end -->", re.DOTALL)
 MAX_WORDS = 600
