@@ -42,9 +42,9 @@ lo quites o vayas a un campo vacío desde **Ir a un campo**.
 
 Si falta un dato obligatorio o hay alguno mal escrito, no se guarda ningún cambio, tampoco los que están bien.
 
-Las fechas son distintas, porque se describe lo que dice el documento. Una que no existe, como 31/04/1950, o un periodo que
-acaba antes de empezar solo dan un aviso, por si es una errata, y se guardan como están escritos. Las que no se conocen con
-exactitud se pueden escribir de forma aproximada, como «Hacia 1930».
+Una fecha que no existe, como 31/04/1950, o un periodo que acaba antes de empezar sí se guardan, porque el documento puede
+decirlo así. Solo dan un aviso, por si es una errata. Las fechas que no se conocen con exactitud se pueden escribir de forma
+aproximada, como «Hacia 1930».
 
 ![El campo «Fecha(s) de producción» de un expediente, con un periodo de 1748 a 1740 y, debajo, el aviso «El periodo acaba antes de empezar. Comprueba si es una errata.».](../../assets/screenshots/es/archivist/describe/date-warning.png){ width="631" }
 
