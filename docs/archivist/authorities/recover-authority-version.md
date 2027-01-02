@@ -17,6 +17,9 @@ nubarchiva se puede configurar para no guardar los cambios de las autoridades. E
 **Ver historial** es uno de los iconos de cada autoridad en la lista de **Autoridades**, donde puedes
 [buscarla](find-authority.md). También está al final de su ficha, que se abre pulsando su nombre en una descripción.
 
+El de una materia o un lugar está al final de su ficha en [**Tesauros**](../thesauri/index.md), y el de cada una de sus otras formas, en
+un icono junto a ella.
+
 ![El historial de una persona con dos versiones. En la actual cambió la forma autorizada, que ha perdido el apellido «Ortega», y se añadió la actividad.](../../assets/screenshots/es/archivist/authorities/versions.png){ width="654" }
 
 En el historial pueden aparecer datos que no están en la ficha de edición de la autoridad. Los que no tienen nombre en
