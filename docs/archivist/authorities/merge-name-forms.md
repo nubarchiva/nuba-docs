@@ -61,4 +61,5 @@ las formas ocultas**.
 ## Separar un nombre
 
 Al editar la autoridad, pasa el puntero por el nombre y pulsa su papelera en **Otras formas del nombre** o, si está oculto, en **Ver
-las formas ocultas**. No se borra: al guardar vuelve a ser una autoridad aparte, con **sí** en **Forma Autorizada**.
+las formas ocultas**. No se borra: al guardar vuelve a ser una autoridad aparte, con **sí** en **Forma Autorizada**,
+y nubarchiva no vuelve a proponer que las unas.

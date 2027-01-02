@@ -23,6 +23,6 @@ campo esté vacío, los visitantes no ven el enlace.
 ## Lo que propone al escribir
 
 La caja propone las personas, las familias, las instituciones y los congresos que coinciden con lo que escribe el visitante. Si en
-el [tesauro](../../archivist/thesauri/index.md) hay unas materias o unos lugares dentro de otros, también los propone. Vale además
-para la búsqueda avanzada que se abre dentro de ella. Para que no proponga nada, quita la marca de **Proponer nombres, materias y
+el [tesauro](../../archivist/thesauri/index.md) hay unas materias o unos lugares dentro de otros, también los propone. Lo mismo
+hace en la búsqueda avanzada que se abre dentro de ella. Para que no proponga nada, quita la marca de **Proponer nombres, materias y
 lugares al escribir**, en el grupo **Al buscar**.
