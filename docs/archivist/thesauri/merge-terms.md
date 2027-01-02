@@ -24,8 +24,9 @@ aparece al entrar en **Tesauros**. No incluye los nombres que solo se parecen y 
 
 **Unir nombres** une solo los grupos marcados de la página que estás viendo.
 
-Si son términos distintos, quita la marca de **Unir** al grupo o, si tiene más de dos nombres, solo al que sea distinto. Se
-guarda al momento, aunque salgas sin unir los demás, y nubarchiva no vuelve a proponer que los unas.
+Si son términos distintos, quita la marca de **Unir** al grupo o, si tiene más de dos nombres, solo al que sea distinto; si es
+el que está elegido, elige antes otro. Se guarda al momento, aunque salgas sin unir los demás, y nubarchiva no vuelve a proponer
+que los unas.
 
 ## Unir toda la lista de una vez
 
