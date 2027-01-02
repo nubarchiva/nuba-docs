@@ -10,8 +10,9 @@ tags:
 La mayoría de las autoridades se crean solas. Al guardar una descripción, los nombres nuevos de su apartado **Puntos de
 acceso** [se dan de alta](../describe/add-access-points.md) como autoridades, cada uno con el tipo que corresponde a su
 campo: **Lugar**, **Persona**, **Institución**, **Congreso** o, si se ha escrito en **Materias**, **Materia**. También
-puedes [crear una autoridad](create-authority.md) antes de usarla, para completar sus datos. Todas están en
-**Autoridades**, en el menú.
+puedes [crear una autoridad](create-authority.md) antes de usarla, para completar sus datos. Las personas, las
+instituciones y los congresos están en **Autoridades**, en el menú, y las materias y los lugares, en
+[**Tesauros**](../thesauri/index.md), donde se ordenan unos dentro de otros, se unen y se les cambia el nombre.
 
 Cada descripción queda enlazada con sus autoridades, y desde cualquiera de esos nombres [se llega a las demás
 descripciones](view-authority-descriptions.md) que lo tienen. Por eso, cuando [cambias el nombre de una
@@ -23,9 +24,6 @@ muestran las descripciones, y la otra, como otra forma de su nombre.
 
 Si en lugar de unirla [eliminas una autoridad](delete-authority.md), las descripciones conservan su nombre, y la
 autoridad se crea otra vez al guardar cualquiera de ellas.
-
-Las materias y los lugares tienen además su propia página, [**Tesauros**](../thesauri/index.md), donde se ordenan unos dentro de
-otros, se unen y se les cambia el nombre.
 
 ## Tareas
 
