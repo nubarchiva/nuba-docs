@@ -11,10 +11,8 @@ Si hay dos autoridades de una misma persona, un lugar o una materia, como «Mat�
 Ortega», puedes unirlas para que las descripciones muestren un solo nombre.
 
 En la lista de [**Autoridades**](find-authority.md), edita la que quieres conservar. En **Otras formas del nombre**,
-el botón **Añadir forma** permite elegir otra autoridad del mismo tipo, que no queda unida hasta que pulsas
+pulsa **Añadir otra forma** y elige con la lupa otra autoridad del mismo tipo, que no queda unida hasta que pulsas
 **Guardar**.
-
-![El campo «Otras formas del nombre» con «Matias Corbalan Ortega» en su lista y los botones «Añadir forma» y «Eliminar forma».](../../assets/screenshots/es/archivist/authorities/other-name-forms.png){ width="636" }
 
 Las descripciones que tenían el otro nombre pasan a mostrar el que has conservado, y ocurre lo mismo si después
 guardas alguna con el otro. Si la autoridad que has unido ya tenía otras formas del nombre, pasan también a la que
@@ -36,7 +34,7 @@ Para que se vuelva a ver, pulsa **Mostrar** en **Ver las formas ocultas** y guar
 
 ## Separar las dos formas
 
-Edita la autoridad que conservaste, selecciona el nombre en **Otras formas del nombre** y pulsa **Eliminar forma**. Si es
-una forma oculta, pulsa la papelera de su fila en **Ver las formas ocultas**. En los dos casos, al guardar, ese nombre no
+Edita la autoridad que conservaste y pulsa la papelera de la fila del nombre en **Otras formas del nombre**. Si es una
+forma oculta, su papelera está en **Ver las formas ocultas**. En los dos casos, al guardar, ese nombre no
 se borra, sino que vuelve a ser una autoridad aparte, con **sí** en **Forma Autorizada**. Las descripciones que
 cambiaron al unirlas siguen mostrando la forma autorizada que conservaste.
