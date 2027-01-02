@@ -7,15 +7,15 @@ tags:
 
 # Crear una autoridad
 
-Al crear una autoridad con **Añadir autoridad**, su **Tipo** solo se puede cambiar hasta que la guardas por primera vez. Si ya está
-guardada con un tipo equivocado, crea otra con el correcto y [elimina la primera](delete-authority.md).
+Al crear una autoridad con **Añadir autoridad**, su **Tipo** solo se puede cambiar hasta que la guardas por primera vez. Si ya
+está guardada con un tipo equivocado, crea otra con el correcto y [elimina la primera](delete-authority.md).
 
-Al cambiar el tipo se conserva lo que hayas escrito, y los datos que no tienen campo en el nuevo pasan al final de la ficha. Borra
-ahí los que no quieras. Los demás se guardan, aunque no se vean cuando vuelvas a editar la autoridad. Lo que hayas elegido en
-**Otras formas del nombre** solo se guarda si es del mismo tipo que la autoridad.
+Al cambiar el tipo se conserva lo que hayas escrito, y los datos que no tienen campo en el nuevo pasan al final de la ficha.
+Borra ahí los que no quieras. Los demás se guardan, aunque no se vean cuando vuelvas a editar la autoridad. Lo que hayas elegido
+en **Otras formas del nombre** solo se guarda si es del mismo tipo que la autoridad.
 
-**Guardar y seguir**, o Ctrl+S, guarda la autoridad sin salir de ella. La tecla Intro no la guarda. Si falta un dato obligatorio o
-hay alguno mal escrito, se corrige [como en una descripción](../describe/edit-description.md).
+**Guardar y seguir**, o Ctrl+S, guarda la autoridad sin salir de ella. La tecla Intro no la guarda. Si falta un dato
+obligatorio o hay alguno mal escrito, se corrige [como en una descripción](../describe/edit-description.md).
 
 Quien consulta el catálogo no ve la autoridad hasta que puede ver alguna descripción que tenga su nombre o, si es una materia o un
 lugar, el de otra de las que tiene dentro en el [tesauro](../thesauri/index.md).
