@@ -7,17 +7,16 @@ tags:
 
 # Recorrer el cuadro de fondos
 
-El cuadro de fondos muestra cómo ha ordenado el archivo sus documentos: los fondos y, dentro de cada uno, sus series, que se
-despliegan con el triángulo o al pulsar su nombre. Se abre con **Cuadro de fondos**, debajo del título **Búsqueda**. En la pantalla de
-un móvil no cabe y no aparece: ábrelo en un ordenador o en una tableta.
+El cuadro de fondos sirve para ver qué guarda el archivo cuando todavía no sabes qué buscar. Cada fondo tiene los documentos de una
+persona o de una institución, repartidos en series, como la de los padrones de habitantes de un ayuntamiento. En el móvil, el
+cuadro está dentro de **Formas de buscar**.
 
-Al pasar el puntero por el nombre de un fondo o de una serie aparecen dos enlaces a su lado. En una tableta se ven siempre.
+![El cuadro de fondos, con el fondo «Ayuntamiento de Oscaria» desplegado en sus dos series y el fondo «Estudio fotográfico Saldaña» plegado. Junto a cada nombre están las fechas y, en todos menos en la serie «Padrones de habitantes», el enlace a sus resultados, como «3 resultados».](../assets/screenshots/es/visitor/classification.png){ width="652" }
 
-![El cuadro de fondos, con el fondo «Ayuntamiento de Oscaria» desplegado, sus dos series y, a su lado, «ver detalles» y «ver 3 resultados».](../assets/screenshots/es/visitor/classification.png){ width="652" }
+Al pulsar el nombre de un fondo o de una serie se abre [su ficha](view-description.md). Solo la flecha despliega lo que hay dentro.
 
-**ver detalles** abre [su ficha](view-description.md), con lo que el archivo cuenta de ese fondo o de esa serie. El otro enlace,
-como **ver 3 resultados**, dice cuántas descripciones hay dentro y las muestra todas como resultados de una búsqueda, que puedes
-[filtrar y ordenar](refine-results.md).
+El número de resultados de un fondo cuenta también las fichas de lo que hay en sus series. Al pulsarlo salen en una lista que puedes
+[filtrar y ordenar](refine-results.md). Un fondo o una serie sin ese enlace no tiene dentro ninguna ficha que puedas consultar.
 
-Para buscar unas palabras solo dentro de un fondo o de una serie, se elige en el campo [**Cuadro de
-clasificación:**](advanced-search.md#que-busca-cada-campo) de la búsqueda avanzada.
+Para buscar unas palabras solo dentro de un fondo o de una serie, selecciónalo en la [búsqueda
+avanzada](advanced-search.md#que-busca-cada-campo). Allí el cuadro de fondos se llama **Cuadro de clasificación**.
