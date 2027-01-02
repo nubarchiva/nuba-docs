@@ -7,27 +7,25 @@ tags:
 
 # Consultar el catálogo
 
-El catálogo público reúne las descripciones que el archivo ha hecho de sus documentos, con sus imágenes cuando las tienen. Una
-descripción es una ficha, y puede tratar de un solo documento o de muchos a la vez. La más general es la del fondo, que reúne todo
-lo que produjo una persona o una institución. Un fondo se divide en series, y en ellas están los expedientes y los documentos.
+El catálogo público reúne las descripciones que el archivo ha hecho de sus documentos. Una descripción es una ficha, y puede tratar de
+un solo documento o de muchos a la vez. La más general es la de un fondo, que es todo lo que produjo una persona o una institución. Un
+fondo se divide en series, y en ellas están los expedientes y los documentos.
 
-La [búsqueda sencilla](search-catalog.md) encuentra las palabras que escribes en cualquiera de esas descripciones, y la [búsqueda
-avanzada](advanced-search.md) combina datos concretos, como el título, una persona y un periodo. En las dos se puede buscar [una
-frase exacta o solo una parte de una palabra](search-syntax.md). El [cuadro de fondos](browse-fonds.md) muestra cómo están
-ordenados los documentos, y permite ver qué guarda el archivo sin saber qué buscar.
+La [búsqueda avanzada](advanced-search.md) combina datos concretos, como el título, una persona y un periodo. En ella y en la
+[sencilla](search-catalog.md) se puede buscar [una frase exacta o solo una parte de una palabra](search-syntax.md). Si todavía no sabes
+qué buscar, el [cuadro de fondos](browse-fonds.md) muestra lo que guarda el archivo, ordenado por fondos y series. En el móvil, el cuadro
+y las búsquedas se abren desde **Formas de buscar**.
 
-Los resultados [se pueden filtrar, ordenar y exportar](refine-results.md), y desde ellos se abre [la ficha de cada
-descripción](view-description.md), con sus imágenes. Los documentos en PDF se abren en otra ventana. Si el archivo ha activado
-[su visor](view-digitized-material.md), en ella puedes buscar en su texto y copiar la cita de una página. En [**Búsquedas
-recientes**](recent-searches.md) puedes repetir las últimas que has hecho.
+Los resultados se pueden [filtrar, ordenar y exportar](refine-results.md), y en [la ficha](view-description.md) de cada uno están sus
+imágenes. En los documentos en PDF puedes buscar palabras y copiar la cita de una página si se abren en [el visor del
+catálogo](view-digitized-material.md), que cada archivo decide si activa.
 
-Las búsquedas y el cuadro de fondos se eligen debajo del título **Búsqueda** o, en el móvil, en **Formas de buscar**. Desde los
-resultados o desde una ficha se vuelve a ellos con **Nueva búsqueda** o, si has llegado desde el cuadro de fondos, con **Volver al
-cuadro de clasificación**. En una pantalla estrecha, el botón que no veas está en **Más acciones** (⋮).
+Para hacer otra búsqueda desde los resultados o desde una ficha hay que pulsar **Nueva búsqueda**. Si has llegado desde el cuadro de
+fondos, **Volver al cuadro de clasificación** te lleva al punto en el que lo dejaste. En una pantalla estrecha, los botones que faltan
+están en **Más acciones** (⋮).
 
-No necesitas una cuenta si el archivo ha abierto su catálogo al público. Cada archivo configura el suyo, por lo que puede tener
-otro aspecto, otros campos de búsqueda u otros filtros, o abrirse con una página de presentación que tiene su propia caja de
-búsqueda.
+El catálogo de cada archivo puede tener otros campos de búsqueda u otros filtros, y pedir una cuenta para entrar. También puede abrirse
+con una página de presentación, que tiene su propia caja de búsqueda.
 
 ## Tareas
 

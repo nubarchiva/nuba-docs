@@ -7,15 +7,16 @@ tags:
 
 # Recorrer el cuadro de fondos
 
-El cuadro de fondos sirve para ver qué guarda el archivo cuando todavía no sabes qué buscar. En él están los fondos y, dentro de
-cada uno, las series en las que el archivo ha ordenado sus documentos. Se abre con **Cuadro de fondos**, debajo del título
-**Búsqueda**. En el móvil, está dentro de **Formas de buscar**.
+El cuadro de fondos sirve para ver qué guarda el archivo cuando todavía no sabes qué buscar. Cada fondo tiene los documentos de una
+persona o de una institución, repartidos en series, como la de los padrones de habitantes de un ayuntamiento. Se abre con **Cuadro de
+fondos**, junto a las búsquedas o, en el móvil, dentro de **Formas de buscar**.
 
 ![El cuadro de fondos, con el fondo «Ayuntamiento de Oscaria» desplegado en sus dos series y el fondo «Estudio fotográfico Saldaña» plegado. Junto a cada nombre están las fechas y, en todos menos en la serie «Padrones de habitantes», el enlace a sus resultados, como «3 resultados».](../assets/screenshots/es/visitor/classification.png){ width="652" }
 
-El nombre de un fondo o de una serie abre [su ficha](view-description.md). Para desplegarlo y ver lo que tiene dentro hay que
-pulsar la flecha.
+Al pulsar el nombre de un fondo o de una serie se abre [su ficha](view-description.md). Solo la flecha despliega lo que hay dentro.
 
-El enlace que hay junto al nombre, como **3 resultados**, lleva a todas las descripciones de ese fondo o de esa serie, y allí puedes
-[filtrarlas y ordenarlas](refine-results.md). Para buscar unas palabras solo entre ellas, usa la búsqueda avanzada y elige el
-fondo o la serie en [**Cuadro de clasificación:**](advanced-search.md#que-busca-cada-campo).
+El número de resultados de un fondo cuenta también las fichas de lo que hay en sus series. Al pulsarlo las verás todas juntas, y podrás
+[filtrarlas y ordenarlas](refine-results.md). Si no aparece, es que no hay ninguna que puedas consultar.
+
+Para buscar unas palabras solo dentro de un fondo o de una serie, selecciónalo en la [búsqueda
+avanzada](advanced-search.md#que-busca-cada-campo). Allí el cuadro de fondos se llama **Cuadro de clasificación**.
