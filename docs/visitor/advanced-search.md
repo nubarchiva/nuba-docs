@@ -21,6 +21,9 @@ igual](search-syntax.md) que en la búsqueda sencilla.
 | **Materia:** | En los temas con los que el archivo ha clasificado la descripción, también con [los que tiene dentro](search-catalog.md#buscar-una-materia-o-un-lugar) el que buscas |
 | **Soporte:**, **Número de caja o libro:** y **Número de expediente:** | En esos datos, tal como los registró el archivo |
 
+Mientras escribes en **Lugar:** o en **Materia:**, pueden aparecer debajo los que tiene el catálogo. Si eliges uno, se buscan solo sus
+descripciones y las de los que tiene dentro; si no, se busca el texto que has escrito.
+
 El archivo elige qué campos tiene su catálogo, así que puede haber otros o faltar alguno de estos.
 
 En **Cuadro de clasificación:** no se escribe: con su lupa se elige un fondo o una serie, y la búsqueda se limita a las
