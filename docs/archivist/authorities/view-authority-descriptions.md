@@ -7,10 +7,12 @@ tags:
 
 # Ver las descripciones de una autoridad
 
-En los resultados de una búsqueda y en la ficha de una descripción, el nombre de cada persona, lugar o materia lleva a la
-ficha de esa autoridad. En ella, **Ver descripciones asociadas** busca todas las descripciones enlazadas con
-ella. Desde la lista de **Autoridades** no se llega a esa ficha: hay que partir de una descripción que tenga el
-nombre.
+En la lista de **Autoridades**, el número de la columna **Descripciones** abre las que están enlazadas con cada autoridad.
+Si no tienes acceso a todas, pone, por ejemplo, «448 de 532»: se abren las 448 que puedes ver.
 
-Los resultados son como los de [cualquier búsqueda](../search/index.md), pero en el criterio aparece el código de la
-autoridad en lugar de su nombre, por ejemplo «Código de persona = 1».
+Desde una descripción, el nombre de una persona, una institución, un lugar o una materia lleva a la ficha de su autoridad, y en ella
+hay un botón que abre todas sus descripciones. Si no hay una autoridad con ese nombre, se abren directamente las descripciones que
+lo llevan.
+
+La dirección de los resultados que se abren desde la lista o desde la ficha se puede guardar o enviar, y sigue sirviendo aunque
+después [cambies el nombre de la autoridad](rename-authority.md).

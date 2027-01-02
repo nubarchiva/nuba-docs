@@ -21,7 +21,9 @@ volver a seleccionarla con **Elegir fichero…**.
   son avisos una signatura repetida y una columna con la definición mal escrita, que no se importa. Una fecha que no existe,
   como 31/04/1950, o un periodo que acaba antes de empezar se importan como están escritos, por si el documento lo dice así.
 - **Información**: la fila se importa como indica la hoja. Aquí aparecen las autoridades nuevas, que se crean porque el
-  nombre no coincide con ninguna. Si esa autoridad ya existía, escribe su nombre exactamente igual en la hoja.
+  nombre no coincide con ninguna. Si esa autoridad ya existía, escribe su nombre igual en la hoja. Las mayúsculas, las tildes,
+  los espacios y la puntuación del final no hace falta corregirlos: el nombre se enlaza con la autoridad que ya existe, y también
+  se indica aquí.
 
 ## Signaturas repetidas
 

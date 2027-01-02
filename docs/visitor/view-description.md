@@ -20,8 +20,9 @@ puedes copiar la referencia para citarlos, y en algunos documentos también busc
 Todo lo que hay dentro de un fondo o de una serie se busca con **Consultar descripciones en niveles inferiores**, al final de su
 ficha.
 
-Desde el nombre de una persona, un lugar o una materia se llega a todas las descripciones en las que aparece. En unos catálogos salen
-al pulsarlo; en otros se abre antes la ficha de ese nombre, y se buscan con **Ver descripciones asociadas**.
+El nombre de una persona, una institución, un lugar o una materia lleva a su ficha, que puede contar su historia y sus relaciones
+con otras personas o instituciones. Desde ella se llega a todas las descripciones en las que aparece. Si un nombre no
+tiene ficha, o si el archivo lo ha configurado así, lleva directamente a esas descripciones.
 
 ## Guardar la ficha
 

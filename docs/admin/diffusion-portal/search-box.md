@@ -20,8 +20,9 @@ experta se pueden abrir dentro de la propia caja, sin que el visitante salga de 
 Si prefieres que el enlace abra otra página, elige **Ir a otra página** y rellena **Página de búsqueda avanzada**. Mientras ese
 campo esté vacío, los visitantes no ven el enlace.
 
-## Las materias y los lugares que propone
+## Lo que propone al escribir
 
-Si en el [tesauro](../../archivist/thesauri/index.md) hay unas materias o unos lugares dentro de otros, la caja los propone
-mientras el visitante escribe, también en la búsqueda avanzada que se abre dentro de ella. Para que no lo haga, quita la marca de
-**Proponer materias y lugares al escribir**, en el grupo **Al buscar**.
+La caja propone las personas, las familias, las instituciones y los congresos que coinciden con lo que escribe el visitante. Si en
+el [tesauro](../../archivist/thesauri/index.md) hay unas materias o unos lugares dentro de otros, también los propone. Lo mismo
+hace en la búsqueda avanzada que se abre dentro de ella. Para que no proponga nada, quita la marca de **Proponer nombres, materias y
+lugares al escribir**, en el grupo **Al buscar**.
