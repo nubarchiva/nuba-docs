@@ -26,6 +26,17 @@ queda con los grupos en los que aparece.
 Si son términos distintos, quita la marca de **Unir**. Cuando hay tres nombres o más, se puede quitar solo a uno. nubarchiva lo
 guarda en ese momento, aunque salgas sin unir los demás, y no vuelve a proponer que los unas.
 
+## Unir toda la lista de una vez
+
+Cuando la lista de **Revisar nombres** tiene más de una página, **Unirlos todos** une los grupos de todas las páginas cuyos
+nombres solo cambian en las mayúsculas, las tildes, los espacios o la puntuación del final. En cada uno queda el nombre que hayas
+elegido o, si no has cambiado nada, el que tienen más descripciones. Los que has dejado como distintos no se unen.
+
+Los grupos con nombres que solo se parecen, como «Retratos» y «Retrato», se quedan en la lista, para que decidas tú si son el
+mismo término.
+
+Si son miles, tarda varios minutos. Puedes salir de la página, porque la unión continúa.
+
 ## Unir dos nombres que no se parecen
 
 Los términos como «Labranza» y «Agricultura» se unen desde la ficha de cualquiera de los dos o desde su fila de **Sin situar**.

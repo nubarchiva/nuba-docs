@@ -127,6 +127,7 @@ nav:
               - archivist/thesauri/index.md
               - Situar y mover términos: archivist/thesauri/place-terms.md
               - Unir términos repetidos: archivist/thesauri/merge-terms.md
+              - Dividir un término: archivist/thesauri/split-term.md
               - Cambiar el nombre o eliminar: archivist/thesauri/rename-or-delete-term.md
       - Solicitudes y préstamos:
           - archivist/requests/index.md
