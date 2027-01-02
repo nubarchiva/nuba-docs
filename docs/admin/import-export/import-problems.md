@@ -16,10 +16,10 @@ volver a seleccionarla con **Elegir fichero…**.
 
 - **Error**: la fila no se puede importar, por ejemplo porque indica una plantilla de descripción que no existe. Si importas la
   hoja sin corregirlo, la importación se detiene en esa fila.
-- **Aviso**: la fila se importa, pero el resultado no es el que indica la hoja. Si la descripción superior no existe, por
-  ejemplo, la descripción se crea por debajo del **Cuadro de clasificación** elegido en la pantalla o, si no se eligió
-  ninguno, en la raíz. También son avisos una signatura repetida y una columna con la definición mal escrita, que no se
-  importa.
+- **Aviso**: la fila se importa, pero conviene revisarla. Si la descripción superior no existe, por ejemplo, la descripción
+  se crea por debajo del **Cuadro de clasificación** elegido en la pantalla o, si no se eligió ninguno, en la raíz. También
+  son avisos una signatura repetida y una columna con la definición mal escrita, que no se importa. Una fecha que no existe,
+  como 31/04/1950, o un periodo que acaba antes de empezar se importan como están escritos, por si el documento lo dice así.
 - **Información**: la fila se importa como indica la hoja. Aquí aparecen las autoridades nuevas, que se crean porque el
   nombre no coincide con ninguna. Si esa autoridad ya existía, escribe su nombre exactamente igual en la hoja.
 
