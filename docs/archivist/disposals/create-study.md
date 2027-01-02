@@ -18,3 +18,6 @@ estudio](find-study.md) más adelante hace falta su denominación o el número q
 
 Los estudios se cambian y se eliminan con los iconos de su fila en la lista. **Eliminar** muestra antes la ficha, para que
 compruebes que es la correcta, porque un estudio eliminado no se puede recuperar.
+
+Un estudio que usan descripciones no se puede eliminar. La ficha dice cuáles son, para que elijas otro en ellas o se lo
+quites.
