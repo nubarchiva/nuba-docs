@@ -16,8 +16,7 @@ cuadro está dentro de **Formas de buscar**.
 Al pulsar el nombre de un fondo o de una serie se abre [su ficha](view-description.md). Solo la flecha despliega lo que hay dentro.
 
 El número de resultados de un fondo cuenta también las fichas de lo que hay en sus series. Al pulsarlo salen en una lista que puedes
-[filtrar y ordenar](refine-results.md). Un fondo o una serie sin número no tiene dentro ninguna ficha que puedas consultar.
+[filtrar y ordenar](refine-results.md). Un fondo o una serie sin ese enlace no tiene dentro ninguna ficha que puedas consultar.
 
 Para buscar unas palabras solo dentro de un fondo o de una serie, selecciónalo en la [búsqueda
-avanzada](advanced-search.md#que-busca-cada-campo). Allí el cuadro de fondos se llama **Cuadro de clasificación**, igual que
-en el botón para volver a él.
+avanzada](advanced-search.md#que-busca-cada-campo). Allí el cuadro de fondos se llama **Cuadro de clasificación**.
