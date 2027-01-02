@@ -25,7 +25,8 @@ final, porque nubarchiva ya lo reconoce. La ñ, la ç, los corchetes y las inter
 nombres distintos.
 
 Al unir un término, dividirlo, eliminarlo o cambiarle el nombre, el tesauro se modifica al momento, pero las descripciones se
-actualizan después. Si son muchas, puede tardar varios minutos, y mientras tanto ese término no se puede volver a modificar.
+actualizan después. Si son muchas, puede tardar varios minutos, y mientras tanto no se puede volver a modificar ese término ni los
+que reciben sus descripciones.
 
 ## Tareas
 

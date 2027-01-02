@@ -11,8 +11,8 @@ nubarchiva reúne en una lista los términos que se escriben casi igual, y desde
 de dos en dos. La unión no se puede deshacer.
 
 El término que queda recibe las descripciones del otro, sus términos específicos y sus términos relacionados, además de los datos
-de la ficha que le falten. Cuando un dato es distinto en cada uno, el del otro se añade a la nota interna del que queda. Allí van
-también las notas del otro y su **Identificador del registro**.
+de la ficha que le falten. Cuando un dato es distinto en cada uno y solo cabe uno, el del otro se añade a la nota interna del que
+queda. Allí van también las notas del otro y su **Identificador del registro**.
 
 ## Revisar los nombres que parecen repetidos
 
@@ -24,8 +24,8 @@ aparece al entrar en **Tesauros**. No incluye los nombres que solo se parecen y 
 
 **Unir nombres** une solo los grupos marcados de la página que estás viendo.
 
-Si son términos distintos, quita la marca de **Unir** al grupo o solo a uno de sus nombres. Se guarda al momento, aunque salgas
-sin unir los demás, y nubarchiva no vuelve a proponer que los unas.
+Si son términos distintos, quita la marca de **Unir** al grupo o, si tiene más de dos nombres, solo al que sea distinto. Se
+guarda al momento, aunque salgas sin unir los demás, y nubarchiva no vuelve a proponer que los unas.
 
 ## Unir toda la lista de una vez
 
