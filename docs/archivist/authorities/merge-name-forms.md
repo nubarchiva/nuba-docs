@@ -7,20 +7,21 @@ tags:
 
 # Unir dos formas de un mismo nombre
 
-Cuando una misma persona o un mismo lugar tiene dos autoridades, puedes unirlas y elegir con qué nombre se quedan. Ese nombre
-aparecerá en las descripciones de las dos, y también en las que se guarden más adelante con el otro.
+Al unir dos autoridades, eliges qué nombre se conserva. Las descripciones de las dos muestran ese nombre, y también las que
+guardes más adelante con el que no has elegido.
 
-La unión no se puede deshacer. Aunque después [separes los nombres](#separar-las-dos-formas), las descripciones y los datos que
-hayan pasado de una autoridad a la otra se quedan en ella.
+La unión no se puede deshacer. Puedes [separar los nombres](#separar-las-dos-formas), pero la autoridad que conservaste sigue
+teniendo las descripciones y los datos de la otra.
 
 ## Personas, familias, instituciones y congresos
 
 Se unen con **Unir con otra autoridad**, al editar cualquiera de las dos desde la lista de [**Autoridades**](find-authority.md).
-Añadir una autoridad que ya existe en **Otras formas del nombre**, con la lupa o con el botón **Unir** que sale al escribir su
-nombre, también es unirlas y abre la misma ventana. Para ver estos botones hace falta permiso para modificar autoridades y para
-eliminarlas.
+Se abre la misma ventana si usas la lupa de **Otras formas del nombre** o si escribes ahí el nombre de otra autoridad y pulsas
+**Unir**. En esa ventana eliges qué autoridad queda, y se unen al confirmarlo, sin esperar a **Guardar**. Para ver estos botones
+hace falta permiso para modificar autoridades y para eliminarlas.
 
-La autoridad que conservas recibe las descripciones de la otra, sus notas y los datos que a ella le faltaban. Si los dos nombres
+La autoridad que conservas recibe las descripciones de la otra, sus notas y los datos que le faltaban. Cuando las dos tienen un
+dato distinto, como una fecha, eliges cuál se queda y el otro se pierde. Si los dos nombres
 solo cambian en las mayúsculas, las tildes, los espacios o la puntuación del final, el otro queda como [forma
 oculta](#ocultar-una-forma).
 
@@ -33,19 +34,19 @@ También se pueden unir [en **Tesauros**](../thesauri/merge-terms.md), donde nub
 
 ## Qué pasa con el otro nombre
 
-Sigue en la lista de **Autoridades**, con **no** en la columna **Forma Autorizada**. Las otras formas que ya tenía pasan con él a la
-autoridad que conservas.
+Sigue en la lista de **Autoridades**, con **no** en la columna **Forma Autorizada**. Si esa autoridad tenía más formas del
+nombre, ahora son de la que conservas.
 
-Solo desaparece el de una materia o un lugar que cambiaba en las mayúsculas, las tildes, los espacios o la puntuación del final,
-porque nubarchiva lo reconoce sin necesidad de guardarlo.
+En materias y lugares hay una excepción: si los dos nombres solo cambiaban en las mayúsculas, las tildes, los espacios o la
+puntuación del final, el otro no se guarda, porque nubarchiva lo reconoce igualmente.
 
 ## Ocultar una forma
 
-Una errata o el nombre que usa otro catálogo se pueden ocultar a quien consulta con **Ocultar forma**, en su fila de **Otras formas
-del nombre**. Las descripciones que se guarden o se importen con ese nombre se siguen enlazando con la autoridad.
+Para que quien consulta no vea una errata o el nombre que usa otro catálogo, pulsa **Ocultar forma** en su fila de **Otras
+formas del nombre**. Las descripciones que se guarden o se importen con ese nombre se siguen enlazando con la autoridad.
 
-Las formas ocultas están en **Ver las formas ocultas**, donde **Mostrar** las devuelve a la lista. Tanto ocultar una forma como
-volver a mostrarla requiere guardar la autoridad.
+Para que se vuelva a ver, pulsa **Mostrar** en **Ver las formas ocultas**. En los dos casos, el cambio se hace al guardar la
+autoridad.
 
 ## Separar las dos formas
 
