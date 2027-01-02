@@ -18,6 +18,9 @@ elige los de su catálogo. En el móvil, los filtros están en **Filtrar**.
 
 ![Los resultados de buscar «Oscaria», con la etiqueta «Cualquier término contiene Oscaria» y, a la izquierda, los filtros «Personas», «Archivo» y «Nivel de descripción».](../assets/screenshots/es/visitor/results.png){ width="652" }
 
+Los filtros de personas e instituciones empiezan por los nombres con más descripciones. Si hay muchos, al pasar el ratón sale
+**Buscar**, que encuentra los demás por cualquiera de sus palabras, como el segundo apellido. En el móvil siempre se ve.
+
 ## Filtrar por materias y lugares
 
 Hay catálogos en los que una materia puede tener otras dentro, y lo mismo los lugares. Al elegir una en el filtro se ven sus
@@ -34,6 +37,7 @@ que has elegido. Por ejemplo, «Préstamos de grano» está dentro de «Agricult
 **Modificar búsqueda** permite corregir lo que habías escrito, quitar criterios y añadir otros, eligiendo su campo en **Buscar
 por...**, sin empezar de nuevo. En los catálogos que tienen unas materias o unos lugares dentro de otros, **Materia** y **Lugar**
 proponen los que coinciden con lo que escribes, y el que eliges se busca con todo lo que tiene dentro.
+En **Cualquier término** aparecen las propuestas de la caja de búsqueda. Al elegir una, pulsa **Buscar**.
 
 ## Ordenar los resultados
 
@@ -43,7 +47,7 @@ En el móvil, el botón está dentro de **Resultados**.
 
 ![El menú «Ordenar» abierto, con «Fecha desde», «Signatura», «Título» y «Relevancia».](../assets/screenshots/es/visitor/sort-menu.png){ width="176" }
 
-Si eliges otra vez el mismo orden, se invierte: por ejemplo, de la fecha más antigua a la más moderna y al revés. El orden se
+Si eliges otra vez el mismo orden, se invierte: por ejemplo, de la fecha más antigua a la más moderna. El orden se
 mantiene en las búsquedas siguientes.
 
 ## Ver las imágenes en mosaico

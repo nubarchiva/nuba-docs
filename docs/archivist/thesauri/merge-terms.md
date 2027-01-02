@@ -13,8 +13,12 @@ relacionados. La unión no se puede deshacer.
 ## Revisar los nombres que parecen repetidos
 
 Cuando hay nombres que se escriben casi igual, nubarchiva los agrupa en **Revisar nombres**. El botón está en **Sin situar** o, si
-no queda ningún término sin situar, en la página que aparece al entrar en **Tesauros**. En cada grupo eliges el nombre que queda,
-o escribes otro, y **Unir nombres** une de una vez todos los grupos marcados de la página.
+no queda ningún término sin situar, en la página que aparece al entrar en **Tesauros**. No propone los que solo se parecen y ya
+están dentro de otro término, como «Prensa» y «Prensas».
+
+En cada grupo eliges el nombre que queda, o escribes otro, y pulsas **Unir solo este grupo**. **Unir nombres** une de una vez todos
+los grupos marcados que se ven en la página. Para ir a un nombre concreto, escríbelo en la caja de buscar del árbol: la lista se
+queda con los grupos en los que aparece.
 
 ![Un grupo con «Retratos», elegido como el nombre que queda, y «Retrato», que quedará como forma oculta.](../../assets/screenshots/es/archivist/thesauri/repeated-names.png){ width="360" }
 

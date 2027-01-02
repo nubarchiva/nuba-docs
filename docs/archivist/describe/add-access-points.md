@@ -19,17 +19,18 @@ tendrás dos personas. Después [se pueden unir](../authorities/merge-name-forms
 Dos personas que se llaman igual necesitan nombres distintos, por ejemplo con las fechas de cada una entre paréntesis. Si no, sus
 descripciones quedan enlazadas con la misma autoridad.
 
-Las autoridades de los nombres añadidos con **Añadir** se crean sin preguntar. Un nombre que dejes escrito en su campo, sin
-añadirlo, también se guarda, pero si es nuevo nubarchiva pregunta antes. En cambio, cuando quitas un nombre de la lista y vuelve a
-su campo, solo se guarda si lo cambias o si pulsas otra vez **Añadir**.
-
-nubarchiva se puede configurar para que sugiera los nombres ya usados mientras escribes, o para que los elijas en
-una lista que se abre con una lupa junto al campo.
+En el campo de las personas, un nombre nuevo se crea como persona, salvo que acabes de ponerlo en el productor como «Familia»: entonces se crea como familia.
+Debajo del nombre se lee cuál de las dos será.
 
 ## Elegir en el árbol
 
-Las materias y los lugares que estén ordenados en [**Tesauros**](../thesauri/index.md) también se pueden elegir en su árbol, que
-se abre con un botón junto al campo **Materias** o **Lugares**. No hace falta añadir el término general, porque al
-buscarlo ya se encuentran las descripciones de sus términos específicos.
+Cuando las materias o los lugares están situados en [**Tesauros**](../thesauri/index.md), junto a la caja de **Materias** o de
+**Lugares** hay un botón que abre el árbol. No hace falta añadir también el término general, porque al buscarlo ya se encuentran
+las descripciones de sus términos específicos.
 
 ![La ventana «Elegir materias», con el árbol de las materias y las elegidas para la descripción.](../../assets/screenshots/es/archivist/describe/choose-subjects.png){ width="770" }
+
+## Sugerencias al escribir
+
+nubarchiva se puede configurar para que sugiera los nombres ya usados mientras escribes, o para que los elijas en una lista que se
+abre con una lupa junto al campo.

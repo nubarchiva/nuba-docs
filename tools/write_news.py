@@ -36,6 +36,10 @@ their heading changes.
 Each item of the changelog ends with the issue keys it comes from; the entry leaves them out. The entries of the page go from the newest version to the oldest, and the new one is placed in
 its turn. The page path is relative to the folder where the tool runs, the root of the repository.
 
+An urgent correction of a published version has four numbers, 2.26.19.1, and an entry of its own, because the changelog
+of the installation that gets it links to news/#2.26.19.1. If the changelog has nothing to tell of it, without its
+section or with one of things left out, nothing is written: the tool says which entry to write by hand.
+
 Apart from the heading of its areas, an entry already on the page is not touched, because links may have been added
 to it by hand: the tool says so and exits with 0. Nothing is written if the version is not in the changelog or if
 something that looks like an issue key is left after removing the trailing ones: the tool says why and exits with 1.
@@ -49,9 +53,11 @@ from collections import namedtuple
 
 MONTHS = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
           "noviembre", "diciembre")
-VERSION = re.compile(r"\d+\.\d+\.\d+\Z")
+# The number of a version, of three parts or, in an urgent correction of a published one, of four: 2.26.19.1.
+NUMBER = r"\d+\.\d+\.\d+(?:\.\d+)?"
+VERSION = re.compile(rf"{NUMBER}\Z")
 # A version of the changelog, «## 2.26.18 - 2026-12-03», also with the version between brackets.
-RELEASE = re.compile(r"^## \[?(\d+\.\d+\.\d+)\]? - (\d{4})-(\d{2})-(\d{2})[ \t]*$", re.MULTILINE)
+RELEASE = re.compile(rf"^## \[?({NUMBER})\]? - (\d{{4}})-(\d{{2}})-(\d{{2}})[ \t]*$", re.MULTILINE)
 # Where a version of the changelog ends: the next «## » or the reference definitions at its foot.
 SECTION_END = re.compile(r"^(## |\[[^\]\n]+\]:[ \t])", re.MULTILINE)
 # The heading of an entry of the news page.
@@ -72,7 +78,7 @@ BLANK_BEFORE_ITEM = re.compile(r"\n\n+(?=- )")
 # The title of a changelog or of a news page.
 TITLE = re.compile(r"^# (.+)$", re.MULTILINE)
 # Also one written by hand with another title, such as «## 2.26.18», so that it is not written twice.
-ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)(?=[ \t]|$)", re.MULTILINE)
+ENTRY = re.compile(rf"^## ({NUMBER})(?=[ \t]|$)", re.MULTILINE)
 KEY = r"\b[A-Z][A-Z0-9]+-\d+\b"
 LOOKS_LIKE_KEY = re.compile(KEY)
 # Technical names written like a key, which are not one: UTF-8, ISO-8859-1, CVE-2026-1234.
@@ -157,7 +163,8 @@ INDEX_BLOCK = re.compile(rf"{re.escape(INDEX_BEGIN)}.*?{re.escape(INDEX_END)}\n*
 # name of any area.
 AREA_HEADING = re.compile(r"^#### (.+?)[ \t]*$", re.MULTILINE)
 # An entry with its fixed address, which the index can lead to, and the year of its date.
-ADDRESSED_ENTRY = re.compile(r"^## (\d+\.\d+\.\d+)\b(?:.*? de (\d{4})\b)?.*\{\s*#\1\s*\}[ \t]*$", re.MULTILINE)
+ADDRESSED_ENTRY = re.compile(rf"^## ({NUMBER})(?=[ \t])(?:.*? de (\d{{4}})\b)?.*\{{\s*#\1\s*\}}[ \t]*$",
+                             re.MULTILINE)
 
 
 class NewsError(Exception):
@@ -419,8 +426,29 @@ def strip_keys(text):
     return TRAILING_KEYS.sub(strip, text)
 
 
+def _corrected(version):
+    """The published version that an urgent correction, of four numbers, corrects, or None for any other version."""
+    parts = version.split(".")
+    return ".".join(parts[:3]) if len(parts) == 4 else None
+
+
+def _by_hand(version):
+    """What to write by hand for an urgent correction with nothing to tell in the changelog: its entry is where the
+    changelog of the installation that gets it leads."""
+    corrected = _corrected(version)
+    return (f"Si es el de su etiqueta, la corrección no tiene nada que contar ahí, y su entrada se escribe a mano, porque el "
+            f"changelog de la instalación que la recibe enlaza a ella: el título «## {version} · <día> de <mes> de <año> "
+            f"{{ #{version} }}», encima del de la {corrected}; debajo, «Corrección urgente de la "
+            f"[{corrected}](#{corrected}).», con «sin cambios en el uso» solo si es verdad; y «[{version}](#{version})» en "
+            f"el índice de versiones.")
+
+
 def _section(changelog, version):
     release = next((m for m in RELEASE.finditer(changelog) if m.group(1) == version), None)
+    if not release and _corrected(version):
+        raise NewsError(f"La versión {version} no está en el changelog: falta su apartado «## {version} - AAAA-MM-DD». "
+                        f"Comprueba que el changelog es el de su etiqueta, porque el de develop no lo tiene. "
+                        f"{_by_hand(version)}")
     if not release:
         raise NewsError(f"La versión {version} no está en el changelog: falta su apartado «## {version} - AAAA-MM-DD».")
     end = SECTION_END.search(changelog, release.end())
@@ -497,6 +525,8 @@ def news_entry(changelog, version, areas=None, link=None):
             raise NewsError(f"En la versión {version} del changelog queda {', '.join(keys)}, que parece la clave de "
                             f"un issue y no está al final de la entrada: «{line.strip()}». Escribe a mano la entrada "
                             "de esta versión en la página: la herramienta no toca una entrada que ya está.")
+    if not body and _corrected(version):
+        raise NewsError(f"Del changelog de la versión {version} no queda nada que publicar. {_by_hand(version)}")
     year, month, day = (int(part) for part in release.group(2, 3, 4))
     if not 1 <= month <= 12:
         raise NewsError(f"La fecha de la versión {version} en el changelog no vale: {release.group(2, 3, 4)}.")

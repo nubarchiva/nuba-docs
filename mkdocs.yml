@@ -16,7 +16,7 @@ copyright: >-
 theme:
   # El aspecto de siempre de la guía. Sin esta línea, Zensical pone el suyo nuevo
   variant: classic
-  # Las tres plantillas propias. tools/check_theme.py dice qué cambian y qué se mira al subir de versión
+  # Las cuatro plantillas propias. tools/check_theme.py dice qué cambian y qué se mira al subir de versión
   custom_dir: theme
   language: es
   # Navegación por lector: una pestaña por lector y, en la barra lateral, solo las áreas de la pestaña abierta
@@ -60,6 +60,7 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
+      permalink_title: Enlace a este apartado
       toc_depth: 3
   - pymdownx.betterem:
       smart_enable: all
@@ -107,6 +108,7 @@ nav:
           - Crear una descripción: archivist/describe/create-description.md
           - Crear varias parecidas: archivist/describe/create-similar-descriptions.md
           - Editar una descripción: archivist/describe/edit-description.md
+          - Describir con el documento al lado: archivist/describe/describe-beside-document.md
           - Ver y recuperar versiones: archivist/describe/recover-version.md
           - Cambiar varias a la vez: archivist/describe/modify-many-descriptions.md
           - Mover a otra serie o fondo: archivist/describe/move-description.md
@@ -185,7 +187,9 @@ nav:
           - Añadir un archivo: admin/description-setup/add-archive.md
           - Cambiar los datos de un archivo: admin/description-setup/change-archive.md
           - Eliminar un archivo: admin/description-setup/delete-archive.md
-          - Cambiar un campo de una plantilla de descripción: admin/description-setup/change-form-field.md
+          - Cambiar los campos de una plantilla: admin/description-setup/change-form-field.md
+          - Ordenar los campos y agruparlos en áreas: admin/description-setup/arrange-form-fields.md
+          - Crear una plantilla a partir de otra: admin/description-setup/create-form.md
           - Elegir la plantilla de una descripción nueva: admin/description-setup/default-form.md
           - Añadir un valor a una lista: admin/description-setup/add-list-value.md
       - El índice de búsqueda: admin/check-search-index.md
@@ -222,8 +226,8 @@ nav:
               - Montar una galería: admin/diffusion-portal/image-gallery.md
               - Poner un vídeo: admin/diffusion-portal/video.md
           - Tarjetas, fondos y noticias:
-              - Destacar fondos y colecciones: admin/diffusion-portal/collections.md
-              - Abrir la galería de una colección: admin/diffusion-portal/collection-gallery.md
+              - Montar un bloque de tarjetas: admin/diffusion-portal/collections.md
+              - Abrir una galería al pulsar una tarjeta: admin/diffusion-portal/collection-gallery.md
               - Mostrar páginas del portal: admin/diffusion-portal/show-pages.md
               - Mostrar los fondos del archivo: admin/diffusion-portal/show-fonds.md
               - Elegir contenido del catálogo: admin/diffusion-portal/catalog-content.md

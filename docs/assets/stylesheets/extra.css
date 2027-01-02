@@ -15,6 +15,20 @@
   background-color: var(--md-primary-fg-color--dark);
 }
 
+/* Las pestañas: texto oscuro, porque el blanco apenas se lee sobre este azul. Las no elegidas pierden menos opacidad que
+   en el tema (0,7), que las deja por debajo de 4,5:1; la elegida se distingue por la negrita */
+.md-tabs {
+  color: #1f2933;
+}
+
+.md-tabs__link {
+  opacity: .85;
+}
+
+.md-tabs__item--active .md-tabs__link {
+  font-weight: 700;
+}
+
 /* Zensical pinta el selector de colores aunque solo haya uno: no se ve, pero el tabulador se para en él */
 [data-md-component="palette"] {
   display: none;
@@ -71,4 +85,16 @@
   content: "";
   position: absolute;
   inset: 0;
+}
+
+/* La página que no existe (theme/404.html). El azul del tema apenas se lee en un botón: el texto va en el color de la página */
+.md-typeset .guide-not-found .md-button {
+  margin: 0 .4rem .4rem 0;
+  line-height: 1.6;
+  color: var(--md-default-fg-color);
+}
+
+/* Sin JavaScript no hay buscador que abrir */
+.no-js .guide-not-found button {
+  display: none;
 }

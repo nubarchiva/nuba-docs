@@ -26,14 +26,14 @@ Un fichero dañado o cifrado se sustituye subiendo a la misma carpeta una copia 
 nombre, y eligiendo **Sobrescribir**. En **Ficheros del portal** no se puede sobrescribir, por lo que hay que
 eliminar el fichero antes de subir la copia.
 
-Si lo descargas y se abre bien, consulta a quien administra el servidor y envíale el **Mensaje del programa**, que aparece
+Si lo descargas y se abre bien, consulta al equipo técnico y envíale el **Mensaje del programa**, que aparece
 debajo de la explicación cuando el programa que ha fallado ha dado alguno.
 
 «El problema no está en el fichero.» indica que en el servidor falta un programa. Cuando esté instalado, hay que [regenerar
 la miniatura](regenerate-file-thumbnail.md).
 
 Si generar la miniatura necesita más memoria o más tiempo del permitido, puedes [poner tú una
-imagen](change-file-thumbnail.md). Cuando la explicación lo indique, también se puede pedir a quien administra el servidor
+imagen](change-file-thumbnail.md). Cuando la explicación lo indique, también se puede pedir al equipo técnico
 que dé más memoria a la aplicación.
 
 El fichero índice de un DjVu usa la miniatura de su primera página, que tiene que estar en la misma carpeta. Si falta,
