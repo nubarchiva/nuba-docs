@@ -20,8 +20,8 @@ Se abre la misma ventana si usas la lupa de **Otras formas del nombre** o si esc
 **Unir**. En esa ventana eliges qué autoridad queda, y se unen al confirmarlo, sin esperar a **Guardar**. Solo puedes unirlas si tienes permiso para modificar autoridades y para eliminarlas.
 
 La autoridad que conservas recibe las descripciones de la otra, sus notas y los datos que le faltaban. Cuando las dos tienen un
-dato distinto, como una fecha, eliges cuál se queda y el otro se pierde. Si los dos nombres
-solo cambian en las mayúsculas, las tildes, los espacios o la puntuación del final, el otro queda como [forma
+dato distinto, como una fecha, eliges cuál se queda y el otro se pierde. De la historia puedes conservar las dos. Si los dos
+nombres solo cambian en las mayúsculas, las tildes, los espacios o la puntuación del final, el otro queda como [forma
 oculta](#ocultar-una-forma).
 
 ## Materias y lugares
