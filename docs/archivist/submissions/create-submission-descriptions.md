@@ -13,12 +13,12 @@ descripción por cada fila.
 ## Preparar la hoja
 
 La hoja tiene que estar en `.xls` o `.xlsx` y llevar [las mismas
-columnas](../../admin/import-export/spreadsheet-columns.md) que cualquier importación de descripciones. En un ingreso no se
-pueden elegir valores por defecto, así que el formulario, el nivel de descripción y el archivo se indican en la [pestaña
-«Configuración»](../../admin/import-export/spreadsheet-columns.md#la-pestana-configuracion) de la hoja. El nivel se escribe
-con su abreviatura, como `EX` para los expedientes, y el formulario y el archivo, con su identificador, que te puede dar
-quien administra nubarchiva. Las descripciones quedan por debajo de la que indique la hoja como superior o, si no indica
-ninguna, en la raíz del cuadro.
+columnas](../../admin/import-export/spreadsheet-columns.md) que cualquier importación de descripciones. En un ingreso no
+se pueden elegir valores por defecto, así que la plantilla, el nivel de descripción y el archivo se indican en la
+[pestaña «Configuración»](../../admin/import-export/spreadsheet-columns.md#la-pestana-configuracion) de la hoja. El
+nivel se escribe con su abreviatura, como `EX` para los expedientes, y la plantilla y el archivo, con su identificador,
+que te puede dar quien administra nubarchiva. Las descripciones quedan por debajo de la que indique la hoja como
+superior o, si no indica ninguna, en la raíz del cuadro.
 
 La hoja puede llevar o no la columna del identificador en el origen (`idOriginal`). Si la lleva, el identificador tiene que
 ser distinto en cada fila con datos. Las filas que solo tienen ese identificador se saltan.
@@ -45,10 +45,10 @@ momento, el ingreso no se puede eliminar.
 
 ## Repetir el proceso con otra hoja
 
-En un ingreso con descripciones, «Haga clic aquí para repetir el proceso» permite adjuntar otra hoja, que sustituye a la
-primera. Tiene que llevar todos los documentos del ingreso, no solo los nuevos, porque las descripciones que no están en ella
-quedan en estado **Eliminada**. Si falta una fila por error, no basta con volver a importar la hoja completa: después, un
-administrador tiene que cambiar el estado de esa descripción en su formulario.
+En un ingreso con descripciones, «Pulsa aquí para repetir el proceso» permite adjuntar otra hoja, que sustituye a la
+primera. Tiene que llevar todos los documentos del ingreso, no solo los nuevos, porque las descripciones que no están en
+ella quedan en estado **Eliminada**. Si falta una fila por error, no basta con volver a importar la hoja completa:
+después, un administrador tiene que cambiar el estado de esa descripción.
 
 Si la hoja lleva el identificador en el origen, cada fila cambia la descripción que tiene su mismo identificador, y solo en
 los campos que trae la hoja. Lo demás se conserva.

@@ -7,7 +7,7 @@ tags:
 
 # Cambiar el nombre de una autoridad
 
-El nombre nuevo de una autoridad pasa a todas las descripciones que la tienen en su apartado **Autoridades**.
+El nombre nuevo de una autoridad pasa a todas las descripciones que la tienen en su apartado **Puntos de acceso**.
 
 Se cambia en **Forma autorizada**, al editar la autoridad desde la lista de [**Autoridades**](find-authority.md). Si
 la columna **Forma Autorizada** de la lista dice **no**, ese nombre está [unido a otra autoridad](merge-name-forms.md)
@@ -17,7 +17,7 @@ Al guardar se pregunta qué hacer con el nombre anterior. Si lo conservas como *
 oculta**, las descripciones que se guarden o se importen con él quedan enlazadas con esta autoridad. La forma oculta
 es para las erratas y los nombres que vienen de otro catálogo, porque no la ve quien consulta. Cuando solo cambian
 mayúsculas, tildes, espacios o la puntuación del final, no se pregunta y el nombre anterior no se guarda como otra
-forma.
+forma. Tampoco se pregunta si ya lo has escrito en **Otras formas del nombre**.
 
 Si las descripciones son miles, o si aún no ha terminado el cambio de otra autoridad, tardan varios minutos en mostrar
 el nombre nuevo. Mientras tanto no se puede modificar la autoridad.

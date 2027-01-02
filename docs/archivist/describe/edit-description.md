@@ -7,19 +7,34 @@ tags:
 
 # Editar una descripción
 
-Al guardar los cambios de una descripción se añade también lo que hayas escrito en un campo sin pulsar su botón **Añadir**. Un aviso indica qué se
-ha añadido, y con **Volver a la ficha** se abre otra vez el formulario para comprobarlo.
+Al crear o editar una descripción puedes ir guardando los cambios sin salir de ella, con **Guardar y seguir** o pulsando
+Ctrl+S (Cmd+S en un Mac).
 
-Si dos personas editan a la vez la misma descripción, solo se guardan los cambios de la primera que pulsa **Guardar**. La
-segunda tiene que volver a abrir la descripción, que ya tendrá esos cambios, y repetir los suyos.
+Con **Documento** puedes [leer una digitalización al lado del formulario](describe-beside-document.md) mientras escribes.
 
-Si sales del formulario con cambios sin guardar, el navegador te pide antes que lo confirmes.
+La tecla Intro no guarda. En una lista de nombres, como **Materias**, abre una fila para añadir otro.
 
-El estado **Prestada** no hace falta ponerlo a mano. nubarchiva lo pone al [registrar el préstamo](../requests/handle-request.md)
-y, al [registrar la devolución](../requests/register-return.md), la descripción pasa a **Descrita**.
+Con cambios sin guardar, el botón **Cerrar** pasa a llamarse **Descartar**.
 
-Los datos que tenía una descripción antes de un cambio ya guardado se pueden recuperar [desde su
-historial](recover-version.md).
+## Cuando los cambios no se guardan
 
-nubarchiva se puede configurar para [cambiar un campo en todas las descripciones de una
-búsqueda](modify-many-descriptions.md) sin abrirlas una a una.
+Si falta un dato obligatorio o hay alguno mal escrito, no se guarda ningún cambio, tampoco los que están bien. En el aviso de
+arriba están los campos que hay que corregir, y al pulsar uno vas directamente a él.
+
+![El campo «Fecha(s) de producción» de un expediente, con un periodo de 1748 a 1740 y, debajo, el error «La fecha final es anterior a la inicial. Corrígela.».](../../assets/screenshots/es/archivist/describe/field-error.png){ width="631" }
+
+Si no conoces la fecha exacta, puedes escribirla de forma aproximada, como «Hacia 1930».
+
+Cuando dos personas editan a la vez la misma descripción, solo valen los cambios de la primera que guarda. Al guardar, la
+segunda recibe un aviso, y tiene que volver a abrir la descripción y repetir los suyos.
+
+## Otras formas de cambiar una descripción
+
+La descripción pasa sola al estado **Prestada** al [registrar el préstamo](../requests/handle-request.md), y a **Descrita** al
+[registrar la devolución](../requests/register-return.md).
+
+Si te equivocas en un cambio que ya has guardado, puedes [recuperar los datos anteriores](recover-version.md) desde el
+historial de la descripción.
+
+También se puede configurar nubarchiva para [cambiar un campo en todas las descripciones de una
+búsqueda](modify-many-descriptions.md), sin abrirlas una a una.

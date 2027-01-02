@@ -19,7 +19,7 @@ está configurado para no guardar los cambios de las autoridades.
 ![El historial de una persona con dos versiones. En la actual cambió la forma autorizada, que ha perdido el apellido «Ortega», y se añadió la actividad.](../../assets/screenshots/es/archivist/authorities/versions.png){ width="654" }
 
 El historial incluye también datos que se guardan con la autoridad y no aparecen al editarla. Se llaman «Otro dato»
-cuando ningún formulario les da un nombre.
+cuando ninguna plantilla les da un nombre.
 
 ## Recuperar datos de una versión
 

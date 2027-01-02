@@ -31,7 +31,7 @@ hacer.
 
     ---
 
-    Gestionar los usuarios y sus permisos, configurar los archivos y los formularios de descripción, importar y
+    Gestionar los usuarios y sus permisos, configurar los archivos y las plantillas de descripción, importar y
     exportar descripciones con una hoja de cálculo y montar las páginas del portal de difusión de tu archivo.
 
 </div>

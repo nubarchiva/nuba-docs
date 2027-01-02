@@ -16,6 +16,7 @@ cálculo](../admin/import-export/index.md). La importación se explica en la gu�
 - [Búsqueda](search/index.md): qué encuentras con tu cuenta, y la búsqueda experta.
 - [Descripción](describe/index.md): crear, editar, mover y eliminar descripciones.
 - [Autoridades](authorities/index.md): las personas, los lugares y las materias con los que se describe.
+- [Tesauros](thesauri/index.md): el orden de las materias y los lugares, unos dentro de otros.
 - [Solicitudes y préstamos](requests/index.md): las peticiones, los documentos prestados y su devolución.
 - [Ingresos](submissions/index.md): lo que remiten las oficinas, hasta que está descrito.
 - [Valoraciones](disposals/index.md): qué se acuerda sobre la transferencia, la selección y el acceso de cada serie.
@@ -24,4 +25,4 @@ cálculo](../admin/import-export/index.md). La importación se explica en la gu�
 - [Publicación en el OPAC](opac/index.md): qué descripciones ve el público, y la preparación de vídeos y audios.
 - [Mi perfil](profile/index.md): tu nombre y tu contraseña.
 
-Los usuarios, los formularios de descripción y el portal de difusión están en [Administrar](../admin/index.md).
+Los usuarios, las plantillas de descripción y el portal de difusión están en [Administrar](../admin/index.md).

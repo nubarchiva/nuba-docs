@@ -5,12 +5,10 @@ tags:
   - Administrar
 ---
 
-# Elegir el formulario de una descripción nueva
+# Elegir la plantilla de una descripción nueva
 
-**Nueva descripción** se abre con el formulario de descripción archivística que tiene el **Orden** más bajo. Para que se abra
-con otro, en **Administración**, apartado **Configuración de la descripción**, pulsa **Formularios de descripción**, edita el
-que quieras y ponle un **Orden** menor que el de los demás formularios de descripción archivística.
+**Nueva descripción** se abre con la primera plantilla de la lista que hay en **Administración**, apartado **Configuración de la
+descripción**, **Plantillas de descripción**. Para poner otra en el primer puesto, pasa el ratón por encima de su nombre y
+arrástrala por el icono **Mover a otra posición**. También puedes pulsar el icono y escribir un 1.
 
-La lista **Formulario:**, en la que se elige otro al describir, también sigue ese orden.
-
-Las descripciones que ya existen siguen abriéndose con el suyo.
+Para cambiar la plantilla de una descripción que ya existe, consulta [Crear una plantilla a partir de otra](create-form.md).
