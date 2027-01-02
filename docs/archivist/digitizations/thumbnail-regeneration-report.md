@@ -27,4 +27,4 @@ indica cuántas carpetas son; cuáles, está en el log de la aplicación.
 Si la carpeta se abre, pero tiene un enlace a un fichero que ya no existe u otro elemento que no se puede leer, se revisa
 todo lo demás. Ese elemento aparece en la lista y en el informe, con el motivo.
 
-Los dos problemas los tiene que resolver quien administra el servidor.
+Los dos problemas los tiene que resolver el equipo técnico.

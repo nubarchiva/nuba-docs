@@ -60,6 +60,7 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
+      permalink_title: Enlace a este apartado
       toc_depth: 3
   - pymdownx.betterem:
       smart_enable: all
@@ -107,6 +108,7 @@ nav:
           - Crear una descripción: archivist/describe/create-description.md
           - Crear varias parecidas: archivist/describe/create-similar-descriptions.md
           - Editar una descripción: archivist/describe/edit-description.md
+          - Describir con el documento al lado: archivist/describe/describe-beside-document.md
           - Ver y recuperar versiones: archivist/describe/recover-version.md
           - Cambiar varias a la vez: archivist/describe/modify-many-descriptions.md
           - Mover a otra serie o fondo: archivist/describe/move-description.md
@@ -121,6 +123,11 @@ nav:
           - Ver y recuperar versiones: archivist/authorities/recover-authority-version.md
           - Ver sus descripciones: archivist/authorities/view-authority-descriptions.md
           - Eliminar una autoridad: archivist/authorities/delete-authority.md
+          - Tesauros:
+              - archivist/thesauri/index.md
+              - Situar y mover términos: archivist/thesauri/place-terms.md
+              - Unir términos repetidos: archivist/thesauri/merge-terms.md
+              - Cambiar el nombre o eliminar: archivist/thesauri/rename-or-delete-term.md
       - Solicitudes y préstamos:
           - archivist/requests/index.md
           - Pedir desde la búsqueda: archivist/requests/request-from-search.md
@@ -219,8 +226,8 @@ nav:
               - Montar una galería: admin/diffusion-portal/image-gallery.md
               - Poner un vídeo: admin/diffusion-portal/video.md
           - Tarjetas, fondos y noticias:
-              - Destacar fondos y colecciones: admin/diffusion-portal/collections.md
-              - Abrir la galería de una colección: admin/diffusion-portal/collection-gallery.md
+              - Montar un bloque de tarjetas: admin/diffusion-portal/collections.md
+              - Abrir una galería al pulsar una tarjeta: admin/diffusion-portal/collection-gallery.md
               - Mostrar páginas del portal: admin/diffusion-portal/show-pages.md
               - Mostrar los fondos del archivo: admin/diffusion-portal/show-fonds.md
               - Elegir contenido del catálogo: admin/diffusion-portal/catalog-content.md

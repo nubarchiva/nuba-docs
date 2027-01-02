@@ -5,61 +5,35 @@ tags:
   - Administrar
 ---
 
-# Destacar fondos y colecciones
+# Montar un bloque de tarjetas
 
-El bloque **Tarjetas** pone en la página tus colecciones destacadas, cada una con su portada y su título,
-en una cuadrícula. Al pulsar una portada, el visitante abre una página o recorre la galería de esa colección.
+Al pulsar una tarjeta se abre una página del portal, una ficha del catálogo, otro sitio web o una galería de imágenes. Puedes
+añadir las tarjetas una a una, como se explica aquí, o hacer que salgan de [las páginas del portal](show-pages.md), de [una
+búsqueda del catálogo](catalog-search-block.md) o de [los fondos del archivo](show-fonds.md).
 
-## Añadir el bloque y sus colecciones
+## Añadir las tarjetas
 
-1. Abre la página en el editor ([Antes de empezar](index.md#antes-de-empezar)).
-2. Pulsa **Añadir bloque** y elige **Tarjetas**, en **Destacados**. Llega con un ejemplo de tres
-   tarjetas.
-3. Pasa a la pestaña **Elementos** y pulsa una tarjeta.
-4. Escribe su **Título** y, en **Portada**, pulsa **Cambiar** y elige su imagen
-   ([Elegir las imágenes de un bloque](choose-images.md)).
-5. En **Al pulsar la portada**, elige qué pasa:
-    - Con **Abrir una página**, elige la página en **Enlace** ([Elegir un enlace](choose-link.md)).
-    - Con **Abrir su galería**, prepara sus imágenes ([Abrir la galería de una colección](collection-gallery.md)).
-    - Con **Nada**, la portada se muestra sin enlace.
-6. Pulsa **← Volver** y repite con cada tarjeta.
+Cada tarjeta se añade en la pestaña **Elementos**, [eligiendo a qué lleva](choose-link.md). Si es una página del portal o una
+ficha, la tarjeta toma de ella el título, el resumen, la imagen y la fecha, y se actualiza cuando cambian. Lo que cambies en la
+tarjeta no cambia la página ni la ficha. Los visitantes no ven la tarjeta si no pueden ver la página o la ficha a la que lleva.
 
-Para quitar una del ejemplo, pulsa **Quitar**. Con **Subir** y **Bajar** cambias el orden.
+Si lleva a otro sitio, como una búsqueda, un PDF o una dirección web, la tarjeta no toma ningún dato, así que tienes que escribir
+el título y [elegir la imagen](choose-images.md), que se pone en **Portada**.
 
-Para añadir una, pulsa **Añadir tarjeta** y elige a qué lleva ([Elegir un enlace](choose-link.md)):
-
-- De una página o una ficha, la tarjeta toma el título, el resumen, la imagen y la fecha, y cambia con ella. Puedes
-  cambiar o vaciar cada dato solo en la tarjeta. Si los visitantes no ven la página o la ficha, no ven la tarjeta.
-- De una dirección web no toma nada: escribe tú los datos.
-
-Si abre su galería o no abre nada, pulsa **Añadir tarjeta sin enlace**.
-
-Una tarjeta sin **Portada** solo se ve si tiene título y el texto va debajo o al lado de la imagen. El editor señala lo
-que le falta a cada una ([Completar lo que le falta a un bloque](missing-data.md)).
-
-**Imagen redonda**, opcional, se ve sobre la portada al pasar el ratón.
-
-Las tarjetas también pueden salir solas de [una búsqueda del catálogo](catalog-search-block.md), de
-[las páginas del portal](show-pages.md) o de [los fondos del archivo](show-fonds.md).
+Una tarjeta que [abre una galería](collection-gallery.md) se crea con **Añadir tarjeta sin enlace**.
 
 ## Elegir cómo se ven
 
-En la pestaña **Opciones**, el grupo **Aspecto** tiene:
+El aspecto depende sobre todo de **Dónde va el texto**, en la pestaña **Opciones**, grupo **Aspecto**. Si va debajo o al lado de
+la imagen, se muestran el título, la fecha y el resumen. Si va sobre la imagen, solo se muestra el título, y las tarjetas sin
+portada no se ven.
 
-| Opción | Qué hace |
-|---|---|
-| **Dónde va el texto** | **Sobre la imagen** enseña solo el título. **Debajo de la imagen** y **Al lado de la imagen** añaden la fecha y un resumen, que quitas con **Mostrar la fecha** y **Mostrar el resumen**. |
-| **Tarjetas por fila** | Cuántas se ven en cada fila, en un ordenador y en un móvil, por ejemplo **Tres, una en el móvil**. |
-| **Forma de las portadas** | Recorta cada portada a una forma: **Todas de la misma altura**, **Apaisadas**, **Cuadradas** o **Verticales**. |
-| **Título y capa al pasar el ratón** | El título va en una franja al pie de la portada. Al pasar el ratón o llegar con el teclado, la portada se oscurece y enseña el título y, si abre una página, su enlace. |
-| **Título siempre visible** | Sin la capa, el título se ve siempre en la franja. |
-| **Texto del enlace de cada tarjeta** | El texto del enlace que sale sobre la portada con la capa. Vacío, no sale enlace. |
+Con el texto sobre la imagen, el título va en una franja al pie de la portada. Si está activado **Título y capa al pasar el
+ratón**, la portada se oscurece al pasar el ratón y muestra también la **Imagen redonda** que hayas puesto. Las tarjetas que abren
+una página muestran además un enlace, si has escrito algo en **Texto del enlace de cada tarjeta**.
 
-Las tres últimas solo salen con el texto sobre la imagen.
+Si desactivas **Título y capa al pasar el ratón**, tienes que marcar **Título siempre visible** para que el título se siga viendo.
 
-Arriba, **Enlace «Ver más»** pone al pie del bloque un enlace a otra página, con el **Texto del enlace «Ver más»**.
+Las portadas se recortan según lo que elijas en **Forma de las portadas**.
 
-## Comprobar el resultado
-
-Pulsa **Vista previa** y pulsa la portada de cada tarjeta ([Ver la página como la verá un visitante](preview.md)).
-Después, pulsa **Publicar** en el editor.
+Lo que se abre al pulsar una tarjeta se comprueba en [**Vista previa**](preview.md).

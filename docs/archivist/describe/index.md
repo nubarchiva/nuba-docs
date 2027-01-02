@@ -30,8 +30,9 @@ ocultarlo.
 Si ya tienes los datos en una hoja de cálculo, puedes [importarla](../../admin/import-export/import-spreadsheet.md), y si vas
 a describir varios expedientes parecidos, [duplicar el primero](create-similar-descriptions.md).
 
-Si el nombre de una persona, un lugar o una materia no coincide exactamente con el de una autoridad, incluidas las tildes, al
-guardar [se crea una autoridad nueva](add-access-points.md).
+Si el nombre de una persona o de una institución no coincide exactamente con el de una autoridad, incluidas las tildes, al
+guardar [se crea una autoridad nueva](add-access-points.md). Las materias y los lugares se reconocen aunque cambien las tildes o
+las mayúsculas.
 
 Una descripción creada con **Nueva descripción** es privada, y una creada con **Duplicar** tiene la visibilidad de la original.
 Para que aparezca en el catálogo público, su **Visibilidad** tiene que ser [**Acceso Libre**](../opac/publish-in-opac.md). Ese
