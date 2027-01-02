@@ -20,7 +20,7 @@ Están en **Autoridades**, en **Nombres que parecen repetidos**. Vienen con **Un
 las tildes, los espacios o la puntuación del final, y las personas con los apellidos delante o detrás, como «Matías Corbalán Ortega»
 y «Corbalán Ortega, Matías».
 
-Revísalos antes de pulsar **Unir nombres**, que une a la vez todos los grupos marcados de la página. **Unir solo este grupo** une
+Revísalos antes de pulsar **Unir nombres**, que une todos los grupos marcados de la página. **Unir solo este grupo** une
 uno. Las autoridades con datos distintos, como la fecha de nacimiento, se unen por separado, para que elijas cuál se conserva.
 
 ![Un grupo con dos nombres de la misma persona y «Unir» marcado.](../../assets/screenshots/es/archivist/authorities/repeated-names.png){ width="638" }
