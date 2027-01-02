@@ -40,10 +40,13 @@ lo quites o vayas a un campo vacío desde **Ir a un campo**.
 
 ## Cuando los cambios no se guardan
 
-Si falta un dato obligatorio o hay alguno mal escrito, no se guarda ningún cambio, tampoco los que están bien. Las
-fechas que no se conocen con exactitud se pueden escribir de forma aproximada, como «Hacia 1930».
+Si falta un dato obligatorio o hay alguno mal escrito, no se guarda ningún cambio, tampoco los que están bien.
 
-![El campo «Fecha(s) de producción» de un expediente, con un periodo de 1748 a 1740 y, debajo, el error «La fecha final es anterior a la inicial. Corrígela.».](../../assets/screenshots/es/archivist/describe/field-error.png){ width="631" }
+Una fecha que no existe, como 31/04/1950, o un periodo que acaba antes de empezar sí se guardan, porque el documento puede
+decirlo así. Solo dan un aviso, por si es una errata. Las fechas que no se conocen con exactitud se pueden escribir de forma
+aproximada, como «Hacia 1930».
+
+![El campo «Fecha(s) de producción» de un expediente, con un periodo de 1748 a 1740 y, debajo, el aviso «El periodo acaba antes de empezar. Comprueba si es una errata.».](../../assets/screenshots/es/archivist/describe/date-warning.png){ width="631" }
 
 Si dos personas editan a la vez la misma descripción, solo valen los cambios de la primera que guarda. A la segunda le
 aparece un aviso al guardar, y tiene que volver a abrir la descripción y repetir los suyos.
