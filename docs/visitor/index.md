@@ -24,8 +24,8 @@ Para hacer otra búsqueda desde los resultados o desde una ficha hay que pulsar 
 fondos, **Volver al cuadro de clasificación** lo muestra desplegado en el fondo o la serie de la que vienes. En una pantalla estrecha,
 los botones que faltan están en **Más acciones** (⋮).
 
-Cada archivo configura su catálogo. El aspecto, los campos de búsqueda y los filtros pueden ser otros, y en algunos hace falta
-una cuenta para entrar. También puede abrirse con una página de presentación, que tiene su propia caja de búsqueda.
+Cada archivo configura su catálogo. El aspecto, los campos de búsqueda y los filtros pueden ser otros, y en algunos catálogos
+hace falta una cuenta para entrar. También puede abrirse con una página de presentación, que tiene su propia caja de búsqueda.
 
 ## Tareas
 
