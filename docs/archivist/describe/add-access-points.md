@@ -11,18 +11,20 @@ Al guardar la descripción, los nombres del apartado **Puntos de acceso** que no
 [**Autoridades**](../authorities/find-authority.md) se dan de alta como autoridades nuevas.
 
 Un nombre que solo cambia en las mayúsculas, las tildes, los espacios o la puntuación del final se enlaza con la autoridad que ya
-existe, igual que si escribes una de sus [otras formas](../authorities/merge-name-forms.md#que-pasa-con-el-otro-nombre), y en la
-descripción queda la forma autorizada. Con cualquier otra diferencia se crea otra autoridad: si ya existe «Matías Corbalán Ortega» y
-escribes «Corbalán Ortega, Matías», tendrás dos personas, que después [se pueden unir](../authorities/merge-name-forms.md).
+existe. Lo mismo ocurre si escribes una de sus [otras formas](../authorities/merge-name-forms.md#que-pasa-con-el-otro-nombre). En la
+descripción queda la forma autorizada.
 
-nubarchiva se puede configurar para que sugiera los nombres ya usados mientras escribes, o para que los elijas en una lista que se
-abre con una lupa junto al campo.
+Con cualquier otra diferencia se crea otra autoridad: si ya existe «Matías Corbalán Ortega» y escribes «Corbalán Ortega, Matías»,
+tendrás dos personas, que después [se pueden unir](../authorities/merge-name-forms.md).
 
 Dos personas que se llaman igual necesitan nombres distintos, por ejemplo con las fechas de cada una entre paréntesis. Si no, las
 descripciones de las dos quedan enlazadas con la misma autoridad.
 
-En el campo de las personas, un nombre nuevo se da de alta como persona, salvo que acabes de ponerlo en el productor como «Familia»:
-entonces se da de alta como familia.
+En el campo de las personas, un nombre nuevo se da de alta como persona. Solo se da de alta como familia si en esa misma descripción
+lo has puesto también en el productor, como «Familia».
+
+nubarchiva se puede configurar para que sugiera los nombres ya usados mientras escribes, o para que los elijas en una lista que se
+abre con una lupa junto al campo.
 
 ## Elegir en el árbol
 
