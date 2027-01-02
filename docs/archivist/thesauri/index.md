@@ -33,6 +33,6 @@ Puedes hacerlas con el rol **Archivero** o **Administrador**.
 
 - [Situar y mover términos](place-terms.md)
 - [Unir términos repetidos](merge-terms.md)
-- [Dividir un término que son varios](split-term.md)
+- [Dividir un término que reúne varios](split-term.md)
 - [Cambiar el nombre de un término o eliminarlo](rename-or-delete-term.md)
 - [Importar un tesauro](../../admin/import-export/import-thesaurus.md)
