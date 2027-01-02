@@ -27,5 +27,6 @@ Un término eliminado no se puede recuperar. Los datos de su ficha y sus otras f
 general o, si no lo tiene, al primer nivel.
 
 Las descripciones conservan el nombre escrito, pero ya no están enlazadas con el tesauro, y en cuanto guardes una de ellas el
-término se creará otra vez, sin situar. Para que pasen a tener otro término, [únelo con él](merge-terms.md) en lugar de
-eliminarlo.
+término se creará otra vez, sin situar. Si quieres que dejen de tenerlo, marca la casilla de la ventana que te pide confirmarlo:
+perderán también el nombre escrito y ya no se encontrarán por él. Para que pasen a tener otro término,
+[únelo con él](merge-terms.md) en lugar de eliminarlo.
