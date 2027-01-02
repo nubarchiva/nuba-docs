@@ -20,7 +20,8 @@ cambian los campos que ves, salvo que selecciones **Abrir siempre con «…»** 
 
 Al cambiar de plantilla no se pierde ningún dato. Lo que acabas de escribir en un campo que la nueva no tiene pasa al final
 de la página y se guarda con lo demás. Lo que ya estaba guardado no se ve hasta que eliges una plantilla que lo tenga o el
-**Registro MARC**.
+**Registro MARC**, salvo que la plantilla esté [configurada para mostrarlo](../../admin/description-setup/change-form-field.md) al
+final de la página.
 
 El **Registro MARC**, en la misma lista, es lo que antes abría el botón «Edición MARC». Sirve para corregir un dato en su
 etiqueta MARC cuando no se puede hacer desde ninguna plantilla. Si no aparece, es que nubarchiva está configurado para
