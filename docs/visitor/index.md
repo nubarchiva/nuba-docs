@@ -22,7 +22,7 @@ descripción](view-description.md), con sus imágenes. Los documentos en PDF se 
 recientes**](recent-searches.md) puedes repetir las últimas que has hecho.
 
 Las búsquedas y el cuadro de fondos están juntos, debajo del título **Búsqueda**. En el móvil se abren con **Formas de
-buscar**, que no tiene el cuadro de fondos. En los resultados y en las fichas no aparecen, y hay que pulsar antes **Nueva
+buscar**. En los resultados y en las fichas no aparecen, y hay que pulsar antes **Nueva
 búsqueda** o, si vienes del cuadro de fondos, **Volver al cuadro de clasificación**. En una pantalla estrecha, los botones que
 no se ven están en **Más acciones** (⋮).
 
