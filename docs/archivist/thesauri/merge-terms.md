@@ -8,7 +8,8 @@ tags:
 # Unir términos repetidos
 
 Al unir dos términos eliges cuál queda. Ese término recibe las descripciones del otro, sus términos específicos y sus términos
-relacionados. La unión no se puede deshacer.
+relacionados. También recibe los datos de la ficha del otro que le falten. Los que no coinciden, las notas y el identificador del
+registro del otro se añaden a su nota interna. La unión no se puede deshacer.
 
 ## Revisar los nombres que parecen repetidos
 

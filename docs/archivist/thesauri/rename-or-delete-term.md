@@ -23,7 +23,7 @@ traten de la de otro municipio.
 
 ## Eliminar un término
 
-Un término eliminado no se puede recuperar. Sus otras formas se eliminan con él, y sus términos específicos pasan a su término
+Un término eliminado no se puede recuperar. Los datos de su ficha y sus otras formas se eliminan con él, y sus términos específicos pasan a su término
 general o, si no lo tiene, al primer nivel.
 
 Las descripciones conservan el nombre escrito, pero ya no están enlazadas con el tesauro, y en cuanto guardes una de ellas el
